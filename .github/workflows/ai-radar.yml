@@ -1,0 +1,65 @@
+name: AI Radar Auto Sync
+
+on:
+  schedule:
+    # Daily at 08:00 Taipei time (00:00 UTC)
+    - cron: "0 0 * * *"
+    # Weekly summary every Sunday at 20:00 Taipei time (12:00 UTC)
+    - cron: "0 12 * * 0"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Report mode to run"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - weekly
+          - both
+
+permissions:
+  contents: write
+
+jobs:
+  update-ai-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Determine run mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run_mode=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 12 * * 0" ]; then
+            echo "run_mode=weekly" >> "$GITHUB_OUTPUT"
+          else
+            echo "run_mode=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run AI Radar pipeline
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python src/main.py --mode "${{ steps.mode.outputs.run_mode }}"
+
+      - name: Commit updated data, reports, and dashboard
+        run: |
+          git config user.name "AI Radar Bot"
+          git config user.email "ai-radar-bot@users.noreply.github.com"
+          git add data/ reports/ docs/data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(ai-radar): update ${{ steps.mode.outputs.run_mode }} report ($(date +'%Y-%m-%d'))"
+            git push
+          fi

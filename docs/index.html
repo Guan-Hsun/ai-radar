@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Radar — Google AI Pro 與 Claude Pro 更新追蹤</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#" class="brand-mark" id="brand-home">AI RADAR</a>
+        <span class="brand-divider"></span>
+        <span class="brand-tagline">Google AI Pro · Claude Pro · 業界動態</span>
+      </div>
+
+      <nav class="primary-nav" aria-label="主導覽">
+        <button class="nav-link active" data-view="feed">更新動態</button>
+        <button class="nav-link" data-view="reports">日報與週報</button>
+        <button class="nav-link" data-view="sources">資料來源</button>
+      </nav>
+
+      <div class="header-meta">
+        <span id="last-updated" class="mono-meta">載入中</span>
+        <button id="theme-toggle" class="ghost-btn" title="切換深淺色模式">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- Feed View -->
+    <section id="view-feed" class="view-panel active">
+      <!-- Editorial Lead / Category Bar -->
+      <div class="category-bar" role="tablist" aria-label="分類篩選">
+        <button class="cat-tab active" data-cat="all">
+          全部更新 <span class="count" id="stat-total">0</span>
+        </button>
+        <button class="cat-tab" data-cat="google_ai_pro">
+          <span class="dot dot-google"></span>Google AI Pro <span class="count" id="stat-google">0</span>
+        </button>
+        <button class="cat-tab" data-cat="claude_pro">
+          <span class="dot dot-claude"></span>Claude Pro <span class="count" id="stat-claude">0</span>
+        </button>
+        <button class="cat-tab" data-cat="ai_industry">
+          <span class="dot dot-industry"></span>AI 圈重大資訊 <span class="count" id="stat-industry">0</span>
+        </button>
+      </div>
+
+      <!-- Top 3 Briefs -->
+      <section class="highlights-section" id="highlights-section">
+        <div class="section-kicker">焦點精選</div>
+        <div id="highlights-grid" class="highlights-grid"></div>
+      </section>
+
+      <!-- Search & Filters -->
+      <div class="toolbar">
+        <div class="search-field">
+          <input id="search-input" type="search" placeholder="搜尋標題、摘要或來源（例：Gemini、Claude Code、NotebookLM）" />
+        </div>
+        <div class="toolbar-right">
+          <select id="tag-select" aria-label="依異動類型篩選">
+            <option value="all">所有異動類型</option>
+            <option value="新增功能">新增功能</option>
+            <option value="功能變更">功能變更</option>
+            <option value="模型更新">模型更新</option>
+            <option value="開發工具">開發工具</option>
+            <option value="重大發布">重大發布</option>
+          </select>
+          <select id="sort-select" aria-label="排序方式">
+            <option value="latest">最新發布優先</option>
+            <option value="score">重要度優先</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stream-header">
+        <span class="section-kicker">最新時間軸</span>
+        <span id="result-count" class="mono-meta"></span>
+      </div>
+
+      <div id="feed-list" class="changelog-stream"></div>
+    </section>
+
+    <!-- Reports View -->
+    <section id="view-reports" class="view-panel">
+      <div class="reports-layout">
+        <aside class="reports-sidebar">
+          <div class="section-kicker">歷期存檔</div>
+          <div class="seg-control">
+            <button class="seg-btn active" data-rtype="all">全部</button>
+            <button class="seg-btn" data-rtype="daily">日報</button>
+            <button class="seg-btn" data-rtype="weekly">週報</button>
+          </div>
+          <div id="report-list" class="report-list"></div>
+        </aside>
+
+        <article class="report-reader">
+          <div class="reader-header">
+            <div>
+              <div id="report-kicker" class="section-kicker">REPORT</div>
+              <h1 id="report-title" class="reader-title">選擇一份報告</h1>
+            </div>
+            <div class="reader-actions">
+              <button id="copy-md-btn" class="outline-btn">複製 Markdown</button>
+              <button id="download-md-btn" class="solid-btn">下載 .md</button>
+            </div>
+          </div>
+          <div id="report-content" class="prose"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sources View -->
+    <section id="view-sources" class="view-panel">
+      <div class="section-kicker">系統狀態與追蹤來源</div>
+      <div class="system-summary" id="system-meta"></div>
+      <div id="sources-list" class="sources-table"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>AI Radar · 自動追蹤 Google AI Pro、Claude Pro 與全球 AI 產業更新</span>
+      <span class="mono-meta">Markdown · GitHub Pages · Notion Sync</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

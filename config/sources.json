@@ -1,0 +1,182 @@
+{
+  "settings": {
+    "timezone_offset_hours": 8,
+    "max_items_per_source": 15,
+    "request_timeout_seconds": 15,
+    "max_history_items": 800,
+    "weekly_lookback_days": 7,
+    "daily_lookback_hours": 36
+  },
+  "categories": {
+    "google_ai_pro": {
+      "label": "Google AI Pro",
+      "icon": "🔵",
+      "priority_boost": 25,
+      "description": "Gemini、Google AI Pro、NotebookLM、Workspace AI 與 Google DeepMind 細部更新"
+    },
+    "claude_pro": {
+      "label": "Claude Pro",
+      "icon": "🟠",
+      "priority_boost": 25,
+      "description": "Claude.ai、Claude Pro、Anthropic 模型與 Claude Code 細部更新"
+    },
+    "ai_industry": {
+      "label": "AI 圈重大資訊",
+      "icon": "🌐",
+      "priority_boost": 0,
+      "description": "OpenAI、開源模型與全球 AI 產業重要發布"
+    }
+  },
+  "sources": [
+    {
+      "id": "google-blog-ai",
+      "name": "Google Blog (AI)",
+      "category": "google_ai_pro",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "weight": 30,
+      "enabled": true
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind Blog",
+      "category": "google_ai_pro",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:deepmind.google&hl=en-US&gl=US&ceid=US:en",
+      "weight": 28,
+      "enabled": true
+    },
+    {
+      "id": "google-workspace-updates",
+      "name": "Google Workspace Updates",
+      "category": "google_ai_pro",
+      "type": "rss",
+      "url": "https://workspaceupdates.googleblog.com/feeds/posts/default",
+      "weight": 24,
+      "filter_keywords": ["gemini", "ai", "notebooklm", "vids", "workspace", "pro", "ultra", "flow", "whisk", "veo", "imagen"],
+      "enabled": true
+    },
+    {
+      "id": "google-developers-ai",
+      "name": "Google Developers Blog",
+      "category": "google_ai_pro",
+      "type": "rss",
+      "url": "https://developers.googleblog.com/feeds/posts/default",
+      "weight": 22,
+      "filter_keywords": ["gemini", "ai", "aistudio", "gemma", "imagen", "veo", "genie", "notebooklm", "antigravity"],
+      "enabled": true
+    },
+    {
+      "id": "gemini-cli-releases",
+      "name": "Gemini CLI Releases",
+      "category": "google_ai_pro",
+      "type": "github_releases",
+      "url": "https://api.github.com/repos/google-gemini/gemini-cli/releases?per_page=8",
+      "weight": 20,
+      "enabled": true
+    },
+    {
+      "id": "anthropic-news-rss",
+      "name": "Anthropic Official News",
+      "category": "claude_pro",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:anthropic.com/news+OR+site:support.anthropic.com&hl=en-US&gl=US&ceid=US:en",
+      "weight": 30,
+      "enabled": true
+    },
+    {
+      "id": "claude-pro-updates-news",
+      "name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=%22Claude%22+(%22Anthropic%22+OR+%22Claude+Pro%22)+(release+OR+update+OR+feature+OR+launch)&hl=en-US&gl=US&ceid=US:en",
+      "weight": 20,
+      "enabled": true
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code Releases",
+      "category": "claude_pro",
+      "type": "github_releases",
+      "url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=8",
+      "weight": 28,
+      "enabled": true
+    },
+    {
+      "id": "anthropic-sdk-releases",
+      "name": "Anthropic SDK Releases",
+      "category": "claude_pro",
+      "type": "github_releases",
+      "url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=6",
+      "weight": 18,
+      "enabled": true
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "category": "ai_industry",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "weight": 26,
+      "enabled": true
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "weight": 18,
+      "enabled": true
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "category": "ai_industry",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "weight": 16,
+      "enabled": true
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "category": "ai_industry",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "weight": 16,
+      "enabled": true
+    },
+    {
+      "id": "hackernews-ai",
+      "name": "Hacker News (AI 熱門)",
+      "category": "ai_industry",
+      "type": "hn_algolia",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=AI%20OR%20LLM%20OR%20Claude%20OR%20Gemini%20OR%20OpenAI&numericFilters=points>150&hitsPerPage=12",
+      "weight": 15,
+      "enabled": true
+    }
+  ],
+  "tag_rules": [
+    {
+      "tag": "新增功能",
+      "keywords": ["launch", "launching", "introduce", "introducing", "new feature", "now available", "rolling out", "rollout", "debut", "unveil", "announcing", "adds ", "added ", "support for", "新增", "推出", "上線"]
+    },
+    {
+      "tag": "功能變更",
+      "keywords": ["update", "updating", "change", "improve", "improved", "upgrade", "redesign", "limit", "quota", "pricing", "plan", "subscription", "deprecat", "remov", "fix", "變更", "調整", "更新", "升級"]
+    },
+    {
+      "tag": "模型更新",
+      "keywords": ["gemini", "claude", "opus", "sonnet", "haiku", "gpt-", "o3", "o4", "llama", "deepseek", "qwen", "veo", "imagen", "gemma", "model", "benchmark", "reasoning", "multimodal"]
+    },
+    {
+      "tag": "開發工具",
+      "keywords": ["cli", "sdk", "api", "mcp", "code", "agent", "ide", "github", "developer", "open source", "open-source", "workflow", "plugin"]
+    },
+    {
+      "tag": "重大發布",
+      "keywords": ["major", "breakthrough", "flagship", "next-generation", "pro", "ultra", "enterprise", "general availability", "ga ", "world", "acquisition", "partnership", "billion"]
+    }
+  ]
+}
