@@ -2657,6 +2657,26 @@
     "title_zh": "{型號名稱 + 版本} - 型號卡 - Google DeepMind"
   },
   {
+    "id": "d1b2668a06bf7aca",
+    "title": "Genie 4 - Model Card - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMVY2Z0lvNUwyOG1zV1k4czFKNTNBNGNIOVl1YlFnTm4yNVd4N0g3bmh1aEFzZnVHcXlmN0Mxd1pQRHZXOWF2NEM2X2ZSZlNyMVczenZfWmtxbmlKbkJiYQ?oc=5",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "fetched_at": "2026-11-28T16:23:09.825635+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Genie 4 - Model Card Google DeepMind",
+    "summary": "Genie 4 - Model Card Google DeepMind",
+    "highlights": [
+      "Genie 4 - Model Card Google DeepMind"
+    ],
+    "title_zh": "精靈 4 - 模型卡 - Google DeepMind"
+  },
+  {
     "id": "692459fdd814ebb6",
     "title": "Anthropic prices initial public offering - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wb1JNWEpudjJCR014ZnpEdkQ1MUFXOTZsRV9sU2wxclptYmRMVjY3d2R3bWJ2U2ZXdlktS1lNVE45b2NrVkY4aERJOXRJVkpRdy1kd2tRek52UG8wcXUwUEQwaUlEM0p1aE9YRlRvbnkyZVJUSmFLcWhFOA?oc=5",
@@ -3368,6 +3388,27 @@
     "title_zh": "預覽模型硬體標準 - Anthropic"
   },
   {
+    "id": "031eda91269a8b5a",
+    "title": "Introducing Claude Opus 5 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iczRhdUZaZWkyQ2RXakhsM1ViSF8wclZFX25KdEF6WU1UTEtMQXJhYnpiZnJRUWd2LXNoSkF0TnFQWEpBZzN2b0Z5TmhNZExyTVJUZDR3cw?oc=5",
+    "published_at": "2026-07-24T07:00:00+00:00",
+    "fetched_at": "2026-11-28T16:23:09.825635+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 89,
+    "raw_summary": "Introducing Claude Opus 5 Anthropic",
+    "summary": "Introducing Claude Opus 5 Anthropic",
+    "highlights": [
+      "Introducing Claude Opus 5 Anthropic"
+    ],
+    "title_zh": "隆重介紹 Claude Opus 5 - Anthropic"
+  },
+  {
     "id": "ffbd582f5e4111de",
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
@@ -3447,6 +3488,27 @@
       "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 Anthropic"
     ],
     "title_zh": "關於美國政府暫停訪問《神鬼寓言 5》和《神話 5》的指令的聲明 - Anthropic"
+  },
+  {
+    "id": "16a11e5750f51113",
+    "title": "Introducing Claude Opus 4.8 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeFZoaVpfX1hnTlJPS05nQWZYRnB6bUdOc3pzSmlyX3dpN3BleUlVQm53Z3Bxd29JOUw1MENDMWk5VF9CX1VSU0Q2eV9zMXZWNUVOb2V4N2VaUQ?oc=5",
+    "published_at": "2026-05-28T07:00:00+00:00",
+    "fetched_at": "2026-11-28T16:23:09.825635+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 89,
+    "raw_summary": "Introducing Claude Opus 4.8 Anthropic",
+    "summary": "Introducing Claude Opus 4.8 Anthropic",
+    "highlights": [
+      "Introducing Claude Opus 4.8 Anthropic"
+    ],
+    "title_zh": "Introducing Claude Opus 4.8 - Anthropic"
   },
   {
     "id": "8a61afdfc258e8d5",
