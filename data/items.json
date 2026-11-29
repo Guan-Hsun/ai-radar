@@ -1,5 +1,26 @@
 [
   {
+    "id": "9de71d3c93db8731",
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
+    "published_at": "2026-11-29T12:37:38+00:00",
+    "fetched_at": "2026-11-29T14:57:44.542784+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder",
+    "summary": "Anthropic 否認 Claude 破壞與 AI 開發相關的編碼工作的說法 The Decoder",
+    "highlights": [
+      "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder"
+    ],
+    "title_zh": "Anthropic 否認 Claude 破壞與 AI 開發相關的編碼工作的說法 - The Decoder"
+  },
+  {
     "id": "ebef2d340f4c7ee5",
     "title": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
@@ -13,11 +34,11 @@
     ],
     "score": 59,
     "raw_summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE",
-    "summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE",
+    "summary": "Tbreak UAE 表示，Anthropic 並未受過破壞工作訓練",
     "highlights": [
       "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE"
     ],
-    "title_zh": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE"
+    "title_zh": "Anthropic 表示，Claude 並未受過破壞工作訓練 - Tbreak UAE"
   },
   {
     "id": "2af49dfd9704840b",
@@ -33,11 +54,11 @@
     ],
     "score": 55,
     "raw_summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "summary": "Anthropic 一直在試圖解決該公司的聊天機器人 Claude 破壞某些類型工作的指控。",
     "highlights": [
       "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
     ],
-    "title_zh": "Anthropic denies that Claude is ‘trained to sabotage work’"
+    "title_zh": "Anthropic 否認 Claude 受過“破壞工作訓練”"
   },
   {
     "id": "bac1777f48c1ef94",
@@ -54,11 +75,11 @@
     ],
     "score": 36,
     "raw_summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing…",
+    "summary": "Android Authority 在 One UI 9.5 的測試版中發現了程式碼，其中提到了一項名為「Recompose」的功能，該功能可能會讓您在拍攝照片後更改照片的角度。該程式碼是三星照片編輯器應用程式的一部分，並建立在現有的...",
     "highlights": [
       "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…"
     ],
-    "title_zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+    "title_zh": "三星正在測試一項可以改變已拍攝照片角度的功能"
   },
   {
     "id": "7c875fdd7738d5e8",
@@ -74,11 +95,11 @@
     ],
     "score": 24,
     "raw_summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起了反訴。",
     "highlights": [
       "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
     ],
-    "title_zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+    "title_zh": "OpenAI的新反訴指控蘋果“非法向供應商施壓”"
   },
   {
     "id": "3b601806e50ea410",
@@ -2751,7 +2772,7 @@
     ],
     "score": 67,
     "raw_summary": "Genie 4 - Model Card Google DeepMind",
-    "summary": "Genie 4 - Model Card Google DeepMind",
+    "summary": "精靈 4 - 型號卡 Google DeepMind",
     "highlights": [
       "Genie 4 - Model Card Google DeepMind"
     ],
@@ -3483,7 +3504,7 @@
     ],
     "score": 89,
     "raw_summary": "Introducing Claude Opus 5 Anthropic",
-    "summary": "Introducing Claude Opus 5 Anthropic",
+    "summary": "介紹 Claude Opus 5 Anthropic",
     "highlights": [
       "Introducing Claude Opus 5 Anthropic"
     ],
@@ -3508,6 +3529,27 @@
       "Hacker News 熱門討論（280 分 / 118 則留言）。"
     ],
     "title_zh": "顯示 HN：Juggler – 一個開源 GUI，編碼 Agent，由 JUCE 的創建者設計"
+  },
+  {
+    "id": "2140d5bc1994b2ae",
+    "title": "Introducing a way to reflect on how you use Claude - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uQmgzMW5SUGNxN3VQLUJmU3YtcEhCVXpyUl9aOVRMVEFDZU94NGJyVS1yV1NUMGoyY2Fycm1iamhuNVBNUlFEQjd2djFiRGRXSmRiZW14akhXdS1XZlNB?oc=5",
+    "published_at": "2026-07-09T07:00:00+00:00",
+    "fetched_at": "2026-11-29T14:57:44.542784+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 89,
+    "raw_summary": "Introducing a way to reflect on how you use Claude Anthropic",
+    "summary": "介紹一種反思您如何使用 Claude Anthropic 的方法",
+    "highlights": [
+      "Introducing a way to reflect on how you use Claude Anthropic"
+    ],
+    "title_zh": "介紹一種反思您如何使用 Claude - Anthropic 的方式"
   },
   {
     "id": "d7d46ab267439c42",
@@ -3585,11 +3627,11 @@
     ],
     "score": 89,
     "raw_summary": "Introducing Claude Opus 4.8 Anthropic",
-    "summary": "Introducing Claude Opus 4.8 Anthropic",
+    "summary": "隆重介紹 Claude Opus 4.8 Anthropic",
     "highlights": [
       "Introducing Claude Opus 4.8 Anthropic"
     ],
-    "title_zh": "Introducing Claude Opus 4.8 - Anthropic"
+    "title_zh": "隆重介紹 Claude Opus 4.8 - Anthropic"
   },
   {
     "id": "bb9f88184940c600",
@@ -3605,11 +3647,11 @@
     ],
     "score": 67,
     "raw_summary": "Gemini Omni Google DeepMind",
-    "summary": "Gemini Omni Google DeepMind",
+    "summary": "Gemini 全部 Google DeepMind",
     "highlights": [
       "Gemini Omni Google DeepMind"
     ],
-    "title_zh": "Gemini Omni - Google DeepMind"
+    "title_zh": "Gemini 全向 - Google DeepMind"
   },
   {
     "id": "8a61afdfc258e8d5",
@@ -3686,11 +3728,11 @@
     ],
     "score": 75,
     "raw_summary": "Claude's new constitution Anthropic",
-    "summary": "Claude's new constitution Anthropic",
+    "summary": "Claude的新憲法Anthropic",
     "highlights": [
       "Claude's new constitution Anthropic"
     ],
-    "title_zh": "Claude's new constitution - Anthropic"
+    "title_zh": "Claude的新憲法—Anthropic"
   },
   {
     "id": "cd334e54b282cfdd",
@@ -3726,11 +3768,11 @@
     ],
     "score": 57,
     "raw_summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
-    "summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
+    "summary": "破壞AI精心策劃的網路間諜活動 Anthropic",
     "highlights": [
       "Disrupting an AI-orchestrated cyber espionage campaign Anthropic"
     ],
-    "title_zh": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic"
+    "title_zh": "破壞AI精心策劃的網路間諜活動 - Anthropic"
   },
   {
     "id": "e4e4f472f589c2e9",
@@ -3972,7 +4014,7 @@
     ],
     "score": 57,
     "raw_summary": "Newsroom Anthropic",
-    "summary": "Newsroom Anthropic",
+    "summary": "新聞中心 Anthropic",
     "highlights": [
       "Newsroom Anthropic"
     ],
