@@ -1,5 +1,86 @@
 [
   {
+    "id": "ebef2d340f4c7ee5",
+    "title": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
+    "published_at": "2026-11-29T05:09:00+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE",
+    "summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE",
+    "highlights": [
+      "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE"
+    ],
+    "title_zh": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE"
+  },
+  {
+    "id": "2af49dfd9704840b",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "published_at": "2026-11-28T20:45:00+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 55,
+    "raw_summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "highlights": [
+      "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    ],
+    "title_zh": "Anthropic denies that Claude is ‘trained to sabotage work’"
+  },
+  {
+    "id": "bac1777f48c1ef94",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "published_at": "2026-11-28T18:54:58+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具"
+    ],
+    "score": 36,
+    "raw_summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing…",
+    "highlights": [
+      "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…"
+    ],
+    "title_zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+  },
+  {
+    "id": "7c875fdd7738d5e8",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+    "published_at": "2026-11-28T17:46:47+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 24,
+    "raw_summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "highlights": [
+      "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    ],
+    "title_zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+  },
+  {
     "id": "3b601806e50ea410",
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
@@ -3511,6 +3592,26 @@
     "title_zh": "Introducing Claude Opus 4.8 - Anthropic"
   },
   {
+    "id": "bb9f88184940c600",
+    "title": "Gemini Omni - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOODFjQ09uNVVPQnp1ZFBfVkt2Uks2T1IyS1pkM2Fqb2R4NmNZYTV3b0g0ZWo0UnBNQ0o4aGFhYW55dlh4elA4dXJmWUExVkZpVHI3am1R?oc=5",
+    "published_at": "2026-05-19T17:49:46+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Gemini Omni Google DeepMind",
+    "summary": "Gemini Omni Google DeepMind",
+    "highlights": [
+      "Gemini Omni Google DeepMind"
+    ],
+    "title_zh": "Gemini Omni - Google DeepMind"
+  },
+  {
     "id": "8a61afdfc258e8d5",
     "title": "Introducing Claude for Small Business - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaGlNU1BTa0ZESnJCcWhQVnB6anhtUDJOU28wYVhGTEJNcnNUbWdIeFRyUGpzMkFhR0dMbmg5Y2lCa3JHcDBmQ1NGYnZRcjJhOWdMMHVHUHp1V2dmZmtRcU9qTVpCOXM?oc=5",
@@ -3572,6 +3673,26 @@
     "title_zh": "如何使用 Genie 4 建立有效的 Prompts - Google DeepMind"
   },
   {
+    "id": "005e901a315d59c6",
+    "title": "Claude's new constitution - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2SEFxVlhIUGhqcGNaYkcxTDVEeGs3c2tVU2Y5QUR2MXY1dnpGWDJ0dVZDYjMyci1NYm9oZVRxNDVlM2syUVlIdE80U01ac2FaVmkxaGxnSHVJVnR4OGVnTFM3MFo?oc=5",
+    "published_at": "2026-01-22T08:00:00+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 75,
+    "raw_summary": "Claude's new constitution Anthropic",
+    "summary": "Claude's new constitution Anthropic",
+    "highlights": [
+      "Claude's new constitution Anthropic"
+    ],
+    "title_zh": "Claude's new constitution - Anthropic"
+  },
+  {
     "id": "cd334e54b282cfdd",
     "title": "Advancing Claude in healthcare and the life sciences - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56M0lEWFluUlhtNGd5NTVRS0NkaHByVUdVRDRKWHotRWY1MTdsd2k2bjFneE5UWTUxbE5LSVpETmVEejB0ZVlTUDF3SGg3SUxnQXU2UlpXNkd1eTM1VmJpdllkZUIzQQ?oc=5",
@@ -3590,6 +3711,26 @@
       "Advancing Claude in healthcare and the life sciences Anthropic"
     ],
     "title_zh": "推動 Claude 在醫療保健和生命科學領域的發展 - Anthropic"
+  },
+  {
+    "id": "dce73d8f46530294",
+    "title": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dFRNdGRsMmVuU1RsMmI2dUlFUG9fUVEweEJsQ0hZUTFTNnk5NVk1a3QzWG5jUFVnVFY2bGEwSnlhQWk3bHd0c0NnOXAyS0hMelA3MW9ZTldsOXJ5VURESHJYNWg?oc=5",
+    "published_at": "2025-11-13T08:00:00+00:00",
+    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
+    "summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
+    "highlights": [
+      "Disrupting an AI-orchestrated cyber espionage campaign Anthropic"
+    ],
+    "title_zh": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic"
   },
   {
     "id": "e4e4f472f589c2e9",

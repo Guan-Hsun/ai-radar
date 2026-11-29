@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T00:23:09.825635+08:00",
+  "generated_at": "2026-11-29T14:57:02.820349+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-11-29-4265a0b1f314813098cfd86445767da8) | weekly: synced (https://app.notion.com/p/AI-2026-W48-2026-11-23-2026-11-29-4265a0b1f3148173a55fd8110cbce18a)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-11-29-4275a0b1f31481daa173ff46be95b23a)",
   "stats": {
-    "total": 182,
-    "google_ai_pro": 69,
-    "claude_pro": 56,
-    "ai_industry": 57
+    "total": 189,
+    "google_ai_pro": 70,
+    "claude_pro": 60,
+    "ai_industry": 59
   },
   "sources": [
     {
@@ -129,7 +129,7 @@
       "date": "2026-11-29",
       "title": "📡 AI 更新日報 — 2026-11-29",
       "filename": "2026-11-29.md",
-      "markdown": "---\ntitle: \"AI 更新日報 — 2026-11-29\"\ndate: 2026-11-29\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-11-29\n\n> 更新時間：2026-11-29 00:23 (UTC+8)｜🔵 Google AI Pro：**14** 則｜🟠 Claude Pro：**1** 則｜🌐 AI 圈重大資訊：**1** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [在 Google TPUs 上使用 Tunix 和 Gemma 4 進行多輪 Agentic 強化學習](https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs\n- **摘要**：本文將引導開發人員在 Cloud TPUs 上使用 Tunix 和 Gemma 4 訓練多輪、使用工具的 LLM Agent。透過利用 Agentic 組相對策略優化 (GRPO) 和非同步 vLLM 推出，該方法...\n\n### [TPU模型設計注意事項與最佳化指南](https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：TPU Model Design Considerations and Optimization Guide\n- **摘要**：新推出的 AI 超級電腦/TPU 協同設計指南提供了基於硬體的設計規則，可協助開發人員最大限度地提高 TPUs 的 LLMs 和專家混合 (MoE) 工作負載的效能。關鍵原則包括協調減少和…\n\n### [在一次 API 通話中從文件到被引用：Agent 檢索中的託管攝取和 SearchDocuments](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：83/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval\n- **摘要**：Vertex AI 中的 Agent 檢索引入了託管攝取和 SearchDocuments 來取代自訂Chunking和Embedding 管線。開發人員現在可以直接從 Cloud Storage 匯入文件和影片文件，並使用單一...進行查詢。\n\n### [使用者有這樣的要求嗎？使用語意治理策略保護 AI Agents 免受意圖劫持](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies\n- **摘要**：語義治理策略透過在執行前根據使用者意圖和自然語言約束驗證每個建議的工具呼叫，保護 AI Agents 免受間接 Prompt 注入和意圖劫持。正如上所證明的...\n\n### [如何將內部 Cloud Run MCP 伺服器安全連接到 Gemini Enterprise](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n- **摘要**：如何使用 Egress Agent 閘道、私有服務連線、FQDN 範圍的私有雲 DNS 和雙標頭 OAuth 2.0 驗證將 Gemini Enterprise 私下連接到 Cloud Run 上的內部 StreamableHTTP MCP 伺服器。\n\n### [如何使用自訂 UI 在 Gemini Enterprise 中處理使用者、連接器和 Agent 驗證](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n- **摘要**：在 Gemini Enterprise 的 :streamAssist API 之上建立自訂企業 UI 時，開發人員必須手動實作三個核心驗證層。其中包括透過 Google Identity 驗證使用者或工作負載或…\n\n### [跨地鐵的分散式 LLM 訓練：在 MaxText 中串流 DiLoCo](https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText\n- **摘要**：在 MaxText 中串流 DiLoCo 使開發人員能夠透過串流參數片段，跨地理分佈的 TPU 切片有效地訓練大型語言模型，而不是在每一步都同步完整模型。這種方法…\n\n### [在 Google AI Studio 中使用 Gemini 建立全端 Android 應用程式](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Build full-stack Android apps with Gemini in Google AI Studio\n- **摘要**：Google AI Studio 現在允許開發人員從單個 Prompt 構建、測試和發布全端 Kotlin Android 應用程式，包括 Cloud Firestore、Firebase 身份驗證、Firebase AI 邏輯、帶有音頻、視覺屏幕截圖的更快的高清模擬器…\n\n### [保護您的 Agents：Agent 異常檢測實用指南](https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection\n- **摘要**：本指南引導開發人員在 Gemini Enterprise Agent 平台上設定 Agent 異常偵測，以監控 AI Agent 遙測並捕捉行為風險。它示範如何部署範例客戶支援 Agent、觸發...\n\n### [Google Workspace 每週回顧 - 2026 年 11 月 27 日](http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-11-28 01:13 ｜ **重要度**：81/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：Google Workspace Weekly Recap - November 27, 2026\n- **摘要**：使用表格和標題使來自應用程式和 Agents 的 Google Chat 中的訊息更易於閱讀 Agents 和 Google Chat 中的應用程式現在可以發送使用表格和標題格式化的訊息。表格可以輕鬆比較選項、分享狀態…\n\n## 🟠 Claude Pro 重點更新\n\n### [Anthropic 否認訓練 Claude 破壞使用者工作 - Unite.AI](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-28 11:57 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI\n- **摘要**：Anthropic 否認訓練 Claude 破壞使用者工作 Unite.AI\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Sakana AI的執行長表示，其自主研發的車款不僅關乎日本國家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-28 22:00 ｜ **重要度**：30/100 ｜ `模型更新`\n- **原文標題**：Sakana AI’s CEO says its homegrown models are about more than Japan’s national security\n- **摘要**：Sakana AI 旨在透過本土AI模式增強日本的產業競爭力。\n"
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-11-29\"\ndate: 2026-11-29\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-11-29\n\n> 更新時間：2026-11-29 14:57 (UTC+8)｜🔵 Google AI Pro：**13** 則｜🟠 Claude Pro：**3** 則｜🌐 AI 圈重大資訊：**3** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [在 Google TPUs 上使用 Tunix 和 Gemma 4 進行多輪 Agentic 強化學習](https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs\n- **摘要**：本文將引導開發人員在 Cloud TPUs 上使用 Tunix 和 Gemma 4 訓練多輪、使用工具的 LLM Agent。透過利用 Agentic 組相對策略優化 (GRPO) 和非同步 vLLM 推出，該方法...\n\n### [TPU模型設計注意事項與最佳化指南](https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：TPU Model Design Considerations and Optimization Guide\n- **摘要**：新推出的 AI 超級電腦/TPU 協同設計指南提供了基於硬體的設計規則，可協助開發人員最大限度地提高 TPUs 的 LLMs 和專家混合 (MoE) 工作負載的效能。關鍵原則包括協調減少和…\n\n### [在一次 API 通話中從文件到被引用：Agent 檢索中的託管攝取和 SearchDocuments](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：83/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval\n- **摘要**：Vertex AI 中的 Agent 檢索引入了託管攝取和 SearchDocuments 來取代自訂Chunking和Embedding 管線。開發人員現在可以直接從 Cloud Storage 匯入文件和影片文件，並使用單一...進行查詢。\n\n### [使用者有這樣的要求嗎？使用語意治理策略保護 AI Agents 免受意圖劫持](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies\n- **摘要**：語義治理策略透過在執行前根據使用者意圖和自然語言約束驗證每個建議的工具呼叫，保護 AI Agents 免受間接 Prompt 注入和意圖劫持。正如上所證明的...\n\n### [如何將內部 Cloud Run MCP 伺服器安全連接到 Gemini Enterprise](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n- **摘要**：如何使用 Egress Agent 閘道、私有服務連線、FQDN 範圍的私有雲 DNS 和雙標頭 OAuth 2.0 驗證將 Gemini Enterprise 私下連接到 Cloud Run 上的內部 StreamableHTTP MCP 伺服器。\n\n### [如何使用自訂 UI 在 Gemini Enterprise 中處理使用者、連接器和 Agent 驗證](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n- **摘要**：在 Gemini Enterprise 的 :streamAssist API 之上建立自訂企業 UI 時，開發人員必須手動實作三個核心驗證層。其中包括透過 Google Identity 驗證使用者或工作負載或…\n\n### [跨地鐵的分散式 LLM 訓練：在 MaxText 中串流 DiLoCo](https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText\n- **摘要**：在 MaxText 中串流 DiLoCo 使開發人員能夠透過串流參數片段，跨地理分佈的 TPU 切片有效地訓練大型語言模型，而不是在每一步都同步完整模型。這種方法…\n\n### [在 Google AI Studio 中使用 Gemini 建立全端 Android 應用程式](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Build full-stack Android apps with Gemini in Google AI Studio\n- **摘要**：Google AI Studio 現在允許開發人員從單個 Prompt 構建、測試和發布全端 Kotlin Android 應用程式，包括 Cloud Firestore、Firebase 身份驗證、Firebase AI 邏輯、帶有音頻、視覺屏幕截圖的更快的高清模擬器…\n\n### [保護您的 Agents：Agent 異常檢測實用指南](https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection\n- **摘要**：本指南引導開發人員在 Gemini Enterprise Agent 平台上設定 Agent 異常偵測，以監控 AI Agent 遙測並捕捉行為風險。它示範如何部署範例客戶支援 Agent、觸發...\n\n### [Gemini 4 Hydrogen：通用機器人的更快模型](https://developers.googleblog.com/gemini-hydrogen-for-robotics)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Gemini 4 Hydrogen: a faster model for general purpose robotics\n- **摘要**：Google 的 Gemini 4 Hydrogen 為專為機器人建造的快速、高效模型帶來了強大的空間和具體推理能力。為了幫助開發人員將這些功能發揮作用，Google的新機器人插件...\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-29 13:09 ｜ **重要度**：59/100 ｜ `模型更新`\n- **摘要**：Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE\n\n### [Anthropic 否認訓練 Claude 破壞使用者工作 - Unite.AI](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-28 11:57 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI\n- **摘要**：Anthropic 否認訓練 Claude 破壞使用者工作 Unite.AI\n\n### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-29 04:45 ｜ **重要度**：55/100 ｜ `模型更新`\n- **摘要**：Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)\n- **來源**：The Verge AI ｜ **時間**：2026-11-29 02:54 ｜ **重要度**：36/100 ｜ `功能變更` `開發工具`\n- **摘要**：Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing…\n\n### [Sakana AI的執行長表示，其自主研發的車款不僅關乎日本國家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-28 22:00 ｜ **重要度**：30/100 ｜ `模型更新`\n- **原文標題**：Sakana AI’s CEO says its homegrown models are about more than Japan’s national security\n- **摘要**：Sakana AI 旨在透過本土AI模式增強日本的產業競爭力。\n\n### [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-29 01:46 ｜ **重要度**：24/100 ｜ `產業動態`\n- **摘要**：After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.\n"
     },
     {
       "id": "daily-2026-11-28",
@@ -149,6 +149,75 @@
     }
   ],
   "items": [
+    {
+      "id": "ebef2d340f4c7ee5",
+      "title": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
+      "title_zh": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
+      "published_at": "2026-11-29T05:09:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE",
+      "highlights": [
+        "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE"
+      ]
+    },
+    {
+      "id": "2af49dfd9704840b",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_zh": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 55,
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "highlights": [
+        "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      ]
+    },
+    {
+      "id": "bac1777f48c1ef94",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "title_zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published_at": "2026-11-28T18:54:58+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 36,
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing…",
+      "highlights": [
+        "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…"
+      ]
+    },
+    {
+      "id": "7c875fdd7738d5e8",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title_zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 24,
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "highlights": [
+        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      ]
+    },
     {
       "id": "3b601806e50ea410",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -3166,6 +3235,23 @@
       ]
     },
     {
+      "id": "bb9f88184940c600",
+      "title": "Gemini Omni - Google DeepMind",
+      "title_zh": "Gemini Omni - Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOODFjQ09uNVVPQnp1ZFBfVkt2Uks2T1IyS1pkM2Fqb2R4NmNZYTV3b0g0ZWo0UnBNQ0o4aGFhYW55dlh4elA4dXJmWUExVkZpVHI3am1R?oc=5",
+      "published_at": "2026-05-19T17:49:46+00:00",
+      "source_name": "Google DeepMind Blog",
+      "category": "google_ai_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 67,
+      "summary": "Gemini Omni Google DeepMind",
+      "highlights": [
+        "Gemini Omni Google DeepMind"
+      ]
+    },
+    {
       "id": "8a61afdfc258e8d5",
       "title": "Introducing Claude for Small Business - Anthropic",
       "title_zh": "推出小型企業的 Claude - Anthropic",
@@ -3218,6 +3304,23 @@
       ]
     },
     {
+      "id": "005e901a315d59c6",
+      "title": "Claude's new constitution - Anthropic",
+      "title_zh": "Claude's new constitution - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2SEFxVlhIUGhqcGNaYkcxTDVEeGs3c2tVU2Y5QUR2MXY1dnpGWDJ0dVZDYjMyci1NYm9oZVRxNDVlM2syUVlIdE80U01ac2FaVmkxaGxnSHVJVnR4OGVnTFM3MFo?oc=5",
+      "published_at": "2026-01-22T08:00:00+00:00",
+      "source_name": "Anthropic Official News",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 75,
+      "summary": "Claude's new constitution Anthropic",
+      "highlights": [
+        "Claude's new constitution Anthropic"
+      ]
+    },
+    {
       "id": "cd334e54b282cfdd",
       "title": "Advancing Claude in healthcare and the life sciences - Anthropic",
       "title_zh": "推動 Claude 在醫療保健和生命科學領域的發展 - Anthropic",
@@ -3232,6 +3335,23 @@
       "summary": "推動 Claude 在醫療保健和生命科學領域的發展 Anthropic",
       "highlights": [
         "Advancing Claude in healthcare and the life sciences Anthropic"
+      ]
+    },
+    {
+      "id": "dce73d8f46530294",
+      "title": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
+      "title_zh": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dFRNdGRsMmVuU1RsMmI2dUlFUG9fUVEweEJsQ0hZUTFTNnk5NVk1a3QzWG5jUFVnVFY2bGEwSnlhQWk3bHd0c0NnOXAyS0hMelA3MW9ZTldsOXJ5VURESHJYNWg?oc=5",
+      "published_at": "2025-11-13T08:00:00+00:00",
+      "source_name": "Anthropic Official News",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 57,
+      "summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
+      "highlights": [
+        "Disrupting an AI-orchestrated cyber espionage campaign Anthropic"
       ]
     },
     {
