@@ -1,5 +1,66 @@
 [
   {
+    "id": "9ab5cbab25c6e121",
+    "title": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5",
+    "published_at": "2026-11-29T18:05:16+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 73,
+    "raw_summary": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse GitHub",
+    "summary": "Claude Opus 5.6：狀態、路由測試和發布日期 | AgentsPulse GitHub",
+    "highlights": [
+      "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse GitHub"
+    ],
+    "title_zh": "Claude Opus 5.6：狀態、路由測試和發布日期 |特工脈衝 - GitHub"
+  },
+  {
+    "id": "23fa54b6049b2e76",
+    "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+    "published_at": "2026-11-29T17:22:16+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate",
+    "summary": "Anthropic何時發布Claude 6賠率和預測市場分析 CryptoSlate",
+    "highlights": [
+      "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate"
+    ],
+    "title_zh": "Anthropic何時發布Claude 6賠率和預測市場分析 - CryptoSlate"
+  },
+  {
+    "id": "357dfc9cdadffc92",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+    "published_at": "2026-11-29T15:36:00+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 28,
+    "raw_summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "summary": "Rocket 表示，在 Accel 和 Salesforce Ventures 的支援下，投資人取消了一輪融資計畫後，公司只剩下幾個月的時間了。",
+    "highlights": [
+      "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+    ],
+    "title_zh": "Lovable 和 Replit 的印度競爭對手 Rocket 即將關閉"
+  },
+  {
     "id": "9de71d3c93db8731",
     "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
@@ -903,6 +964,26 @@
     "title_zh": "Anthropic 的 Claude 現在可以將您的工作流程轉變為桌面應用程式。以下是如何開始 - Inc.com"
   },
   {
+    "id": "e2b95736031d9ee6",
+    "title": "You can turn Claude artifacts into Windows and Mac apps now – here’s how - ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVN0ck1jSHMyZFl3X1Y4aDBRMGZLaTJQMEYyUlZkbE5iazE5cTBfcFhpWjM2cTFYNWctRWFMaV84a2NEazNSelhRYkloeHFkWFg5TDg3bVQtOXBCWEJWLTFRU2dWOXVkbGl6WVFlTHhkdllGRmFlVVRpakMtMjN0Qw?oc=5",
+    "published_at": "2026-11-25T18:54:05+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "You can turn Claude artifacts into Windows and Mac apps now – here’s how ZDNET",
+    "summary": "現在您可以將 Claude Artifacts 變成 Windows 和 Mac 應用程式 - 以下是 ZDNET 的操作方法",
+    "highlights": [
+      "You can turn Claude artifacts into Windows and Mac apps now – here’s how ZDNET"
+    ],
+    "title_zh": "現在您可以將 Claude Artifacts 變成 Windows 和 Mac 應用程式 - 操作方法如下 - ZDNET"
+  },
+  {
     "id": "88bd06d7e0e9b82f",
     "title": "Where scientists draw the line on AI agents",
     "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
@@ -1703,7 +1784,7 @@
       "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
       "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
     ],
-    "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0"
+    "title_zh": "Gemini CLI 发布：版本 v0.72.0-preview.0"
   },
   {
     "id": "a3c9028eefd69cfd",
@@ -3075,7 +3156,7 @@
     "highlights": [
       "Gemini 4 Hydrogen - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini 4 氫 - 型號卡 - Google DeepMind"
+    "title_zh": "Gemini 4 氢 - 型号卡 - Google DeepMind"
   },
   {
     "id": "02bfed5e7aa817ea",
@@ -3470,6 +3551,26 @@
     "title_zh": "Fairwind 計劃 - Google DeepMind"
   },
   {
+    "id": "c84fd832e18d4024",
+    "title": "Developing Enterprise Frontier Safeguards with our customers - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yV1o0ckNzLXpGbEVxUTZqMF96dGlPUXpseUdheWpDS1lrNjRfV2I2aXFOYTJqM2hkSTNrNHU1UTJhZHU5d3hscUlkdGpyajBENkZQbmt3RzFVWEZUSzhWTkxqZ3oxb1FpLTRPOGlB?oc=5",
+    "published_at": "2026-09-01T07:00:00+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 67,
+    "raw_summary": "Developing Enterprise Frontier Safeguards with our customers Anthropic",
+    "summary": "與客戶一起開發企業前沿保障 Anthropic",
+    "highlights": [
+      "Developing Enterprise Frontier Safeguards with our customers Anthropic"
+    ],
+    "title_zh": "與客戶一起制定企業前沿保障措施 - Anthropic"
+  },
+  {
     "id": "8ff4b34d4a762b10",
     "title": "Previewing the Model Hardware Standard - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mMzRTNjJiRFhsYnZYMlBtQlNxTWZrRE5VVzF4TnZoel9UdXJSalpXUkE4M1NXN3pNTXdIWW84U0dONmN3bUFKcGwzZGh4SEdCZTFQaEk0TDJZNjF2ZVRFTUhTYTB5MzV5dV9xX1lvWXNMejFUYUlMZGxISQ?oc=5",
@@ -3488,6 +3589,26 @@
       "Previewing the Model Hardware Standard Anthropic"
     ],
     "title_zh": "預覽模型硬體標準 - Anthropic"
+  },
+  {
+    "id": "f2bb407fadaf059f",
+    "title": "Tino Cuéllar joins as Chief Global Affairs Officer - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vODE3REpJODF0TzhuZTBCTFpEdTNMNXFsV2QtOHhzZ0NUVUlmTDVESzZQM2ZHQWl4MkxaSzY1Z0pNSWVUaTB4NzRsX0dUVGxqWWIwVkFB?oc=5",
+    "published_at": "2026-08-04T07:00:00+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Tino Cuéllar joins as Chief Global Affairs Officer Anthropic",
+    "summary": "Tino Cuéllar 加入擔任首席全球事務長 Anthropic",
+    "highlights": [
+      "Tino Cuéllar joins as Chief Global Affairs Officer Anthropic"
+    ],
+    "title_zh": "Tino Cuéllar 加入擔任首席全球事務官 - Anthropic"
   },
   {
     "id": "031eda91269a8b5a",
@@ -3854,6 +3975,26 @@
       "Gemini 4 Google DeepMind"
     ],
     "title_zh": "Gemini 4 - Google DeepMind"
+  },
+  {
+    "id": "b6afb8e0e88acdd6",
+    "title": "Models - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iOFBoNmtGbDRsanVkWE1JMmN1TktzbnlLNGxUR0UxWk4tU2ZSWkxWbTFTWXBHS21QRWpsZDg4T3EwZXR5S1E?oc=5",
+    "published_at": "2025-05-20T17:48:57+00:00",
+    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Models Google DeepMind",
+    "summary": "型號 Google DeepMind",
+    "highlights": [
+      "Models Google DeepMind"
+    ],
+    "title_zh": "型號 - Google DeepMind"
   },
   {
     "id": "bcf5db5b44c257f5",
