@@ -88,7 +88,7 @@ def summarize_items(items: list[dict[str, Any]], max_ai_calls: int = 15) -> str:
                     continue
             item["summary"], item["highlights"] = _rule_summarize_raw(item)
 
-        if not item.get("title_zh"):
+        if not item.get("title_zh") or not is_mostly_chinese(item["title_zh"]):
             if is_mostly_chinese(item["title"]):
                 item["title_zh"] = item["title"]
             else:
