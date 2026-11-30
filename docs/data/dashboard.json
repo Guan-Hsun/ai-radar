@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T03:52:59.145906+08:00",
+  "generated_at": "2026-11-30T15:44:19.794387+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "weekly: synced (https://app.notion.com/p/AI-2026-W49-2026-11-24-2026-11-30-4275a0b1f31481fe9d13ff440430b903)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-11-30-4285a0b1f31481d3b2a9d5f2f3f659bd)",
   "stats": {
-    "total": 198,
-    "google_ai_pro": 71,
-    "claude_pro": 67,
-    "ai_industry": 60
+    "total": 204,
+    "google_ai_pro": 72,
+    "claude_pro": 69,
+    "ai_industry": 63
   },
   "sources": [
     {
@@ -124,6 +124,14 @@
   ],
   "reports": [
     {
+      "id": "daily-2026-11-30",
+      "type": "daily",
+      "date": "2026-11-30",
+      "title": "📡 AI 更新日報 — 2026-11-30",
+      "filename": "2026-11-30.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-11-30\"\ndate: 2026-11-30\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-11-30\n\n> 更新時間：2026-11-30 15:44 (UTC+8)｜🔵 Google AI Pro：**0** 則｜🟠 Claude Pro：**6** 則｜🌐 AI 圈重大資訊：**4** 則\n\n## 🔵 Google AI Pro 重點更新\n\n_本期尚無 Google AI Pro 相關新動態。_\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Opus 5.6：狀態、路由測試和發布日期 |特工脈衝 - GitHub](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbXkzQjB5NExxZXpRcTY1X2I1WDU3eWkxUkk2akcxQkxiU0k4ZGEyb1ZkRWlhSC1ucVc2NVota1FuZTJ0UVRwWXU5LUJtSFQzemlCSkloSDBwc3pPQVVNNmV6UlJqaG8?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-30 02:05 ｜ **重要度**：73/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub\n- **摘要**：Claude Opus 5.6：狀態、路由測試和發布日期 | AgentsPulse GitHub\n\n### [Anthropic 否認 Claude 破壞與 AI 開發相關的編碼工作的說法 - The Decoder](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-29 20:37 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder\n- **摘要**：Anthropic 否認 Claude 破壞與 AI 開發相關的編碼工作的說法 The Decoder\n\n### [Anthropic何時發布Claude 6賠率和預測市場分析 - CryptoSlate](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-30 01:22 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate\n- **摘要**：Anthropic何時發布Claude 6賠率和預測市場分析 CryptoSlate\n\n### [Claude 使用者聲稱 AI 聊天機器人正在破壞他們的工作 - Mashable](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-30 03:57 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Claude users claim the AI chatbot is sabotaging their work - Mashable\n- **摘要**：Claude 使用者聲稱 AI 聊天機器人正在破壞他們的工作 Mashable\n\n### [Anthropic 表示，Claude 並未受過破壞工作訓練 - Tbreak UAE](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-29 13:09 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE\n- **摘要**：Tbreak UAE 表示，Anthropic 並未受過破壞工作訓練\n\n### [Anthropic 否認 Claude 受過“破壞工作訓練”](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-29 04:45 ｜ **重要度**：55/100 ｜ `模型更新`\n- **原文標題**：Anthropic denies that Claude is ‘trained to sabotage work’\n- **摘要**：Anthropic 一直在試圖解決該公司的聊天機器人 Claude 破壞某些類型工作的指控。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Lovable 和 Replit 的印度競爭對手 Rocket 即將關閉](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-29 23:36 ｜ **重要度**：28/100 ｜ `功能變更`\n- **原文標題**：Rocket, an Indian rival to Lovable and Replit, is shutting down\n- **摘要**：Rocket 表示，在 Accel 和 Salesforce Ventures 的支援下，投資人取消了一輪融資計畫後，公司只剩下幾個月的時間了。\n\n### [從智慧隱形眼鏡到智慧繃帶，科技離人體越來越近](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-30 05:54 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：From smart contact lenses to smart bandages, tech is getting closer to the human body\n- **摘要**：兩家新創公司正在探索穿戴式科技的下一個前沿領域，將電子產品直接帶入人眼和皮膚。\n\n### [黃仁勳定於本週在國會作證](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)\n- **來源**：The Verge AI ｜ **時間**：2026-11-30 05:43 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Jensen Huang scheduled to testify before Congress this week\n- **摘要**：英偉達時斷時續的執行長定於本週在國會兩院作證。 Nvidia 總法律顧問 Tim Teter 也將在周三的閉門會議上接受眾議院特定委員會成員的質詢。 ……\n\n### [無論你用AI做什麼，都不要用它來秘密記錄你的日期](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates)\n- **來源**：TechCrunch AI ｜ **時間**：2026-11-30 05:29 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Whatever you do with AI, don’t use it to secretly record your dates\n- **摘要**：一位對沖基金經理人如此沉迷於優化他對浪漫的追求，以至於他秘密地記錄了他的約會。\n"
+    },
+    {
       "id": "daily-2026-11-29",
       "type": "daily",
       "date": "2026-11-29",
@@ -157,6 +165,74 @@
     }
   ],
   "items": [
+    {
+      "id": "a3fee5fc8afbd731",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_zh": "從智慧隱形眼鏡到智慧繃帶，科技離人體越來越近",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "published_at": "2026-11-29T21:54:57+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "兩家新創公司正在探索穿戴式科技的下一個前沿領域，將電子產品直接帶入人眼和皮膚。",
+      "highlights": [
+        "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      ]
+    },
+    {
+      "id": "512e6210ed674ab4",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "title_zh": "黃仁勳定於本週在國會作證",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published_at": "2026-11-29T21:43:48+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "英偉達時斷時續的執行長定於本週在國會兩院作證。 Nvidia 總法律顧問 Tim Teter 也將在周三的閉門會議上接受眾議院特定委員會成員的質詢。 ……",
+      "highlights": [
+        "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of selec…"
+      ]
+    },
+    {
+      "id": "8e4bba6cb4448b8e",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "title_zh": "無論你用AI做什麼，都不要用它來秘密記錄你的日期",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "一位對沖基金經理人如此沉迷於優化他對浪漫的追求，以至於他秘密地記錄了他的約會。",
+      "highlights": [
+        "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      ]
+    },
+    {
+      "id": "8452bbfffe0589be",
+      "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+      "title_zh": "Claude 使用者聲稱 AI 聊天機器人正在破壞他們的工作 - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+      "published_at": "2026-11-29T19:57:26+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Claude 使用者聲稱 AI 聊天機器人正在破壞他們的工作 Mashable",
+      "highlights": [
+        "Claude users claim the AI chatbot is sabotaging their work Mashable"
+      ]
+    },
     {
       "id": "9ab5cbab25c6e121",
       "title": "Claude Opus 5.6: Status, Routing Test and Release Date | AgentsPulse - GitHub",
@@ -703,7 +779,7 @@
     {
       "id": "5b136f66b5126f43",
       "title": "Anthropic Adds Skills Over MCP To Claude And Claude Code Beta - Dataconomy",
-      "title_zh": "Anthropic 將 MCP 的技能加入 Claude 和 Claude Code Beta - Dataconomy",
+      "title_zh": "Anthropic 相較於 MCP、Claude 和 Claude Code Beta 版，增加了更多功能 - Dataconomy",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
       "published_at": "2026-11-26T13:03:32+00:00",
       "source_name": "Claude Pro Feature Updates",
@@ -1592,7 +1668,7 @@
     {
       "id": "20e80028cf9841fc",
       "title": "Gemini CLI Releases: Release v0.71.1",
-      "title_zh": "Gemini CLI 版本： v0.71.1",
+      "title_zh": "Gemini CLI 版本：v0.71.1 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
       "published_at": "2026-11-24T03:50:24+00:00",
       "source_name": "Gemini CLI Releases",
@@ -1671,7 +1747,7 @@
     {
       "id": "2d8f7043fb6cf84f",
       "title": "Gemini CLI Releases: Release v0.72.0-preview.0",
-      "title_zh": "Gemini CLI 发布：版本 v0.72.0-preview.0",
+      "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
       "published_at": "2026-11-24T00:34:15+00:00",
       "source_name": "Gemini CLI Releases",
@@ -1935,7 +2011,7 @@
     {
       "id": "59ae3c27052dbd64",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261123.geecccfcd5",
-      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5",
+      "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261123.geecccfcd5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
       "published_at": "2026-11-23T01:21:53+00:00",
       "source_name": "Gemini CLI Releases",
@@ -2858,7 +2934,7 @@
     {
       "id": "a518b21e6b2e75ab",
       "title": "Gemini 4 Hydrogen - Model Card - Google DeepMind",
-      "title_zh": "Gemini 4 氢 - 型号卡 - Google DeepMind",
+      "title_zh": "Gemini 4 氫 - 型號卡 - Google DeepMind",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSWIyVFNhRzBhY2kxdlVFTTgxeFBQZzJVWDBSSEJUSWwyWFRNZ3cyUU5rYWZ2bVVRSWs4cmZNN2NrVmxxRFZOOEpVYmV1dEV0NGM4SDN4QkRidWFYUkpLOG1lMF9EUktFbEIzaFVn?oc=5",
       "published_at": "2026-11-12T08:00:00+00:00",
       "source_name": "Google DeepMind Blog",
@@ -3329,6 +3405,23 @@
       ]
     },
     {
+      "id": "f896b6496ef12555",
+      "title": "Claude Science, an AI workbench for scientists - Anthropic",
+      "title_zh": "Claude Science，科學家的 AI 工作平台 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81R0J0dXluYzJGcmxVb3dDY0Z2UjVYT2I5ZkYwSVRrWTBSUm5HZXpWRkFsQ2k5bm1jbVU5cENOY0xkX0tybV9FbnhRcFVac1dncWtqTF85OTZyd3o1dlRXenJkd1h3T1pTSGc?oc=5",
+      "published_at": "2026-06-30T07:00:00+00:00",
+      "source_name": "Anthropic Official News",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 69,
+      "summary": "Claude Science，科學家的 AI 工作平台 Anthropic",
+      "highlights": [
+        "Claude Science, an AI workbench for scientists Anthropic"
+      ]
+    },
+    {
       "id": "71ce333d080b80db",
       "title": "Introducing Claude Tag - Anthropic",
       "title_zh": "推出 Claude 標籤 - Anthropic",
@@ -3571,6 +3664,23 @@
       ]
     },
     {
+      "id": "1953657af3f72295",
+      "title": "Lyria 3.5 - Google DeepMind",
+      "title_zh": "路利亞 3.5 - Google DeepMind",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mVUxrWGNRVDEzeFp3aXM2OS1qMGhRWGxmM29jbTAxNVBIVzNzUGQ5RTFTTDgxNEtJN2ZEUTJ3WG45b19qN0JUNGRJVHBHUQ?oc=5",
+      "published_at": "2025-05-20T17:49:27+00:00",
+      "source_name": "Google DeepMind Blog",
+      "category": "google_ai_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 55,
+      "summary": "路利亞 3.5 Google DeepMind",
+      "highlights": [
+        "Lyria 3.5 Google DeepMind"
+      ]
+    },
+    {
       "id": "b6afb8e0e88acdd6",
       "title": "Models - Google DeepMind",
       "title_zh": "型號 - Google DeepMind",
@@ -3590,7 +3700,7 @@
     {
       "id": "bcf5db5b44c257f5",
       "title": "Introducing Anthropic's AI for Science Program - Anthropic",
-      "title_zh": "介紹 Anthropic 的 AI for Science 計畫 - Anthropic",
+      "title_zh": "隆重介紹 Anthropic 的「AI for Science」計畫 - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ZDdFMFBwQWdCY3JUQWNZUlZOODFlbmxMNzcwWjZCRzdCcDF5eE02UjlvLThJOVowUU5iZG5oSW1FOTl0VFVzMlU5dkpLenAyOTJmNUZxMVRvYThyX3FBc0Fzbw?oc=5",
       "published_at": "2025-05-05T07:00:00+00:00",
       "source_name": "Anthropic Official News",
