@@ -1,5 +1,930 @@
 [
   {
+    "id": "a7f0e42682c3ba11",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips",
+    "published_at": "2026-12-01T15:38:26.746911+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 69,
+    "raw_summary": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+    "summary": "這篇部落格文章詳細介紹如何使用 MaxText 和 JAX 將 Benchmark 和大型專家混合 (MoE) 模型（例如 DeepSeek-V3）擴展到最多 8,192 個 Ironwood 晶片。它強調了開發人員的策略，例如組合大量完全分片的資料...",
+    "highlights": [
+      "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer s…"
+    ],
+    "title_zh": "Ironwood 上的 MoE 基準測試訓練，第 1 部分：擴展到 8K 晶片"
+  },
+  {
+    "id": "4bb78e151bf7b02c",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+    "published_at": "2026-12-01T15:10:22+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "summary": "英偉達執行長黃仁勳在國會作證時為向中國出售AI晶片進行辯護，否認違反出口管制行為，並在國家安全審查中處理了他與可疑中國情報資產的關係。",
+    "highlights": [
+      "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese in…"
+    ],
+    "title_zh": "黃仁勳捍衛中國晶片戰略，否認侵犯國家安全"
+  },
+  {
+    "id": "96d1bd943170e056",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+    "published_at": "2026-12-01T14:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 36,
+    "raw_summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "summary": "該新創公司提供連網呼氣測試設備和應用程式，讓使用者在家中了解腸道對食物的反應，以及美國各地醫療保健專業人員使用的臨床設備。",
+    "highlights": [
+      "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by heal…"
+    ],
+    "title_zh": "FoodMarble 籌集了 890 萬美元，用於使用呼氣測試和AI解碼腸道微生物組"
+  },
+  {
+    "id": "bff52109236af081",
+    "title": "Anthropic Delays Next Claude Model, Urges OpenAI and Google to Follow - The Mac Observer",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkl6cmpDcjdsVlVKU1AzZEpkMmpEZU5FRjhDZ0RsaHhYbS1WdzJIS3cwV0FScWRNUkNqVmRpX2MtYkZRbG5aa3M3WFoxbER6OU1maDJXeW04UjA5VDd5QlBVYk9pNGFfZmtfTFdBQlpnRkppSHJLUzFfcnA4VWZiWnc2cXU0S3hVbExVUjgwNUxQNk9na0F6NVRSZXVISjBHekdqbQ?oc=5",
+    "published_at": "2026-12-01T12:06:35+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic Delays Next Claude Model, Urges OpenAI and Google to Follow The Mac Observer",
+    "summary": "Anthropic 推遲下一個 Claude 模型，敦促 OpenAI 和 Google 關注 Mac 觀察家",
+    "highlights": [
+      "Anthropic Delays Next Claude Model, Urges OpenAI and Google to Follow The Mac Observer"
+    ],
+    "title_zh": "Anthropic 推遲下一代 Claude 模型，敦促 OpenAI 和 Google 跟進 - Mac 觀察家"
+  },
+  {
+    "id": "bd31e26af4de2e84",
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "published_at": "2026-12-01T11:48:41+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "重大發布"
+    ],
+    "score": 40,
+    "raw_summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+    "summary": "Valve 取消了原定於 2027 年 2 月舉行的 Steam Next Fest 活動，因為它難以適應「遊戲和相關內容的大幅增加」。 Valve 在聲明中表示，它需要時間來改進其構建…",
+    "highlights": [
+      "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announ…"
+    ],
+    "title_zh": "由於 AI 氾濫，Valve 取消了獨立遊戲展示"
+  },
+  {
+    "id": "7ed52d05c039e2e4",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+    "published_at": "2026-12-01T08:30:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 30,
+    "raw_summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "summary": "Soket AI 已經在洽談融資超過 2 億美元，目標是在 2027 年開發萬億參數的AI模型。",
+    "highlights": [
+      "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+    ],
+    "title_zh": "在創投公司對其AI模型雄心猶豫不決後，印度在 Soket 的 2700 萬美元融資中領投"
+  },
+  {
+    "id": "b23dde9f733522e4",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具"
+    ],
+    "score": 36,
+    "raw_summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "summary": "Aries 收購了成熟的軟體公司，並利用AI進行了徹底改造，並計劃利用新資金進行更大的交易。",
+    "highlights": [
+      "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+    ],
+    "title_zh": "AI 匯總新創公司 Aries Global 從 General Catalyst 獲得 5 億美元非稀釋資金"
+  },
+  {
+    "id": "919b1425f03623da",
+    "title": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzZxbWw0R0c2T09FTnd1SmlfZjZwUzJWTW5iVllUOXJZR0ZZSkxPT0I3eVdPYkljVlVmdDZNU2lnaTBJenlpMjBYaUUyT3hUTDBkcVcxQWhBSzVpMzM2NUlpYkJoaC1GZjNLNzVXUGtTZFRfVUpDaHROMm5qSkJ0M1lJS1N6WUV4SXZaTmRtOG1wLWNYZWNJUUtxbw?oc=5",
+    "published_at": "2026-12-01T07:32:11+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II Startup Fortune",
+    "summary": "Anthropic 表示 Claude 幫助發現了 EDK II 中存在 18 年之久的 PXE 缺陷 Startup Fortune",
+    "highlights": [
+      "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II Startup Fortune"
+    ],
+    "title_zh": "Anthropic 表示 Claude 幫助發現了 EDK II 中存在 18 年之久的 PXE 缺陷 - Startup Fortune"
+  },
+  {
+    "id": "a43b0374e5e6f211",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261201.g60f8082b1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
+    "published_at": "2026-12-01T01:36:53+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
+    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261130.g60f8082b1...0.73.0-10130.g60f8082b1...gnight.73.0-101026201.02620.",
+    "highlights": [
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
+    ],
+    "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261201.g60f8082b1"
+  },
+  {
+    "id": "8c0f0380fae13f4b",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "published_at": "2026-12-01T00:27:32+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 49,
+    "raw_summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+    "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：“密碼學事件審查小組”，隨後是一個簡單網站的連結。該網站列出了“一群…",
+    "highlights": [
+      "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a b…"
+    ],
+    "title_zh": "Anthropic 表示其AI並未打破目前的加密標準"
+  },
+  {
+    "id": "97174fffe966ea45",
+    "title": "Claude Code Releases: v2.1.333",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+    "published_at": "2026-11-30T22:30:49+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone\n- Added a `Runs` list to `claude plugin validate` for the commands and servers that a plugin's or marketplace's own files name\n- Added a Built-in tab to `/plugin` that lists built-in plugins by group with plain names, and shows the ones your organization's settings lock on or off\n- Added the ability for any mod to send its own records to your OpenTelemetry collector, as `claude_code.plugin_event`\n- Added the names a mod registers to `claude plugin validate --json`",
+    "summary": "## 更改內容 - 新增了對 `/code-review` 的 REVIEW.md 支援：本機評論現在遵循儲存庫預設分支上的根 REVIEW.md - 新增了 Claude 停止正在執行 Agent 工作流程的功能，而其他操作則繼續執行的功能...",
+    "highlights": [
+      "Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch",
+      "Added the ability for Claude to stop one running agent of a workflow while the others continue",
+      "Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.333"
+  },
+  {
+    "id": "10d2162787d225eb",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "published_at": "2026-11-30T22:15:02+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 26,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "Hugging Face 的開源狀況：2026 年秋季"
+  },
+  {
+    "id": "06fe4a7f7faa0298",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+    "published_at": "2026-11-30T21:17:40+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "重大發布"
+    ],
+    "score": 65,
+    "raw_summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "summary": "在 Anthropic 的 Dario Amodei 提出加快AI步伐的法律幾個小時後，OpenAI 的 Sam Altman 和 Greg Brockman 呼籲限制超級智能，但沒有提供政府角色或執法。",
+    "highlights": [
+      "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or …"
+    ],
+    "title_zh": "OpenAI 呼應了 Anthropic 加快 AI 步伐的號召，但省略了細節"
+  },
+  {
+    "id": "e84826799faf6e6f",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "published_at": "2026-11-30T20:34:30+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+    "summary": "Anthropic 執行長 Dario Amodei 再次呼籲放慢AI開發速度，儘管該公司繼續穩步發布新的前沿模型。在周一的一篇長文中，阿莫代列出了可能的立法…",
+    "highlights": [
+      "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post …"
+    ],
+    "title_zh": "Anthropic的CEO仍在呼籲有人給AI踩煞車"
+  },
+  {
+    "id": "3578a798db8b95c8",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "published_at": "2026-11-30T20:32:52+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 28,
+    "raw_summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+    "summary": "據 NPR 早些時候報道，美國大學理事會表示，它遭受了一次資料洩露，洩露了與 SAT 和先修課程考試相關的學生和專業人士的姓名和電子郵件地址。在一篇部落格文章中，學院…",
+    "highlights": [
+      "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement test…"
+    ],
+    "title_zh": "美國大學理事會表示 SAT 考生資料在AI的幫助下被洩露"
+  },
+  {
+    "id": "31b76658de041f9b",
+    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+    "published_at": "2026-11-30T20:09:28+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 30,
+    "raw_summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "summary": "OpenAI 的最新型號發現了一本 1808 年匿名素描本背後的默默無聞的法國貴族。",
+    "highlights": [
+      "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+    ],
+    "title_zh": "OpenAI的最新型號破解了歷史之謎。這是對未來的警告。"
+  },
+  {
+    "id": "8348b45d22b7232d",
+    "title": "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns - LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmRrLVJySHB2QUxmYTZWMnhYZXB0WjFBb3JHQ1hzd3dEdDdBVmpfM0JuRi1qVDdzZjYzcFFtODdZVE5KWXlWRHlKNFpZbHBQMURpdmpma3J4Rnp2TTZoeWJHelM1Wkk1YnFFRDlzVFExcVJmQnVEVHNvcGI0ckxaZ09nSmdtWmJMSHo4QnVLakg?oc=5",
+    "published_at": "2026-11-30T19:45:05+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns LinkedIn",
+    "summary": "太危險了❗️Anthropic 出於安全考慮推遲了新的 Claude AI 型號 領英",
+    "highlights": [
+      "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns LinkedIn"
+    ],
+    "title_zh": "太危險了❗️Anthropic 出於安全考慮推遲了新的 Claude AI 型號 - LinkedIn"
+  },
+  {
+    "id": "8bc12d7dba533aed",
+    "title": "Anthropic SDK Releases: v2.15.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+    "published_at": "2026-11-30T19:30:21+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-sdk-releases",
+    "source_name": "Anthropic SDK Releases",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 81,
+    "raw_summary": "### Features\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n### Bug Fixes\n* **client:** tighten argument checks in structured output helpers\n* **credentials:** refresh after a 401 even if a hook changes the Authorization header\nA 401 now also drops the cached token when `max_retries=0`, so the next call refreshes it.\n* **credentials:** stop processes sharing one login from refreshing each other's tokens in a loop\n### Chores\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
+    "summary": "### 功能 * **API:** 將 API_key_requester_unconfirmed 錯誤程式碼新增至管理 API * **API:** 新增成本報告大小限制的錯誤程式碼 * **API:** 將 user_profile_cleared 錯誤程式碼新增...#ared",
+    "highlights": [
+      "api:** add api_key_requester_unconfirmed error code to the Admin API",
+      "api:** add error codes for cost report size limits",
+      "api:** add the user_profile_cleared error code to workspace updates"
+    ],
+    "title_zh": "Anthropic SDK 版本：v2.15.0"
+  },
+  {
+    "id": "42757c88f5c49ab5",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261130.g60f8082b1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+    "published_at": "2026-11-30T19:19:53+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "## What's Changed\n* Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426\n* chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428\n* fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390\n* fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448\n* fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451\n* fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441\n* fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261124.gaafdfdfb5...v0.73.0-nightly.20261130.g60f8082",
+    "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 更改日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 * Chore(release)：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5 由 @Gemini-CLI-robot 在 https://GitHub…",
+    "highlights": [
+      "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
+      "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
+      "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
+    ],
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1"
+  },
+  {
+    "id": "a16376fdc2dab780",
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "published_at": "2026-11-30T19:14:07+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+    "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱蘋果透過一名前 OpenAI 員工竊取了機密資訊。在周五在加利福尼亞州提起的反訴訟中，…",
+    "highlights": [
+      "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI em…"
+    ],
+    "title_zh": "OpenAI 反訴蘋果涉嫌竊取商業機密"
+  },
+  {
+    "id": "be74c000690b932a",
+    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers - The Decoder",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFN2Q1BRQU5fRkpRSnd1V0pYZ0J3SkV3QUJYVl9aWmotbTQtUFFvclBVM2VicUU0WkNpb3d3bm5pNEo2dFZhM3dmLW96VVpLVmwzRTFXZktrOU1MUkNZMkpuZHdUNnFWU3M1SjNXS2VtZVpVTzhOV09tRk11X2JVN0w3UUtNYmpDb00yZHY5RXBDSURQUnFmOEliUkxqMElLbks4N3NLZ0dDdlNHc1EwOFpxLUZpRGJLWGhOSkJ5c0FmemRSbzlFUzlMSldGN2NiYXVYNllTUQ?oc=5",
+    "published_at": "2026-11-30T19:10:31+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers The Decoder",
+    "summary": "據報道，Anthropic 使用 Claude 來發現加密中的潛在缺陷，以抵禦未來的量子計算機",
+    "highlights": [
+      "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers The Decoder"
+    ],
+    "title_zh": "據報道，Anthropic 使用 Claude 來發現加密中的潛在缺陷，以抵禦未來的量子電腦 - The Decoder"
+  },
+  {
+    "id": "a6dbbb09ddaede35",
+    "title": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update - The National",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEVIOXlybjJMcEFhNEhHaXlFV2E1VnpBSFlqTWtfUTNqSExhSnJlWjJEeWVWNXUxTHAzMnRRRWUxWWNvX0ZNaTFxYWg5enZWQXNIMEZSQjJtQmt5U1hMZXBpS1g0LXdHa0JiYU82TmlNZ1FOSGdzNmRNbzVfNENMZXFoa1ZQZXpaYlVtb1Rmck9ob24xWmdreTE0bHRYX0hJMTI0YkhJc3JMUQ?oc=5",
+    "published_at": "2026-11-30T17:13:48+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 71,
+    "raw_summary": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update The National",
+    "summary": "Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新",
+    "highlights": [
+      "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update The National"
+    ],
+    "title_zh": "Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新 - 國家報"
+  },
+  {
+    "id": "af6f245f558be2b2",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "published_at": "2026-11-30T17:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-blog-ai",
+    "source_name": "Google Blog (AI)",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 63,
+    "raw_summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "summary": "Google Antigravity 的肖像帶領瓦倫·莫漢 (Varun Mohan) 在戶外微笑，戴著眼鏡，穿著深綠色針織 Polo 衫。",
+    "highlights": [
+      "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+    ],
+    "title_zh": "Agents 如何重塑軟體工程"
+  },
+  {
+    "id": "10fac881cc4375c8",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+    "published_at": "2026-11-30T17:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 24,
+    "raw_summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "summary": "Google 和 Molecule.one 使用 AI 發現了商業相關的化學反應，展示了自動化實驗室顛覆從藥物發現到材料科學等各個領域的潛力。",
+    "highlights": [
+      "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to m…"
+    ],
+    "title_zh": "AI驅動的化學新發現為「外星科學」指明了道路"
+  },
+  {
+    "id": "f30145d2ccadc44f",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+    "published_at": "2026-11-30T16:44:41+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "summary": "這一逆轉是在消費者權益倡導者的批評以及律師事務所對谷歌AI訓練實踐的調查之後做出的。",
+    "highlights": [
+      "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+    ],
+    "title_zh": "谷歌回收有爭議的AI訓練政策"
+  },
+  {
+    "id": "b0781d4fb6cfd139",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "published_at": "2026-11-30T16:17:39+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 52,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（新增功能、模型更新），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "Olmicro 簡介：開放式建造的小型高效混合模型"
+  },
+  {
+    "id": "ab534a9f94d36bb9",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+    "published_at": "2026-11-30T16:15:45+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 24,
+    "raw_summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "summary": "該公司表示：“我們期待與國會和政府合作打擊走私和轉移行為。”",
+    "highlights": [
+      "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+    ],
+    "title_zh": "英偉達透過新員工和追蹤要求加強晶片控制"
+  },
+  {
+    "id": "44262681ed304eff",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+    "published_at": "2026-11-30T15:59:45+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 55,
+    "raw_summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "summary": "Anthropic 已將其下一個模型的預訓練推遲了六週，但批評人士表示，該公司的遊說和洩露的法案草案講述了一個不同的故事。",
+    "highlights": [
+      "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+    ],
+    "title_zh": "由於 Amodei 呼籲制定法律以減緩前沿速度，Anthropic 推遲了其下一個AI模型"
+  },
+  {
+    "id": "680377d631f793a3",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+    "published_at": "2026-11-30T15:45:19+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "summary": "技嘉表示，據報導在中國發現的英偉達AI伺服器最初是運往馬來西亞客戶的。",
+    "highlights": [
+      "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+    ],
+    "title_zh": "台灣技嘉表示，據報導位於中國的 Nvidia 伺服器已運往馬來西亞"
+  },
+  {
+    "id": "b4044ef81a9ea897",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "published_at": "2026-11-30T15:15:41+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 34,
+    "raw_summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+    "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天還宣布與多家新聞出版商建立“商業合作夥伴關係”，目標是擴大 Siri AI 的響應能力，以“來自…的準確、最新資訊”做出響應。",
+    "highlights": [
+      "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability…"
+    ],
+    "title_zh": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri AI的反應"
+  },
+  {
+    "id": "d8ce1ccdf4ac4fcb",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "published_at": "2026-11-30T15:10:01+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 40,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（模型更新、開發工具），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "Granite Dodling V2：用於端對端文件轉換的緊湊視覺語言模型"
+  },
+  {
+    "id": "d56ac25a47498a79",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "published_at": "2026-11-30T15:06:45+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 48,
+    "raw_summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+    "summary": "英偉達執行長黃仁勳宣布了該公司「加強」合規性、訓練和營運流程的計劃，這些流程旨在阻止被禁止的國家獲得其最先進的AI晶片。英偉達正在創建…",
+    "highlights": [
+      "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting …"
+    ],
+    "title_zh": "現在黃仁勳表示英偉達將加強AI出口管制"
+  },
+  {
+    "id": "941f2fd8333f000e",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+    "published_at": "2026-11-30T15:05:53+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 28,
+    "raw_summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "summary": "當其他AI公司因使用新聞內容而面臨訴訟時，蘋果正在與主要媒體品牌和當地媒體建立合作關係。",
+    "highlights": [
+      "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+    ],
+    "title_zh": "蘋果與新聞出版商達成協議，讓 Siri AI 更有用"
+  },
+  {
+    "id": "2e598992e77a1b9f",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-blog-ai",
+    "source_name": "Google Blog (AI)",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 100,
+    "raw_summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "summary": "使用新設定管理您的 Google 資料，讓您可以選擇退出 AI 訓練，同時保留您的搜尋、地圖和購物記錄。更新你的。",
+    "highlights": [
+      "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+    ],
+    "title_zh": "我們正在推出針對搜尋服務歷史記錄的新模型訓練控制。"
+  },
+  {
+    "id": "843906e8f7b8cc8f",
+    "title": "Anthropic delays new Claude update out of fear it would be too dangerous - The Independent",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5",
+    "published_at": "2026-11-30T14:44:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 77,
+    "raw_summary": "Anthropic delays new Claude update out of fear it would be too dangerous The Independent",
+    "summary": "Anthropic 推遲新的 Claude 更新，因為擔心它太危險",
+    "highlights": [
+      "Anthropic delays new Claude update out of fear it would be too dangerous The Independent"
+    ],
+    "title_zh": "Anthropic 推遲新的 Claude 更新，因為擔心它太危險 - 獨立報"
+  },
+  {
+    "id": "65dc89df7966b153",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+    "published_at": "2026-11-30T14:23:06+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "summary": "Caelus Space 使用AI和衛星影像來偵測微小的結構變化。",
+    "highlights": [
+      "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+    ],
+    "title_zh": "這家新創公司利用AI從太空預測建築物和橋樑的倒塌"
+  },
+  {
+    "id": "3a6bbf2492cfd8dc",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+    "published_at": "2026-11-30T14:11:43+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "summary": "這家成立僅 8 個月的新創公司籌集了由 Coatue 領投的 2 億美元 A 輪融資。",
+    "highlights": [
+      "The eight-month-old startup raised a $200 million Series A led by Coatue."
+    ],
+    "title_zh": "下一代 CPU 新創公司 Nuvacore 估值達到 2.2B 美元"
+  },
+  {
+    "id": "08fba4038b5b168c",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "published_at": "2026-11-30T13:56:10+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "重大發布"
+    ],
+    "score": 48,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（功能變更、重大發布），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "AutoFA：邁向有針對性的AI改進"
+  },
+  {
+    "id": "85e8ca34c90fa036",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+    "published_at": "2026-11-30T13:47:50+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "開發工具"
+    ],
+    "score": 44,
+    "raw_summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "summary": "AWS表示，工具中的AI Agents被稱為Quick，可以在這些工具中發揮積極作用。",
+    "highlights": [
+      "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+    ],
+    "title_zh": "亞馬遜推出AI原生文件、表格和投影片，挑戰微軟和谷歌"
+  },
+  {
+    "id": "137e9670a5492dbf",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "published_at": "2026-11-30T13:14:30+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "開發工具"
+    ],
+    "score": 44,
+    "raw_summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+    "summary": "亞馬遜推出了一套新的文件、電子表格和幻燈片辦公室應用程式，這是其挑戰 Microsoft 365 和 Google Workspace 的最新努力。亞馬遜網路宣布的快速文件、快速表格和快速幻燈片工具...",
+    "highlights": [
+      "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Q…"
+    ],
+    "title_zh": "亞馬遜推出AI辦公室應用挑戰微軟與谷歌"
+  },
+  {
+    "id": "6852b0c2f6764cdd",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "published_at": "2026-11-30T11:16:32+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 20,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "仙境中的邊緣AI"
+  },
+  {
+    "id": "297a4f98691bca27",
+    "title": "Claude by Anthropic – Features and Plans Explained - Meteora Web",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQREVRQW5WdzNsOS1uQWl4TmRZcUU1Z0xVVVlXVGNiZ2JmU3kwSjJ0WWloNXRydjFGNkw3eS1USFBxWmZkVDFtNVZXYnQzanNFSG5RYzZadXdxZUVVNFpZcThCZWdrbmVXOXJFYW5QYXR1bUdVdUZOUVh6ZlBoTllKN2FIdDBFVVdiRFlYaXZLY2pzQlZQU2xXa0s2SVRHSEhSbjczd1lmdkFVVHd3U1hjSDFmX2FfMjZVamVONko1RXFaeTc4SzhzR1Rn?oc=5",
+    "published_at": "2026-11-30T10:13:10+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 71,
+    "raw_summary": "Claude by Anthropic – Features and Plans Explained Meteora Web",
+    "summary": "Claude by Anthropic – 功能與計畫解釋 Meteora Web",
+    "highlights": [
+      "Claude by Anthropic – Features and Plans Explained Meteora Web"
+    ],
+    "title_zh": "Anthropic 的 Claude – 功能與計畫說明 - Meteora Web"
+  },
+  {
+    "id": "c342853d324ffd16",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 46,
+    "raw_summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "summary": "Netomi 的 Agentic 數位體驗工作室使用 OpenAI 的前沿智慧來塑造每位顧客探索品牌的數位世界。",
+    "highlights": [
+      "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    ],
+    "title_zh": "Netomi 為企業解鎖 Agentic 網絡"
+  },
+  {
+    "id": "ed36a6f663ddfbb0",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 38,
+    "raw_summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "summary": "OpenAI 提出了共享AI安全標準的起點，以幫助確保人們在AI變得更強大時保持控制。",
+    "highlights": [
+      "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    ],
+    "title_zh": "人們必須保持對未來的控制"
+  },
+  {
+    "id": "a435f3dde9cf1dba",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 34,
+    "raw_summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "summary": "創辦人 Shawn Thornton 的團隊協調任務、跟進並發現問題，幫助他的小團隊在開發 SecuriNav 的同時為客戶提供服務。",
+    "highlights": [
+      "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+    ],
+    "title_zh": "Smart Biz iT 為小型企業打造網路教練"
+  },
+  {
     "id": "a3fee5fc8afbd731",
     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
@@ -1864,7 +2789,7 @@
       "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
       "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
     ],
-    "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本"
+    "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0"
   },
   {
     "id": "a3c9028eefd69cfd",
@@ -2168,7 +3093,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261123.geecccfcd5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5"
   },
   {
     "id": "00d52199bef25f9e",
@@ -3219,6 +4144,50 @@
     "title_zh": "Google 搜尋透過 Gemini 4 Hydrogen 獲得重大升級"
   },
   {
+    "id": "58c35bd109a7160b",
+    "title": "With IPO looming, Anthropic launches Claude product for manufacturers - Business Insider",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVFzTkpNdV9uc2JnQUFWcTF0c0Y1UnRVcU1ETUZHRGZVUjlRNGpBWXI5UGF4TThRWEFEc1J2alNTbmFYSUEzXzNhb1p4RlRpRDdmd1BSdi1xeXB4aFgwQTlUalZYc19yM2U1S2JYWFVWQWRvSUM3RF9ETkN2bWY0T2g1ZEtWemNpYThCM3lBZFhMRlM5VHRuTG94WDA?oc=5",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 99,
+    "raw_summary": "With IPO looming, Anthropic launches Claude product for manufacturers Business Insider",
+    "summary": "隨著 IPO 的臨近，Anthropic 為製造商推出 Claude 產品 Business Insider",
+    "highlights": [
+      "With IPO looming, Anthropic launches Claude product for manufacturers Business Insider"
+    ],
+    "title_zh": "隨著 IPO 的臨近，Anthropic 為製造商推出 Claude 產品 - Business Insider"
+  },
+  {
+    "id": "1da69de03fcc1724",
+    "title": "Anthropic launches ‘Claude for Manufacturing’ - Manufacturing Dive",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWRmQ1BneGdsLUtIeUJmSS1HeUpjVnRib1o1cnJOamNsV3k1aGNFZnR4X0J2ZjdxR1VfcGg4VUt0dHBNWlQ1SDJXRDREaDZwYk80clNHVGdoeG5icjFOdFFHUmNQLWtYOV9RWkRudWRlQ3cyQzNRdVQyRllBalFjUlEtQ0Y5RnFnV1VNbmE4ckFDc1ZK?oc=5",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic launches ‘Claude for Manufacturing’ Manufacturing Dive",
+    "summary": "Anthropic 推出「Claude for Manufacturing」製造潛水",
+    "highlights": [
+      "Anthropic launches ‘Claude for Manufacturing’ Manufacturing Dive"
+    ],
+    "title_zh": "Anthropic 推出「Claude for Manufacturing」 - Manufacturing Dive"
+  },
+  {
     "id": "a518b21e6b2e75ab",
     "title": "Gemini 4 Hydrogen - Model Card - Google DeepMind",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSWIyVFNhRzBhY2kxdlVFTTgxeFBQZzJVWDBSSEJUSWwyWFRNZ3cyUU5rYWZ2bVVRSWs4cmZNN2NrVmxxRFZOOEpVYmV1dEV0NGM4SDN4QkRidWFYUkpLOG1lMF9EUktFbEIzaFVn?oc=5",
@@ -3427,6 +4396,26 @@
     "title_zh": "Gemini 機器人 2.5：加速物理智慧 - Google DeepMind"
   },
   {
+    "id": "86864024398086e8",
+    "title": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ19OSTNSY1dhR3hRS1h5MWdBMnQtbDBZRG9lNUl6c2Z3Sy1hYlh2LUY2elVFd1BzbUVrYkdHcC1XQVBuTFZ3d2p3ME9uTkRRb0k5NE1OdjB1eU5XNFFWb3pTcTd1OUw0cTF2Ynd4M25tSGFQaHdhVFFoZVZyR1XSAYQBQVVfeXFMUHM4SERGeXRSNlBIRUgzQ0g3Ul9VdGZZcEtQejlTZHhoMjk1MUJ2NEVGT0ZtRndGb3BmWEZxTmVXdjJxSjZ2c3E5YUpMUDc0WTRmaDVXTUoyMVJJWG5BcGNzQXpXSnVrWHVBNnR1UXVzc3F0UGpFaU1BZ2RPbEtPejdQNDJ4?oc=5",
+    "published_at": "2026-11-09T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds CNBC",
+    "summary": "自 Amodei 呼籲放慢 IPO 熱潮 CNBC 以來，Anthropic 發布了首款前沿型號",
+    "highlights": [
+      "Anthropic releases first frontier models since Amodei's call for slowdown as IPO buzz builds CNBC"
+    ],
+    "title_zh": "自 Amodei 呼籲放慢 IPO 熱潮以來，Anthropic 發布了首款前沿模型 - CNBC"
+  },
+  {
     "id": "485654c1f98a7cdc",
     "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
@@ -3467,6 +4456,48 @@
       "Anthropic rolls out personal finance feature for Claude Reuters"
     ],
     "title_zh": "Anthropic 為 Claude 推出個人理財功能 - 路透社"
+  },
+  {
+    "id": "d0878b464e06a9d0",
+    "title": "AI for scientific discovery How researchers use Claude - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wMDFpTC1odkNLZ3AxZk5sMUplMXhyU2MtSll2Z3J6a20tN3p5UjJuTF83T2xaNzlTbDJGQ1J6ckk2TUcyTWVRSUNETjZQbjhBa2R3cHcyQi1CRVJSQ3BmTHBYb1gtT2JNemw3bmt3?oc=5",
+    "published_at": "2026-11-05T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "AI for scientific discovery How researchers use Claude Anthropic",
+    "summary": "AI 用於科學發現 研究者如何使用 Claude Anthropic",
+    "highlights": [
+      "AI for scientific discovery How researchers use Claude Anthropic"
+    ],
+    "title_zh": "AI 用於科學發現 研究者如何使用 Claude - Anthropic"
+  },
+  {
+    "id": "554267fcb42512cc",
+    "title": "Anthropic Addresses Video Game Cloning With Minor Claude Update - CNET",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGl6Z1lPb2hocjU2aGRvdWx6aVhQWU9HdGlNQVdyaTB5WWlUSy1OX2loVkJ3Mnh0M3l2M3lWS1NMdXk2SHNYTDI5ZmFkNnBFM1ZBd1RLYmQ1aDB1d3ZudlRlWTJZQUFDZlA3d09pQ25oVTFuRUF6WFEyNk5nQ3JtYzlB?oc=5",
+    "published_at": "2026-11-02T08:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic Addresses Video Game Cloning With Minor Claude Update CNET",
+    "summary": "Anthropic 透過 Claude 小更新解決電玩克隆問題 CNET",
+    "highlights": [
+      "Anthropic Addresses Video Game Cloning With Minor Claude Update CNET"
+    ],
+    "title_zh": "Anthropic 透過 Claude 小更新解決電玩克隆問題 - CNET"
   },
   {
     "id": "f672afb1c42c3ff9",
@@ -3548,6 +4579,66 @@
       "Announcements Anthropic"
     ],
     "title_zh": "公告 - Anthropic"
+  },
+  {
+    "id": "0a80dc472fb6c009",
+    "title": "Strengthening our defenses against distillation attacks - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
+    "published_at": "2026-10-12T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Strengthening our defenses against distillation attacks Anthropic",
+    "summary": "加強對蒸餾攻擊的防禦 Anthropic",
+    "highlights": [
+      "Strengthening our defenses against distillation attacks Anthropic"
+    ],
+    "title_zh": "加強我們對蒸餾攻擊的防禦 - Anthropic"
+  },
+  {
+    "id": "0728b024fd0707f8",
+    "title": "2026 Usage Policy update - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Jb0FYSC1vRGpQd1BEeXA2TFdubUUwZnJlY19xQjI1X21oZ2xrYzFiZ2dfU283YXVGX2pxU05kUGZCV0lLUE5GZ2pjcnBQbFFGb2dHSDdtd1Zhd1NaZUJ6b1lIQXlGQQ?oc=5",
+    "published_at": "2026-10-08T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 67,
+    "raw_summary": "2026 Usage Policy update Anthropic",
+    "summary": "2026 年使用政策更新 Anthropic",
+    "highlights": [
+      "2026 Usage Policy update Anthropic"
+    ],
+    "title_zh": "2026 年使用政策更新 - Anthropic"
+  },
+  {
+    "id": "b4eaa76e2abbeb64",
+    "title": "Expanding the Cyber Verification Program - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HZElZMTI1d1F3R09RWTFKLU1xMXViLW9fRF92bDNFcjZxTzViUHprTmRCOVR5WGJHOWNEdS1IaEZsZjBPRU0ycFB6M1Rpd2h0ZkZwdk1wZWJUdzc5cFB3bG93RWRYQzFI?oc=5",
+    "published_at": "2026-10-06T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 73,
+    "raw_summary": "Expanding the Cyber Verification Program Anthropic",
+    "summary": "擴展網路驗證計劃 Anthropic",
+    "highlights": [
+      "Expanding the Cyber Verification Program Anthropic"
+    ],
+    "title_zh": "擴展網路驗證計畫 - Anthropic"
   },
   {
     "id": "714d2b413f2faf6a",
@@ -3671,6 +4762,26 @@
     "title_zh": "預覽模型硬體標準 - Anthropic"
   },
   {
+    "id": "a07cd9dff04987af",
+    "title": "Expanding our support for scientists - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Tc2JIOXRYSDB1Z05hSi1UdjkxN1UyZWFyMHBxQzdPMTlRbXJIVkp0Q04tVFFVX29fT3RUN2tMTEhTdlBQWmFyZlVMTTBVNVhhVFZiNXNsTnpncnFWZzE4R1I0d3ZjUTF5UmlhWG1FOEY?oc=5",
+    "published_at": "2026-08-27T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能"
+    ],
+    "score": 69,
+    "raw_summary": "Expanding our support for scientists Anthropic",
+    "summary": "擴大我們對科學家的支援 Anthropic",
+    "highlights": [
+      "Expanding our support for scientists Anthropic"
+    ],
+    "title_zh": "擴大我們對科學家的支援 - Anthropic"
+  },
+  {
     "id": "f2bb407fadaf059f",
     "title": "Tino Cuéllar joins as Chief Global Affairs Officer - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vODE3REpJODF0TzhuZTBCTFpEdTNMNXFsV2QtOHhzZ0NUVUlmTDVESzZQM2ZHQWl4MkxaSzY1Z0pNSWVUaTB4NzRsX0dUVGxqWWIwVkFB?oc=5",
@@ -3689,6 +4800,27 @@
       "Tino Cuéllar joins as Chief Global Affairs Officer Anthropic"
     ],
     "title_zh": "Tino Cuéllar 加入擔任首席全球事務官 - Anthropic"
+  },
+  {
+    "id": "2ab89e11a188521c",
+    "title": "Investigating three real-world incidents in our cybersecurity evaluations - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zdnpHN3VXRHJaYjZ1T01TOUZqaXJHa1VoZC1TTUZaRkk4dnhfdkhHT2xpTUpwVXZfYTFSZHE4Vk5icGh2RmF5aHhKcDlicWJ5Sy1SalVLOGhXVlhVcFJGbFBqSG4xSG5KaWh5dnlWQTQ1NUR4THQxM05nanBUVTg?oc=5",
+    "published_at": "2026-07-30T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 75,
+    "raw_summary": "Investigating three real-world incidents in our cybersecurity evaluations Anthropic",
+    "summary": "在我們的網路安全評估中調查三起現實事件 Anthropic",
+    "highlights": [
+      "Investigating three real-world incidents in our cybersecurity evaluations Anthropic"
+    ],
+    "title_zh": "在我們的網路安全評估中調查三個現實事件 - Anthropic"
   },
   {
     "id": "031eda91269a8b5a",
@@ -3855,6 +4987,26 @@
     "title_zh": "隆重介紹 Claude Opus 4.8 - Anthropic"
   },
   {
+    "id": "3131dc67d138d883",
+    "title": "Gemini Audio – Speech generation - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkWUI0NUVkdTZOaXZjVGxzMTFsanQ2bXR2NkxLMExSTHh1Z1hiUE5ZLXJ5WkRFUWtlSkF4MFVZck8ycEE0S0t4WndHTTNtMkNTUEV4ZGloem1WS1AxaURZdmZhWVBqZWlSNkFvZEdOYw?oc=5",
+    "published_at": "2026-05-19T19:36:23+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Gemini Audio – Speech generation Google DeepMind",
+    "summary": "Gemini 音訊 – 語音產生 Google DeepMind",
+    "highlights": [
+      "Gemini Audio – Speech generation Google DeepMind"
+    ],
+    "title_zh": "Gemini 音訊 – 語音產生 - Google DeepMind"
+  },
+  {
     "id": "bb9f88184940c600",
     "title": "Gemini Omni - Google DeepMind",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOODFjQ09uNVVPQnp1ZFBfVkt2Uks2T1IyS1pkM2Fqb2R4NmNZYTV3b0g0ZWo0UnBNQ0o4aGFhYW55dlh4elA4dXJmWUExVkZpVHI3am1R?oc=5",
@@ -3873,6 +5025,26 @@
       "Gemini Omni Google DeepMind"
     ],
     "title_zh": "Gemini 全向 - Google DeepMind"
+  },
+  {
+    "id": "fdef112b4f5000af",
+    "title": "Co-Scientist: A multi-agent AI partner to accelerate research - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTElhcjFZQ01fYUNkb3JieU52ZVU3dWJ0ZUlQMGZuOFo1WlA2ZGdhYmtJZy1CaERYX01ZOERWZnlfZkszam9lVDdocFdZb3JqTHpwS042YjJCRW1yeXF2b2tJQWJRNGRXUE9PT2RNREVGSnJ2Uk1vaU5lay1IaS1NcTlxNVpaM3VZOGhleGc2bTB2Q0dh?oc=5",
+    "published_at": "2026-05-19T07:00:00+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 61,
+    "raw_summary": "Co-Scientist: A multi-agent AI partner to accelerate research Google DeepMind",
+    "summary": "聯合科學家：加速研究的多 Agent AI 合作夥伴 Google DeepMind",
+    "highlights": [
+      "Co-Scientist: A multi-agent AI partner to accelerate research Google DeepMind"
+    ],
+    "title_zh": "聯合科學家：加速研究的多 Agent AI 合作夥伴 - Google DeepMind"
   },
   {
     "id": "8a61afdfc258e8d5",
@@ -3976,6 +5148,26 @@
     "title_zh": "推動 Claude 在醫療保健和生命科學領域的發展 - Anthropic"
   },
   {
+    "id": "8bf68cc909b728b3",
+    "title": "Gemini Audio - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zd29uREN3SVlYTmljQk45Z2pGcU0yeHpXTXVoYzR4c3JDREJjZmd1ekV2Z2NrMTlzcl9ZUy1aSnZXY2xyTUxRdzNjaTlRTlNiYWhGRWFXZw?oc=5",
+    "published_at": "2025-12-12T17:41:59+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Gemini Audio Google DeepMind",
+    "summary": "Gemini 音訊 Google DeepMind",
+    "highlights": [
+      "Gemini Audio Google DeepMind"
+    ],
+    "title_zh": "Gemini 音訊 - Google DeepMind"
+  },
+  {
     "id": "dce73d8f46530294",
     "title": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dFRNdGRsMmVuU1RsMmI2dUlFUG9fUVEweEJsQ0hZUTFTNnk5NVk1a3QzWG5jUFVnVFY2bGEwSnlhQWk3bHd0c0NnOXAyS0hMelA3MW9ZTldsOXJ5VURESHJYNWg?oc=5",
@@ -3994,6 +5186,26 @@
       "Disrupting an AI-orchestrated cyber espionage campaign Anthropic"
     ],
     "title_zh": "破壞AI精心策劃的網路間諜活動 - Anthropic"
+  },
+  {
+    "id": "d611e1dba42f9ef6",
+    "title": "Student Researcher Program - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Kd0hyTUh6WGl0aUhFQWRrVmtmYjBwVGNfcmFhT0FpeG5vYmw1cTBPQUJ6Mi1rUHY1UFBtM2NvT2dTbmFTd0NzNTRIX0hyalFsRFNJaE9JQzJNdlFIdEhJeg?oc=5",
+    "published_at": "2025-11-03T18:44:02+00:00",
+    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 71,
+    "raw_summary": "Student Researcher Program Google DeepMind",
+    "summary": "學生研究員計畫 Google DeepMind",
+    "highlights": [
+      "Student Researcher Program Google DeepMind"
+    ],
+    "title_zh": "學生研究員計畫 - Google DeepMind"
   },
   {
     "id": "e4e4f472f589c2e9",
