@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T23:38:24.945210+08:00",
+  "generated_at": "2026-12-03T05:13:58.135463+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-01-4295a0b1f31481f081bfcc15560eb0ea)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-03-42a5a0b1f314815bbcb6dbdc4030bbfa)",
   "stats": {
-    "total": 263,
-    "google_ai_pro": 81,
-    "claude_pro": 92,
-    "ai_industry": 90
+    "total": 297,
+    "google_ai_pro": 85,
+    "claude_pro": 95,
+    "ai_industry": 117
   },
   "sources": [
     {
@@ -21,9 +21,9 @@
       "id": "google-deepmind",
       "name": "Google DeepMind Blog",
       "category": "google_ai_pro",
-      "status": "ok",
-      "fetched": 15,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "google-workspace-updates",
@@ -45,41 +45,41 @@
       "id": "gemini-cli-releases",
       "name": "Gemini CLI Releases",
       "category": "google_ai_pro",
-      "status": "ok",
-      "fetched": 8,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "id": "anthropic-news-rss",
       "name": "Anthropic Official News",
       "category": "claude_pro",
-      "status": "ok",
-      "fetched": 15,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "claude-pro-updates-news",
       "name": "Claude Pro Feature Updates",
       "category": "claude_pro",
-      "status": "ok",
-      "fetched": 15,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "claude-code-releases",
       "name": "Claude Code Releases",
       "category": "claude_pro",
-      "status": "ok",
-      "fetched": 8,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "id": "anthropic-sdk-releases",
       "name": "Anthropic SDK Releases",
       "category": "claude_pro",
-      "status": "ok",
-      "fetched": 6,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
     },
     {
       "id": "openai-news",
@@ -123,6 +123,14 @@
     }
   ],
   "reports": [
+    {
+      "id": "daily-2026-12-03",
+      "type": "daily",
+      "date": "2026-12-03",
+      "title": "📡 AI 更新日報 — 2026-12-03",
+      "filename": "2026-12-03.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-03\"\ndate: 2026-12-03\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-03\n\n> 更新時間：2026-12-03 05:13 (UTC+8)｜🔵 Google AI Pro：**5** 則｜🟠 Claude Pro：**4** 則｜🌐 AI 圈重大資訊：**30** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在您說話之前說話](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 03:01 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Google says its new Gemini 4 voice model is faster — and can speak before you do\n- **摘要**：谷歌正在推出 Gemini 4 Live，這是其語音AI模型的最新版本，該公司稱其響應速度比上一代快三倍。作為此更新的一部分，Google正在推出“主動影片”選項...\n\n### [更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、轉錄和做筆記](http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-03 03:17 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet\n- **摘要**：為了在捕獲會議時更清楚地顯示，網路上的 Google Meet 在呼叫視窗的右上角引入了一個合併的捕獲徽章。以前，當錄製等功能時，會出現單獨的徽章…\n\n### [Ironwood 基準測試 MoE 訓練，第 2 部分：追求峰值性能](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-03 05:14 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance\n- **摘要**：這篇文章詳細介紹了 Google Cloud 如何在多達 8,192 個 Ironwood (TPU7x) 晶片上成功對 DeepSeek-V3 671B 預訓練進行基準測試。它解釋了批量分割調度的引入，以隱藏計算下的通訊...\n\n### [Ironwood 上的 MoE 基準測試訓練，第 1 部分：擴展到 8K 晶片](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-01 23:38 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips\n- **摘要**：這篇部落格文章詳細介紹如何使用 MaxText 和 JAX 將 Benchmark 和大型專家混合 (MoE) 模型（例如 DeepSeek-V3）擴展到最多 8,192 個 Ironwood 晶片。它強調了開發人員的策略，例如組合大量完全分片的資料...\n\n### [PayerMax 如何利用動態 Google Pay 按鈕將結帳轉換率提高 6.3%，並將付款成功率提高 3.8%](https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-03 05:14 ｜ **重要度**：55/100 ｜ `開發工具`\n- **原文標題**：How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button\n- **摘要**：透過整合 Google Pay 的動態按鈕 API，PayerMax 的結帳轉換率提高了 6.3%，付款成功率提高了 3.8%。該元件會自動處理已儲存的卡片預覽、本地化和 Material 3 主題…\n\n## 🟠 Claude Pro 重點更新\n\n### [Anthropic 似乎準備結束隱私——然後它的研究就放棄了](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 02:55 ｜ **重要度**：67/100 ｜ `模型更新` `重大發布`\n- **原文標題**：Anthropic seemed poised to end privacy — then its research dropped\n- **摘要**：幾天來，AI世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是關於我們所知的網路加密的終結。備受矚目的評論員擔心內部 Anthropic AI模型已被破解…\n\n### [Anthropic 推遲下一代 Claude 模型，敦促 OpenAI 和 Google 跟進 - Mac 觀察家](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkl6cmpDcjdsVlVKU1AzZEpkMmpEZU5FRjhDZ0RsaHhYbS1WdzJIS3cwV0FScWRNUkNqVmRpX2MtYkZRbG5aa3M3WFoxbER6OU1maDJXeW04UjA5VDd5QlBVYk9pNGFfZmtfTFdBQlpnRkppSHJLUzFfcnA4VWZiWnc2cXU0S3hVbExVUjgwNUxQNk9na0F6NVRSZXVISjBHekdqbQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-01 20:06 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Anthropic Delays Next Claude Model, Urges OpenAI and Google to Follow - The Mac Observer\n- **摘要**：Anthropic 推遲下一個 Claude 模型，敦促 OpenAI 和 Google 關注 Mac 觀察家\n\n### [AWS 首次在本地提供 Anthropic Claude](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 22:00 ｜ **重要度**：55/100 ｜ `模型更新`\n- **原文標題**：AWS is making Anthropic Claude available on-premises for the first time\n- **摘要**：透過成為 AWS 完全託管的 AI Factory 基礎架構中的選項，Anthropic 首次將 Claude 放入其客戶的資料中心。\n\n### [現在您可以透過與 Apple Watch 通話來使用 Claude](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 07:25 ｜ **重要度**：55/100 ｜ `模型更新`\n- **原文標題**：You can now use Claude by talking to your Apple Watch\n- **摘要**：適用於 Apple Watch 的全新 Claude 應用程式意味著使用者可以透過簡單的口頭命令與聊天機器人連接。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [將ChatGPT的點滴帶給更多的人](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)\n- **來源**：OpenAI News ｜ **時間**：2026-12-02 08:00 ｜ **重要度**：60/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：Bringing dots to more people in ChatGPT\n- **摘要**：Dots 現已在全球推出 ChatGPT Plus。獲得一個積極主動的助手，可以處理日常任務​​，跨應用程式工作，並在家庭和工作中提供幫助。\n\n### [SpaceX 計畫每年向太空發射價值 190 億美元的晶片](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 05:31 ｜ **重要度**：60/100 ｜ `新增功能` `功能變更` `重大發布`\n- **原文標題**：SpaceX is planning to launch $19 billion of chips into space every year\n- **摘要**：SpaceX 和 Nvidia 公佈了馬斯克未來 Starmind 星座的晶片配置。\n\n### [谷歌將允許你選擇退出AI訓練而不會失去你的搜尋歷史記錄](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 06:16 ｜ **重要度**：56/100 ｜ `新增功能` `功能變更` `模型更新`\n- **原文標題**：Google will allow you to opt out of AI training without losing your search history\n- **摘要**：根據 TechCrunch 早些時候報導，Google正在推出一項新設置，讓你可以阻止其AI模型對你的活動進行訓練，而無需關閉你的搜尋記錄。這是今年早些時候政策變化的逆轉，…\n\n### [Instagram 禁止推薦“未標記的真實AI內容”](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 23:55 ｜ **重要度**：50/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Instagram bans ‘unlabeled realistic AI content’ from recommendations\n- **摘要**：Meta 正在引入新規則，以幫助 Instagram 和 Facebook 使用者避免在他們的 feed 中看到尚未明確標記的 AI 假貨。在今天宣布的新變化中，Meta 表示其不斷擴大的AI標籤要求包括…\n\n### [OpenAI 剛剛將 Dots 的成本每月降低了 80 美元](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 22:21 ｜ **重要度**：50/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：OpenAI just dropped the cost of Dots by $80 a month\n- **摘要**：該公司宣布，OpenAI 的 Dots AI Agents 將從今天開始在 ChatGPT 每月 20 美元的 Plus 套餐中提供。 OpenAI 最初於 9 月推出 Dots，但它們首先在 ChatGPT Pro 等級上提供，起價為 100 美元…\n\n### [MolmoWeb 2 簡介：透過強化學習來推進開放視覺網路 Agents](https://huggingface.co/blog/allenai/molmoweb2)\n- **來源**：Hugging Face Blog ｜ **時間**：2026-12-02 23:59 ｜ **重要度**：46/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning\n- **摘要**：來自 Hugging Face Blog 的最新更新（新增功能、開發工具），點擊原文查看完整內容。\n\n### [Muse Charm 本週推出，今天開始發售](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 04:48 ｜ **重要度**：44/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Muse Charm launches this week, and it’s going on sale today\n- **摘要**：Meta 透露，其 Muse Charm AI 小工具售價 299 美元，您可以透過詢問您的 Muse AI Agent 立即訂購一台。根據彭博社報道，該產品將於週四在 Meta 商店推出。 Muse Charm 是一個帶有…的小玩意。\n\n### [Motional 在拉斯維加斯實現無人駕駛](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 21:00 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Motional goes driverless in Las Vegas\n- **摘要**：現代汽車集團控股的自動駕駛汽車公司 Motional 透過 Uber 在拉斯維加斯推出了完全無人駕駛的機器人計程車服務。\n"
+    },
     {
       "id": "daily-2026-12-01",
       "type": "daily",
@@ -173,6 +181,603 @@
     }
   ],
   "items": [
+    {
+      "id": "f947554a377dc93d",
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+      "title_zh": "PayerMax 如何利用動態 Google Pay 按鈕將結帳轉換率提高 6.3%，並將付款成功率提高 3.8%",
+      "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button",
+      "published_at": "2026-12-02T21:14:05.048273+00:00",
+      "source_name": "Google Developers Blog",
+      "category": "google_ai_pro",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 55,
+      "summary": "透過整合 Google Pay 的動態按鈕 API，PayerMax 的結帳轉換率提高了 6.3%，付款成功率提高了 3.8%。該元件會自動處理已儲存的卡片預覽、本地化和 Material 3 主題…",
+      "highlights": [
+        "PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles…"
+      ]
+    },
+    {
+      "id": "a6e68fb5cea3f24c",
+      "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance",
+      "title_zh": "Ironwood 基準測試 MoE 訓練，第 2 部分：追求峰值性能",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance",
+      "published_at": "2026-12-02T21:14:05.048229+00:00",
+      "source_name": "Google Developers Blog",
+      "category": "google_ai_pro",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 69,
+      "summary": "這篇文章詳細介紹了 Google Cloud 如何在多達 8,192 個 Ironwood (TPU7x) 晶片上成功對 DeepSeek-V3 671B 預訓練進行基準測試。它解釋了批量分割調度的引入，以隱藏計算下的通訊...",
+      "highlights": [
+        "This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split…"
+      ]
+    },
+    {
+      "id": "200523ad9b3342c1",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "title_zh": "伯尼·桑德斯宣佈AI進入“國家緊急狀態”，並呼籲國會“防止人類災難”",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "published_at": "2026-12-02T20:46:53+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "這位參議員發出警告之際，AI已成為國會山莊的首要議題，英偉達執行長黃仁勳在多位立法者面前作證。",
+      "highlights": [
+        "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+      ]
+    },
+    {
+      "id": "b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "title_zh": "對前沿情報的需求",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 40,
+      "summary": "OpenAI 經濟研究研究了前沿推理模型的業務使用如何成長以及不同角色和能力的使用如何變化。",
+      "highlights": [
+        "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+      ]
+    },
+    {
+      "id": "d93486b9c6974125",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "title_zh": "Perplexity 捕捉一名試圖竊取 Tokens 的自主 AI 駭客",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "published_at": "2026-12-02T19:29:16+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "針對 Perplexity 的網路攻擊是使用名為 Cairn 的開源工具進行的，類似於廣泛使用的 Artex 駭客工具。",
+      "highlights": [
+        "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool."
+      ]
+    },
+    {
+      "id": "f41975780f72bf69",
+      "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+      "title_zh": "更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、轉錄和做筆記",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+      "published_at": "2026-12-02T19:17:51.527000+00:00",
+      "source_name": "Google Workspace Updates",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "功能變更"
+      ],
+      "score": 75,
+      "summary": "為了在捕獲會議時更清楚地顯示，網路上的 Google Meet 在呼叫視窗的右上角引入了一個合併的捕獲徽章。以前，當錄製等功能時，會出現單獨的徽章…",
+      "highlights": [
+        "To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. Previously, se…",
+        "Grouping these indicators into one badge helps participants immediately recognize when meeting audio, video, or transcripts are being captured. Participants on Google Meet on the w…",
+        "Hovering over the \"Capturing\" badge in the top-right corner of Google Meet on the web opens the Meeting activity tray, displaying active Recording, Transcribing, and Note taking in…"
+      ]
+    },
+    {
+      "id": "d7a4a1e1febff055",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "title_zh": "Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在您說話之前說話",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "published_at": "2026-12-02T19:01:43+00:00",
+      "source_name": "The Verge AI",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 95,
+      "summary": "谷歌正在推出 Gemini 4 Live，這是其語音AI模型的最新版本，該公司稱其響應速度比上一代快三倍。作為此更新的一部分，Google正在推出“主動影片”選項...",
+      "highlights": [
+        "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this updat…"
+      ]
+    },
+    {
+      "id": "2611e724b328a815",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "title_zh": "Anthropic 似乎準備結束隱私——然後它的研究就放棄了",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "published_at": "2026-12-02T18:55:08+00:00",
+      "source_name": "The Verge AI",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新",
+        "重大發布"
+      ],
+      "score": 67,
+      "summary": "幾天來，AI世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是關於我們所知的網路加密的終結。備受矚目的評論員擔心內部 Anthropic AI模型已被破解…",
+      "highlights": [
+        "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile comme…"
+      ]
+    },
+    {
+      "id": "fe060be6bd696d06",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "title_zh": "Sonar 執行長 Tariq Shaukat 表示，AI軟體工廠仍需要人類幫助",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "published_at": "2026-12-02T17:02:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "“至少在可預見的未來，人類在確保 Agent 編碼具有正確的資訊和正確的上下文方面發揮著巨大的作用。”",
+      "highlights": [
+        "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      ]
+    },
+    {
+      "id": "53967b6ffc13e489",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "title_zh": "英偉達執行長黃仁勳聽證會一句話：哎呀",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "published_at": "2026-12-02T16:55:23+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "在 12 小時的閉門證詞中，黃承認將晶片轉移到中國。他還作證稱，JD Vance 曾向 Nvidia 董事會施壓，要求其復職。",
+      "highlights": [
+        "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+      ]
+    },
+    {
+      "id": "2a708e0db308f5be",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "title_zh": "Instagram 打擊未公開的真實AI生成內容",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "該公司表示，AI生成的內容可能會被誤認為是真實照片，因此需要進行AI揭露。",
+      "highlights": [
+        "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+      ]
+    },
+    {
+      "id": "b63be8ae138dbd99",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "title_zh": "MolmoWeb 2 簡介：透過強化學習來推進開放視覺網路 Agents",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具"
+      ],
+      "score": 46,
+      "summary": "來自 Hugging Face Blog 的最新更新（新增功能、開發工具），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "8f76750868ed567a",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "title_zh": "Instagram 禁止推薦“未標記的真實AI內容”",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "published_at": "2026-12-02T15:55:09+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 50,
+      "summary": "Meta 正在引入新規則，以幫助 Instagram 和 Facebook 使用者避免在他們的 feed 中看到尚未明確標記的 AI 假貨。在今天宣布的新變化中，Meta 表示其不斷擴大的AI標籤要求包括…",
+      "highlights": [
+        "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says …"
+      ]
+    },
+    {
+      "id": "8d911eb36001a8ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "title_zh": "EVA-Bench 實現多語言化：英語分數無法告訴您什麼",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 20,
+      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "0834003b9a9c3910",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "title_zh": "國會會因為體育因素追捕黃仁勳嗎？",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "published_at": "2026-12-02T14:58:09+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 36,
+      "summary": "在我看來，矽谷決定透過黃仁勳追求公司價值的「偉人」理論在策略上是相當愚蠢的，但如果不出意外的話，我認為這會為我們帶來娛樂。我們學到了什麼…",
+      "highlights": [
+        "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it …"
+      ]
+    },
+    {
+      "id": "d0f803352d4b5c46",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title_zh": "OpenAI 推出 Dots Agent 至 ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "published_at": "2026-12-02T14:35:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 36,
+      "summary": "OpenAI 也更新了 ChatGPT 行動應用程式的設計，帶有一點選項卡。",
+      "highlights": [
+        "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+      ]
+    },
+    {
+      "id": "ca98abee05b93965",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "title_zh": "閱讀黃仁勳在國會的開場白：“我犯了嚴重的錯誤”",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "published_at": "2026-12-02T14:24:31+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "英偉達執行長黃仁勳表示，在與愛麗絲·黃「互動」期間，他「不相信」她是間諜或中國資產。黃今天分享了開場白，作為他在國會山莊作證的一部分，立法者將在會上質疑…",
+      "highlights": [
+        "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his…"
+      ]
+    },
+    {
+      "id": "056fa1be8b007179",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "title_zh": "OpenAI 剛剛將 Dots 的成本每月降低了 80 美元",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "published_at": "2026-12-02T14:21:16+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 50,
+      "summary": "該公司宣布，OpenAI 的 Dots AI Agents 將從今天開始在 ChatGPT 每月 20 美元的 Plus 套餐中提供。 OpenAI 最初於 9 月推出 Dots，但它們首先在 ChatGPT Pro 等級上提供，起價為 100 美元…",
+      "highlights": [
+        "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were f…"
+      ]
+    },
+    {
+      "id": "9c24255ea816555a",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title_zh": "AWS 首次在本地提供 Anthropic Claude",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 55,
+      "summary": "透過成為 AWS 完全託管的 AI Factory 基礎架構中的選項，Anthropic 首次將 Claude 放入其客戶的資料中心。",
+      "highlights": [
+        "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+      ]
+    },
+    {
+      "id": "8d3ef52e32eb442e",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "title_zh": "安巴尼 (Ambani) 旗下 Jio 與埃森哲 (Accenture) 合資 4.8 億美元，瞄準美國企業AI市場",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "published_at": "2026-12-02T13:01:50+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "該合資企業將利用 Reliance 的業務來開發和測試AI產品，並利用埃森哲的全球客戶群來銷售這些產品。",
+      "highlights": [
+        "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+      ]
+    },
+    {
+      "id": "8b77985ddf4ea08e",
+      "title": "Motional goes driverless in Las Vegas",
+      "title_zh": "Motional 在拉斯維加斯實現無人駕駛",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "重大發布"
+      ],
+      "score": 42,
+      "summary": "現代汽車集團控股的自動駕駛汽車公司 Motional 透過 Uber 在拉斯維加斯推出了完全無人駕駛的機器人計程車服務。",
+      "highlights": [
+        "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+      ]
+    },
+    {
+      "id": "37d9db18320a2c0f",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "title_zh": "Sequoia、Index 和 Bessemer 支援 Ora 的 7500 萬美元賭注，讓網絡為 AI Agents 做好準備",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "Ora 在成立僅六個月後估值就達到 4.35 億美元，目前正在與 Google、Anthropic 和 OpenAI 合作進行 AI Agent 研究。",
+      "highlights": [
+        "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+      ]
+    },
+    {
+      "id": "731707b9a398e77e",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "title_zh": "Google 讓您在搜尋、發現和 AI 模式下更輕鬆地找到您喜愛的網站",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "published_at": "2026-12-02T12:27:57+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更"
+      ],
+      "score": 42,
+      "summary": "谷歌正在推出搜尋更新，旨在顯示更多您喜歡的網站，並幫助發布商了解它們在AI搜尋功能中出現的頻率。其中一項變更是統一的「收藏」功能，它允許您…",
+      "highlights": [
+        "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the chang…"
+      ]
+    },
+    {
+      "id": "02aec8b53abe4b23",
+      "title": "Bringing dots to more people in ChatGPT",
+      "title_zh": "將ChatGPT的點滴帶給更多的人",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 60,
+      "summary": "Dots 現已在全球推出 ChatGPT Plus。獲得一個積極主動的助手，可以處理日常任務​​，跨應用程式工作，並在家庭和工作中提供幫助。",
+      "highlights": [
+        "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      ]
+    },
+    {
+      "id": "37aaabfdfb8745e6",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title_zh": "正在展開的黃仁勳醜聞：時間表",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "published_at": "2026-12-01T23:45:58+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 28,
+      "summary": "我們更新了自 Nvidia 聯合創始人兼首席執行官黃仁勳辭職和復職以來所發生事件的時間表。",
+      "highlights": [
+        "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+      ]
+    },
+    {
+      "id": "e8bc786bcefd719a",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "title_zh": "現在您可以透過與 Apple Watch 通話來使用 Claude",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "published_at": "2026-12-01T23:25:16+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 55,
+      "summary": "適用於 Apple Watch 的全新 Claude 應用程式意味著使用者可以透過簡單的口頭命令與聊天機器人連接。",
+      "highlights": [
+        "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+      ]
+    },
+    {
+      "id": "168bf55a76147ee1",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "title_zh": "谷歌將允許你選擇退出AI訓練而不會失去你的搜尋歷史記錄",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "published_at": "2026-12-01T22:16:34+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 56,
+      "summary": "根據 TechCrunch 早些時候報導，Google正在推出一項新設置，讓你可以阻止其AI模型對你的活動進行訓練，而無需關閉你的搜尋記錄。這是今年早些時候政策變化的逆轉，…",
+      "highlights": [
+        "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It'…"
+      ]
+    },
+    {
+      "id": "8aba8b10a1c3397e",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "title_zh": "SpaceX 計畫每年向太空發射價值 190 億美元的晶片",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "published_at": "2026-12-01T21:31:12+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "重大發布"
+      ],
+      "score": 60,
+      "summary": "SpaceX 和 Nvidia 公佈了馬斯克未來 Starmind 星座的晶片配置。",
+      "highlights": [
+        "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+      ]
+    },
+    {
+      "id": "8d864c36271a572f",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "title_zh": "曾經價值超過 10 億美元的破產Character.AI 準備以 1000 萬美元的價格將使用者資料出售給匿名競標者",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "published_at": "2026-12-01T21:21:29+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "四十二名州檢察長正試圖阻止 Character.AI 的資料銷售交易，認為買家沒有義務遵守聊天機器人的隱私權政策。",
+      "highlights": [
+        "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+      ]
+    },
+    {
+      "id": "b09ee60cd6b9e041",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "title_zh": "突然出現大量開源機器人資料",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "published_at": "2026-12-01T20:50:04+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "Hugging Face 的半年度開源狀況報告中的一個重要資料是：共享機器人資料的人數大幅增加。",
+      "highlights": [
+        "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+      ]
+    },
+    {
+      "id": "c187802d395a215b",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "title_zh": "Muse Charm 本週推出，今天開始發售",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "published_at": "2026-12-01T20:48:00+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具"
+      ],
+      "score": 44,
+      "summary": "Meta 透露，其 Muse Charm AI 小工具售價 299 美元，您可以透過詢問您的 Muse AI Agent 立即訂購一台。根據彭博社報道，該產品將於週四在 Meta 商店推出。 Muse Charm 是一個帶有…的小玩意。",
+      "highlights": [
+        "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according…"
+      ]
+    },
+    {
+      "id": "a27946baa3e4cb89",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "title_zh": "據報道，谷歌計劃利用AI「從根本上改變」搜索",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "published_at": "2026-12-01T20:46:41+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 36,
+      "summary": "根據 Business Insider 報導，Google計劃將搜尋變成“個人知識 Agent”，它了解你的興趣並可以代表你採取行動。在概述 2027 年及以後計劃的內部路線圖中，Google…",
+      "highlights": [
+        "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an inter…"
+      ]
+    },
+    {
+      "id": "0578a492dd719d53",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "title_zh": "OpenAI 和 AWS 在 re:Invent 上擴大合作夥伴關係",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 38,
+      "summary": "OpenAI 和 AWS 正在擴大合作夥伴關係，以幫助企業加強網路防禦並將AI投入生產。",
+      "highlights": [
+        "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      ]
+    },
+    {
+      "id": "167cc122864d48b1",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "title_zh": "透過配置來利用工程：VAKRA 教授 CUGA 的內容",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 30,
+      "summary": "來自 Hugging Face Blog 的最新更新（重大發布），點擊原文查看完整內容。",
+      "highlights": []
+    },
     {
       "id": "a7f0e42682c3ba11",
       "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
@@ -327,7 +932,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261130.g60f8082b1...0.73.0-10130.g60f8082b1...gnight.73.0-101026201.02620.",
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nig htly.20261130.g60f8082b1...0.73.0-10130.g60f8082b1...gnight.73.0-101026201.02620。",
       "highlights": [
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
       ]
@@ -3082,7 +3687,7 @@
     {
       "id": "8105848ad2ee2ce8",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261120.gd4cb1713f",
-      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261120.gd4cb1713f",
+      "title_zh": "Gemini CLI 發佈：發布 v0.71.0-nightly.20261120.gd4cb1713f",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261120.gd4cb1713f",
       "published_at": "2026-11-20T01:12:42+00:00",
       "source_name": "Gemini CLI Releases",
