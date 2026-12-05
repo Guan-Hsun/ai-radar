@@ -1,5 +1,448 @@
 [
   {
+    "id": "891fb57210df7a8a",
+    "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
+    "published_at": "2026-12-05T02:15:46+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means OrcaRouter",
+    "summary": "未發布的 Claude 6.9 點高於寓言 5.2：這意味著什麼 OrcaRouter",
+    "highlights": [
+      "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means OrcaRouter"
+    ],
+    "title_zh": "未發布的 Claude 6.9 點高於《寓言 5.2》：這意味著什麼 - OrcaRouter"
+  },
+  {
+    "id": "db164f27165d3f6f",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+    "published_at": "2026-12-05T01:29:08+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 34,
+    "raw_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "summary": "在解釋其季度報告為何遲到時，該公司指出了「高層基調」的問題。",
+    "highlights": [
+      "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    ],
+    "title_zh": "在新的 SEC 文件中，隨著黃的調查繼續進行，英偉達指責自己的老闆"
+  },
+  {
+    "id": "f3275ac79bf96222",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+    "published_at": "2026-12-05T01:19:21+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "## What's Changed\n* refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\n* chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29",
+    "summary": "## 更改內容 * 重構（docker）：透過 @DavidAPierce 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30601 中將捆綁的 CLI 配置到乾淨的多階段 Node 2037577757725772 月執行檔....",
+    "highlights": [
+      "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601",
+      "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594",
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29"
+    ],
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
+  },
+  {
+    "id": "d60c96e50bc49186",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+    "published_at": "2026-12-05T00:14:47+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 42,
+    "raw_summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "summary": "據報道，該季度收入停滯不前，但該公司表示，其兩款新的前沿模型也存在計費問題，廣告收入可能正在改善。",
+    "highlights": [
+      "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    ],
+    "title_zh": "根據報告 OpenAI 的年化收入徘徊在 $50B"
+  },
+  {
+    "id": "8f8f6c91d5e9bb95",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+    "published_at": "2026-12-04T22:07:35+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "重大發布"
+    ],
+    "score": 42,
+    "raw_summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "summary": "你想要籌碼嗎？台積電將再投資 1000 億美元建設位於亞利桑那州的新晶片工廠。",
+    "highlights": [
+      "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    ],
+    "title_zh": "台積電為亞利桑那州工廠增資 100B 美元，因為每個人都渴望晶片"
+  },
+  {
+    "id": "650adfef360907d5",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+    "published_at": "2026-12-04T21:02:42+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "summary": "OpenAI 在其實驗室中託管獨立評估員的試點已經遭到投訴。",
+    "highlights": [
+      "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    ],
+    "title_zh": "阿波羅研究公司高層表示，OpenAI 正在限制其獨立評估人員"
+  },
+  {
+    "id": "536a05daf69ea40d",
+    "title": "Google Workspace Weekly Recap - December 4, 2026",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html",
+    "published_at": "2026-12-04T19:57:17.609000+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能"
+    ],
+    "score": 63,
+    "raw_summary": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet\nTo make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. | Learn more .\nCreate and import scatter charts with straight and smooth lines in Google Sheets\nGoogle Sheets now supports the creation of a wider variety of scatter charts, giving you more granular control over how you present your data. In addition to marker-only scatter charts, the chart editor adds per-series line and point styling (dash type, color, opacity, thickness, and point size) and four new subtypes. | Learn more .\nCatch up on missed meetings with video recaps in Google Meet\nTo help you quickly catch up on discussions you may have missed, Google Meet now creates a short video recap for meetings when recording and Take notes for me are active. | Learn more .\nPre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)\nSoon, meeting participants who join a Google Meet call in Companion mode on their personal laptop wi",
+    "summary": "更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、文字記錄和為我做筆記 為了讓會議捕獲時更加清晰，Google Meet 網路版在...中引入了整合的捕獲徽章。",
+    "highlights": [
+      "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+      "To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. | Learn more .",
+      "Create and import scatter charts with straight and smooth lines in Google Sheets"
+    ],
+    "title_zh": "Google Workspace 每週回顧 - 2026 年 12 月 4 日"
+  },
+  {
+    "id": "2a96362f00581a7c",
+    "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+    "published_at": "2026-12-04T19:45:35+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Measuring model capabilities for pacing the frontier Anthropic",
+    "summary": "測量模型能力以適應前沿 Anthropic",
+    "highlights": [
+      "Measuring model capabilities for pacing the frontier Anthropic"
+    ],
+    "title_zh": "測量模型能力以適應前沿 - Anthropic"
+  },
+  {
+    "id": "638751a4bc9cb018",
+    "title": "Claude Code Releases: v2.1.337",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "published_at": "2026-12-04T19:25:32+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation\n- Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it\n- Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow\n- Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode\n- Fixed a long pasted `!` command running twice after pasting it a",
+    "summary": "## 更改內容 - 為 mod 的窗格添加了 `overflowY=\"scroll\"`，在 `ui.key` 中添加了未綁定和弦，為正在運行的 `Progress` 添加了微調器，並在 mod 的 Markdown 中添加了可點擊終端的文件路徑 - 在粘貼終端中添加了 `/plugin install``...",
+    "highlights": [
+      "Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
+      "Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away",
+      "Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.337"
+  },
+  {
+    "id": "0924b22abc76a465",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+    "published_at": "2026-12-04T18:52:15+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "summary": "黃仁勳前往國會山莊阻止了晶片走私事件，但效果卻適得其反。",
+    "highlights": [
+      "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    ],
+    "title_zh": "黃仁勳的證詞讓英偉達的爛攤子變得更大了"
+  },
+  {
+    "id": "215836d68b712716",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "published_at": "2026-12-04T18:45:03+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+    "summary": "川普總統目前仍力挺正處於困境的輝達執行長黃仁勳。週五上午，在黃仁勳於參議院銀行委員會接受為期兩天的嚴厲質詢後，川普向記者表示，他在聽證會結束後認為……",
+    "highlights": [
+      "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told re…"
+    ],
+    "title_zh": "川普對黃仁勳態度反覆無常──真的是這樣嗎？"
+  },
+  {
+    "id": "acbe0665a167fe13",
+    "title": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNiUmt4X0ptMXhRMWRXVTFQZk5TNm5aR2pUTURRbDIxakphVXlZMkljVDNIbGxHVm43b0FfVjRXd1FuQnJZTHdjVzFqUzJKUTlOd1hMNEVxUWtfUmZMSjEtejdiM3lQMWtOTmZxUzdGbTVzejFPZVZkSjdEcnFIc25ITjB0ajFiSno1dGh0Q3VEV2dIcUFBZklSTnpWdVVRVnN3Q3lvcGJQemtqeU9LaUYzRQ?oc=5",
+    "published_at": "2026-12-04T18:03:51+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 87,
+    "raw_summary": "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors FF News",
+    "summary": "Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 FF 新聞",
+    "highlights": [
+      "Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors FF News"
+    ],
+    "title_zh": "Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 - FF 新聞"
+  },
+  {
+    "id": "c2b076fcd4c63414",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "published_at": "2026-12-04T17:11:26+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+    "summary": "DoorDash 披露了一起資料外洩事件，該事件在 11 月遭受網路攻擊後暴露了其使用者的地址和聯絡資訊。根據 DoorDash 發布的通知，駭客使用「自動化AI...",
+    "highlights": [
+      "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by …"
+    ],
+    "title_zh": "DoorDash 系統被「自動化AI工具」攻擊"
+  },
+  {
+    "id": "a85806094317778e",
+    "title": "Use file upload questions in Google Forms stored in shared drives",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
+    "published_at": "2026-12-04T16:36:44.360000+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 61,
+    "raw_summary": "File upload questions in Google Forms now work for forms stored in shared drives. Previously, file upload questions were only available for forms in My Drive, so teams that keep their work in shared drives had to keep forms that collect files elsewhere. Now, teams can collect files—like applications, invoices, or project documents—directly in the shared drive where they already work.\nFiles stay with your team: Uploaded files are saved in the same shared drive as the form, so they belong to your team rather than an individual and stay accessible as people join or leave.\nAutomatic organization: Forms creates a folder for responses in the shared drive, with a sub-folder for each file upload question.\nStreamlined intake processes: Use a form as the starting point for business processes such as vendor onboarding, document requests, or project submissions, with files landing directly in your team’s shared drive.\nWho can add file upload questions: Form editors who can create folders in the shared drive can add file upload questions.\nIf you move an existing form with file upload questions from My Drive to a shared drive, you should also move its file upload folder to the same shared drive ",
+    "summary": "Google 表單中的檔案上傳問題現在適用於儲存在共用雲端硬碟中的表單。先前，文件上傳問題僅適用於「我的雲端硬碟」中的表單，因此將工作保存在共享雲端硬碟中的團隊必須保留收集…的表單。",
+    "highlights": [
+      "File upload questions in Google Forms now work for forms stored in shared drives. Previously, file upload questions were only available for forms in My Drive, so teams that keep th…",
+      "Files stay with your team: Uploaded files are saved in the same shared drive as the form, so they belong to your team rather than an individual and stay accessible as people join o…",
+      "Automatic organization: Forms creates a folder for responses in the shared drive, with a sub-folder for each file upload question."
+    ],
+    "title_zh": "使用共享雲端硬碟中儲存的 Google 表單中的檔案上傳問題"
+  },
+  {
+    "id": "4967037272aa60c3",
+    "title": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html",
+    "published_at": "2026-12-04T16:17:34.558000+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 57,
+    "raw_summary": "Using Office Editing, eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides. This release expands Microsoft Office interoperability for CSE, enabling teams to work on sensitive Microsoft PowerPoint files directly in Workspace while preserving their native format. With CSE, customers maintain control of their encryption keys, and their data remains indecipherable to third parties, including Google.\nWith Office Editing for Slides with CSE, users can work seamlessly across Google Drive and Slides:\nOpen and edit directly in .pptx format: Open client-side encrypted PowerPoint files from Drive (by double-clicking an encrypted .pptx file or selecting \"Open with > Google Slides\"), or in Slides (by selecting “File > Open” and selecting an encrypted PowerPoint file.)\nHigh-fidelity editing and commenting: Edit PowerPoint files within Workspace. Text, styling, tables, images, embedded shapes, and classic comments, with author attribution are automatically preserved across saves, reloads, copies, and exports.\nClient-side encrypted .pptx file This feature is available through the CSE Office Interop beta prog",
+    "summary": "使用 Office 编辑，符合条件的客户现在可以直接在 Google 幻灯片中打开、查看、编辑和保存客户端加密 (CSE) Microsoft PowerPoint (.pptx) 文件。此版本擴展了 CSE 的 Microsoft Office 互通性，使...",
+    "highlights": [
+      "Using Office Editing, eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides. This release e…",
+      "With Office Editing for Slides with CSE, users can work seamlessly across Google Drive and Slides:",
+      "Open and edit directly in .pptx format: Open client-side encrypted PowerPoint files from Drive (by double-clicking an encrypted .pptx file or selecting \"Open with > Google Slides\")…"
+    ],
+    "title_zh": "現在處於測試階段：在 Google 投影片中直接編輯使用者端加密 (CSE) Microsoft PowerPoint 文件"
+  },
+  {
+    "id": "7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "published_at": "2026-12-04T16:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 38,
+    "raw_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "summary": "符合条件的加州和地方机构可以获得 ChatGPT Enterprise，每位用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取報價。",
+    "highlights": [
+      "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    ],
+    "title_zh": "擴大加州公務員的AI使用範圍"
+  },
+  {
+    "id": "4d233fcb8e8623e4",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "published_at": "2026-12-04T15:30:06+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 32,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "Ash：專為邊緣構建的領先實體 AI 模型"
+  },
+  {
+    "id": "48f4bde22a126992",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "published_at": "2026-12-04T13:20:48+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 36,
+    "raw_summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+    "summary": "AI產生的影片不是真實的。但是，如果一段影片以真實的鏡頭開始，向你展示真實的人物，但又從假的攝影機角度呈現他們，你會有什麼感覺呢？到 2026 年，這不再是一個假設的想法。最新的影片工具...",
+    "highlights": [
+      "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026…"
+    ],
+    "title_zh": "AI影片現在可以重構現實，讓辨別真實情況變得比以往更加困難"
+  },
+  {
+    "id": "01048bd8d003bebf",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+    "published_at": "2026-12-04T13:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "summary": "一個令人驚訝的平凡障礙可能正在阻止 AI Agents 不受控制地傳播：尋找並支付它們生存所需的計算能力。",
+    "highlights": [
+      "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    ],
+    "title_zh": "AI失控的最大障礙是計算費用"
+  },
+  {
+    "id": "9e3b27d3325f40e1",
+    "title": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
+    "published_at": "2026-12-04T02:06:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 99,
+    "raw_summary": "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code BigGo Finance",
+    "summary": "Anthropic 推出 Claude「一鍵安裝」功能，讓使用者無需撰寫程式碼即可大量生產桌面應用程式 BigGo Finance",
+    "highlights": [
+      "Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code BigGo Finance"
+    ],
+    "title_zh": "Anthropic 推出 Claude「一鍵安裝」功能，無需撰寫程式碼即可大量生產桌面應用程式 - BigGo Finance"
+  },
+  {
+    "id": "a3b73179b5488023",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
+    "published_at": "2026-12-04T01:22:17+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a",
+    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightlya.",
+    "highlights": [
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a"
+    ],
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a"
+  },
+  {
     "id": "94a5ae381b618498",
     "title": "Bringing Google Antigravity to Your Eclipse IDE!",
     "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
@@ -82,6 +525,44 @@
       "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
     ],
     "title_zh": "華倫表示，黃仁勳對國會撒了謊，應該要被起訴"
+  },
+  {
+    "id": "d5586bff1aad9fb6",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 34,
+    "raw_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "summary": "Sierra 使用 Codex 建立和擴展內部 AI 平台，幫助員工找到答案、準備會議、發布程式碼等。",
+    "highlights": [
+      "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    ],
+    "title_zh": "Sierra 在 2 天內完成了 Codex 3 個月的工作"
+  },
+  {
+    "id": "5eca8860eaebf67e",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 32,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "歡迎 Qwen 4：尖端智慧型設備"
   },
   {
     "id": "1d455940003fd120",
@@ -1338,7 +1819,7 @@
     "highlights": [
       "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
     ],
-    "title_zh": "OpenAI 推出 Dots Agent 至 ChatGPT Plus"
+    "title_zh": "OpenAI 將 Dots 從 Agent 升級至 ChatGPT Plus"
   },
   {
     "id": "ca98abee05b93965",
@@ -2245,7 +2726,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261201.g60f8082b1"
+    "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261201.g60f8082b1"
   },
   {
     "id": "8c0f0380fae13f4b",
@@ -5213,7 +5694,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261122.geecccfcd5"
+    "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261122.geecccfcd5 版"
   },
   {
     "id": "1a10f1676d46fc01",
@@ -5490,7 +5971,7 @@
       "feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30135",
       "fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30138"
     ],
-    "title_zh": "Gemini CLI 發佈：發布 v0.71.0-nightly.20261120.gd4cb1713f"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261120.gd4cb1713f"
   },
   {
     "id": "701a571706ec6c00",
@@ -6661,6 +7142,26 @@
     "title_zh": "Anthropic 向 SEC 提交 S-1 擬議首次公開發行 - Anthropic"
   },
   {
+    "id": "2c00c6806dedca59",
+    "title": "Open call for guest investigators in the life sciences - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93eS1EdWp1NUVXZG1jYXF5OHRWZjgtakZ2WXh6WmY3OHRfWndmTEZlVmRaZGJjSExGdGZvZDZjSEgwbDVKNmZ4WlZxVUliWGdRdE82VzdzVFF6OE0xNEtDeXdaaFJlUXNzdDRNNzJic2lSeHhKWHhKZ3l5MkVGaWc?oc=5",
+    "published_at": "2026-10-22T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Open call for guest investigators in the life sciences Anthropic",
+    "summary": "公開招募生命科學客座研究員 Anthropic",
+    "highlights": [
+      "Open call for guest investigators in the life sciences Anthropic"
+    ],
+    "title_zh": "公開招募生命科學客座研究員 - Anthropic"
+  },
+  {
     "id": "00180edd0d4fa4b7",
     "title": "Announcements - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Kck1SMnp3Z1lwZ1VjWk1hMm9lYW1GRnhuODNtTWJuVS1TNUtPdzU2YVdrRXRmbEdYVWlJM2Y1cVo0QzRpR1dBM2hpRnl3ZEs2WmlGSmUwcw?oc=5",
@@ -6721,6 +7222,27 @@
     "title_zh": "2026 年使用政策更新 - Anthropic"
   },
   {
+    "id": "fa8f3879c05ffc24",
+    "title": "Introducing Claude Haiku 5.5 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
+    "published_at": "2026-10-07T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Introducing Claude Haiku 5.5 Anthropic",
+    "summary": "隆重介紹 Claude Haiku 5.5 Anthropic",
+    "highlights": [
+      "Introducing Claude Haiku 5.5 Anthropic"
+    ],
+    "title_zh": "隆重介紹 Claude Haiku 5.5 - Anthropic"
+  },
+  {
     "id": "b4eaa76e2abbeb64",
     "title": "Expanding the Cyber Verification Program - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HZElZMTI1d1F3R09RWTFKLU1xMXViLW9fRF92bDNFcjZxTzViUHprTmRCOVR5WGJHOWNEdS1IaEZsZjBPRU0ycFB6M1Rpd2h0ZkZwdk1wZWJUdzc5cFB3bG93RWRYQzFI?oc=5",
@@ -6759,6 +7281,27 @@
       "Claude Frontier Academy: $100M to train 10,000 engineers Anthropic"
     ],
     "title_zh": "Claude Frontier Academy：1 億美元訓練 10,000 名工程師 - Anthropic"
+  },
+  {
+    "id": "52f7c2794781e75b",
+    "title": "Introducing Claude Opus 5.5 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xbTN1a0tOdm9kT0JxbVBHMU9XYUhpUjd0MHNFYm8yd2pRMnhjdEYzdjF3ckZEY1V0a2ZQTXlyRUhteVozMlhDbVQ3Mm1KWlRYbUVF?oc=5",
+    "published_at": "2026-09-22T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Introducing Claude Opus 5.5 Anthropic",
+    "summary": "隆重介紹 Claude Opus 5.5 Anthropic",
+    "highlights": [
+      "Introducing Claude Opus 5.5 Anthropic"
+    ],
+    "title_zh": "隆重介紹 Claude Opus 5.5 - Anthropic"
   },
   {
     "id": "3cd7fb9c08076a33",
@@ -6880,6 +7423,26 @@
       "Expanding our support for scientists Anthropic"
     ],
     "title_zh": "擴大我們對科學家的支援 - Anthropic"
+  },
+  {
+    "id": "415bababba8f0014",
+    "title": "How Claude's text watermarking works - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xMjZ5Ynd3TkptcUFtRGZxalN0VUxKTWRxSktRTkhsa1llV0w0OUphLXRYWDkyaGJvendtY0drMTRCTWV1QjJxeVc5MzFxb2NXQVpXRWhRZDY3eC1Zak5QZWV3?oc=5",
+    "published_at": "2026-08-14T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 69,
+    "raw_summary": "How Claude's text watermarking works Anthropic",
+    "summary": "Claude 的文字浮水印如何運作 Anthropic",
+    "highlights": [
+      "How Claude's text watermarking works Anthropic"
+    ],
+    "title_zh": "Claude的文字浮水印如何運作 - Anthropic"
   },
   {
     "id": "f2bb407fadaf059f",
@@ -7066,6 +7629,27 @@
     "title_zh": "關於美國政府暫停訪問《神鬼寓言 5》和《神話 5》的指令的聲明 - Anthropic"
   },
   {
+    "id": "ef33cf22e9598a83",
+    "title": "Introducing Claude Corps - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YzY4elpuaVY0ZWtDbmhNal8wc2pEWWJ1QW5MbHNOLXR3azdxNU0wLWhLOURycWd5NWNlVGZiZzR5aEd2amozaXlBQk9pQ3Y2TjZvWDJn?oc=5",
+    "published_at": "2026-06-11T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 89,
+    "raw_summary": "Introducing Claude Corps Anthropic",
+    "summary": "介紹 Claude 軍團 Anthropic",
+    "highlights": [
+      "Introducing Claude Corps Anthropic"
+    ],
+    "title_zh": "介紹 Claude 軍團 - Anthropic"
+  },
+  {
     "id": "249fec739a9e8ea9",
     "title": "Introducing the Services Track and Partner Hub of the Claude Partner Network - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSHlhS1hiNk9fQmJqWTJpQVpvRHFqNFNnSmVQemlpX0xBZWkxS0tGNVFxelhxTG1jR0NZRG9aNERIN3liMXZNdV9jRkJqRUw4b0pIUDdPX0psSlRtbFhNV21LeVJ4MjRP?oc=5",
@@ -7189,6 +7773,26 @@
     "title_zh": "推出小型企業的 Claude - Anthropic"
   },
   {
+    "id": "59a7d82b262f22e7",
+    "title": "Claude for Creative Work - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iUlZoVHFnVnNVdnZGeFBkUWJidEU0TnJ0aGdBTGNucDR2a1FLalhDT3d6emV4b1dQcGItWTc3eHZIVEt4MkN5NFVwblVmNmpURXEwX3pRZS1rdXpNX0gtbktQYVpSZw?oc=5",
+    "published_at": "2026-04-28T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 69,
+    "raw_summary": "Claude for Creative Work Anthropic",
+    "summary": "Claude 用於創意工作 Anthropic",
+    "highlights": [
+      "Claude for Creative Work Anthropic"
+    ],
+    "title_zh": "Claude 適用於創意工作 - Anthropic"
+  },
+  {
     "id": "07b13007401f9678",
     "title": "Introducing Claude Opus 4.7 - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rS2xYRnJxOV9fQjgxWkl0OHlJRFhxMktsVmtTdGV6dnhPTXQzSXcwRE5hQXhOUGdVMXNwVVBZb01wYTVlY0tCT3VKZTBVQzZtVXRGY25XME5rUQ?oc=5",
@@ -7228,6 +7832,27 @@
       "$100 million for the Claude Partner Network Anthropic"
     ],
     "title_zh": "1 億美元用於 Claude 合作夥伴網路 - Anthropic"
+  },
+  {
+    "id": "cf01b67a45b16726",
+    "title": "Introducing Claude Opus 4.6 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90b09UTmFMU3laaUE4WGQ0ejltUDEtZHdHMjlSY1pDTUhjX1A3VF9qRU56ejhuRkR3eFFvUFB4UV9ZTjMzaklkTkczSEJZWXRNOE1UX3hDd3dHdw?oc=5",
+    "published_at": "2026-02-05T08:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 89,
+    "raw_summary": "Introducing Claude Opus 4.6 Anthropic",
+    "summary": "隆重介紹 Claude Opus 4.6 Anthropic",
+    "highlights": [
+      "Introducing Claude Opus 4.6 Anthropic"
+    ],
+    "title_zh": "隆重介紹 Claude Opus 4.6 - Anthropic"
   },
   {
     "id": "8741ec4b57211212",
@@ -7389,6 +8014,26 @@
       "Introducing CodeMender: an AI agent for code security Google DeepMind"
     ],
     "title_zh": "CodeMender 簡介：用於程式碼安全的 AI Agent - Google DeepMind"
+  },
+  {
+    "id": "fdd9edb485306263",
+    "title": "Updates to Consumer Terms and Privacy Policy - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yOFZlUkhKcnM5SUktbmNBUzNpYmIzczlxNl9yTEpBdGtkczcxbDdtM3hpOFhELURpX1NfeWdBNGtMOTZxRmFzRjZIQWNWSGdPS2hZWVR1TWpNYW1NNmpmcWJDU0ZyRV85d1BCVg?oc=5",
+    "published_at": "2025-08-28T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 67,
+    "raw_summary": "Updates to Consumer Terms and Privacy Policy Anthropic",
+    "summary": "消費者條款與隱私權政策更新 Anthropic",
+    "highlights": [
+      "Updates to Consumer Terms and Privacy Policy Anthropic"
+    ],
+    "title_zh": "消費者條款與隱私權政策更新 - Anthropic"
   },
   {
     "id": "71e8f590bb658175",
@@ -7674,5 +8319,45 @@
       "Google DeepMind Google DeepMind"
     ],
     "title_zh": "Google DeepMind - Google DeepMind"
+  },
+  {
+    "id": "673d3efc0d2e4643",
+    "title": "AlphaZero: Shedding new light on chess, shogi, and Go - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDV0NDZ5WUFTc21GN003RnVnTm9hSkw1eEtJaGpOeW5FMUxrWE9ZRUp4QzJ6SVMzQXNSWVFUNXNqc2MtS3RPdml3c245a181c1JCR3ZQbV9xQVp3MGU0U09PWGZoM2xlM3JkUG9JLVhQNDQ1V2ZQQmhMczE0RTluNzJLbnpGWU0?oc=5",
+    "published_at": "2018-12-06T08:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 61,
+    "raw_summary": "AlphaZero: Shedding new light on chess, shogi, and Go Google DeepMind",
+    "summary": "AlphaZero：為西洋棋、將棋和圍棋帶來新的啟示 Google DeepMind",
+    "highlights": [
+      "AlphaZero: Shedding new light on chess, shogi, and Go Google DeepMind"
+    ],
+    "title_zh": "AlphaZero：為西洋棋、將棋和圍棋帶來新的啟示 - Google DeepMind"
+  },
+  {
+    "id": "4d09f2cd7830afcb",
+    "title": "AlphaGo Zero: Starting from scratch - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5URXRKYjd2b3BhUG5ucW5jVVY2ZVlic0FCcVA1aVBkM21MY2sxMGdGWjdvbWI1N0NBY3lWdlpqR0dPZVlMS2htRlB1aF9laXlYdUFlbkZhV0ZibHNXeE8wN1NfVkFCR1N0dTU0TEhMWHVqUQ?oc=5",
+    "published_at": "2017-10-18T07:00:00+00:00",
+    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 55,
+    "raw_summary": "AlphaGo Zero: Starting from scratch Google DeepMind",
+    "summary": "AlphaGo Zero：從零開始 Google DeepMind",
+    "highlights": [
+      "AlphaGo Zero: Starting from scratch Google DeepMind"
+    ],
+    "title_zh": "AlphaGo Zero：從零開始 - Google DeepMind"
   }
 ]
