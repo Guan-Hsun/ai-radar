@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T15:01:45.093236+08:00",
+  "generated_at": "2026-12-07T03:49:50.079929+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-06-42e5a0b1f3148117a922c438a826b37a)",
+  "notion_status": "weekly: synced (https://app.notion.com/p/AI-2026-W50-2026-12-01-2026-12-07-42e5a0b1f314817c9743e6f4ddc50aee)",
   "stats": {
-    "total": 412,
+    "total": 415,
     "google_ai_pro": 114,
     "claude_pro": 131,
-    "ai_industry": 167
+    "ai_industry": 170
   },
   "sources": [
     {
@@ -188,6 +188,14 @@
       "markdown": "---\ntitle: \"AI 更新日報 — 2026-11-28\"\ndate: 2026-11-28\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-11-28\n\n> 更新時間：2026-11-28 16:12 (UTC+8)｜🔵 Google AI Pro：**14** 則｜🟠 Claude Pro：**1** 則｜🌐 AI 圈重大資訊：**1** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs](https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **摘要**：This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the…\n\n### [TPU Model Design Considerations and Optimization Guide](https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **摘要**：The newly launched AI-Hypercomputer/tpu-codesign guide provides hardware-grounded design rules to help developers maximize performance on TPUs for LLMs and Mixture-of-Experts (MoE) workloads. Key principles include…\n\n### [From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：83/100 ｜ `新增功能` `模型更新` `開發工具`\n- **摘要**：Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query…\n\n### [Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As…\n\n### [How to securely connect internal Cloud Run MCP servers to Gemini Enterprise](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.\n\n### [How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google…\n\n### [Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText](https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of synchronizing full models at every step.…\n\n### [Build full-stack Android apps with Gemini in Google AI Studio](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio,…\n\n### [Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection](https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-11-28 16:12 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstrates how to deploy a sample customer…\n\n### [Google Workspace Weekly Recap - November 27, 2026](http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-11-28 01:13 ｜ **重要度**：81/100 ｜ `功能變更` `開發工具` `重大發布`\n- **摘要**：Make messages in Google Chat from apps and agents easier to read with tables and headings Agents and apps in Google Chat can now send messages formatted with tables and headings. Tables make it easy to compare options,…\n\n## 🟠 Claude Pro 重點更新\n\n### [Anthropic's Claude now lets you turn artifacts into apps - Mashable](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-27 08:11 ｜ **重要度**：59/100 ｜ `模型更新`\n- **摘要**：Anthropic's Claude now lets you turn artifacts into apps Mashable\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)\n- **來源**：Hugging Face Blog ｜ **時間**：2026-11-27 08:00 ｜ **重要度**：26/100 ｜ `開發工具`\n- **摘要**：來自 Hugging Face Blog 的最新更新（標籤：開發工具），點擊原文查看完整內容。\n"
     },
     {
+      "id": "weekly-2026-W50",
+      "type": "weekly",
+      "date": "2026-W50",
+      "title": "📊 AI 更新週報 — 2026-W50 (2026-12-01 ~ 2026-12-07)",
+      "filename": "2026-W50.md",
+      "markdown": "---\ntitle: \"AI 更新週報 — 2026-W50 (2026-12-01 ~ 2026-12-07)\"\ndate: 2026-12-07\nweek: 2026-W50\ntype: weekly\ntags: [ai-radar, weekly, google-ai-pro, claude-pro]\n---\n\n# 📊 AI 更新週報 — 2026-W50 (2026-12-01 ~ 2026-12-07)\n\n## 本週總覽\n- **統計區間**：2026-12-01 ～ 2026-12-07\n- **🔵 Google AI Pro 更新**：33 則\n- **🟠 Claude Pro 更新**：41 則\n- **🌐 AI 圈重大資訊**：109 則\n- **熱門異動類型**：開發工具 (84), 模型更新 (64), 功能變更 (51), 重大發布 (46), 新增功能 (37)\n\n## 🔵 Google AI Pro 本週完整更新清單\n\n### [在 Gemini API 中引入中間對話指令](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-04 02:00 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Introducing mid-conversation instructions in the Gemini API\n- **摘要**：對話中的說明和工具變更預覽\n\n### [3 個 Gemini 假期趨勢 — 以及值得嘗試的 Prompts](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-03 22:00 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：3 Gemini holiday trends — and prompts to try\n- **摘要**：三張並排傾斜的卡片疊在一起：左側樹下包裹著節日禮物，中間是一個人用智慧型手機拍攝烹飪食材的照片，以及從飛機窗口看到的城市景觀，上面寫著 Prompt 文字…\n\n### [我們正在推出針對搜尋服務歷史記錄的新模型訓練控制。](https://blog.google/products-and-platforms/products/search/search-services-history-controls)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-11-30 23:00 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新`\n- **原文標題**：We're rolling out a new model training control for Search Services History.\n- **摘要**：使用新設定管理您的 Google 資料，讓您可以選擇退出 AI 訓練，同時保留您的搜尋、地圖和購物記錄。更新你的。\n\n### [Gemini CLI 發佈：發佈 v0.73.0-nightly.20261202.ge98c23e8a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-02 09:28 ｜ **重要度**：97/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261202.ge98c23e8a\n- **摘要**：## 更改內容 * 修復（core，CLI）：一致支援 @azarmajd 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30493 中的 GOOGLE_CLOUD_PROJECT_ID 完成的廣告/編號\n\n### [將 Google Antigravity 引入您的 Eclipse IDE！](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Google Antigravity to Your Eclipse IDE!\n- **摘要**：Google Antigravity 現已在 Eclipse Marketplace 上架，將由 Gemini 驅動的自主式 AI Agents 直接導入您的企業 Eclipse 工作空間。此擴充功能與原生 Eclipse 功能整合，例如比較編輯器和……\n\n### [Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在您說話之前說話](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 03:01 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Google says its new Gemini 4 voice model is faster — and can speak before you do\n- **摘要**：谷歌正在推出 Gemini 4 Live，這是其語音AI模型的最新版本，該公司稱其響應速度比上一代快三倍。作為此更新的一部分，Google正在推出“主動影片”選項...\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-06 09:17 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.26g\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-05 09:19 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29\n- **摘要**：## 更改內容 * 重構（docker）：透過 @DavidAPierce 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30601 中將捆綁的 CLI 配置到乾淨的多階段 Node 2037577757725772 月執行檔....\n\n### [Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-04 09:22 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightlya.\n\n### [Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-03 09:23 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261203.gd2d10b90a\n- **摘要**：## 有哪些變更 * 修復 (核心)：為網路搜尋新增時間限制，並在中止時停止重試，由 @sanvisasanapuri 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30415 中提出 ## 新的貢獻者 * @sanvisasanapuri 首次貢獻於……\n\n### [Gemini CLI 發佈：版本 v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-02 13:40 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.72.0\n- **摘要**：## 更改內容 * @Gemini-CLI-robot 的 v0.70.0 變更日誌 https://GitHub.com/google-Gemini/Gemini-CLIQ/pull/30380 * 修復作者：00XQQtus@ef\n\n### [Gemini CLI 版本： v0.73.0-preview.2](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-02 13:25 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-preview.2\n- **摘要**：## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 日誌更改，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/300426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5由@Gemini-CLI-robot在https://GitHub…\n\n### [Gemini CLI 版本： v0.72.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-02 04:12 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.72.0-preview.1\n- **摘要**：## 更改內容 * 修復（補丁）：cherry-pick 14459de 到 release/v0.72.0-preview.0-pr-30390 來修補版本 v0.72.0-preview.0 並由 @Gemini-CLI-robot 創建版本. https://GitHub.com/google-Gemini/Gemini-CLI/pull/30565…\n\n### [Gemini CLI 發佈：發布 v0.73.0-nightly.20261201.g60f8082b1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-01 09:36 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261201.g60f8082b1\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nig htly.20261130.g60f8082b1...0.73.0-10130.g60f8082b1...gnight.73.0-101026201.02620。\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-01 03:19 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261130.g60f8082b1\n- **摘要**：## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 更改日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 * Chore(release)：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5 由 @Gemini-CLI-robot 在 https://GitHub…\n\n### [重新設計 Google Meet 硬體設備的主頁議程](http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 06:16 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Redesigned homepage agenda for Google Meet hardware devices\n- **摘要**：繼今年稍早在網路上推出重新設計的 Google Meet 首頁後，我們為會議室中的 Google Meet 硬體設備帶來了同樣煥然一新的議程體驗。房間主畫面現在顯示今天的…\n\n### [透過 Gemini 4 Live Translate 在 Google Meet 中實現更快、更準確的即時語音翻譯](http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 04:05 ｜ **重要度**：75/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate\n- **摘要**：從今天開始，Google Meet 中的即時語音翻譯將升級到 Gemini 4 Live Translate，這是我們最新的即時語音到語音翻譯模型。基於我們最近在網路上擴展至 63 種語言、Android 和 iOS...\n\n### [更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、轉錄和做筆記](http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-03 03:17 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet\n- **摘要**：為了在捕獲會議時更清楚地顯示，網路上的 Google Meet 在呼叫視窗的右上角引入了一個合併的捕獲徽章。以前，當錄製等功能時，會出現單獨的徽章…\n\n### [在 Google 試算表中建立並匯入具有直線和平滑線條的散佈圖](http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-03 05:48 ｜ **重要度**：71/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Create and import scatter charts with straight and smooth lines in Google Sheets\n- **摘要**：Google 試算表現在支援建立更廣泛的散佈圖，讓您可以更精細地控制資料的呈現方式。除了僅標記的散點圖之外，圖表編輯器還添加了每個系列的線和點...\n\n### [透過 Agent 異常檢測捕捉 Token 誤用](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：69/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Catch token misuse with Agent Anomaly Detection\n- **摘要**：本文介紹了 Agent 異常檢測中的 Token 誤用檢測器，旨在識別失控的 AI Agent Token 浪費，而不標記合法的高級使用者。它詳細介紹了三種常見的濫用模式—Token 尖峰、遞迴…\n\n## 🟠 Claude Pro 本週完整更新清單\n\n### [Claude Code 版本：v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-05 03:25 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.337\n- **摘要**：## 更改內容 - 為 mod 的窗格添加了 `overflowY=\"scroll\"`，在 `ui.key` 中添加了未綁定和弦，為正在運行的 `Progress` 添加了微調器，並在 mod 的 Markdown 中添加了可點擊終端的文件路徑 - 在粘貼終端中添加了 `/plugin install``...\n\n### [Claude Code 版本：v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-04 04:16 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.336\n- **摘要**：## 更改內容 - 在 Claude Code 從 Anthropic 的企業管理控制台中管理的組織應用程式的設定新增了Hook和狀態行，包括已儲存在控制台中的Hook - 新增了對基本 URL 的支援...\n\n### [Claude Code 版本：v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-03 08:17 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.335\n- **摘要**：## 更改內容 - 新增了“Claude MCP add --web”，以在付費計劃中從終端添加遠端 MCP 伺服器作為 Claude.ai 連接器 - 新增了“/model”、“/effort”、“/QX001XXQ”、“/advisor”、“/1001XXQ”、“/advisor”、“/1001XXQ”、“/advisor”、“/cvisor”、“/片”\n\n### [Claude Code 版本：v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-02 06:12 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.334\n- **摘要**：## 更改內容 - 當清單超過 25 個型號時，在「/model」中新增搜尋框，匹配名稱和型號 ID；按 ↓ 鍵選擇「s」和數字鍵 (anthropics/Claude-code#99239) (anthropics/Claude-code107237) -QX07237）已新增...\n\n### [Claude Code 版本：v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-01 06:30 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.333\n- **摘要**：## 更改內容 - 新增了對 `/code-review` 的 REVIEW.md 支援：本機評論現在遵循儲存庫預設分支上的根 REVIEW.md - 新增了 Claude 停止正在執行 Agent 工作流程的功能，而其他操作則繼續執行的功能...\n\n### [Anthropic 推出 Claude「一鍵安裝」功能，無需撰寫程式碼即可大量生產桌面應用程式 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 10:06 ｜ **重要度**：99/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance\n- **摘要**：Anthropic 推出 Claude「一鍵安裝」功能，讓使用者無需撰寫程式碼即可大量生產桌面應用程式 BigGo Finance\n\n### [Anthropic SDK 版本：v2.16.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-02 00:38 ｜ **重要度**：97/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Anthropic SDK Releases: v2.16.0\n- **摘要**：### 功能 * **API：** 新增對 Amazon Bedrock 上的 Claude 託管 Agents 的支援 * **API：** 新增 storage_not_ready 錯誤程式碼 * **工具：** 將 `max_concurrent_calls` 新增至會話工具和執行環境程式...\n\n### [Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 - FF 新聞](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNiUmt4X0ptMXhRMWRXVTFQZk5TNm5aR2pUTURRbDIxakphVXlZMkljVDNIbGxHVm43b0FfVjRXd1FuQnJZTHdjVzFqUzJKUTlOd1hMNEVxUWtfUmZMSjEtejdiM3lQMWtOTmZxUzdGbTVzejFPZVZkSjdEcnFIc25ITjB0ajFiSno1dGh0Q3VEV2dIcUFBZklSTnpWdVVRVnN3Q3lvcGJQemtqeU9LaUYzRQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 02:03 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News\n- **摘要**：Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 FF 新聞\n\n### [Anthropic SDK 版本：v2.17.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-04 02:31 ｜ **重要度**：81/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：Anthropic SDK Releases: v2.17.0\n- **摘要**：### 功能 * **API：** 在新專案體驗中新增專案的測試版分析清單 * **API：** 新增organization_url_fetch_disabled 錯誤程式碼 ### 錯誤修正 * **客戶端：** 不要重試刪除的回應主體...\n\n### [Anthropic SDK 版本：v2.15.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-01 03:30 ｜ **重要度**：81/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：Anthropic SDK Releases: v2.15.0\n- **摘要**：### 功能 * **API:** 將 API_key_requester_unconfirmed 錯誤程式碼新增至管理 API * **API:** 新增成本報告大小限制的錯誤程式碼 * **API:** 將 user_profile_cleared 錯誤程式碼新增...#ared\n\n### [Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，支援手腕式語音控制 - Wareable](https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZpSFg4U2pMUzNFXzNZSFBfRHc2R1BHYWhkeGp1WHoxQnNMX3pGREotbmluWXJ0ZnR6eE1Ram52TFVpVjFEWFpRV1VZX1pjajJSUlA3YXVyQS1leWVBN2I2UTR0QjZzbklqUy1CdmV2OVJMYzEwSHRGWXVVSU42X3dhYnUyallRTWlIRTlqcHdGNm03T2dfMlBldXpZLWs?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 03:36 ｜ **重要度**：79/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Anthropic launches Claude app for Apple Watch with wrist-based voice control - Wareable\n- **摘要**：Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，具備腕部語音控制功能 Wareable\n\n### [Reco 將 Anthropic Claude 安全性擴展到整個企業 Agent 生態系統 - GlobeNewswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNczJIQWp5Wm1QLXNFOHhKU2ptR3picmNaVFFTUXFOTUVQTEhEOHo5TmJha1JSNDZ2Tk1sdE1oVmFORk5Ya1prVi0yVXpnR0lXRjBrWGtvRzhOY0toVWllT2lsZDB4QjNsSERtN3UyeEJRc0xHVDFEVmEyTUlWTW9vVlpVZXZQRWl6Z28wWEdoMHdNb0VaVkhTb2pTLWtJeWlWcS12ZHVNbzV1c3Nqa1JncGZxZy1ueDRqR1NoRFBVQndFZFNoMkhNZjJPNXJJQ3liejRzX0E2ZE1jZUFfZFE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-03 22:03 ｜ **重要度**：79/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems - GlobeNewswire\n- **摘要**：Reco 將 Anthropic Claude 安全性擴展至企業 Agent 生態系統 GlobeNewswire\n\n### [Anthropic 推出適用於 Apple Watch 的 Claude 應用程式 - MacRumors](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZ3ZZeDdOWEV2ZVJhTTVVelFLYVlrYnVyRm9QZnhFcklxa2ZLSmh5Y05RVXBKVjRQcDVoamNMaG0yM2QwQXZJdFMxeUlxVlJxUmJyX1F2M2EtcURvVTV5WWhfbG55ZkE0ekFCQQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-02 04:30 ｜ **重要度**：79/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Anthropic Launches Claude App for Apple Watch - MacRumors\n- **摘要**：Anthropic 推出適用於 Apple Watch 的 Claude 應用程式\n\n### [Anthropic 將 Claude 個人理財測試版擴展至所有美國 Pro、Max 和 Ultra 使用者 - Crypto Briefing](https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNjY1eHJJcTBVNkJPSVVFUU9BVEp6NmpZZi1iVi00OHhCdlZfUUlyUEc1VFVfekFVS1k5anc2NVlUaFhOQXhuQjZRSk5YTkUxekdreXZ4Z0dxeXYzbG1id1VWN3hVdEtMdll0TFpvMld0bnZBZWNTSlhXaGd0NWs?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 02:28 ｜ **重要度**：77/100 ｜ `模型更新` `重大發布`\n- **原文標題**：Anthropic expands Claude Personal Finance beta to all US Pro, Max and Ultra users - Crypto Briefing\n- **摘要**：Anthropic 將 Claude 個人理財測試版擴展到所有美國 Pro、Max 和 Ultra 使用者 Crypto Briefing\n\n### [Anthropic 推遲新的 Claude 更新，因為擔心它太危險 - 獨立報](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGNTcGxpRGFfRkVPX25WX1hJVmg3WUk1RXY2TkxLRWVpbUxFOHdIRW9jLWhubVpQcFpfckNHRzRXa2NFWFd2bktHU1hoSWd3UjdqQk5mQ2JpajY2WHB2TUo4Rm5sVm9KbE5tTTl4MTdCQVFWVmViX3p4MUxFczNkdVpyYy1iQnNLZVRNT05Walc4a0U?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-30 22:44 ｜ **重要度**：77/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic delays new Claude update out of fear it would be too dangerous - The Independent\n- **摘要**：Anthropic 推遲新的 Claude 更新，因為擔心它太危險\n\n### [Anthropic 分享 Claude 損失資料，以提供 AI 速度限制資訊 - The Defiant](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 07:03 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant\n- **摘要**：Anthropic 分享 Claude 遺失資料以通知 AI 速度限制挑戰者\n\n### [Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新 - 國家報](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEVIOXlybjJMcEFhNEhHaXlFV2E1VnpBSFlqTWtfUTNqSExhSnJlWjJEeWVWNXUxTHAzMnRRRWUxWWNvX0ZNaTFxYWg5enZWQXNIMEZSQjJtQmt5U1hMZXBpS1g0LXdHa0JiYU82TmlNZ1FOSGdzNmRNbzVfNENMZXFoa1ZQZXpaYlVtb1Rmck9ob24xWmdreTE0bHRYX0hJMTI0YkhJc3JMUQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-01 01:13 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic's Dario Amodei calls for AI guardrails and delays Claude update - The National\n- **摘要**：Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新\n\n### [Anthropic 的 Claude – 功能與計畫說明 - Meteora Web](https://news.google.com/rss/articles/CBMiygFBVV95cUxQREVRQW5WdzNsOS1uQWl4TmRZcUU1Z0xVVVlXVGNiZ2JmU3kwSjJ0WWloNXRydjFGNkw3eS1USFBxWmZkVDFtNVZXYnQzanNFSG5RYzZadXdxZUVVNFpZcThCZWdrbmVXOXJFYW5QYXR1bUdVdUZOUVh6ZlBoTllKN2FIdDBFVVdiRFlYaXZLY2pzQlZQU2xXa0s2SVRHSEhSbjczd1lmdkFVVHd3U1hjSDFmX2FfMjZVamVONko1RXFaeTc4SzhzR1Rn?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-11-30 18:13 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Claude by Anthropic – Features and Plans Explained - Meteora Web\n- **摘要**：Claude by Anthropic – 功能與計畫解釋 Meteora Web\n\n### [我關閉了一項 Claude Code 設置，它終於不再忘記我們正在做什麼 - XDA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUlsYU1tS28xSFlENWpQSEpYYW9SSFBSdXI3RUhVcVpnSjRvT0E4Yk1Nd2RFWUtaNjZUQTZSdmFTVUpqQ0o0X3VMOThMZEphUHpva0c1UzVxaUFjcmp1LWRsS1BEX0pLS19hdHUtR2dsRlRrOURnZFc0OEx2UTlKa09NU0dvc1JNdjlwRmlSYmk1RzhCYWVFaUlJNmVxS05jeUpidFpncVhscUpIVlNucDhSMm1KX2Y4dnBUNw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-03 08:00 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：I turned off one Claude Code setting, and it finally stopped forgetting what we were working on - XDA\n- **摘要**：我關閉了一項 Claude Code 設置，它終於不再忘記我們在 XDA 上所做的工作\n\n### [Anthropic 似乎準備結束隱私——然後它的研究就放棄了](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 02:55 ｜ **重要度**：67/100 ｜ `模型更新` `重大發布`\n- **原文標題**：Anthropic seemed poised to end privacy — then its research dropped\n- **摘要**：幾天來，AI世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是關於我們所知的網路加密的終結。備受矚目的評論員擔心內部 Anthropic AI模型已被破解…\n\n## 🌐 AI 圈本週 Top 12 焦點\n\n### [Momentic 建構可適應產品變化的軟體測試](https://openai.com/business/customer-stories/momentic)\n- **來源**：OpenAI News ｜ **時間**：2026-12-02 08:00 ｜ **重要度**：78/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Momentic builds software tests that adapt as products change\n- **摘要**：使用 GPT-6.2 Sol 和 GPT-6 Luna，Momentic 的 Agents 測試工作流程、bug-bash 應用程式、診斷故障等，使工程師能夠自由地進行建置。\n\n### [將ChatGPT的點滴帶給更多的人](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)\n- **來源**：OpenAI News ｜ **時間**：2026-12-02 08:00 ｜ **重要度**：60/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：Bringing dots to more people in ChatGPT\n- **摘要**：Dots 現已在全球推出 ChatGPT Plus。獲得一個積極主動的助手，可以處理日常任務​​，跨應用程式工作，並在家庭和工作中提供幫助。\n\n### [SpaceX 計畫每年向太空發射價值 190 億美元的晶片](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 05:31 ｜ **重要度**：60/100 ｜ `新增功能` `功能變更` `重大發布`\n- **原文標題**：SpaceX is planning to launch $19 billion of chips into space every year\n- **摘要**：SpaceX 和 Nvidia 公佈了馬斯克未來 Starmind 星座的晶片配置。\n\n### [谷歌推出新遊戲製作工具，可與AI“共同創造”](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 05:08 ｜ **重要度**：58/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Google has a new game-making tool for ‘co-creation’ with AI\n- **摘要**：根據一篇部落格文章，Google 宣布推出一款名為 Pillowfort 的全新實驗性 AI 遊戲製作工具，該工具旨在「與 AI 共同創作」。Pillowfort 由 Gemini 4 模型系列提供支援，讓使用者能夠建立、迭代，以及……\n\n### [OpenAI 和 Salesforce 擴大合作夥伴關係，將 Salesforce 工作流程引入 ChatGPT 和 dots](https://openai.com/index/expanding-our-salesforce-partnership)\n- **來源**：OpenAI News ｜ **時間**：2026-12-02 09:05 ｜ **重要度**：58/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots\n- **摘要**：OpenAI 和 Salesforce 擴大了合作夥伴關係，透過更新的插件將銷售、行銷和收入營運工作流程引入 ChatGPT 和 dots。\n\n### [Dew 的新網頁瀏覽器是 Arc 的 AI Agents 替代品](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-03 23:17 ｜ **重要度**：56/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Dew’s new web browser is an Arc alternative with AI agents\n- **摘要**：Dew 的新瀏覽器是 AI Agents 的 Arc 替代品，僅在 Mac 上提供，並計劃支援 Linux 和 Windows。\n\n### [谷歌將允許你選擇退出AI訓練而不會失去你的搜尋歷史記錄](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 06:16 ｜ **重要度**：56/100 ｜ `新增功能` `功能變更` `模型更新`\n- **原文標題**：Google will allow you to opt out of AI training without losing your search history\n- **摘要**：根據 TechCrunch 早些時候報導，Google正在推出一項新設置，讓你可以阻止其AI模型對你的活動進行訓練，而無需關閉你的搜尋記錄。這是今年早些時候政策變化的逆轉，…\n\n### [Olmicro 簡介：開放式建造的小型高效混合模型](https://huggingface.co/blog/allenai/olmicro)\n- **來源**：Hugging Face Blog ｜ **時間**：2026-12-01 00:17 ｜ **重要度**：52/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Introducing Olmicro: Small, efficient hybrid models built in the open\n- **摘要**：來自 Hugging Face Blog 的最新更新（新增功能、模型更新），點擊原文查看完整內容。\n\n### [YouTube 正在取消AI音樂的貨幣化](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)\n- **來源**：The Verge AI ｜ **時間**：2026-12-07 00:21 ｜ **重要度**：50/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：YouTube is demonetizing AI music\n- **摘要**：YouTube 正在其平台上取消AI生成的音樂的貨幣化。在此之前，Tidal 和 Deezer 等其他串流平台已採取措施，從其版稅池中刪除大部分完全由AI產生的音樂。這也是…\n\n### [與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)\n- **來源**：The Verge AI ｜ **時間**：2026-12-05 22:09 ｜ **重要度**：50/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to train your robot, with Odyssey CEO Oliver Cameron\n- **摘要**：今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是 Odyssey 的首席執行官，這是一家AI公司，該公司構建了所謂的世界模型，可以控制機器人和其他機械...\n\n### [我的AI購物 Agent 在黑色星期五失敗了](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 01:50 ｜ **重要度**：50/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：My AI shopping agent failed me on Black Friday\n- **摘要**：在假期購物季到來之前，科技公司推出了面向消費者的機器人，這些機器人可以讀取使用者的電子郵件、瀏覽網頁，據稱可以代表他們進行購物。承諾是AI可以搜尋物品，去…\n\n### [Instagram 禁止推薦“未標記的真實AI內容”](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 23:55 ｜ **重要度**：50/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Instagram bans ‘unlabeled realistic AI content’ from recommendations\n- **摘要**：Meta 正在引入新規則，以幫助 Instagram 和 Facebook 使用者避免在他們的 feed 中看到尚未明確標記的 AI 假貨。在今天宣布的新變化中，Meta 表示其不斷擴大的AI標籤要求包括…\n"
+    },
+    {
       "id": "weekly-2026-W49",
       "type": "weekly",
       "date": "2026-W49",
@@ -206,9 +214,62 @@
   ],
   "items": [
     {
+      "id": "2d5f451276cd678e",
+      "title": "Apple could build an App Store for AI agents",
+      "title_zh": "蘋果可以為 AI Agents 建立一個應用程式商店",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "published_at": "2026-12-06T19:11:59+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "我們知道蘋果正在競相將 Siri 變成一個完全 Agentic 的AI聊天機器人，並正在努力將其與第三方服務整合。有人猜測這些第三方擴充功能可能會在 App Store 中擁有自己的部分。但是…",
+      "highlights": [
+        "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party ext…"
+      ]
+    },
+    {
+      "id": "4a2e47593504bf01",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "title_zh": "Pangram 執行長表示我們“不應該假裝”其AI探測器“絕對可靠”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "published_at": "2026-12-06T16:32:36+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "就連 Pangram 執行長 Max Spero 也認為，將這家新創公司的AI檢測工具視為「萬無一失」是錯誤的。",
+      "highlights": [
+        "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      ]
+    },
+    {
+      "id": "37a15557d782a080",
+      "title": "YouTube is demonetizing AI music",
+      "title_zh": "YouTube 正在取消AI音樂的貨幣化",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published_at": "2026-12-06T16:21:15+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 50,
+      "summary": "YouTube 正在其平台上取消AI生成的音樂的貨幣化。在此之前，Tidal 和 Deezer 等其他串流平台已採取措施，從其版稅池中刪除大部分完全由AI產生的音樂。這也是…",
+      "highlights": [
+        "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-…"
+      ]
+    },
+    {
       "id": "e1da026728b8fe1c",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29",
-      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版",
+      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
       "published_at": "2026-12-06T01:17:42+00:00",
       "source_name": "Gemini CLI Releases",
@@ -219,7 +280,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.2026129.8g",
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.26g",
       "highlights": [
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29"
       ]
@@ -400,7 +461,7 @@
     {
       "id": "f3275ac79bf96222",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29",
-      "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261205.g8ba1fdb29",
+      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
       "published_at": "2026-12-05T01:19:21+00:00",
       "source_name": "Gemini CLI Releases",
@@ -745,7 +806,7 @@
     {
       "id": "a3b73179b5488023",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a",
-      "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261204.gd2d10b90a",
+      "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
       "published_at": "2026-12-04T01:22:17+00:00",
       "source_name": "Gemini CLI Releases",
@@ -1549,7 +1610,7 @@
     {
       "id": "fc0557ebcfd1ed28",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261203.gd2d10b90a",
-      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261203.gd2d10b90a 版",
+      "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a",
       "published_at": "2026-12-03T01:23:03+00:00",
       "source_name": "Gemini CLI Releases",
@@ -2096,7 +2157,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.70.0 變更日誌 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30380 * 修復（核心）否定，作者：@urielefrenvirtusa在 https://GitHub...",
+      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.70.0 變更日誌 https://GitHub.com/google-Gemini/Gemini-CLIQ/pull/30380 * 修復作者：00XQQtus@ef",
       "highlights": [
         "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
         "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
@@ -2117,7 +2178,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 更改日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5 由 @Gemini-CLI-robot 在 https://GitHub…",
+      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 日誌更改，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/300426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5由@Gemini-CLI-robot在https://GitHub…",
       "highlights": [
         "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
         "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
@@ -2139,7 +2200,7 @@
         "重大發布"
       ],
       "score": 97,
-      "summary": "## 更改內容 * 修復（core，CLI）：一致支援 @azarmajd 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30493 中的 GOOGLE_CLOUD_PROJECT_ID 中的 GOOGLE_CLOUD_PROJECT_ID 修正完成「廣告/p.",
+      "summary": "## 更改內容 * 修復（core，CLI）：一致支援 @azarmajd 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30493 中的 GOOGLE_CLOUD_PROJECT_ID 完成的廣告/編號",
       "highlights": [
         "fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493",
         "fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568",
@@ -4928,7 +4989,7 @@
     {
       "id": "4f8703dad6fd4329",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261124.gaafdfdfb5",
-      "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261124.gaafdfdfb5",
+      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261124.gaafdfdfb5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261124.gaafdfdfb5",
       "published_at": "2026-11-24T01:13:47+00:00",
       "source_name": "Gemini CLI Releases",
@@ -4948,7 +5009,7 @@
     {
       "id": "2d8f7043fb6cf84f",
       "title": "Gemini CLI Releases: Release v0.72.0-preview.0",
-      "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本",
+      "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
       "published_at": "2026-11-24T00:34:15+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5212,7 +5273,7 @@
     {
       "id": "59ae3c27052dbd64",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261123.geecccfcd5",
-      "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261123.geecccfcd5 版",
+      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
       "published_at": "2026-11-23T01:21:53+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5246,7 +5307,7 @@
     {
       "id": "7dba2c3590057215",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261122.geecccfcd5",
-      "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261122.geecccfcd5",
+      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261122.geecccfcd5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5",
       "published_at": "2026-11-22T01:20:22+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5557,63 +5618,6 @@
       "summary": "MedChemBench 評估AI模型解釋分子結構、實驗證據推理以及早期藥物發現中化合物選擇的能力。",
       "highlights": [
         "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-      ]
-    },
-    {
-      "id": "824c03b970f1dc58",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "title_zh": "歡迎使用 Inkling 2 Mini，為您的本地設定提供尖端效能",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 20,
-      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "f3d370a5121afbf2",
-      "title": "Claude Code Releases: v2.1.329",
-      "title_zh": "Claude Code 版本：v2.1.329",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "published_at": "2026-11-19T22:14:41+00:00",
-      "source_name": "Claude Code Releases",
-      "category": "claude_pro",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 100,
-      "summary": "## 更改內容 - 新增了一個信任對話框警告，說明資料夾Hook的聲明位置 - 在 Claude 桌面和其他非互動式主機中的對話中新增了當託管設定中的Hook無法載入時的警告 - 新增了...",
-      "highlights": [
-        "Added a trust dialog warning that says where a folder's hooks are declared",
-        "Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load",
-        "Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking"
-      ]
-    },
-    {
-      "id": "d2214c900a68b8c5",
-      "title": "New admin setting to control collaboration steps in Workspace Studio flows",
-      "title_zh": "新的管理設定可控制 Workspace Studio 流程中的協作步驟",
-      "url": "http://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
-      "published_at": "2026-11-19T20:50:19.305000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "功能變更"
-      ],
-      "score": 81,
-      "summary": "我們引入了一種新的管理設定“協作步驟”，它允許管理員控制 Workspace Studio 流程是否可以與其他人共用資訊或修改組織中的共用資源。管理員可以讓流程協作...",
-      "highlights": [
-        "We’re introducing a new admin setting, Collaboration steps, that lets admins control whether Workspace Studio flows can share information with other people or modify shared resourc…",
-        "Getting started",
-        "Admins: This setting is on by default, so flows keep working as they do today. It can be changed at the domain, organizational unit, or group level under Workspace Studio > Collabo…"
       ]
     }
   ]
