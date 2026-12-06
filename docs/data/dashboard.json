@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T15:15:28.010923+08:00",
+  "generated_at": "2026-12-06T15:01:45.093236+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-05-42d5a0b1f31481b48941e3b853891ada)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-06-42e5a0b1f3148117a922c438a826b37a)",
   "stats": {
-    "total": 399,
-    "google_ai_pro": 112,
-    "claude_pro": 124,
-    "ai_industry": 163
+    "total": 412,
+    "google_ai_pro": 114,
+    "claude_pro": 131,
+    "ai_industry": 167
   },
   "sources": [
     {
@@ -124,6 +124,14 @@
   ],
   "reports": [
     {
+      "id": "daily-2026-12-06",
+      "type": "daily",
+      "date": "2026-12-06",
+      "title": "📡 AI 更新日報 — 2026-12-06",
+      "filename": "2026-12-06.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-06\"\ndate: 2026-12-06\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-06\n\n> 更新時間：2026-12-06 15:01 (UTC+8)｜🔵 Google AI Pro：**3** 則｜🟠 Claude Pro：**8** 則｜🌐 AI 圈重大資訊：**8** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-06 09:17 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.2026129.8g\n\n### [Gemini CLI 發佈：發布 v0.73.0-nightly.20261205.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-05 09:19 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29\n- **摘要**：## 更改內容 * 重構（docker）：透過 @DavidAPierce 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30601 中將捆綁的 CLI 配置到乾淨的多階段 Node 2037577757725772 月執行檔....\n\n### [Google Workspace 每週回顧 - 2026 年 12 月 4 日](http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-05 03:57 ｜ **重要度**：63/100 ｜ `新增功能`\n- **原文標題**：Google Workspace Weekly Recap - December 4, 2026\n- **摘要**：更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、文字記錄和為我做筆記 為了讓會議捕獲時更加清晰，Google Meet 網路版在...中引入了整合的捕獲徽章。\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-05 03:25 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.337\n- **摘要**：## 更改內容 - 為 mod 的窗格添加了 `overflowY=\"scroll\"`，在 `ui.key` 中添加了未綁定和弦，為正在運行的 `Progress` 添加了微調器，並在 mod 的 Markdown 中添加了可點擊終端的文件路徑 - 在粘貼終端中添加了 `/plugin install``...\n\n### [Anthropic 分享 Claude 損失資料，以提供 AI 速度限制資訊 - The Defiant](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 07:03 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant\n- **摘要**：Anthropic 分享 Claude 遺失資料以通知 AI 速度限制挑戰者\n\n### [未發布的 Claude 6.9 點高於《寓言 5.2》：這意味著什麼 - OrcaRouter](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 10:15 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter\n- **摘要**：未發布的 Claude 6.9 點高於寓言 5.2：這意味著什麼 OrcaRouter\n\n### [測量模型能力以適應前沿 - Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 03:45 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Measuring model capabilities for pacing the frontier - Anthropic\n- **摘要**：測量模型能力以適應前沿 Anthropic\n\n### [Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 - Anthropic](https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5)\n- **來源**：Anthropic Official News ｜ **時間**：2026-12-06 01:26 ｜ **重要度**：57/100 ｜ `產業動態`\n- **原文標題**：Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic\n- **摘要**：Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 Anthropic\n\n### [OpenAI 和 Anthropic 關於密碼學最新進展的聯合聲明](https://openai.com/index/joint-statement-recent-advances-cryptography)\n- **來源**：OpenAI News ｜ **時間**：2026-12-05 17:00 ｜ **重要度**：53/100 ｜ `產業動態`\n- **原文標題**：Joint statement from OpenAI and Anthropic on recent advances in cryptography\n- **摘要**：OpenAI 和 Anthropic 報告了一些線上使用的加密技術的弱點，並支援更快地採用 NIST 的後量子標準，該標準不受影響。\n\n### [OpenAI 和 Anthropic 發現網路密碼學的“弱點”](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)\n- **來源**：The Verge AI ｜ **時間**：2026-12-06 03:52 ｜ **重要度**：49/100 ｜ `開發工具`\n- **原文標題**：OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n- **摘要**：OpenAI 和 Anthropic 發布了一份聯合聲明，表示他們已分別發現了構成網路安全基礎的密碼學的弱點。這些缺陷已融入我們目前密碼系統的數學中。這…\n\n### [OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-06 04:22 ｜ **重要度**：43/100 ｜ `產業動態`\n- **原文標題**：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n- **摘要**：OpenAI 和 Anthropic 發布了一份聯合聲明，討論了顯然引起聯邦安全機構警報的最新研究。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)\n- **來源**：The Verge AI ｜ **時間**：2026-12-05 22:09 ｜ **重要度**：50/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：How to train your robot, with Odyssey CEO Oliver Cameron\n- **摘要**：今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是 Odyssey 的首席執行官，這是一家AI公司，該公司構建了所謂的世界模型，可以控制機器人和其他機械...\n\n### [根據報告 OpenAI 的年化收入徘徊在 $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 08:14 ｜ **重要度**：42/100 ｜ `模型更新` `重大發布`\n- **原文標題**：OpenAI’s annualized revenue reportedly hovers at $50B\n- **摘要**：據報道，該季度收入停滯不前，但該公司表示，其兩款新的前沿模型也存在計費問題，廣告收入可能正在改善。\n\n### [台積電為亞利桑那州工廠增資 100B 美元，因為每個人都渴望晶片](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 06:07 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：TSMC adds $100B to Arizona factory because everyone is thirsty for chips\n- **摘要**：你想要籌碼嗎？台積電將再投資 1000 億美元建設位於亞利桑那州的新晶片工廠。\n\n### [布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)\n- **來源**：The Verge AI ｜ **時間**：2026-12-06 06:49 ｜ **重要度**：36/100 ｜ `開發工具` `重大發布`\n- **原文標題**：Brooklyn art space faces backlash after hosting Palantir holiday party\n- **摘要**：Pioneer Works 是布魯克林雷德胡克的一個非營利藝術場所，在舉辦 Palantir 假日派對後面臨強烈反對，並被迫道歉。數十位藝術家，包括 DJ Haram 等居民，都公開反對…\n\n### [在新的 SEC 文件中，隨著黃的調查繼續進行，英偉達指責自己的老闆](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 09:29 ｜ **重要度**：34/100 ｜ `重大發布`\n- **原文標題**：In new SEC filing, Nvidia faults its own bosses as Huang probe continues\n- **摘要**：在解釋其季度報告為何遲到時，該公司指出了「高層基調」的問題。\n\n### [YouTube 表示將取消訂閱付費中的「全AI」曲目](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-06 02:51 ｜ **重要度**：28/100 ｜ `功能變更`\n- **原文標題**：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts\n- **摘要**：YouTube 並沒有刪除或完全取消AI產生的音樂。\n\n### [黃仁勳不記得了](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-06 00:45 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Jensen Huang does not recall\n- **摘要**：英偉達執行長黃仁勳在閉門國會作證時說「我不記得」138次，「我不知道」122次。\n\n### [阿波羅研究公司高層表示，OpenAI 正在限制其獨立評估人員](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 05:02 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：OpenAI is restricting its independent evaluators, Apollo Research exec says\n- **摘要**：OpenAI 在其實驗室中託管獨立評估員的試點已經遭到投訴。\n"
+    },
+    {
       "id": "daily-2026-12-05",
       "type": "daily",
       "date": "2026-12-05",
@@ -198,6 +206,164 @@
   ],
   "items": [
     {
+      "id": "e1da026728b8fe1c",
+      "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29",
+      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+      "published_at": "2026-12-06T01:17:42+00:00",
+      "source_name": "Gemini CLI Releases",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 85,
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.2026129.8g",
+      "highlights": [
+        "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29"
+      ]
+    },
+    {
+      "id": "ea1ea82aff364a7e",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "title_zh": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published_at": "2026-12-05T22:49:05+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 36,
+      "summary": "Pioneer Works 是布魯克林雷德胡克的一個非營利藝術場所，在舉辦 Palantir 假日派對後面臨強烈反對，並被迫道歉。數十位藝術家，包括 DJ Haram 等居民，都公開反對…",
+      "highlights": [
+        "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists,…"
+      ]
+    },
+    {
+      "id": "c8965f9fc3a845c3",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_zh": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "published_at": "2026-12-05T20:22:40+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 43,
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了顯然引起聯邦安全機構警報的最新研究。",
+      "highlights": [
+        "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      ]
+    },
+    {
+      "id": "5eba77a44ffc04eb",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_zh": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published_at": "2026-12-05T19:52:40+00:00",
+      "source_name": "The Verge AI",
+      "category": "claude_pro",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 49,
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，表示他們已分別發現了構成網路安全基礎的密碼學的弱點。這些缺陷已融入我們目前密碼系統的數學中。這…",
+      "highlights": [
+        "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into th…"
+      ]
+    },
+    {
+      "id": "a1f1ba25014fd4f5",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_zh": "YouTube 表示將取消訂閱付費中的「全AI」曲目",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "published_at": "2026-12-05T18:51:03+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 28,
+      "summary": "YouTube 並沒有刪除或完全取消AI產生的音樂。",
+      "highlights": [
+        "YouTube stopped short of removing or fully demonetizing AI-generated music."
+      ]
+    },
+    {
+      "id": "3fca567d889738f4",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+      "title_zh": "Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "published_at": "2026-12-05T17:26:01+00:00",
+      "source_name": "Anthropic Official News",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 57,
+      "summary": "Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 Anthropic",
+      "highlights": [
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic"
+      ]
+    },
+    {
+      "id": "6006ed602d69be6e",
+      "title": "Jensen Huang does not recall",
+      "title_zh": "黃仁勳不記得了",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "published_at": "2026-12-05T16:45:11+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "英偉達執行長黃仁勳在閉門國會作證時說「我不記得」138次，「我不知道」122次。",
+      "highlights": [
+        "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+      ]
+    },
+    {
+      "id": "9f4c5b3a363371b3",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "title_zh": "與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "published_at": "2026-12-05T14:09:12+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 50,
+      "summary": "今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是 Odyssey 的首席執行官，這是一家AI公司，該公司構建了所謂的世界模型，可以控制機器人和其他機械...",
+      "highlights": [
+        "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as…"
+      ]
+    },
+    {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title_zh": "OpenAI 和 Anthropic 關於密碼學最新進展的聯合聲明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 53,
+      "summary": "OpenAI 和 Anthropic 報告了一些線上使用的加密技術的弱點，並支援更快地採用 NIST 的後量子標準，該標準不受影響。",
+      "highlights": [
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      ]
+    },
+    {
       "id": "891fb57210df7a8a",
       "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
       "title_zh": "未發布的 Claude 6.9 點高於《寓言 5.2》：這意味著什麼 - OrcaRouter",
@@ -234,7 +400,7 @@
     {
       "id": "f3275ac79bf96222",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29",
-      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29",
+      "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261205.g8ba1fdb29",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
       "published_at": "2026-12-05T01:19:21+00:00",
       "source_name": "Gemini CLI Releases",
@@ -268,6 +434,24 @@
       "summary": "據報道，該季度收入停滯不前，但該公司表示，其兩款新的前沿模型也存在計費問題，廣告收入可能正在改善。",
       "highlights": [
         "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+      ]
+    },
+    {
+      "id": "60f5a75573058721",
+      "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant",
+      "title_zh": "Anthropic 分享 Claude 損失資料，以提供 AI 速度限制資訊 - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5",
+      "published_at": "2026-12-04T23:03:36+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 71,
+      "summary": "Anthropic 分享 Claude 遺失資料以通知 AI 速度限制挑戰者",
+      "highlights": [
+        "Anthropic Shares Claude Loss Data to Inform AI Speed Limits The Defiant"
       ]
     },
     {
@@ -561,7 +745,7 @@
     {
       "id": "a3b73179b5488023",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a",
-      "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a",
+      "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261204.gd2d10b90a",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
       "published_at": "2026-12-04T01:22:17+00:00",
       "source_name": "Gemini CLI Releases",
@@ -1365,7 +1549,7 @@
     {
       "id": "fc0557ebcfd1ed28",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261203.gd2d10b90a",
-      "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a",
+      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261203.gd2d10b90a 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a",
       "published_at": "2026-12-03T01:23:03+00:00",
       "source_name": "Gemini CLI Releases",
@@ -2701,7 +2885,7 @@
     {
       "id": "42757c88f5c49ab5",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261130.g60f8082b1",
-      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261130.g60f8082b1 版",
+      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
       "published_at": "2026-11-30T19:19:53+00:00",
       "source_name": "Gemini CLI Releases",
@@ -4744,7 +4928,7 @@
     {
       "id": "4f8703dad6fd4329",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261124.gaafdfdfb5",
-      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261124.gaafdfdfb5",
+      "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261124.gaafdfdfb5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261124.gaafdfdfb5",
       "published_at": "2026-11-24T01:13:47+00:00",
       "source_name": "Gemini CLI Releases",
@@ -4764,7 +4948,7 @@
     {
       "id": "2d8f7043fb6cf84f",
       "title": "Gemini CLI Releases: Release v0.72.0-preview.0",
-      "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0",
+      "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
       "published_at": "2026-11-24T00:34:15+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5028,7 +5212,7 @@
     {
       "id": "59ae3c27052dbd64",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261123.geecccfcd5",
-      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5",
+      "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261123.geecccfcd5 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
       "published_at": "2026-11-23T01:21:53+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5062,7 +5246,7 @@
     {
       "id": "7dba2c3590057215",
       "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261122.geecccfcd5",
-      "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261122.geecccfcd5 版",
+      "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261122.geecccfcd5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5",
       "published_at": "2026-11-22T01:20:22+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5430,200 +5614,6 @@
         "We’re introducing a new admin setting, Collaboration steps, that lets admins control whether Workspace Studio flows can share information with other people or modify shared resourc…",
         "Getting started",
         "Admins: This setting is on by default, so flows keep working as they do today. It can be changed at the domain, organizational unit, or group level under Workspace Studio > Collabo…"
-      ]
-    },
-    {
-      "id": "483b8aad3f75186e",
-      "title": "Anthropic SDK Releases: v2.11.0",
-      "title_zh": "Anthropic SDK 版本：v2.11.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "published_at": "2026-11-19T19:14:21+00:00",
-      "source_name": "Anthropic SDK Releases",
-      "category": "claude_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 95,
-      "summary": "### 功能 * **API:** 將 Claude Code 託管設定新增至管理 API * **API:** 將 sandbox_egress_restricted 錯誤新增至管理 API 外掛方法 ### 錯誤",
-      "highlights": [
-        "api:** add Claude Code managed settings to the Admin API",
-        "api:** add the sandbox_egress_restricted error to Admin API plugin methods",
-        "client:** encode spaces in query strings as %20"
-      ]
-    },
-    {
-      "id": "f663f63b28444483",
-      "title": "Email meeting guests from Google Calendar with the full capabilities of Gmail",
-      "title_zh": "透過具有 Gmail 完整功能的 Google 日曆向與會者發送電子郵件",
-      "url": "http://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
-      "published_at": "2026-11-19T18:00:50.651000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "為了更輕鬆地發送格式正確的會議更新、共享議程以及在發送前驗證 Google 雲端硬碟文件存取權限，我們正在更新網頁版 Google 日曆中的電子郵件來賓流程，以直接打開本機 Gmail 撰寫視窗...",
-      "highlights": [
-        "To make it easier to send well-formatted meeting updates, share agendas, and verify Google Drive file access before sending, we’re updating the Email guests flow in Google Calendar…",
-        "This provides the feature set of Gmail, including the ability to:",
-        "Customize recipients by RSVP status and swap in calendar delegates: In the updated “Email guests” dialog in Calendar, you can choose which attendee groups to include (Yes, No, Mayb…"
-      ]
-    },
-    {
-      "id": "056cf0b58a3dbace",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "title_zh": "介紹 Gemini API 中的工具檢索功能",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-      "published_at": "2026-11-19T18:00:00+00:00",
-      "source_name": "Google Blog (AI)",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 97,
-      "summary": "Gemini 空間背景的火花",
-      "highlights": [
-        "Gemini spark on a space background"
-      ]
-    },
-    {
-      "id": "63610b904de29506",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "title_zh": "沃爾特·艾薩克森 (Walter Isaacson) 談AI時代的好奇心和創造力。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
-      "published_at": "2026-11-19T17:00:00+00:00",
-      "source_name": "Google Blog (AI)",
-      "category": "google_ai_pro",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 57,
-      "summary": "沃爾特·艾薩克森 (Walter Isaacson) 加入 Google，討論歷史上最偉大的創新者如何在AI時代激發創造力和人類判斷力。觀看劇集。",
-      "highlights": [
-        "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
-      ]
-    },
-    {
-      "id": "8a2019d4c9801fe4",
-      "title": "Improved syncing of guest additions across calendar services",
-      "title_zh": "改進了跨日曆服務的來賓添加同步",
-      "url": "http://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html",
-      "published_at": "2026-11-19T16:09:41.751000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "重大發布"
-      ],
-      "score": 93,
-      "summary": "我們在 Google 日曆中引入了關鍵的互通性增強功能，以改善跨日曆平台處理來賓新增的方式。當 Google 日曆來賓為第三方日曆上組織的活動新增來賓...",
-      "highlights": [
-        "We are introducing key interoperability enhancements in Google Calendar to improve how guest additions are handled across calendar platforms.",
-        "When a Google Calendar guest adds new guests to an event organized on a third-party calendar service, such as Microsoft Outlook, Google Calendar now automatically notifies the orga…",
-        "This improves the synchronization of guest lists across platforms and ensures that newly added guests seamlessly receive any subsequent event updates made by the organizer."
-      ]
-    },
-    {
-      "id": "0118981a66e5b2f0",
-      "title": "Seamlessly share presented file links with viewers in Google Meet",
-      "title_zh": "在 Google Meet 中與查看者無縫共享呈現的文件鏈接",
-      "url": "http://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
-      "published_at": "2026-11-19T15:02:01.166000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "開發工具"
-      ],
-      "score": 71,
-      "summary": "我們在 Google Meet 中引入新控件，讓簡報者無縫共享文件、表格和幻燈片連結並直接在會議中授予文件存取權限，從而簡化協作。如果選擇，會議參與者將看到...",
-      "highlights": [
-        "We are introducing new controls in Google Meet to streamline collaboration by letting presenters seamlessly share Docs, Sheets, and Slides links and grant file access directly with…",
-        "Presenters now have three options while presenting a file:",
-        "Share File Link (Once): Shares the active file links to the in-meeting chat and displays a file chip on viewers' presentation controls for quick access."
-      ]
-    },
-    {
-      "id": "9342dbf934e428aa",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "title_zh": "OpenAI 的 Performance Factory 如何保持 ChatGPT 的快速運行",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "功能變更",
-        "開發工具"
-      ],
-      "score": 46,
-      "summary": "了解 OpenAI 如何建置 Performance Factory，這是一個由 Codex 支援的工作流程系統，可發現並修復效能問題，以協助維持 ChatGPT 的快速運作。",
-      "highlights": [
-        "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
-      ]
-    },
-    {
-      "id": "1590e3f6387642d1",
-      "title": "Claude Code Releases: v2.1.328",
-      "title_zh": "Claude Code 版本：v2.1.328",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
-      "published_at": "2026-11-19T01:14:04+00:00",
-      "source_name": "Claude Code Releases",
-      "category": "claude_pro",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 100,
-      "summary": "## 更改內容 - 在 Amazon Bedrock、Google Cloud 的 Agent 平台、Microsoft Foundry 和 Claude 應用程式網關上新增了 Claude Opus 4.6 和 Sonnet 4.6 的自動模式；沒有權限模式的互動式會話在其中啟動 -...",
-      "highlights": [
-        "Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permiss…",
-        "Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action",
-        "Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session"
-      ]
-    },
-    {
-      "id": "17b7a2b39f098895",
-      "title": "See PR scans in action",
-      "title_zh": "查看 PR 掃描的實際應用",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "published_at": "2026-11-19T00:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 34,
-      "summary": "觀看 PR 掃描的演練，並了解演示者如何在拉取請求工作流程中審查掃描結果。",
-      "highlights": [
-        "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
-      ]
-    },
-    {
-      "id": "a890a236270cc5e3",
-      "title": "Deploying Daybreak Red",
-      "title_zh": "部署黎明紅",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "published_at": "2026-11-19T00:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 28,
-      "summary": "使用 Daybreak Red 探索用於監督安全調查的參考架構，包括安全控制、設定和監控。",
-      "highlights": [
-        "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
       ]
     }
   ]

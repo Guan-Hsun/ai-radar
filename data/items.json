@@ -1,5 +1,190 @@
 [
   {
+    "id": "e1da026728b8fe1c",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+    "published_at": "2026-12-06T01:17:42+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29",
+    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.2026129.8g",
+    "highlights": [
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29"
+    ],
+    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版"
+  },
+  {
+    "id": "ea1ea82aff364a7e",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "published_at": "2026-12-05T22:49:05+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 36,
+    "raw_summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+    "summary": "Pioneer Works 是布魯克林雷德胡克的一個非營利藝術場所，在舉辦 Palantir 假日派對後面臨強烈反對，並被迫道歉。數十位藝術家，包括 DJ Haram 等居民，都公開反對…",
+    "highlights": [
+      "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists,…"
+    ],
+    "title_zh": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對"
+  },
+  {
+    "id": "c8965f9fc3a845c3",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "published_at": "2026-12-05T20:22:40+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 43,
+    "raw_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了顯然引起聯邦安全機構警報的最新研究。",
+    "highlights": [
+      "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    ],
+    "title_zh": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”"
+  },
+  {
+    "id": "5eba77a44ffc04eb",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "published_at": "2026-12-05T19:52:40+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 49,
+    "raw_summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+    "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，表示他們已分別發現了構成網路安全基礎的密碼學的弱點。這些缺陷已融入我們目前密碼系統的數學中。這…",
+    "highlights": [
+      "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into th…"
+    ],
+    "title_zh": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”"
+  },
+  {
+    "id": "a1f1ba25014fd4f5",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+    "published_at": "2026-12-05T18:51:03+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 28,
+    "raw_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "summary": "YouTube 並沒有刪除或完全取消AI產生的音樂。",
+    "highlights": [
+      "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    ],
+    "title_zh": "YouTube 表示將取消訂閱付費中的「全AI」曲目"
+  },
+  {
+    "id": "3fca567d889738f4",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+    "published_at": "2026-12-05T17:26:01+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic",
+    "summary": "Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 Anthropic",
+    "highlights": [
+      "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic"
+    ],
+    "title_zh": "Anthropic 和 OpenAI 關於密碼學最新進展的聯合聲明 - Anthropic"
+  },
+  {
+    "id": "6006ed602d69be6e",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+    "published_at": "2026-12-05T16:45:11+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "summary": "英偉達執行長黃仁勳在閉門國會作證時說「我不記得」138次，「我不知道」122次。",
+    "highlights": [
+      "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    ],
+    "title_zh": "黃仁勳不記得了"
+  },
+  {
+    "id": "9f4c5b3a363371b3",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "published_at": "2026-12-05T14:09:12+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 50,
+    "raw_summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+    "summary": "今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是 Odyssey 的首席執行官，這是一家AI公司，該公司構建了所謂的世界模型，可以控制機器人和其他機械...",
+    "highlights": [
+      "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as…"
+    ],
+    "title_zh": "與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人"
+  },
+  {
+    "id": "4f74d0be62886077",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published_at": "2026-12-05T09:00:00+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 53,
+    "raw_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "summary": "OpenAI 和 Anthropic 報告了一些線上使用的加密技術的弱點，並支援更快地採用 NIST 的後量子標準，該標準不受影響。",
+    "highlights": [
+      "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    ],
+    "title_zh": "OpenAI 和 Anthropic 關於密碼學最新進展的聯合聲明"
+  },
+  {
     "id": "891fb57210df7a8a",
     "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
@@ -61,7 +246,7 @@
       "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
   },
   {
     "id": "d60c96e50bc49186",
@@ -83,6 +268,27 @@
       "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
     ],
     "title_zh": "根據報告 OpenAI 的年化收入徘徊在 $50B"
+  },
+  {
+    "id": "60f5a75573058721",
+    "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits - The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5",
+    "published_at": "2026-12-04T23:03:36+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 71,
+    "raw_summary": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits The Defiant",
+    "summary": "Anthropic 分享 Claude 遺失資料以通知 AI 速度限制挑戰者",
+    "highlights": [
+      "Anthropic Shares Claude Loss Data to Inform AI Speed Limits The Defiant"
+    ],
+    "title_zh": "Anthropic 分享 Claude 損失資料，以提供 AI 速度限制資訊 - The Defiant"
   },
   {
     "id": "8f8f6c91d5e9bb95",
@@ -440,7 +646,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a"
     ],
-    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a"
+    "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261204.gd2d10b90a"
   },
   {
     "id": "94a5ae381b618498",
@@ -1381,7 +1587,7 @@
       "@sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a"
     ],
-    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a"
+    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261203.gd2d10b90a 版"
   },
   {
     "id": "97276f5c115fb4da",
@@ -2939,7 +3145,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261130.g60f8082b1 版"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1"
   },
   {
     "id": "a16376fdc2dab780",
@@ -5326,7 +5532,7 @@
       "fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261123.geecccfcd5...v0.71.0-nightly.20261124.gaafdfdfb5"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261124.gaafdfdfb5"
+    "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261124.gaafdfdfb5"
   },
   {
     "id": "2d8f7043fb6cf84f",
@@ -5350,7 +5556,7 @@
       "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
       "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
     ],
-    "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0"
+    "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本"
   },
   {
     "id": "a3c9028eefd69cfd",
@@ -5654,7 +5860,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5"
+    "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261123.geecccfcd5 版"
   },
   {
     "id": "00d52199bef25f9e",
@@ -5694,7 +5900,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261122.geecccfcd5 版"
+    "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261122.geecccfcd5"
   },
   {
     "id": "1a10f1676d46fc01",
@@ -7365,6 +7571,27 @@
     "title_zh": "Fairwind 計劃 - Google DeepMind"
   },
   {
+    "id": "f01628e078e142ac",
+    "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wODA3NURfTHVDbUZnSE12Q3A0TFpvYjhDLU1rT1NVZ2xmM2Z0VWJPc1ZRM0RVVkpIckh6b0ROcXIxTHgzODZWYV9yekV1dTJiMk1KbkVWcThSeUYxcUpDUy1KZw?oc=5",
+    "published_at": "2026-09-01T18:01:25+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 Anthropic",
+    "summary": "隆重介紹 Claude Fable 5.1 和 Claude Mythos 5.1 Anthropic",
+    "highlights": [
+      "Introducing Claude Fable 5.1 and Claude Mythos 5.1 Anthropic"
+    ],
+    "title_zh": "隆重推出 Claude Fable 5.1 和 Claude Mythos 5.1 - Anthropic"
+  },
+  {
     "id": "c84fd832e18d4024",
     "title": "Developing Enterprise Frontier Safeguards with our customers - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yV1o0ckNzLXpGbEVxUTZqMF96dGlPUXpseUdheWpDS1lrNjRfV2I2aXFOYTJqM2hkSTNrNHU1UTJhZHU5d3hscUlkdGpyajBENkZQbmt3RzFVWEZUSzhWTkxqZ3oxb1FpLTRPOGlB?oc=5",
@@ -7443,6 +7670,26 @@
       "How Claude's text watermarking works Anthropic"
     ],
     "title_zh": "Claude的文字浮水印如何運作 - Anthropic"
+  },
+  {
+    "id": "4f8f42bd0d04ae3f",
+    "title": "Putting sign language AI into users’ hands - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KVXNiQ3JHU1hzMG1la1dyWTRUenFiaF9NelVKYUgxd2RteUhHQWlUSC1FdUtIeFVpTkl1TnAyclE0cUFQclFQVG45M0MtYnkyOXZaMDhaSjNhekV0ZGhWTE84ckdXM3NHcWJHX1MyWGVNTjJ0UktFRXVBZw?oc=5",
+    "published_at": "2026-08-12T07:00:00+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 55,
+    "raw_summary": "Putting sign language AI into users’ hands Google DeepMind",
+    "summary": "將手語AI交到使用者手中 Google DeepMind",
+    "highlights": [
+      "Putting sign language AI into users’ hands Google DeepMind"
+    ],
+    "title_zh": "將手語AI交到使用者手中 - Google DeepMind"
   },
   {
     "id": "f2bb407fadaf059f",
@@ -7791,6 +8038,28 @@
       "Claude for Creative Work Anthropic"
     ],
     "title_zh": "Claude 適用於創意工作 - Anthropic"
+  },
+  {
+    "id": "9d70ae50cdc345ea",
+    "title": "An update on recent Claude Code quality reports - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fbGtBekJzZUdTdWREenUzZnNsOFQwU0VUaFpOM0dOQ25KRUREYnBVbFlWYkVIdk5BWkV2SlZmNnVXMmh2ZkZ3ZTBxNklkMFk5eGFoZy1XZlZBUEJ5ZGhpb2JubU8?oc=5",
+    "published_at": "2026-04-23T07:00:00+00:00",
+    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 79,
+    "raw_summary": "An update on recent Claude Code quality reports Anthropic",
+    "summary": "最近 Claude Code 品質報告的更新 Anthropic",
+    "highlights": [
+      "An update on recent Claude Code quality reports Anthropic"
+    ],
+    "title_zh": "最近 Claude Code 品質報告的更新 - Anthropic"
   },
   {
     "id": "07b13007401f9678",
