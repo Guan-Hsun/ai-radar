@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T03:49:50.079929+08:00",
+  "generated_at": "2026-12-07T15:39:06.244946+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "weekly: synced (https://app.notion.com/p/AI-2026-W50-2026-12-01-2026-12-07-42e5a0b1f314817c9743e6f4ddc50aee)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-07-42f5a0b1f3148123bc49efdf4cf92060)",
   "stats": {
-    "total": 415,
-    "google_ai_pro": 114,
-    "claude_pro": 131,
-    "ai_industry": 170
+    "total": 421,
+    "google_ai_pro": 115,
+    "claude_pro": 133,
+    "ai_industry": 173
   },
   "sources": [
     {
@@ -124,6 +124,14 @@
   ],
   "reports": [
     {
+      "id": "daily-2026-12-07",
+      "type": "daily",
+      "date": "2026-12-07",
+      "title": "📡 AI 更新日報 — 2026-12-07",
+      "filename": "2026-12-07.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-07\"\ndate: 2026-12-07\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-07\n\n> 更新時間：2026-12-07 15:39 (UTC+8)｜🔵 Google AI Pro：**2** 則｜🟠 Claude Pro：**3** 則｜🌐 AI 圈重大資訊：**7** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261207.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-07 09:17 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261207.g8ba1fdb29\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.2026129.\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-06 09:17 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.26g\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 正在花費您的 Tokens 編寫有關其自身的錯誤報告，並且預設情況下它處於開啟狀態 - Notebookcheck](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-07 12:05 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Claude Code is spending your tokens writing bug reports about itself, and it's on by default - Notebookcheck\n- **摘要**：Claude Code 正在花費您的 Tokens 編寫有關其自身的錯誤報告，並且預設在 Notebookcheck 處於開啟狀態\n\n### [OpenAI 和 Anthropic 發現網路密碼學的“弱點”](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)\n- **來源**：The Verge AI ｜ **時間**：2026-12-06 03:52 ｜ **重要度**：49/100 ｜ `開發工具`\n- **原文標題**：OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n- **摘要**：OpenAI 和 Anthropic 發布了一份聯合聲明，表示他們已分別發現了構成網路安全基礎的密碼學的弱點。這些缺陷已融入我們目前密碼系統的數學中。這…\n\n### [OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-06 04:22 ｜ **重要度**：43/100 ｜ `產業動態`\n- **原文標題**：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n- **摘要**：OpenAI 和 Anthropic 發布了一份聯合聲明，討論了顯然引起聯邦安全機構警報的最新研究。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [YouTube 正在取消AI音樂的貨幣化](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)\n- **來源**：The Verge AI ｜ **時間**：2026-12-07 00:21 ｜ **重要度**：50/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：YouTube is demonetizing AI music\n- **摘要**：YouTube 正在其平台上取消AI生成的音樂的貨幣化。在此之前，Tidal 和 Deezer 等其他串流平台已採取措施，從其版稅池中刪除大部分完全由AI產生的音樂。這也是…\n\n### [布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)\n- **來源**：The Verge AI ｜ **時間**：2026-12-06 06:49 ｜ **重要度**：36/100 ｜ `開發工具` `重大發布`\n- **原文標題**：Brooklyn art space faces backlash after hosting Palantir holiday party\n- **摘要**：Pioneer Works 是布魯克林雷德胡克的一個非營利藝術場所，在舉辦 Palantir 假日派對後面臨強烈反對，並被迫道歉。數十位藝術家，包括 DJ Haram 等居民，都公開反對…\n\n### [《週六夜現場》諷刺黃仁勳參議院聽證會的“兩黨喧囂”](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-07 05:03 ｜ **重要度**：28/100 ｜ `重大發布`\n- **原文標題**：SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing\n- **摘要**：這可能是不可避免的。\n\n### [蘋果可以為 AI Agents 建立一個應用程式商店](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)\n- **來源**：The Verge AI ｜ **時間**：2026-12-07 03:11 ｜ **重要度**：24/100 ｜ `開發工具`\n- **原文標題**：Apple could build an App Store for AI agents\n- **摘要**：我們知道蘋果正在競相將 Siri 變成一個完全 Agentic 的AI聊天機器人，並正在努力將其與第三方服務整合。有人猜測這些第三方擴充功能可能會在 App Store 中擁有自己的部分。但是…\n\n### [Vibe-coding 新創公司 Anything 在估值達到 1 億美元一年後關閉了其AI應用程式建構器](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-07 05:42 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation\n- **摘要**：一切都在建議其應用程式建立客戶遷移到競爭對手 Replit。\n\n### [司法部長托德布蘭奇 (Todd Blanche) 認為 Nvidia 沒有犯下任何罪行](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-07 04:29 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Attorney General Todd Blanche doesn’t think Nvidia committed any crimes\n- **摘要**：美國司法部長出現在多個週日新聞節目中為英偉達辯護。\n\n### [Pangram 執行長表示我們“不應該假裝”其AI探測器“絕對可靠”](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-07 00:32 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’\n- **摘要**：就連 Pangram 執行長 Max Spero 也認為，將這家新創公司的AI檢測工具視為「萬無一失」是錯誤的。\n"
+    },
+    {
       "id": "daily-2026-12-06",
       "type": "daily",
       "date": "2026-12-06",
@@ -213,6 +221,94 @@
     }
   ],
   "items": [
+    {
+      "id": "1f1adefee21285f8",
+      "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default - Notebookcheck",
+      "title_zh": "Claude Code 正在花費您的 Tokens 編寫有關其自身的錯誤報告，並且預設情況下它處於開啟狀態 - Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5",
+      "published_at": "2026-12-07T04:05:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 67,
+      "summary": "Claude Code 正在花費您的 Tokens 編寫有關其自身的錯誤報告，並且預設在 Notebookcheck 處於開啟狀態",
+      "highlights": [
+        "Claude Code is spending your tokens writing bug reports about itself, and it's on by default Notebookcheck"
+      ]
+    },
+    {
+      "id": "7ec0d5bc78f62ce1",
+      "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261207.g8ba1fdb29",
+      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261207.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+      "published_at": "2026-12-07T01:17:52+00:00",
+      "source_name": "Gemini CLI Releases",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 85,
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.2026129.",
+      "highlights": [
+        "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29"
+      ]
+    },
+    {
+      "id": "ada9c56cad5a09a2",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_zh": "Vibe-coding 新創公司 Anything 在估值達到 1 億美元一年後關閉了其AI應用程式建構器",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "一切都在建議其應用程式建立客戶遷移到競爭對手 Replit。",
+      "highlights": [
+        "Anything is recommending that its app-building customers migrate to rival Replit."
+      ]
+    },
+    {
+      "id": "a8642312561aa063",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title_zh": "《週六夜現場》諷刺黃仁勳參議院聽證會的“兩黨喧囂”",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "這可能是不可避免的。",
+      "highlights": [
+        "This was probably inevitable."
+      ]
+    },
+    {
+      "id": "506897dade422ccd",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_zh": "司法部長托德布蘭奇 (Todd Blanche) 認為 Nvidia 沒有犯下任何罪行",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "美國司法部長出現在多個週日新聞節目中為英偉達辯護。",
+      "highlights": [
+        "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      ]
+    },
     {
       "id": "2d5f451276cd678e",
       "title": "Apple could build an App Store for AI agents",
@@ -5523,101 +5619,6 @@
       "summary": "Anthropic宣布首次公開發行結束，包括充分行使承銷商增發股份的選擇權，並完成同期定向增發Anthropic",
       "highlights": [
         "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement A…"
-      ]
-    },
-    {
-      "id": "7ad44f990f0c53ef",
-      "title": "Combatting adversarial distillation",
-      "title_zh": "打擊對抗性蒸餾",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "published_at": "2026-11-20T10:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新",
-        "重大發布"
-      ],
-      "score": 52,
-      "summary": "OpenAI 的分層對抗蒸餾方法結合了模型訓練、防護、檢測和實施，以防止能力提取。",
-      "highlights": [
-        "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-      ]
-    },
-    {
-      "id": "8105848ad2ee2ce8",
-      "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261120.gd4cb1713f",
-      "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261120.gd4cb1713f",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261120.gd4cb1713f",
-      "published_at": "2026-11-20T01:12:42+00:00",
-      "source_name": "Gemini CLI Releases",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 85,
-      "summary": "## 更改內容 * 修復（core，CLI）：在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30136 中的 @jesussamuel-byte 替換模板 佔編號：1024242(424242472(472/Q) 新增範本的 107242472(4724274p沒有位字元：熱圖子指令...",
-      "highlights": [
-        "fix(core,cli): preserve literal `$` characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136",
-        "feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30135",
-        "fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30138"
-      ]
-    },
-    {
-      "id": "701a571706ec6c00",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "title_zh": "推出線束轉接器：使您最喜歡的模型適應您的線束，以提高性能和成本",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "模型更新",
-        "重大發布"
-      ],
-      "score": 76,
-      "summary": "來自 Hugging Face Blog 的最新更新（新增功能、功能變更、模型更新、重大發布），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "8145fefb47ff1ca9",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "title_zh": "Hebbia 透過 GPT-6 Astra 看到了金融研究的進步",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "重大發布"
-      ],
-      "score": 70,
-      "summary": "Hebbia 對 GPT-6 Astra 進行了金融研究測試。其預發布評估發現來源覆蓋率、引用相關性和演示品質都有所提高。",
-      "highlights": [
-        "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
-      ]
-    },
-    {
-      "id": "c1a2af93db54bfcf",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "title_zh": "AI可以幫助科學家識別有前途的候選藥物嗎？",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 66,
-      "summary": "MedChemBench 評估AI模型解釋分子結構、實驗證據推理以及早期藥物發現中化合物選擇的能力。",
-      "highlights": [
-        "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
       ]
     }
   ]
