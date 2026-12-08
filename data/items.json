@@ -1,5 +1,368 @@
 [
   {
+    "id": "22a8a23a1477a196",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
+    "published_at": "2026-12-08T10:41:15.432243+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 67,
+    "raw_summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+    "summary": "This post explores an evaluation framework for personal AI health Agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users.開發人員可以利用程式碼 QX00004X000000",
+    "highlights": [
+      "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful si…"
+    ],
+    "title_zh": "用於評估 AI 健康狀況的縱向模擬 Agents"
+  },
+  {
+    "id": "9b744c212d10d1cf",
+    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261208.g1de1add13",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+    "published_at": "2026-12-08T01:25:09+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "## What's Changed\n* chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13",
+    "summary": "## 更改內容 * 雜務（gcp）：在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30629 中使用 @DavidAPierce 的可用更新生命週期標籤來標記取代的沙箱圖像 **https",
+    "highlights": [
+      "chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629",
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13"
+    ],
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261208.g1de1add13"
+  },
+  {
+    "id": "21baa3a3dd6fd4ff",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 20,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "集線器上的後量子 SSH"
+  },
+  {
+    "id": "6459b2c09a4f7a6f",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+    "published_at": "2026-12-07T23:21:34+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 36,
+    "raw_summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "summary": "想要AI為你點一份墨西哥捲餅嗎？ Instinct 和 DoorDash 之間的新合作夥伴關係有望將食品配送自動化提升到一個新的水平。",
+    "highlights": [
+      "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+    ],
+    "title_zh": "Instinct 和 DoorDash 聯手進行 Agent 主導的交付"
+  },
+  {
+    "id": "03ca4b746f60414a",
+    "title": "Claude Code Releases: v2.1.339",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "published_at": "2026-12-07T21:23:46+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix th",
+    "summary": "## 變更內容 - 在 Bedrock、Vertex 和 Foundry 的 `/model` 中新增了 Haiku 5.5 - 在對話繼續進行到與開始時不同的帳戶或組織之前，在終端機中新增了 Prompt，並提供退出、變更登入等選項……",
+    "highlights": [
+      "Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+      "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+      "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#…"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.339"
+  },
+  {
+    "id": "833f21d04afa9e5b",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+    "published_at": "2026-12-07T21:23:35+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 30,
+    "raw_summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "summary": "DeepSeek 表示，它使用 Nvidia 與中國政府之間秘密協議規定的技術於 2024 年訓練前沿 LLM。",
+    "highlights": [
+      "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    ],
+    "title_zh": "英偉達與北京監管機構的秘密協議幫助中國AI實驗室迎頭趕上"
+  },
+  {
+    "id": "f3ce020785b14be6",
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "published_at": "2026-12-07T20:41:43+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+    "summary": "根據彭博社稍早報道，OpenAI、Nvidia、微軟和 Notion 正在支援一項旨在跨平台連接 AI Agents 的新計畫。在周一的公告中，兩家公司承諾採用新的和現有的…",
+    "highlights": [
+      "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, …"
+    ],
+    "title_zh": "Nvidia、微軟和 OpenAI 聯手連接 AI Agents"
+  },
+  {
+    "id": "98e1ae5b267fe231",
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+    "published_at": "2026-12-07T20:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 34,
+    "raw_summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "summary": "新標籤並不表示創作過程中沒有或很少使用AI。",
+    "highlights": [
+      "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    ],
+    "title_zh": "Suno 希望透過新廠牌重新定義AI產生的音樂"
+  },
+  {
+    "id": "36654a01c73b02a1",
+    "title": "Sheets canvas is now available in 28 additional languages",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+    "published_at": "2026-12-07T18:51:31.651000+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 89,
+    "raw_summary": "Earlier this year, we introduced Sheets canvas , a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts. Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Japanese, Korean, Italian, French, German, Chinese Simplified, Dutch, Hebrew, Polish, Turkish, Czech, Indonesian, Malay, Swedish, Danish, Norwegian, Arabic, Finnish, Vietnamese, Ukrainian, Greek, Thai, Romanian, Russian, Catalan, and Hungarian.\nWhen you work with Sheets canvas in one of these languages:\nYou can describe the canvas you want in your preferred language.\nThe canvas is generated in the language of your prompt, including its titles, labels, and controls.\nDates, numbers, and currencies in the canvas follow your spreadsheet’s locale setting.\nYour spreadsheet data appears as-is and is not translated.\nFor example, a sales manager can ask Gemini, in Portuguese, to build an interactive pipeline dashboard, and a project lead can create a kanban board in Japanese. Plus, they can continue to iteratively refine the Sheets canvas with follow-up prompts in their preferred language.\nCreating ",
+    "summary": "今年早些時候，我們推出了 Sheets canvas ，這是由 Gemini 提供支援的功能，可使用簡單的自然語言 Prompts 將電子表格資料轉換為自訂的互動式迷你應用程式。 Sheets 畫布以前提供英文版本，現在...",
+    "highlights": [
+      "Earlier this year, we introduced Sheets canvas , a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language promp…",
+      "When you work with Sheets canvas in one of these languages:",
+      "You can describe the canvas you want in your preferred language."
+    ],
+    "title_zh": "Sheets 畫布現已支援另外 28 種語言"
+  },
+  {
+    "id": "c8d7572b3b797e07",
+    "title": "Anthropic SDK Releases: v2.18.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+    "published_at": "2026-12-07T18:36:26+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "anthropic-sdk-releases",
+    "source_name": "Anthropic SDK Releases",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 69,
+    "raw_summary": "### Features\n* **api:** add plugin_id to organization skills analytics\n* **api:** add policy attestations and eligibility lists to beta user profiles\nThe beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\nAdded: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\nRemoved: trust_grants and its type, external_id and external_user_onboarded_at. Use programs, external_user_details.reference_id and external_user_details.onboarded_at.\nTo read or write policy_attestations, pass the beta value platform-efs-attestation-2026-11-05. Each value is an object, or null to withdraw it. The eligibility list methods send that beta value themselves. Passing user-profiles-2026-08-18 or user-profiles-2026-09-04 returns that older format, which these types do not describe.\n* **api:** add storage_capacity_reached error code on workspaces\n* **api:** add typed errors for the eligibility list methods\n* **api:** add user_profile_ids filter to list work",
+    "summary": "### 功能 * **API:** 將plugin_id 新增至組織技能分析 * **API:** 將策略證明和資格清單新增至 Beta 使用者設定檔 Beta 使用者設定檔資源預設不再傳送 Beta 值，並且具有相同的…",
+    "highlights": [
+      "api:** add plugin_id to organization skills analytics",
+      "api:** add policy attestations and eligibility lists to beta user profiles",
+      "The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollme…"
+    ],
+    "title_zh": "Anthropic SDK 版本：v2.18.0"
+  },
+  {
+    "id": "cc0676b033594f75",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "published_at": "2026-12-07T18:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "google-blog-ai",
+    "source_name": "Google Blog (AI)",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 63,
+    "raw_summary": "Abstract intersecting boxes",
+    "summary": "抽象相交框",
+    "highlights": [
+      "Abstract intersecting boxes"
+    ],
+    "title_zh": "加入 Google 和 Kaggle 的新AI評估密集課程"
+  },
+  {
+    "id": "2be7e5ca0b8cbc12",
+    "title": "View Student Information System assignment grades in Google Classroom analytics",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html",
+    "published_at": "2026-12-07T16:19:57.680000+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 51,
+    "raw_summary": "Building on existing OneRoster Student Information System (SIS) integrations in Google Classroom —which let educators import class rosters, co-teachers, grading categories, and grading periods, as well as export grades—Classroom can now automatically import assignment and grade data from supported SIS partners into Classroom analytics. Previously, Classroom analytics only reflected activity completed inside Classroom. With this update, educators can view imported SIS assignment names, categories, and scores alongside Classroom data, including assignments graded outside of Classroom.\nBecause many assignments—such as paper tests, in-class labs, or scores from other tools—are graded directly in a school's Student Information System rather than in Classroom, teachers often have to switch between tools to see how students are doing. Bringing SIS assignment grades into Classroom saves educators time and reduces the manual work of pulling student performance data together across platforms to gain a fuller picture of student progress in one place.\nClass analytics page: View a dedicated SIS average grade scorecard and use the adjustable Average grade column header in the course table to tog",
+    "summary": "以 Google Classroom 中現有的 OneRoster 學生資訊系統 (SIS) 集成為基礎，教育工作者可以導入班級名冊、合作教師、評分類別和評分週期以及導出成績，Classroom 現在可以…",
+    "highlights": [
+      "Building on existing OneRoster Student Information System (SIS) integrations in Google Classroom —which let educators import class rosters, co-teachers, grading categories, and gra…",
+      "Because many assignments—such as paper tests, in-class labs, or scores from other tools—are graded directly in a school's Student Information System rather than in Classroom, teach…",
+      "Class analytics page: View a dedicated SIS average grade scorecard and use the adjustable Average grade column header in the course table to tog"
+    ],
+    "title_zh": "在 Google 課堂分析中查看學生資訊系統作業成績"
+  },
+  {
+    "id": "82cf5b14455a2aed",
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+    "published_at": "2026-12-07T15:47:33+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "summary": "OpenAI 尋求駁回 Tumbler Ridge 學校槍擊案訴訟，並否認承擔法律責任。幾天前，一名聯邦法官拒絕了其密封 ChatGPT 談話摘錄的請求。",
+    "highlights": [
+      "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversatio…"
+    ],
+    "title_zh": "由於法官拒絕封存 ChatGPT 對話，OpenAI 尋求駁回校園槍擊訴訟"
+  },
+  {
+    "id": "72eab7241cc3a7bd",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+    "published_at": "2026-12-07T14:09:15+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "summary": "特斯拉表示，它也將解散為處理合併而成立的特別委員會。",
+    "highlights": [
+      "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+    ],
+    "title_zh": "特斯拉和 SpaceX 因估值分歧取消合併"
+  },
+  {
+    "id": "6f52ac64f0c728ac",
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 70,
+    "raw_summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "summary": "Cohere的Transcription模型有一個清理語音的模式，適合聽寫。",
+    "highlights": [
+      "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+    ],
+    "title_zh": "Cohere 更新其開源轉錄模型，推出 Nano 版本"
+  },
+  {
+    "id": "4a87cae74290aa36",
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+    "published_at": "2026-12-07T13:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 34,
+    "raw_summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "summary": "QIZ Security 正在研究線上安全中無所不在但經常被忽視的部分：加密。",
+    "highlights": [
+      "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+    ],
+    "title_zh": "QIZ Security 籌集了 1900 萬美元的 A 輪融資，承諾在網路焦慮時期提供更好的加密技術"
+  },
+  {
+    "id": "f080be85b31937b5",
+    "title": "Gemini CLI Releases: Release v0.72.1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+    "published_at": "2026-12-07T09:17:40+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "## What's Changed\n* fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1",
+    "summary": "## 更改內容 * 修復（補丁）：cherry-pick d2d10b9 到 release/v0.72.0-pr-30415 來修補版本 v0.72.0 並由 @Gemini-CLI-robot 創建版本 0.72.1 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30593 **完整變更日誌**：...",
+    "highlights": [
+      "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/p…",
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1"
+    ],
+    "title_zh": "Gemini CLI 版本： v0.72.1"
+  },
+  {
     "id": "1f1adefee21285f8",
     "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default - Notebookcheck",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5",
@@ -41,6 +404,24 @@
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29"
     ],
     "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261207.g8ba1fdb29"
+  },
+  {
+    "id": "d46886757902f8d6",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 20,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "現在就為所有人提供安全帶轉接器！"
   },
   {
     "id": "ada9c56cad5a09a2",
@@ -475,6 +856,26 @@
       "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
     ],
     "title_zh": "台積電為亞利桑那州工廠增資 100B 美元，因為每個人都渴望晶片"
+  },
+  {
+    "id": "1157ce15155ee67a",
+    "title": "Welcome to the age of AI paranoia",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "published_at": "2026-12-04T21:47:34+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 28,
+    "raw_summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+    "summary": "好萊塢越來越接受AI，但許多人已經明確表示，他們不會支援以任何方式使用機器生成資產的娛樂，這可能是為什麼許多工作室不公開何時使用...",
+    "highlights": [
+      "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably wh…"
+    ],
+    "title_zh": "歡迎來到AI偏執時代"
   },
   {
     "id": "650adfef360907d5",
@@ -2235,6 +2636,26 @@
     "title_zh": "OpenAI 剛剛將 Dots 的成本每月降低了 80 美元"
   },
   {
+    "id": "8d0c7aa0d2cc4073",
+    "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+    "published_at": "2026-12-02T14:00:05+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 57,
+    "raw_summary": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI About Amazon",
+    "summary": "AWS 和 Anthropic 擴大合作夥伴關係，幫助更多組織擴大 AI 的使用 關於 Amazon",
+    "highlights": [
+      "AWS and Anthropic extend partnership to help even more organizations expand their use of AI About Amazon"
+    ],
+    "title_zh": "AWS 和 Anthropic 擴大合作夥伴關係，幫助更多組織擴大AI的使用 - 關於亞馬遜"
+  },
+  {
     "id": "9c24255ea816555a",
     "title": "AWS is making Anthropic Claude available on-premises for the first time",
     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
@@ -3310,7 +3731,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1"
+    "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261130.g60f8082b1"
   },
   {
     "id": "a16376fdc2dab780",
@@ -5697,7 +6118,7 @@
       "fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261123.geecccfcd5...v0.71.0-nightly.20261124.gaafdfdfb5"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261124.gaafdfdfb5"
+    "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261124.gaafdfdfb5 版"
   },
   {
     "id": "2d8f7043fb6cf84f",
@@ -7532,6 +7953,26 @@
       "Anthropic files S-1 with the SEC for proposed initial public offering Anthropic"
     ],
     "title_zh": "Anthropic 向 SEC 提交 S-1 擬議首次公開發行 - Anthropic"
+  },
+  {
+    "id": "e26c876f440b032f",
+    "title": "Donating Agent Skills to the Agentic AI Foundation - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
+    "published_at": "2026-10-22T07:00:00+00:00",
+    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 63,
+    "raw_summary": "Donating Agent Skills to the Agentic AI Foundation Anthropic",
+    "summary": "向 Agentic AI基金會捐贈 Agent 技能 Anthropic",
+    "highlights": [
+      "Donating Agent Skills to the Agentic AI Foundation Anthropic"
+    ],
+    "title_zh": "向 Agentic AI基金會捐贈 Agent 技能 - Anthropic"
   },
   {
     "id": "2c00c6806dedca59",
