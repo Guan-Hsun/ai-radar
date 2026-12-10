@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T18:54:44.749616+08:00",
+  "generated_at": "2026-12-10T22:07:20.706611+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-09-4315a0b1f314819aa01dc98baf43867c)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-10-4325a0b1f3148155a50ee7fd543172a5)",
   "stats": {
-    "total": 496,
-    "google_ai_pro": 136,
-    "claude_pro": 152,
-    "ai_industry": 208
+    "total": 535,
+    "google_ai_pro": 143,
+    "claude_pro": 157,
+    "ai_industry": 235
   },
   "sources": [
     {
@@ -61,9 +61,9 @@
       "id": "claude-pro-updates-news",
       "name": "Claude Pro Feature Updates",
       "category": "claude_pro",
-      "status": "ok",
-      "fetched": 15,
-      "error": ""
+      "status": "error",
+      "fetched": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "claude-code-releases",
@@ -123,6 +123,14 @@
     }
   ],
   "reports": [
+    {
+      "id": "daily-2026-12-10",
+      "type": "daily",
+      "date": "2026-12-10",
+      "title": "📡 AI 更新日報 — 2026-12-10",
+      "filename": "2026-12-10.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-10\"\ndate: 2026-12-10\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-10\n\n> 更新時間：2026-12-10 22:07 (UTC+8)｜🔵 Google AI Pro：**10** 則｜🟠 Claude Pro：**5** 則｜🌐 AI 圈重大資訊：**26** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [宣布推出適用於 Kotlin 2.0 的 ADK：基於圖形的工作流程和適用於 JVM 的生產就緒型 Agents](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-10 22:07 ｜ **重要度**：100/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM\n- **摘要**：適用於 Kotlin 2.0 的 Agent 開發套件 (ADK) 透過慣用的 Kotlin DSL、類型化函數節點、ClassifierNode 路由、宣告式重試和人機互動檢查點，將基於圖形的工作流程編排引入 JVM。旁邊…\n\n### [使用符合資格的編碼 Agents 嘗試您的 Google AI Ultra 計劃](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-10 06:30 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Try your Google AI Ultra plan in eligible coding agents\n- **摘要**：最小的編輯橫幅顯示 Gemini 與 Google AI Ultra 一起火花，使用 Gemini 4 直接參與編碼 Agents 行，以及用於 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 的晶片。\n\n### [在管理控制台的 Gemini 報告儀表板中查看 Gemini Notebook 使用量指標](http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-09 23:20 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `重大發布`\n- **原文標題**：View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console\n- **摘要**：Google Workspace 管理員現在可以在管理控制台的 Gemini 報告儀表板中存取 Gemini Notebook 的使用指標，從而更深入地了解 Gemini Notebook 如何在其組織中採用和使用。\n\n### [利用 MedGemma 2 將健康AI帶到邊緣](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Health AI to the Edge with MedGemma 2\n- **摘要**：MedGemma 2 E4B 現已可用於 Google AI Edge，使開發人員能夠透過混合精度 INT4 量化（~4-5 GB 活動 RAM）100% 離線運行多模式、支援工具的健康 AI 模型。開發人員可以使用...快速建立原型\n\n### [谷歌正在推出適用於工作的 Gemini AI Agent](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)\n- **來源**：The Verge AI ｜ **時間**：2026-12-09 10:28 ｜ **重要度**：89/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Google is rolling out its Gemini AI agent for work\n- **摘要**：Google現在正在全球推出 Gemini Agent，這是一款以工作為中心的 AI Agent，可以完成 Google Workspace 產品和 Slack 等其他互聯服務內的任務，並且它還宣佈人們將能夠…\n\n### [Gemini CLI 發佈：發佈 v0.75.0-nightly.20261210.g35ffa2f5c](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-10 09:25 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.75.0-nightly.20261210.g35ffa2f5c\n- **摘要**：## 更改內容 * 雜務（發佈）：將版本提升至 0.75.0-nightly.20261208.g47337ee16，由 @Gemini-CLI-robot 在 https://GitHub.com/google-QGemini-robot 在 https://GitHub.com/google-QQX000X/QCQ/Q.30052X/p的更改日誌v0.74.0-preview.0 由 @Gemini-CLI-robot 在 https://GitHub...\n\n### [確保機器對機器存取 Gemini Enterprise Agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Securing machine-to-machine access to Gemini Enterprise agents\n- **摘要**：本文介紹如何使用兩層 Cloud IAM 架構來實施最低權限隔離，以確保對 Gemini Enterprise Agents 的機器對機器存取的安全。它概述了三種無密鑰身份驗證模式 - Direct Google Identity，…\n\n### [在 Ironwood (TPU v7x) 上使用 JAX 和 XLA 優化啟動注意力](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)\n- **摘要**：這篇文章探討如何使用標準 JAX 原語和目標 XLA 編譯器協同設計（而不是自訂低階核心）來最佳化 Ironwood (TPU v7x) 上的 Splash Attention。透過利用聲明性佈局約束，使用者引導...\n\n### [我們正在為政策制定者共同設計AI研究助理。](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-10 01:00 ｜ **重要度**：57/100 ｜ `產業動態`\n- **原文標題**：We’re co-designing an AI research assistant for policymakers.\n- **摘要**：谷歌正在共同設計AI助理Policy Compass，幫助政策制定者測試南非的政策草案。獲取詳細資訊。\n\n### [Google AI Edge Gallery 中的裝置端結構化決策](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：55/100 ｜ `開發工具`\n- **原文標題**：On-device structured decisions in Google AI Edge Gallery\n- **摘要**：了解如何使用 ML Kit 和 MediaPipe 任務在幾毫秒內運行單遍、設備上結構化決策（布林、選擇和分數）。探索 Google AI Edge Gallery 中的即時 AI Dino Run 和 Photo Check 互動展示，以…\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-10 04:25 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.341\n- **摘要**：## 更改內容 - 新增了 `customHeadersHelper`，這是一個將 HTTP 標頭添加到模型請求的命令的設置，適用於需要短期 Token 的網關 - 修復了當 `\"defaultMode\": \"default\"` 處於…時以自動模式啟動的會話。\n\n### [Anthropic SDK 版本：v2.19.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-10 02:49 ｜ **重要度**：85/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Anthropic SDK Releases: v2.19.0\n- **摘要**：### 功能 * **API：** 新增非同步工具和託管 Agents 自訂工具策略 在工具結果、「wait_20261101」工具和「capability.async_tools」上新增「status」。託管 Agents 在會話和部署上獲得“async_tools”，並且...\n\n### [在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 - NDTV](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1k1X2l6UU0wSFdOQnQ1TjJ0anBlV09xRHlCZlJoeENlT05QaGtHeElGcFp5WnYtTDFra292VGl0ODdDaHpONU9CTkFSZGFXazB3V1d0LTQ0dnFzYk11Tk9EZGRVOUZKXzhQc2Q1MlNqcGgtUlZ0ZVE5UHdpZmF0cUpFX1hKbVdWLTAtbnU3MElWbEtJZ0RMb01VMjd1MmFDTks2cHpzU2RURmtNYzljR2JuR2pld9IBvgFBVV95cUxNUGt1S2NhRkE0bHdvQkN0Si10QXRXSGw5alpUNFhWQ1V3NkJ2ZVIwbWRJMFlmYkVrT3dmclZnekdtWk9McHVNZ1c4NGZqelRqYWhjcUVxSUJaUks3XzBiX3dhc2RyUkE1TEVOWW91SWJ4UUx1VHFpUk5iR1A5Vi1udW5PWm0xZ0l3cWJkOTgwa3NBa2tNeDBXaHpzY2s5QkVnb2p5M2RqSzhXWEo2bGkwbHpwTUlFSFRla3Bpc2Zn?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 16:52 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic Limits Claude On Cryptography Tasks Amid Growing AI Safety Concerns - NDTV\n- **摘要**：在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 NDTV\n\n### [現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密方法 - BitKE](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEJkWk8zS1pHZ2lUYmtqbVljSDBaZzVXMDk5cnlKTFVFNThVdmk3RG8tRVZkN2NTUTRUOVM0MzQyd3VCOHNJT2JhNmFvQk9zM3cwem5DTWRzaEg0SkhCX0NsbGtGU2U4eFF3N2xEQ2lmdDluUlhuQy1CMnRKLVRmVi1R?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 13:00 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：REALITY CHECK | Anthropic Bars Claude From Developing Methods to Break Widely Used Encryption - BitKE\n- **摘要**：現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密的方法 BitKE\n\n### [Claude 的新探索頁面將讓您找到同事創建的 Artifacts](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 03:00 ｜ **重要度**：61/100 ｜ `模型更新`\n- **原文標題**：Claude’s new explore page will let you find artifacts created by your colleagues\n- **摘要**：Anthropic 也發布了公共 Artifacts 的精選頁面。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [馬自達和 OpenAI 如何透過 Astra 重新思考汽車設計](https://openai.com/index/mazda-openai-automotive-design-astra)\n- **來源**：OpenAI News ｜ **時間**：2026-12-10 00:00 ｜ **重要度**：58/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：How Mazda and OpenAI are rethinking automotive design with Astra\n- **摘要**：馬自達和 OpenAI 探索 AI Agents 的汽車設計，利用模擬來測試碰撞部件、改善空氣動力學並為未來的研究提供資訊。\n\n### [X 前產品主管推出了名為 Foil 的信任基礎設施新創公司](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 06:26 ｜ **重要度**：56/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：Former product chief at X launches trust infrastructure startup called Foil\n- **摘要**：隨著 Agents 越來越融入數位生活流程，一家新的新創公司致力於幫助公司區分好機器人和壞機器人。\n\n### [World Mechanics 斥資 3000 萬美元啟動，旨在深入研究為機器人提供動力的AI](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 05:17 ｜ **重要度**：56/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：World Mechanics launches with $30 million to peer inside the AI that powers robots\n- **摘要**：Neolab 表示，它將深入神經網絡，了解生成式AI如何理解物理世界。\n\n### [紐約州州長表示，她在AI的幫助下進行了「500多項」改革](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)\n- **來源**：The Verge AI ｜ **時間**：2026-12-09 19:21 ｜ **重要度**：46/100 ｜ `功能變更` `重大發布`\n- **原文標題**：New York governor says she made ‘over 500’ reforms with the help of AI\n- **摘要**：紐約州州長凱西·霍赫爾 (Kathy Hochul) 週三宣布了數十個州機構的數百項監管改革和變革，作為利用人工智能削減繁文縟節的全面努力的一部分，更多變革即將到來…\n\n### [AI用了多少水和電？](https://openai.com/index/how-much-water-and-electricity-does-ai-use)\n- **來源**：OpenAI News ｜ **時間**：2026-12-09 17:00 ｜ **重要度**：46/100 ｜ `功能變更` `開發工具`\n- **原文標題**：How much water and electricity does AI use?\n- **摘要**：新研究估算了用於回答 ChatGPT 和 Codex 查詢的能源、水和排放量。探索研究結果、方法和局限性。\n\n### [我戴了一週谷歌新潮的AI眼鏡](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on)\n- **來源**：The Verge AI ｜ **時間**：2026-12-10 21:03 ｜ **重要度**：44/100 ｜ `模型更新` `開發工具`\n- **原文標題**：I wore Google’s trendy new AI glasses for a week\n- **摘要**：本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與 Gemini 聊天。 AI助理透過我頭上的Android XR眼鏡監聽，推薦了附近的幾家咖啡店…\n\n### [隨著 Google 推出 AI Agent“迷你”，Meta 的 Muse 也登陸 Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 01:50 ｜ **重要度**：44/100 ｜ `新增功能` `開發工具`\n- **原文標題**：As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n- **摘要**：此次擴展將使 Muse 以一種他們已經熟悉的形式（訊息應用程式）呈現在更多人面前，而不是要求他們只是為了運行AI助理而下載單獨的應用程式。\n\n### [參議員霍利提出了一項資料中心暫停法案，這是共和黨人的第一個法案](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 04:53 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Senator Hawley introduces a data center moratorium bill, the first from a Republican\n- **摘要**：中期選舉證明資料中心在選民中多麼不受歡迎，共和黨議員可能面臨更大的選民壓力。\n"
+    },
     {
       "id": "daily-2026-12-09",
       "type": "daily",
@@ -238,6 +246,596 @@
   ],
   "items": [
     {
+      "id": "11485689ae88f293",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "title_zh": "宣布推出適用於 Kotlin 2.0 的 ADK：基於圖形的工作流程和適用於 JVM 的生產就緒型 Agents",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+      "published_at": "2026-12-10T14:07:22.074235+00:00",
+      "source_name": "Google Developers Blog",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "模型更新",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 100,
+      "summary": "適用於 Kotlin 2.0 的 Agent 開發套件 (ADK) 透過慣用的 Kotlin DSL、類型化函數節點、ClassifierNode 路由、宣告式重試和人機互動檢查點，將基於圖形的工作流程編排引入 JVM。旁邊…",
+      "highlights": [
+        "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarat…"
+      ]
+    },
+    {
+      "id": "68e169364fed64d1",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "title_zh": "我戴了一週谷歌新潮的AI眼鏡",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "published_at": "2026-12-10T13:03:26+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 44,
+      "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與 Gemini 聊天。 AI助理透過我頭上的Android XR眼鏡監聽，推薦了附近的幾家咖啡店…",
+      "highlights": [
+        "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR …"
+      ]
+    },
+    {
+      "id": "338c4c1d8c84edad",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "title_zh": "Palantir 校友押注AI編碼工具錯過了什麼，估值達到 1.35B 美元",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "隨著投資者加倍投資AI驅動的企業軟體現代化，Conduct 的估值在不到六個月的時間內飆升了 4.5 倍。",
+      "highlights": [
+        "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+      ]
+    },
+    {
+      "id": "83f53d7fcbd43b0d",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "title_zh": "QVAC TranscribePsy2：更準確的多語言語音識別，從手機到 GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 20,
+      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "9e655c04bfdaf78b",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "title_zh": "Carl Pei 表示，沒有什麼計劃比AI穿戴裝置的挑戰者更重要",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "重大發布"
+      ],
+      "score": 40,
+      "summary": "Pei 表示，Nothing 在其流程中還不是一家AI本土公司，他希望它能更快發展。",
+      "highlights": [
+        "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+      ]
+    },
+    {
+      "id": "d8bf73cef72f4d5f",
+      "title": "Gemini CLI Releases: Release v0.75.0-nightly.20261210.g35ffa2f5c",
+      "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261210.g35ffa2f5c",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "published_at": "2026-12-10T01:25:41+00:00",
+      "source_name": "Gemini CLI Releases",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 85,
+      "summary": "## 更改內容 * 雜務（發佈）：將版本提升至 0.75.0-nightly.20261208.g47337ee16，由 @Gemini-CLI-robot 在 https://GitHub.com/google-QGemini-robot 在 https://GitHub.com/google-QQX000X/QCQ/Q.30052X/p的更改日誌v0.74.0-preview.0 由 @Gemini-CLI-robot 在 https://GitHub...",
+      "highlights": [
+        "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+        "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
+        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
+      ]
+    },
+    {
+      "id": "89f3a849866f862a",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title_zh": "英偉達剛剛就其業務問題發布了一系列新警告",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "published_at": "2026-12-10T00:38:14+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 34,
+      "summary": "英偉達的官方 10-Q 報告充滿了對其業務問題的警告和承認，從出口合規性到中國銷售，再到 Neocloud 問題。",
+      "highlights": [
+        "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+      ]
+    },
+    {
+      "id": "361e2de483d07cc4",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "title_zh": "歐盟AI辦公室有害操縱評估的開放、標準化報告",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 20,
+      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "55fc62274a1356a0",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title_zh": "OpenAI 表示 ChatGPT 對涉及他人「暴力風險」的對話採取了新的干預措施",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published_at": "2026-12-09T23:19:04+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 34,
+      "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保護措施，以乾預「對暴力表現出持續且令人擔憂的興趣」的對話，包括自動聊天警告、結束對話和暫停使用者帳戶存取。它聲稱…",
+      "highlights": [
+        "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending con…"
+      ]
+    },
+    {
+      "id": "e472e806ce2378d4",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "title_zh": "使用符合資格的編碼 Agents 嘗試您的 Google AI Ultra 計劃",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "source_name": "Google Blog (AI)",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 100,
+      "summary": "最小的編輯橫幅顯示 Gemini 與 Google AI Ultra 一起火花，使用 Gemini 4 直接參與編碼 Agents 行，以及用於 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 的晶片。",
+      "highlights": [
+        "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, …"
+      ]
+    },
+    {
+      "id": "f48466bfe411d04b",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "title_zh": "X 前產品主管推出了名為 Foil 的信任基礎設施新創公司",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "published_at": "2026-12-09T22:26:39+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 56,
+      "summary": "隨著 Agents 越來越融入數位生活流程，一家新的新創公司致力於幫助公司區分好機器人和壞機器人。",
+      "highlights": [
+        "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+      ]
+    },
+    {
+      "id": "98e9787837f4dbf7",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "title_zh": "紅杉、Index、a16z 審核後，AI藥物發現新創公司 Valkai 估值達到 1.5B 美元",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "published_at": "2026-12-09T22:19:32+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "Valkai 是一家由 29 歲的 Vignesh Rajendran 經營的新創公司，週三宣布了 B 輪融資，這家成立近兩年的公司估值為 15 億美元。",
+      "highlights": [
+        "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+      ]
+    },
+    {
+      "id": "bb12f834999737dc",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "title_zh": "Nvidia 將首席執行官黃仁勳 (Jensen Huang) 的薪水降至 1 美元",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "published_at": "2026-12-09T21:48:56+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "在周三收盤後提交的 8-K 通知中，該公司宣布執行長黃仁勳的工資將在本財年結束前降至 1 美元。",
+      "highlights": [
+        "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+      ]
+    },
+    {
+      "id": "609f9e5f02005efe",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "title_zh": "World Mechanics 斥資 3000 萬美元啟動，旨在深入研究為機器人提供動力的AI",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+      "published_at": "2026-12-09T21:17:22+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 56,
+      "summary": "Neolab 表示，它將深入神經網絡，了解生成式AI如何理解物理世界。",
+      "highlights": [
+        "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+      ]
+    },
+    {
+      "id": "3feca6c9463e9828",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "title_zh": "參議員霍利提出了一項資料中心暫停法案，這是共和黨人的第一個法案",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+      "published_at": "2026-12-09T20:53:13+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "重大發布"
+      ],
+      "score": 42,
+      "summary": "中期選舉證明資料中心在選民中多麼不受歡迎，共和黨議員可能面臨更大的選民壓力。",
+      "highlights": [
+        "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+      ]
+    },
+    {
+      "id": "4c4af2f7b88d62ce",
+      "title": "Claude Code Releases: v2.1.341",
+      "title_zh": "Claude Code 版本：v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "published_at": "2026-12-09T20:25:55+00:00",
+      "source_name": "Claude Code Releases",
+      "category": "claude_pro",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 100,
+      "summary": "## 更改內容 - 新增了 `customHeadersHelper`，這是一個將 HTTP 標頭添加到模型請求的命令的設置，適用於需要短期 Token 的網關 - 修復了當 `\"defaultMode\": \"default\"` 處於…時以自動模式啟動的會話。",
+      "highlights": [
+        "Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode",
+        "Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code"
+      ]
+    },
+    {
+      "id": "0de491219cfa48d4",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "title_zh": "AI的傑文斯悖論可能正在失去動力",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+      "published_at": "2026-12-09T20:04:30+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "Citadel 證券和企業支出平台 Ramp 的最新研究表明，AI的傑文斯悖論（證明了AI基礎設施支出熱潮的合理性）正開始出現裂痕。",
+      "highlights": [
+        "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show…"
+      ]
+    },
+    {
+      "id": "28093f77227eb7cb",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小語言模型可以在 24 小時內建立什麼",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 32,
+      "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "30f88ba2883c0dd4",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "title_zh": "Claude 的新探索頁面將讓您找到同事創建的 Artifacts",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 61,
+      "summary": "Anthropic 也發布了公共 Artifacts 的精選頁面。",
+      "highlights": [
+        "Anthropic is also releasing a curated page of public artifacts."
+      ]
+    },
+    {
+      "id": "3774a79705a1a522",
+      "title": "Anthropic SDK Releases: v2.19.0",
+      "title_zh": "Anthropic SDK 版本：v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "published_at": "2026-12-09T18:49:16+00:00",
+      "source_name": "Anthropic SDK Releases",
+      "category": "claude_pro",
+      "tags": [
+        "新增功能",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 85,
+      "summary": "### 功能 * **API：** 新增非同步工具和託管 Agents 自訂工具策略 在工具結果、「wait_20261101」工具和「capability.async_tools」上新增「status」。託管 Agents 在會話和部署上獲得“async_tools”，並且...",
+      "highlights": [
+        "api:** add async tools and Managed Agents custom tool policies",
+        "Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on c…",
+        "api:** add Claude Tag Bundle repositories and plugins endpoints"
+      ]
+    },
+    {
+      "id": "d20655e32f2d49c9",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "title_zh": "馬修·普林斯 (Matthew Prince) 的安全警告將 X 變成了加密貨幣與 Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "published_at": "2026-12-09T18:20:18+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "Cloudflare 執行長 Matthew Prince 在 X 上引發了一場軒然大波，在含糊地暗示比特幣的安全缺陷後，加密社群開始反對他。週二，Prince 引用了 X 使用者 Sami Ferahi 的言論。 Ferahi 猛烈抨擊比特幣…",
+      "highlights": [
+        "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-p…"
+      ]
+    },
+    {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "title_zh": "OpenAI 和 Moonshot 合作推出早期介入措施，幫助預防與暴力相關的傷害",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能"
+      ],
+      "score": 40,
+      "summary": "了解 OpenAI 和 Moonshot 如何透過聊天內警告和臨時帳戶暫停來加強 ChatGPT 保障措施，以幫助防止與暴力相關的傷害。",
+      "highlights": [
+        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      ]
+    },
+    {
+      "id": "1e8021788ceb06ab",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "title_zh": "隨著 Google 推出 AI Agent“迷你”，Meta 的 Muse 也登陸 Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+      "published_at": "2026-12-09T17:50:19+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具"
+      ],
+      "score": 44,
+      "summary": "此次擴展將使 Muse 以一種他們已經熟悉的形式（訊息應用程式）呈現在更多人面前，而不是要求他們只是為了運行AI助理而下載單獨的應用程式。",
+      "highlights": [
+        "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate applicatio…"
+      ]
+    },
+    {
+      "id": "a6b2de52473f39c3",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "title_zh": "ChatGPT 再次成為 Apple 在美國下載次數最多的免費 iPhone 應用程式",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+      "published_at": "2026-12-09T17:47:47+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 30,
+      "summary": "緊隨 ChatGPT 之後的是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。",
+      "highlights": [
+        "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+      ]
+    },
+    {
+      "id": "b9e09f93b3e03c7e",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "title_zh": "向後量子密碼學的過渡緊迫但令人困惑",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "published_at": "2026-12-09T17:34:17+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "網路的安全性大部分都基於這樣的假設：某些數學問題太難解決。但在美國國家安全局發布關於需要「立即加速向後量子過渡的指導意見」之間…",
+      "highlights": [
+        "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"i…"
+      ]
+    },
+    {
+      "id": "43db9794c5546acd",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "title_zh": "喚醒的 Agents：CUGA 如何聆聽、行動和報告",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 38,
+      "summary": "來自 Hugging Face Blog 的最新更新（開發工具、重大發布），點擊原文查看完整內容。",
+      "highlights": []
+    },
+    {
+      "id": "ab54aee8fed58cfb",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "title_zh": "我們正在為政策制定者共同設計AI研究助理。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "source_name": "Google Blog (AI)",
+      "category": "google_ai_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 57,
+      "summary": "谷歌正在共同設計AI助理Policy Compass，幫助政策制定者測試南非的政策草案。獲取詳細資訊。",
+      "highlights": [
+        "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+      ]
+    },
+    {
+      "id": "51b09aa52f2b38ee",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "title_zh": "將Fig 出售給亞馬遜的創辦人籌集了 4,100 萬美元，為企業帶來振動編碼",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "Hercules 在 General Catalyst 和 a16z 的支援下，旨在幫助企業用AI產生的自訂應用程式取代現成的軟體。",
+      "highlights": [
+        "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+      ]
+    },
+    {
+      "id": "f7f304ddc43b4d55",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "title_zh": "億萬富翁投資者 Chamath Palihapitiya 押注亞利桑那州將成為下一個AI資料中心熱點",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+      "published_at": "2026-12-09T16:30:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 36,
+      "summary": "Chamath Palihapitiya 和 Anita Verma-Lallian 投入數億美元押注亞利桑那州成為下一個AI基礎設施中心，因為電力限制和社區反對威脅著全國資料中心的發展。",
+      "highlights": [
+        "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition thre…"
+      ]
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title_zh": "馬自達和 OpenAI 如何透過 Astra 重新思考汽車設計",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 58,
+      "summary": "馬自達和 OpenAI 探索 AI Agents 的汽車設計，利用模擬來測試碰撞部件、改善空氣動力學並為未來的研究提供資訊。",
+      "highlights": [
+        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      ]
+    },
+    {
+      "id": "27effc56dbe5387d",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "title_zh": "AgentPhone 籌集 450 萬美元，為 AI Agents 提供自己的電話號碼",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 24,
+      "summary": "這家由 YC 支援的新創公司允許 AI Agents 註冊電話號碼並跨多個訊息平台進行通訊。",
+      "highlights": [
+        "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+      ]
+    },
+    {
+      "id": "ebb4ac3ba1c166ce",
+      "title": "View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console",
+      "title_zh": "在管理控制台的 Gemini 報告儀表板中查看 Gemini Notebook 使用量指標",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+      "published_at": "2026-12-09T15:20:31.076000+00:00",
+      "source_name": "Google Workspace Updates",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "模型更新",
+        "重大發布"
+      ],
+      "score": 100,
+      "summary": "Google Workspace 管理員現在可以在管理控制台的 Gemini 報告儀表板中存取 Gemini Notebook 的使用指標，從而更深入地了解 Gemini Notebook 如何在其組織中採用和使用。",
+      "highlights": [
+        "Google Workspace administrators can now access usage metrics for Gemini Notebook in the Gemini reports dashboard in the Admin console, providing greater insights into how Gemini No…",
+        "Gemini Notebook usage metrics in the ‘Org-level usage’ section of Gemini reports in the Admin console",
+        "Additional details"
+      ]
+    },
+    {
+      "id": "0258b8176010c1c1",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "title_zh": "紐約州州長表示，她在AI的幫助下進行了「500多項」改革",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "published_at": "2026-12-09T11:21:14+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "重大發布"
+      ],
+      "score": 46,
+      "summary": "紐約州州長凱西·霍赫爾 (Kathy Hochul) 週三宣布了數十個州機構的數百項監管改革和變革，作為利用人工智能削減繁文縟節的全面努力的一部分，更多變革即將到來…",
+      "highlights": [
+        "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using …"
+      ]
+    },
+    {
       "id": "6ab7b7c8c0c1d792",
       "title": "On-device structured decisions in Google AI Edge Gallery",
       "title_zh": "Google AI Edge Gallery 中的裝置端結構化決策",
@@ -312,6 +910,24 @@
       ]
     },
     {
+      "id": "d07834eb3d561c92",
+      "title": "How much water and electricity does AI use?",
+      "title_zh": "AI用了多少水和電？",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "source_name": "OpenAI News",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 46,
+      "summary": "新研究估算了用於回答 ChatGPT 和 Codex 查詢的能源、水和排放量。探索研究結果、方法和局限性。",
+      "highlights": [
+        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      ]
+    },
+    {
       "id": "1b70c9da04c56cef",
       "title": "Anthropic Limits Claude On Cryptography Tasks Amid Growing AI Safety Concerns - NDTV",
       "title_zh": "在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 - NDTV",
@@ -345,6 +961,26 @@
       "summary": "現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密的方法 BitKE",
       "highlights": [
         "REALITY CHECK | Anthropic Bars Claude From Developing Methods to Break Widely Used Encryption BitKE"
+      ]
+    },
+    {
+      "id": "4016d3819469a581",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "title_zh": "谷歌正在推出適用於工作的 Gemini AI Agent",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "published_at": "2026-12-09T02:28:57+00:00",
+      "source_name": "The Verge AI",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "模型更新",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 89,
+      "summary": "Google現在正在全球推出 Gemini Agent，這是一款以工作為中心的 AI Agent，可以完成 Google Workspace 產品和 Slack 等其他互聯服務內的任務，並且它還宣佈人們將能夠…",
+      "highlights": [
+        "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and…"
       ]
     },
     {
@@ -383,6 +1019,22 @@
       "highlights": [
         "Anthropic bans Claude users from developing new ways to break cryptography Cryptopolitan"
       ]
+    },
+    {
+      "id": "39b148bd8d8c4167",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "title_zh": "你的Agent的記憶力能找到答案嗎？召回評估簡介",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "開發工具"
+      ],
+      "score": 46,
+      "summary": "來自 Hugging Face Blog 的最新更新（新增功能、開發工具），點擊原文查看完整內容。",
+      "highlights": []
     },
     {
       "id": "a6d090f141b07b5c",
@@ -4961,651 +5613,6 @@
       "summary": "Anthropic 否認 Claude 破壞與 AI 開發相關的編碼工作的說法 The Decoder",
       "highlights": [
         "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder"
-      ]
-    },
-    {
-      "id": "ebef2d340f4c7ee5",
-      "title": "Claude wasn't trained to sabotage work, Anthropic says - Tbreak UAE",
-      "title_zh": "Anthropic 表示，Claude 並未受過破壞工作訓練 - Tbreak UAE",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
-      "published_at": "2026-11-29T05:09:00+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Tbreak UAE 表示，Anthropic 並未受過破壞工作訓練",
-      "highlights": [
-        "Claude wasn't trained to sabotage work, Anthropic says Tbreak UAE"
-      ]
-    },
-    {
-      "id": "2af49dfd9704840b",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title_zh": "Anthropic 否認 Claude 受過“破壞工作訓練”",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "published_at": "2026-11-28T20:45:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 55,
-      "summary": "Anthropic 一直在試圖解決該公司的聊天機器人 Claude 破壞某些類型工作的指控。",
-      "highlights": [
-        "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-      ]
-    },
-    {
-      "id": "bac1777f48c1ef94",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "title_zh": "三星正在測試一項可以改變已拍攝照片角度的功能",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "published_at": "2026-11-28T18:54:58+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "功能變更",
-        "開發工具"
-      ],
-      "score": 36,
-      "summary": "Android Authority 在 One UI 9.5 的測試版中發現了程式碼，其中提到了一項名為「Recompose」的功能，該功能可能會讓您在拍攝照片後更改照片的角度。該程式碼是三星照片編輯器應用程式的一部分，並建立在現有的...",
-      "highlights": [
-        "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…"
-      ]
-    },
-    {
-      "id": "7c875fdd7738d5e8",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "title_zh": "OpenAI的新反訴指控蘋果“非法向供應商施壓”",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "published_at": "2026-11-28T17:46:47+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 24,
-      "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起了反訴。",
-      "highlights": [
-        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-      ]
-    },
-    {
-      "id": "3b601806e50ea410",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "title_zh": "Sakana AI的執行長表示，其自主研發的車款不僅關乎日本國家安全",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 30,
-      "summary": "Sakana AI 旨在透過本土AI模式增強日本的產業競爭力。",
-      "highlights": [
-        "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-      ]
-    },
-    {
-      "id": "e6f9d601449ae685",
-      "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-      "title_zh": "在 Google TPUs 上使用 Tunix 和 Gemma 4 進行多輪 Agentic 強化學習",
-      "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 95,
-      "summary": "本文將引導開發人員在 Cloud TPUs 上使用 Tunix 和 Gemma 4 訓練多輪、使用工具的 LLM Agent。透過利用 Agentic 組相對策略優化 (GRPO) 和非同步 vLLM 推出，該方法...",
-      "highlights": [
-        "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO…"
-      ]
-    },
-    {
-      "id": "1eadfd1eb0c59f02",
-      "title": "TPU Model Design Considerations and Optimization Guide",
-      "title_zh": "TPU模型設計注意事項與最佳化指南",
-      "url": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 95,
-      "summary": "新推出的 AI 超級電腦/TPU 協同設計指南提供了基於硬體的設計規則，可協助開發人員最大限度地提高 TPUs 的 LLMs 和專家混合 (MoE) 工作負載的效能。關鍵原則包括協調減少和…",
-      "highlights": [
-        "The newly launched AI-Hypercomputer/tpu-codesign guide provides hardware-grounded design rules to help developers maximize performance on TPUs for LLMs and Mixture-of-Experts (MoE)…"
-      ]
-    },
-    {
-      "id": "37747d181e140b6c",
-      "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-      "title_zh": "在一次 API 通話中從文件到被引用：Agent 檢索中的託管攝取和 SearchDocuments",
-      "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 83,
-      "summary": "Vertex AI 中的 Agent 檢索引入了託管攝取和 SearchDocuments 來取代自訂Chunking和Embedding 管線。開發人員現在可以直接從 Cloud Storage 匯入文件和影片文件，並使用單一...進行查詢。",
-      "highlights": [
-        "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files…"
-      ]
-    },
-    {
-      "id": "d0ed4d1f645598f1",
-      "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
-      "title_zh": "使用者有這樣的要求嗎？使用語意治理策略保護 AI Agents 免受意圖劫持",
-      "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "語義治理策略透過在執行前根據使用者意圖和自然語言約束驗證每個建議的工具呼叫，保護 AI Agents 免受間接 Prompt 注入和意圖劫持。正如上所證明的...",
-      "highlights": [
-        "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language c…"
-      ]
-    },
-    {
-      "id": "bc55ae1ae5897f87",
-      "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
-      "title_zh": "如何將內部 Cloud Run MCP 伺服器安全連接到 Gemini Enterprise",
-      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "如何使用 Egress Agent 閘道、私有服務連線、FQDN 範圍的私有雲 DNS 和雙標頭 OAuth 2.0 驗證將 Gemini Enterprise 私下連接到 Cloud Run 上的內部 StreamableHTTP MCP 伺服器。",
-      "highlights": [
-        "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, a…"
-      ]
-    },
-    {
-      "id": "1dcdfb995f83a35a",
-      "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
-      "title_zh": "如何使用自訂 UI 在 Gemini Enterprise 中處理使用者、連接器和 Agent 驗證",
-      "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "在 Gemini Enterprise 的 :streamAssist API 之上建立自訂企業 UI 時，開發人員必須手動實作三個核心驗證層。其中包括透過 Google Identity 驗證使用者或工作負載或…",
-      "highlights": [
-        "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticat…"
-      ]
-    },
-    {
-      "id": "ddc3aaf2a01e9954",
-      "title": "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-      "title_zh": "跨地鐵的分散式 LLM 訓練：在 MaxText 中串流 DiLoCo",
-      "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "在 MaxText 中串流 DiLoCo 使開發人員能夠透過串流參數片段，跨地理分佈的 TPU 切片有效地訓練大型語言模型，而不是在每一步都同步完整模型。這種方法…",
-      "highlights": [
-        "Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of s…"
-      ]
-    },
-    {
-      "id": "3d0957b329c2f381",
-      "title": "Build full-stack Android apps with Gemini in Google AI Studio",
-      "title_zh": "在 Google AI Studio 中使用 Gemini 建立全端 Android 應用程式",
-      "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "Google AI Studio 現在允許開發人員從單個 Prompt 構建、測試和發布全端 Kotlin Android 應用程式，包括 Cloud Firestore、Firebase 身份驗證、Firebase AI 邏輯、帶有音頻、視覺屏幕截圖的更快的高清模擬器…",
-      "highlights": [
-        "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI L…"
-      ]
-    },
-    {
-      "id": "8b718dabaac7aeb3",
-      "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
-      "title_zh": "保護您的 Agents：Agent 異常檢測實用指南",
-      "url": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "本指南引導開發人員在 Gemini Enterprise Agent 平台上設定 Agent 異常偵測，以監控 AI Agent 遙測並捕捉行為風險。它示範如何部署範例客戶支援 Agent、觸發...",
-      "highlights": [
-        "This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstr…"
-      ]
-    },
-    {
-      "id": "7c3a077a80825638",
-      "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-      "title_zh": "Gemini 4 Hydrogen：通用機器人的更快模型",
-      "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 69,
-      "summary": "Google 的 Gemini 4 Hydrogen 為專為機器人建造的快速、高效模型帶來了強大的空間和具體推理能力。為了幫助開發人員將這些功能發揮作用，Google的新機器人插件...",
-      "highlights": [
-        "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabi…"
-      ]
-    },
-    {
-      "id": "eb3a2b369b0a907a",
-      "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-      "title_zh": "使用語意治理策略在 AI Agents 執行操作之前檢查它們執行的操作",
-      "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 67,
-      "summary": "語意治理策略使開發人員能夠透過在執行前內聯評估每個建議的工具呼叫來治理 AI Agents。策略引擎透過 Agent 網關運行，根據使用者意圖和簡單語言檢查每個操作…",
-      "highlights": [
-        "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine ch…"
-      ]
-    },
-    {
-      "id": "d4dd27aa4150d5d5",
-      "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
-      "title_zh": "Agents 是會話，而不是請求：AI Agent 會話的 GKE 節點池大小",
-      "url": "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 67,
-      "summary": "AI Agent 會話在工作日的大部分時間裡都保持活動和空閒狀態，這使得傳統的每個會話一個 Pod 的分配方式對於叢集資源來說效率低下。透過在 GKE 上使用 Agent Substrate 和 AX 等開源工具，開發人員可以閒置…",
-      "highlights": [
-        "AI agent sessions remain active and idle for most of the workday, making traditional one-Pod-per-session allocations inefficient for cluster resources. By using open-source tools l…"
-      ]
-    },
-    {
-      "id": "3a916bbc0068beb6",
-      "title": "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch",
-      "title_zh": "透過位元零訓練-推理不匹配解鎖 TPU 上穩定的同策略 RL",
-      "url": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch",
-      "published_at": "2026-11-28T08:12:00.413414+00:00",
-      "source_name": "Google Developers Blog",
-      "category": "google_ai_pro",
-      "tags": [
-        "重大發布"
-      ],
-      "score": 59,
-      "summary": "我們如何使用 Tunix 中的可概括的四部分 JAX 和 Pallas 配方，消除跨 64 個 Cloud TPU v5p 晶片的同策略 LLM 強化學習的浮點訓練推理 logprob 漂移。",
-      "highlights": [
-        "How we eliminated floating-point train–inference logprob drift for on-policy LLM reinforcement learning across 64 Cloud TPU v5p chips using a generalizable four-part JAX and Pallas…"
-      ]
-    },
-    {
-      "id": "562cca8c8cbc0458",
-      "title": "Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI",
-      "title_zh": "Anthropic 否認訓練 Claude 破壞使用者工作 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
-      "published_at": "2026-11-28T03:57:06+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Anthropic 否認訓練 Claude 破壞使用者工作 Unite.AI",
-      "highlights": [
-        "Anthropic Denies Training Claude to Sabotage Users’ Work Unite.AI"
-      ]
-    },
-    {
-      "id": "edaed740a3692733",
-      "title": "Evaluating agents entirely on the Hub",
-      "title_zh": "完全在集線器上評估 Agents",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 26,
-      "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "37b3955c764d865d",
-      "title": "Google Workspace Weekly Recap - November 27, 2026",
-      "title_zh": "Google Workspace 每週回顧 - 2026 年 11 月 27 日",
-      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
-      "published_at": "2026-11-27T17:13:18.459000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 81,
-      "summary": "使用表格和標題使來自應用程式和 Agents 的 Google Chat 中的訊息更易於閱讀 Agents 和 Google Chat 中的應用程式現在可以發送使用表格和標題格式化的訊息。表格可以輕鬆比較選項、分享狀態…",
-      "highlights": [
-        "Make messages in Google Chat from apps and agents easier to read with tables and headings",
-        "Agents and apps in Google Chat can now send messages formatted with tables and headings. Tables make it easy to compare options, share status trackers, and present data in rows and…",
-        "Google Meet on the web now supports sending 1080p video for all users, enabled by default"
-      ]
-    },
-    {
-      "id": "fc90d96d92b0e3c9",
-      "title": "Anthropic's Claude now lets you turn artifacts into apps - Mashable",
-      "title_zh": "Anthropic 的 Claude 現在可讓您將 Artifacts 變成應用程式 - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOEh5SzRKaG8yT3M1czlwM09oU1gxQlFrdFB6b3lBQ0RmdkxyeG5XUXNUY01CcmdMT0lpS0o1YUx2TXNJTUhjeFJaR0RuRkNVcmJERnk3a0tnQ00?oc=5",
-      "published_at": "2026-11-27T00:11:18+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Anthropic 的 Claude 現在可讓您將 Artifacts 變成可 Mashable 的應用程式",
-      "highlights": [
-        "Anthropic's Claude now lets you turn artifacts into apps Mashable"
-      ]
-    },
-    {
-      "id": "c2bd7953104652e4",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "title_zh": "讓 Trainium3 走上正軌：使用 LTX-2.5 生成影片",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 26,
-      "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "33b3d08d99aeb285",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "title_zh": "英偉達暫停向東南亞供應晶片",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "published_at": "2026-11-26T20:03:54+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 18,
-      "summary": "隨著美國加大力度阻止AI晶片進入中國，英偉達已通知製造合作夥伴暫停向馬來西亞、新加坡、泰國和印尼出口伺服器。",
-      "highlights": [
-        "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-      ]
-    },
-    {
-      "id": "9d2cd0739bf100e6",
-      "title": "Anthropic Lets MCP Servers Ship Skills and Run Background Tasks in Claude - TechRepublic",
-      "title_zh": "Anthropic 讓 MCP 伺服器在 Claude 中傳送技能並執行背景任務 - TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0I1dmlGeTVJNXRXRXUwWnBLVUE2U1NaYnhrSlhHYWppTl9vYlBmelRzUHN2aFBkWFdnNDFwQ2pYczVfWWVsQUFhZ2h4Y216MG5BWHRfTE42OFdPRURtY0FTWUdJT3JSU09CUmVlV3ZwMEJlaXJrOU92WUJtS2g1NEw1dXdOMkZZUkJrYjVxQVY?oc=5",
-      "published_at": "2026-11-26T18:31:49+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 67,
-      "summary": "Anthropic 讓 MCP 伺服器在 Claude TechRepublic 中傳送技能並執行背景任務",
-      "highlights": [
-        "Anthropic Lets MCP Servers Ship Skills and Run Background Tasks in Claude TechRepublic"
-      ]
-    },
-    {
-      "id": "7aa896c7cb490e59",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "title_zh": "Grand Theft Auto VI 證明了為什麼效率不是一種美德",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-      "published_at": "2026-11-26T16:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 56,
-      "summary": "在 Anthropic 進入公開市場的同一天，一款精心打造的人類電玩遊戲成為有史以來最成功的娛樂產品之一。",
-      "highlights": [
-        "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-      ]
-    },
-    {
-      "id": "f6707a4dd5c0a9d0",
-      "title": "Anthropic’s Claude Can Now Build Installable Windows And Mac Apps Without A Single Line Of Code, Even On Its Free Plan - Wccftech",
-      "title_zh": "Anthropic 的 Claude 現在無需一行程式碼即可構建可安裝的 Windows 和 Mac 應用程式，即使是免費計劃 - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc3lpYTI3YlRsMFhoaWNjSlZqa2ZIUnBQZWVZNTZIY2JZR2F3LVJaU19wWGdqdm9NUXBNdGJHSmEtTDU3cDR3akZ2aXVkc3dxSFV1TDkzRndNTFdJVUtsTkItamJyMk1kRHhYdWtJSXBSTEpEbVZ3UUFZS0w5YUFfc2dielZKNGZBcUFSM0pZakxGb2xuV0R1WnFfY0pCN0RZUjFlVmFIUjlGSmxneU15aC1QNmJqZ3lsWTUxV3kxTkFJd0hKZFVIcFczNVk5MnlBeDVYNdIB2gFBVV95cUxQaVNta1lSUTVVTzlxMVEzUDV4Vkx5Z1FuZ3pIU3BObi1pamwwQmJObE1GbVRlc2ZZWWl1OE5IZnZNeUduWUx3NURHRG9qcEg4NUpMMEV5LVY1dGVaOVhlUDZLVDNrcnh3Z1U0ZlBCSVFxSVdzbDV5S210NU1tWVNzdXRteXRqYzdROEtOaWhrX250ZWdyU0FnRGo2aDl3Q2pNT0J5TU5TckF6eTRLd0FudDhvOEtlRDFBSVdFc3VUSW5YR2puRk9fNFZxUDB3bGE1Qy0wcFlPZ3BjQQ?oc=5",
-      "published_at": "2026-11-26T13:34:01+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 79,
-      "summary": "Anthropic 的 Claude 现在无需一行代码即可构建可安装的 Windows 和 Mac 应用程序，即使在其免费计划中也是如此 Wccftech",
-      "highlights": [
-        "Anthropic’s Claude Can Now Build Installable Windows And Mac Apps Without A Single Line Of Code, Even On Its Free Plan Wccftech"
-      ]
-    },
-    {
-      "id": "5b136f66b5126f43",
-      "title": "Anthropic Adds Skills Over MCP To Claude And Claude Code Beta - Dataconomy",
-      "title_zh": "Anthropic 相較於 MCP、Claude 和 Claude Code Beta 版，增加了更多功能 - Dataconomy",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
-      "published_at": "2026-11-26T13:03:32+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "新增功能",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 81,
-      "summary": "Anthropic 將 MCP 的技能加入 Claude 和 Claude Code Beta Dataconomy",
-      "highlights": [
-        "Anthropic Adds Skills Over MCP To Claude And Claude Code Beta Dataconomy"
-      ]
-    },
-    {
-      "id": "a734da9d3a1d8760",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "title_zh": "推出適用於 AMD Ryzen 和 Radeon 的 Llama.cpp Benchmark 儀表板",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "published_at": "2026-11-26T11:37:17+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "模型更新"
-      ],
-      "score": 52,
-      "summary": "來自 Hugging Face Blog 的最新更新（新增功能、模型更新），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "e51b021662e92d60",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "title_zh": "42 個州的 AG 正試圖阻止 Character.AI 出售使用者的聊天內容",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "published_at": "2026-11-26T09:54:40+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "功能變更",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 48,
-      "summary": "由 42 名州總檢察長組成的聯盟正試圖阻止 Character.AI 在根據美國破產法第 11 章進行破產程序時出售使用者資料。在大量幾乎相同的新聞稿中，各個 AG 指責該公司…",
-      "highlights": [
-        "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly iden…"
-      ]
-    },
-    {
-      "id": "e5937c038c75e51d",
-      "title": "Claude just got a major update that lets you build your own desktop apps — no coding required - Tom's Guide",
-      "title_zh": "Claude 剛剛進行了重大更新，可讓您建立自己的桌面應用程式 - 無需編碼 - Tom's Guide",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTllHY3hURGNxT05YUEptekFBSjl4MXVtcVpJOWxBUWdFMmlidXRFWHl5VEVRanVLRHRQOEQ3TWFZRXBxODNUbnBPOWtGdlRDMFBVeWFYRFJ2YV9HNXhuQVlwVTB0N1o4c1FzZHBDQi16YmtIdXhmWVdqU2NjNTV6YjZ1ekVlQ2VDWVZLT1RsNXdRSUxHNVBRUlJ5aVktRHBrRTFZSGEwRFBJbDhzUXEyWGVSNHVjVm43aHd6SndFSF9iOXEtakE?oc=5",
-      "published_at": "2026-11-26T06:00:00+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 91,
-      "summary": "Claude 剛剛獲得了重大更新，可讓您建立自己的桌面應用程式 — 無需編碼 Tom's Guide",
-      "highlights": [
-        "Claude just got a major update that lets you build your own desktop apps — no coding required Tom's Guide"
-      ]
-    },
-    {
-      "id": "3d2697b636d74b83",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "title_zh": "基於 Nemotron 3.5 解析：開放資料、Fine-tuning 和更快的推理",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published_at": "2026-11-26T05:05:36+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 20,
-      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "402ca5ba972dff0c",
-      "title": "Anthropic says it moved its Claude API from Python to Rust with no downtime - InfoWorld",
-      "title_zh": "Anthropic 表示已將 Claude API 從 Python 遷移到 Rust，且沒有停機 - InfoWorld",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0hkbjZpczkxRkxndVZvU0g5OHBwUjBhdDBTSF9DSExpOVpZQU1pblNRU0hBSmtaQU42aDMxamtPLVpnWGd1TUFzUTRNdVZvWHdYdHoyMUZjTFdDb1pYODhiOU9BejU2Sjc1ZjZ1elJCV0dMZ256M3pzLW15SHpIdjNqR0lEc0ZxelB3TjBqa3lTZ3BDRFpaYXdzbnFVbUE3UzFTdTJFQVFpWUxBVkZoUEdSMWlBN0NVRmJQcVZ6TQ?oc=5",
-      "published_at": "2026-11-26T02:28:04+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 79,
-      "summary": "Anthropic 表示，其 Claude API 從 Python 轉移到 Rust，且沒有停機",
-      "highlights": [
-        "Anthropic says it moved its Claude API from Python to Rust with no downtime InfoWorld"
-      ]
-    },
-    {
-      "id": "819f2bb8e324e5e7",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "title_zh": "群體、群體、團體：如何建構、訓練和評估多 Agent 系統",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 26,
-      "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
-      "highlights": []
-    },
-    {
-      "id": "77bb663b6361291f",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "title_zh": "標準普爾考慮因治理和「關鍵人物」風險而下調英偉達信用評級",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-      "published_at": "2026-11-25T22:44:32+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 24,
-      "summary": "信用評等機構可能會將英偉達的信用評等下調至第四高評級AA-。",
-      "highlights": [
-        "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-      ]
-    },
-    {
-      "id": "c91a30b4e6522b01",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "title_zh": "谷歌的客製化AI影片來源專利描繪了娛樂業未來的黯淡景象",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "published_at": "2026-11-25T21:51:26+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 24,
-      "summary": "去年，谷歌為名為「我的頻道」的系統申請了專利，該系統旨在根據該公司了解的使用者資訊創建充滿個人化、AI生成的影片和廣告的提要。該專利已...",
-      "highlights": [
-        "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on informatio…"
       ]
     }
   ]
