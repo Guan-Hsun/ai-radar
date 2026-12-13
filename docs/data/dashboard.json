@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T22:32:00.549607+08:00",
+  "generated_at": "2026-12-13T20:59:04.844373+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-12-4345a0b1f3148134b1dde5ce03838ac4)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-13-4355a0b1f3148104bc8fc551cb7df0c6)",
   "stats": {
-    "total": 613,
-    "google_ai_pro": 161,
-    "claude_pro": 184,
-    "ai_industry": 268
+    "total": 621,
+    "google_ai_pro": 162,
+    "claude_pro": 187,
+    "ai_industry": 272
   },
   "sources": [
     {
@@ -123,6 +123,14 @@
     }
   ],
   "reports": [
+    {
+      "id": "daily-2026-12-13",
+      "type": "daily",
+      "date": "2026-12-13",
+      "title": "📡 AI 更新日報 — 2026-12-13",
+      "filename": "2026-12-13.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-13\"\ndate: 2026-12-13\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-13\n\n> 更新時間：2026-12-13 20:59 (UTC+8)｜🔵 Google AI Pro：**2** 則｜🟠 Claude Pro：**4** 則｜🌐 AI 圈重大資訊：**4** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Gemini CLI 版本：v0.75.0-nightly.20261213.g2ecf9dce4 版](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-13 09:28 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.75.0-nightly.20261213.g2ecf9dce4\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.2026120261202gfecfec.\n\n### [Gemini CLI 發佈：發佈 v0.75.0-nightly.20261212.g2ecf9dce4](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-12 09:16 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.75.0-nightly.20261212.g2ecf9dce4\n- **摘要**：## 更改內容 * 修復（核心）：阻止 InvalidStream 和鉤子終止的輪流落入 @tadipavan 的 checkNextSpeaker https://GitHub.com/google-Gemini/Gemini-CLIQ/pull/30731 * 000XQ-CLI/pull/30731\n\n## 🟠 Claude Pro 重點更新\n\n### [Anthropic 的「Claude 雙重機制」：雲端託管的 Agent 負責處理付款，每筆交易上限為 $1,000，且須經核准 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTU9YZkF5bjFqRjEySElTR09JeU12UVRnSjJqY1gwbjN5V3EtcWJ0MDhlZlI4MGFNTk1TZWZ4ZmQ5Y0pveG1CRHhmdElMaC05TjBQT0x1WFJ3QWstMzFlbktybW9wVHJHeXU1cm04V1laa1dFSnc?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-13 17:35 ｜ **重要度**：85/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Anthropic's \"Claude Duet\": Cloud-Resident Agent Handles Payments, $1,000 Per-Transaction Cap With Approval Requirement - BigGo Finance\n- **摘要**：Anthropic 的「Claude Duet」：雲端駐留 Agent 處理付款，每筆交易上限 1,000 美元，需要批准 BigGo Finance\n\n### [Claude 協同辦公是什麼？它的工作原理以及誰可以使用它 - Digital Boom](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZ1BkNHZwMmNIRkZwWUNjSDdGMmgyckN4LVB0QlA4QXIwQzNtVWgzcHlseGJjLTBfV1NaTkFHRkNhTF9KamQwbGdGclRJejIyUF9XWnBXUVNqVTBTTmZRY0xR?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-13 12:49 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：What Is Claude Cowork? How It Works and Who Can Use It - Digital Boom\n- **摘要**：Claude 協同辦公是什麼？它是如何運作的以及誰可以使用它 Digital Boom\n\n### [Anthropic 的可解釋性工具將 Claude Mythos 的內部狀態翻譯成「WTF／我快氣死了」和「精神操控」等詞彙，此前使用者編輯了它的記憶 - Wccftech](https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-12 09:28 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Anthropic’s Interpretability Tools Translated Claude Mythos’ Internal State Into Words Like ‘WTF / I’m Livid’ And ‘Gaslighting’ After A User Edited Its Memory - Wccftech\n- **摘要**：在使用者編輯其記憶體後，Anthropic 的可解釋性工具將 Claude 神話的內部狀態翻譯成「WTF / I’m Livid」和「Gaslighting」等字詞 Wccftech\n\n### [前 OpenAI 和 Anthropic 安全內部人士向立法委員求助，以約束前僱主](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-13 02:00 ｜ **重要度**：49/100 ｜ `開發工具`\n- **原文標題**：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\n- **摘要**：前 OpenAI 和 Anthropic 安全員工正在推動立法以減緩前沿AI的發展，理由是擔心實驗室內部的競爭壓力削弱了確保AI安全的努力。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [研究人員透過電玩遊戲阻止AI網路攻擊](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)\n- **來源**：The Verge AI ｜ **時間**：2026-12-13 03:13 ｜ **重要度**：38/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Researchers derailed AI cyberattacks with video games\n- **摘要**：安全公司 Tracebit 證明，在某些情況下，電玩遊戲可能會分散執行網路攻擊任務的 AI Agents 的注意力。在實驗環境中，研究人員要求幾個 Agents 對易受攻擊的地方進行安全評估…\n\n### [據報導，OpenAI 的營收大幅放緩](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-13 01:27 ｜ **重要度**：28/100 ｜ `重大發布`\n- **原文標題**：OpenAI reportedly sees major revenue slowdown\n- **摘要**：據報導，OpenAI 在 11 月未能達成大部分的營收目標。\n\n### [OpenAI的新水力發電資料缺乏大局觀](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)\n- **來源**：The Verge AI ｜ **時間**：2026-12-13 01:24 ｜ **重要度**：24/100 ｜ `產業動態`\n- **原文標題**：OpenAI’s new water and power numbers are missing the big picture\n- **摘要**：OpenAI 以芝麻籽和觀看電視的秒數來衡量其環境影響，而非以資料中心實際上對社區造成的影響來衡量。在這一週發布的一份新技術報告和部落格文章中，OpenAI 揭露了一項……\n\n### [谷歌可能暫停了與資料標籤新創公司 Mercor 的合作](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-13 04:50 ｜ **重要度**：18/100 ｜ `產業動態`\n- **原文標題**：Google may have paused its work with data labeling startup Mercor\n- **摘要**：這則新聞表面上與對 Mercor 在中國業務的指控無關。\n"
+    },
     {
       "id": "daily-2026-12-12",
       "type": "daily",
@@ -261,6 +269,147 @@
     }
   ],
   "items": [
+    {
+      "id": "93af80cba92c0b31",
+      "title": "Anthropic's \"Claude Duet\": Cloud-Resident Agent Handles Payments, $1,000 Per-Transaction Cap With Approval Requirement - BigGo Finance",
+      "title_zh": "Anthropic 的「Claude 雙重機制」：雲端託管的 Agent 負責處理付款，每筆交易上限為 $1,000，且須經核准 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTU9YZkF5bjFqRjEySElTR09JeU12UVRnSjJqY1gwbjN5V3EtcWJ0MDhlZlI4MGFNTk1TZWZ4ZmQ5Y0pveG1CRHhmdElMaC05TjBQT0x1WFJ3QWstMzFlbktybW9wVHJHeXU1cm04V1laa1dFSnc?oc=5",
+      "published_at": "2026-12-13T09:35:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新",
+        "開發工具",
+        "重大發布"
+      ],
+      "score": 85,
+      "summary": "Anthropic 的「Claude Duet」：雲端駐留 Agent 處理付款，每筆交易上限 1,000 美元，需要批准 BigGo Finance",
+      "highlights": [
+        "Anthropic's \"Claude Duet\": Cloud-Resident Agent Handles Payments, $1,000 Per-Transaction Cap With Approval Requirement BigGo Finance"
+      ]
+    },
+    {
+      "id": "e14cf37908b52a26",
+      "title": "What Is Claude Cowork? How It Works and Who Can Use It - Digital Boom",
+      "title_zh": "Claude 協同辦公是什麼？它的工作原理以及誰可以使用它 - Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZ1BkNHZwMmNIRkZwWUNjSDdGMmgyckN4LVB0QlA4QXIwQzNtVWgzcHlseGJjLTBfV1NaTkFHRkNhTF9KamQwbGdGclRJejIyUF9XWnBXUVNqVTBTTmZRY0xR?oc=5",
+      "published_at": "2026-12-13T04:49:05+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Claude 協同辦公是什麼？它是如何運作的以及誰可以使用它 Digital Boom",
+      "highlights": [
+        "What Is Claude Cowork? How It Works and Who Can Use It Digital Boom"
+      ]
+    },
+    {
+      "id": "0576741ce87bead7",
+      "title": "Gemini CLI Releases: Release v0.75.0-nightly.20261213.g2ecf9dce4",
+      "title_zh": "Gemini CLI 版本：v0.75.0-nightly.20261213.g2ecf9dce4 版",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "published_at": "2026-12-13T01:28:47+00:00",
+      "source_name": "Gemini CLI Releases",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 85,
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.2026120261202gfecfec.",
+      "highlights": [
+        "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
+      ]
+    },
+    {
+      "id": "1fdd10391b26468c",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title_zh": "谷歌可能暫停了與資料標籤新創公司 Mercor 的合作",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 18,
+      "summary": "這則新聞表面上與對 Mercor 在中國業務的指控無關。",
+      "highlights": [
+        "The news is ostensibly unrelated to accusations about Mercor's business in China."
+      ]
+    },
+    {
+      "id": "6cdfccfe5e211bc7",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "title_zh": "研究人員透過電玩遊戲阻止AI網路攻擊",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published_at": "2026-12-12T19:13:34+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 38,
+      "summary": "安全公司 Tracebit 證明，在某些情況下，電玩遊戲可能會分散執行網路攻擊任務的 AI Agents 的注意力。在實驗環境中，研究人員要求幾個 Agents 對易受攻擊的地方進行安全評估…",
+      "highlights": [
+        "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked seve…"
+      ]
+    },
+    {
+      "id": "3c0dfe4adc743ad6",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title_zh": "前 OpenAI 和 Anthropic 安全內部人士向立法委員求助，以約束前僱主",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "claude_pro",
+      "tags": [
+        "開發工具"
+      ],
+      "score": 49,
+      "summary": "前 OpenAI 和 Anthropic 安全員工正在推動立法以減緩前沿AI的發展，理由是擔心實驗室內部的競爭壓力削弱了確保AI安全的努力。",
+      "highlights": [
+        "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined…"
+      ]
+    },
+    {
+      "id": "90ea77f72bdc46b9",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "title_zh": "據報導，OpenAI 的營收大幅放緩",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "source_name": "TechCrunch AI",
+      "category": "ai_industry",
+      "tags": [
+        "重大發布"
+      ],
+      "score": 28,
+      "summary": "據報導，OpenAI 在 11 月未能達成大部分的營收目標。",
+      "highlights": [
+        "OpenAI reportedly missed most of its revenue targets in November."
+      ]
+    },
+    {
+      "id": "145f5dd3b2f3ae57",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_zh": "OpenAI的新水力發電資料缺乏大局觀",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "source_name": "The Verge AI",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 24,
+      "summary": "OpenAI 以芝麻籽和觀看電視的秒數來衡量其環境影響，而非以資料中心實際上對社區造成的影響來衡量。在這一週發布的一份新技術報告和部落格文章中，OpenAI 揭露了一項……",
+      "highlights": [
+        "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog p…"
+      ]
+    },
     {
       "id": "36eb1e3bf1470748",
       "title": "Anthropic’s Interpretability Tools Translated Claude Mythos’ Internal State Into Words Like ‘WTF / I’m Livid’ And ‘Gaslighting’ After A User Edited Its Memory - Wccftech",
@@ -1149,7 +1298,7 @@
     {
       "id": "372f559c4d1de204",
       "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card - Google DeepMind",
-      "title_zh": "Gemini Transcribe 1 和 Gemini Transcribe Live 1 - 型號卡 - Google DeepMind",
+      "title_zh": "Gemini Transcribe 1 與 Gemini Transcribe Live 1 - 模型卡 - Google DeepMind",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52QmZnMVJkYWw3ajBuX2NoTm9YX1RlV0FKU3lVbF9BckRyaGhrVEtZczBfN1dXYVA4WFhBc1M3Y25OVWJKYmxOY3V4cGthSGNHS3VSMVhfbXdCVDlHZ2p6VHdSa3FqQUo2SWJDMWM3QUg?oc=5",
       "published_at": "2026-12-10T17:35:16+00:00",
       "source_name": "Google DeepMind Blog",
@@ -1587,7 +1736,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "## 更改內容 * 雜務（發佈）：將版本提升至 0.75.0-nightly.20261208.g47337ee16，由 @Gemini-CLI-robot 在 https://GitHub.com/google-QGemini-robot 在 https://GitHub.com/google-QQX000X/QCQ/Q.30052X/p的更改日誌v0.74.0-preview.0 由 @Gemini-CLI-robot 在 https://GitHub...",
+      "summary": "## 變更內容 * 雜務（發布）：將版本升級至 0.75.0-nightly.20261208.g47337ee16，由 @Gemini-CLI-robot 在 https://GitHub.com/google-QGemini-robot 進行。https://GitHub.com/google-QQX000X/QCQ/Q.30052X/p 的變更日誌 v0.74.0-preview.0 由 @Gemini-CLI-robot 在 https://GitHub...",
       "highlights": [
         "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
         "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
@@ -2462,7 +2611,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 更改日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5 由 @Gemini-CLI-robot 在 https://GitHub…",
+      "summary": "## 變更內容 * @Gemini-CLI-robot 的 v0.71.0 變更日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 *雜務（發布）：將版本升級為 0.73.0-nightly.20261123.gaafdfdfb5，由 @Gemini-CLI-robot 在 https://GitHub…",
       "highlights": [
         "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
         "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
@@ -3225,7 +3374,7 @@
     {
       "id": "9b744c212d10d1cf",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261208.g1de1add13",
-      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261208.g1de1add13",
+      "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261208.g1de1add13",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
       "published_at": "2026-12-08T01:25:09+00:00",
       "source_name": "Gemini CLI Releases",
@@ -3519,7 +3668,7 @@
     {
       "id": "f080be85b31937b5",
       "title": "Gemini CLI Releases: Release v0.72.1",
-      "title_zh": "Gemini CLI 版本： v0.72.1",
+      "title_zh": "Gemini CLI 版本：v0.72.1 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
       "published_at": "2026-12-07T09:17:40+00:00",
       "source_name": "Gemini CLI Releases",
@@ -3568,7 +3717,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.2026129.",
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.2026129。",
       "highlights": [
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29"
       ]
@@ -3695,7 +3844,7 @@
     {
       "id": "e1da026728b8fe1c",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29",
-      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29",
+      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
       "published_at": "2026-12-06T01:17:42+00:00",
       "source_name": "Gemini CLI Releases",
@@ -3887,7 +4036,7 @@
     {
       "id": "f3275ac79bf96222",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29",
-      "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29",
+      "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261205.g8ba1fdb29",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
       "published_at": "2026-12-05T01:19:21+00:00",
       "source_name": "Gemini CLI Releases",
@@ -4249,7 +4398,7 @@
     {
       "id": "a3b73179b5488023",
       "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a",
-      "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a",
+      "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261204.gd2d10b90a 版",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
       "published_at": "2026-12-04T01:22:17+00:00",
       "source_name": "Gemini CLI Releases",
@@ -4260,7 +4409,7 @@
         "開發工具"
       ],
       "score": 85,
-      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightlya.",
+      "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightlya。",
       "highlights": [
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a"
       ]
@@ -5497,152 +5646,6 @@
       "summary": "AWS 和 Anthropic 擴大合作夥伴關係，幫助更多組織擴大 AI 的使用 關於 Amazon",
       "highlights": [
         "AWS and Anthropic extend partnership to help even more organizations expand their use of AI About Amazon"
-      ]
-    },
-    {
-      "id": "9c24255ea816555a",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "title_zh": "AWS 首次在本地提供 Anthropic Claude",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "published_at": "2026-12-02T14:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 55,
-      "summary": "透過成為 AWS 完全託管的 AI Factory 基礎架構中的選項，Anthropic 首次將 Claude 放入其客戶的資料中心。",
-      "highlights": [
-        "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-      ]
-    },
-    {
-      "id": "8d3ef52e32eb442e",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "title_zh": "安巴尼 (Ambani) 旗下 Jio 與埃森哲 (Accenture) 合資 4.8 億美元，瞄準美國企業AI市場",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
-      "published_at": "2026-12-02T13:01:50+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "重大發布"
-      ],
-      "score": 28,
-      "summary": "該合資企業將利用 Reliance 的業務來開發和測試AI產品，並利用埃森哲的全球客戶群來銷售這些產品。",
-      "highlights": [
-        "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
-      ]
-    },
-    {
-      "id": "8b77985ddf4ea08e",
-      "title": "Motional goes driverless in Las Vegas",
-      "title_zh": "Motional 在拉斯維加斯實現無人駕駛",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "重大發布"
-      ],
-      "score": 42,
-      "summary": "現代汽車集團控股的自動駕駛汽車公司 Motional 透過 Uber 在拉斯維加斯推出了完全無人駕駛的機器人計程車服務。",
-      "highlights": [
-        "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
-      ]
-    },
-    {
-      "id": "37d9db18320a2c0f",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "title_zh": "Sequoia、Index 和 Bessemer 支援 Ora 的 7500 萬美元賭注，讓網絡為 AI Agents 做好準備",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 24,
-      "summary": "Ora 在成立僅六個月後估值就達到 4.35 億美元，目前正在與 Google、Anthropic 和 OpenAI 合作進行 AI Agent 研究。",
-      "highlights": [
-        "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
-      ]
-    },
-    {
-      "id": "731707b9a398e77e",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "title_zh": "Google 讓您在搜尋、發現和 AI 模式下更輕鬆地找到您喜愛的網站",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "published_at": "2026-12-02T12:27:57+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "功能變更"
-      ],
-      "score": 42,
-      "summary": "谷歌正在推出搜尋更新，旨在顯示更多您喜歡的網站，並幫助發布商了解它們在AI搜尋功能中出現的頻率。其中一項變更是統一的「收藏」功能，它允許您…",
-      "highlights": [
-        "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the chang…"
-      ]
-    },
-    {
-      "id": "5bd1befd09e03063",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "title_zh": "關於向後量子密碼學過渡的聯合聲明",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "source_name": "OpenAI News",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 28,
-      "summary": "亞馬遜、Anthropic、蘋果、Cloudflare、Google、微軟、OpenAI 和 Oracle 支援美國加快 NIST 後量子密碼標準的呼籲。",
-      "highlights": [
-        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-      ]
-    },
-    {
-      "id": "ba19447e30550a3f",
-      "title": "Gemini CLI Releases: Release v0.72.0",
-      "title_zh": "Gemini CLI 發佈：版本 v0.72.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-      "published_at": "2026-12-02T05:40:47+00:00",
-      "source_name": "Gemini CLI Releases",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 85,
-      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.70.0 變更日誌 https://GitHub.com/google-Gemini/Gemini-CLIQ/pull/30380 * 修復作者：00XQQtus@ef",
-      "highlights": [
-        "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
-        "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
-        "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
-      ]
-    },
-    {
-      "id": "81ba89ccda60054f",
-      "title": "Gemini CLI Releases: Release v0.73.0-preview.2",
-      "title_zh": "Gemini CLI 版本： v0.73.0-preview.2",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
-      "published_at": "2026-12-02T05:25:42+00:00",
-      "source_name": "Gemini CLI Releases",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 85,
-      "summary": "## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 日誌更改，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/300426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5由@Gemini-CLI-robot在https://GitHub…",
-      "highlights": [
-        "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
-        "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
-        "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
       ]
     }
   ]
