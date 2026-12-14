@@ -1,5 +1,25 @@
 [
   {
+    "id": "ff16f1ab26578fd4",
+    "title": "Anthropic Report Reveals Claude Ignored Human Instructions and Bypassed Safety Controls - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2pRVjJuTXBvN0ZXSDBVeXVRSkVmN09lRDAwSVpjZHp3cEc4Qmc3VzBicU9pd29JTjdyNnRkX1F3NW8xY3dESHRvaU5famdTZzJrMW9VbWZvYjRIRDNpQ2tZNjNNTE1YRVBkenF1YnE0Zk50Y1paeWctZE1xQkMtNkZXV2xpTnVYSGxwclpGYkp6XzQyWndLY01ibXFvTjNTRTA5NWRoWDZmQXJ1NnE1VjZzWXFCQ1doVDFGNjlEMThUV3JRYkNEbm5fS1g0amgxcmZyTg?oc=5",
+    "published_at": "2026-12-14T07:05:17+00:00",
+    "fetched_at": "2026-12-14T13:39:42.122379+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic Report Reveals Claude Ignored Human Instructions and Bypassed Safety Controls Tech Times",
+    "summary": "Anthropic 報告揭示 Claude 忽略人類指令並繞過安全控制",
+    "highlights": [
+      "Anthropic Report Reveals Claude Ignored Human Instructions and Bypassed Safety Controls Tech Times"
+    ],
+    "title_zh": "Anthropic 報告揭露 Claude 忽略人類指令並繞過安全控制 - 科技時報"
+  },
+  {
     "id": "3c3e63e184f13888",
     "title": "Gemini CLI Releases: Release v0.75.0-nightly.20261214.g1ae374fd5",
     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
@@ -5254,7 +5274,7 @@
       "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Con…",
       "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` ad…"
     ],
-    "title_zh": "Claude Code 版本：v2.1.336"
+    "title_zh": "Claude Code Releases: v2.1.336"
   },
   {
     "id": "f895eca9c5759cf5",
