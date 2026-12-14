@@ -1,5 +1,110 @@
 [
   {
+    "id": "3c3e63e184f13888",
+    "title": "Gemini CLI Releases: Release v0.75.0-nightly.20261214.g1ae374fd5",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+    "published_at": "2026-12-14T01:16:10+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "gemini-cli-releases",
+    "source_name": "Gemini CLI Releases",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 85,
+    "raw_summary": "## What's Changed\n* fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+    "summary": "## 更改內容 * 修復（核心）：透過 @luisfelipe-alt 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30748 中將 shell 註解和行邊界單字解析與 bash 行邊界日誌解析與 bash 變更變更",
+    "highlights": [
+      "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
+      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5"
+    ],
+    "title_zh": "Gemini CLI 發佈：發布 v0.75.0-nightly.20261214.g1ae374fd5"
+  },
+  {
+    "id": "19160af9e800082f",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+    "published_at": "2026-12-13T21:51:05+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "重大發布"
+    ],
+    "score": 48,
+    "raw_summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "summary": "蘋果將推出一系列新產品來慶祝 iPhone 誕生 20 週年。",
+    "highlights": [
+      "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    ],
+    "title_zh": "2027 年，蘋果可能會推出智慧眼鏡和多款 iPhone"
+  },
+  {
+    "id": "caef79540627ec14",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+    "published_at": "2026-12-13T19:33:17+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 63,
+    "raw_summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 使用者詢問了AI如何影響他們的生活以及他們希望從公司得到什麼。",
+    "highlights": [
+      "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    ],
+    "title_zh": "Claude使用者最大訴求是AI安全"
+  },
+  {
+    "id": "be0d035cc46cc858",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+    "published_at": "2026-12-13T16:00:00+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "summary": "這些影片呼應了維京人風格的圖像，這些圖像縈繞在極右政治運動中。",
+    "highlights": [
+      "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    ],
+    "title_zh": "網路上流傳的AI維京廢液還有更多內容"
+  },
+  {
+    "id": "3651c963154d2b16",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+    "published_at": "2026-12-13T15:00:00+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 24,
+    "raw_summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "summary": "研究人員發現了一種不尋常的工具，可以幫助應對日益增長的AI網路攻擊威脅。",
+    "highlights": [
+      "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    ],
+    "title_zh": "研究人員發現像俄羅斯方塊這樣的電玩遊戲可以阻礙AI網路攻擊"
+  },
+  {
     "id": "93af80cba92c0b31",
     "title": "Anthropic's \"Claude Duet\": Cloud-Resident Agent Handles Payments, $1,000 Per-Transaction Cap With Approval Requirement - BigGo Finance",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTU9YZkF5bjFqRjEySElTR09JeU12UVRnSjJqY1gwbjN5V3EtcWJ0MDhlZlI4MGFNTk1TZWZ4ZmQ5Y0pveG1CRHhmdElMaC05TjBQT0x1WFJ3QWstMzFlbktybW9wVHJHeXU1cm04V1laa1dFSnc?oc=5",
@@ -61,7 +166,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
     ],
-    "title_zh": "Gemini CLI 版本：v0.75.0-nightly.20261213.g2ecf9dce4 版"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261213.g2ecf9dce4"
   },
   {
     "id": "1fdd10391b26468c",
@@ -1214,7 +1319,7 @@
     "highlights": [
       "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini Transcribe 1 與 Gemini Transcribe Live 1 - 模型卡 - Google DeepMind"
+    "title_zh": "Gemini Transcribe 1 和 Gemini Transcribe Live 1 - 型號卡 - Google DeepMind"
   },
   {
     "id": "90f433e9987082c7",
@@ -2379,6 +2484,26 @@
       "Additional details"
     ],
     "title_zh": "在管理控制台的 Gemini 報告儀表板中查看 Gemini Notebook 使用量指標"
+  },
+  {
+    "id": "bebc629c09c51a38",
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj?oc=5",
+    "published_at": "2026-12-09T14:00:23+00:00",
+    "fetched_at": "2026-12-14T03:09:00.461945+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies CNBC",
+    "summary": "Rivian 詳細介紹了新的 Anthropic Claude AI 整合和類似 Tesla 的駕駛技術 CNBC",
+    "highlights": [
+      "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies CNBC"
+    ],
+    "title_zh": "Rivian 詳細介紹了新的 Anthropic Claude AI 整合和類似 Tesla 的駕駛技術 - CNBC"
   },
   {
     "id": "822ab9060723d8e8",
@@ -3641,7 +3766,7 @@
       "chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13"
     ],
-    "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261208.g1de1add13"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261208.g1de1add13"
   },
   {
     "id": "21baa3a3dd6fd4ff",
@@ -4188,7 +4313,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261206.g8ba1fdb29 版"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29"
   },
   {
     "id": "ea1ea82aff364a7e",
@@ -4415,7 +4540,7 @@
       "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261205.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
   },
   {
     "id": "d60c96e50bc49186",
@@ -4835,7 +4960,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261204.gd2d10b90a 版"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a"
   },
   {
     "id": "94a5ae381b618498",
@@ -6471,7 +6596,7 @@
       "fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568",
       "@azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261202.ge98c23e8a 版"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261202.ge98c23e8a"
   },
   {
     "id": "1e64b36b869d8d72",
@@ -6852,7 +6977,7 @@
       "fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.…",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0-preview.0...v0.72.0-preview.1"
     ],
-    "title_zh": "Gemini CLI 版本：v0.72.0-preview.1 版本"
+    "title_zh": "Gemini CLI 版本： v0.72.0-preview.1"
   },
   {
     "id": "d489fe19609db937",
@@ -7141,7 +7266,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-nightly.20261201.g60f8082b1 版"
+    "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261201.g60f8082b1"
   },
   {
     "id": "8c0f0380fae13f4b",
@@ -7354,7 +7479,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI 版本： v0.73.0-nightly.20261130.g60f8082b1"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1"
   },
   {
     "id": "a16376fdc2dab780",
@@ -9765,7 +9890,7 @@
       "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
       "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
     ],
-    "title_zh": "Gemini CLI 版本：v0.72.0-preview.0 版本"
+    "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0"
   },
   {
     "id": "a3c9028eefd69cfd",
@@ -10069,7 +10194,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 版本：v0.71.0-nightly.20261123.geecccfcd5 版"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5"
   },
   {
     "id": "00d52199bef25f9e",
@@ -10109,7 +10234,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI 版本： v0.71.0-nightly.20261122.geecccfcd5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261122.geecccfcd5"
   },
   {
     "id": "1a10f1676d46fc01",
@@ -11181,7 +11306,7 @@
     "highlights": [
       "Gemini 4 Hydrogen - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini 4 Hydrogen - 模型卡 - Google DeepMind"
+    "title_zh": "Gemini 4 氫 - 型號卡 - Google DeepMind"
   },
   {
     "id": "02bfed5e7aa817ea",
@@ -12287,7 +12412,7 @@
     "highlights": [
       "Gemini Omni Google DeepMind"
     ],
-    "title_zh": "Gemini Omni - Google DeepMind"
+    "title_zh": "Gemini 全向 - Google DeepMind"
   },
   {
     "id": "fdef112b4f5000af",
@@ -12838,7 +12963,7 @@
     "highlights": [
       "Careers at Google DeepMind Google DeepMind"
     ],
-    "title_zh": "Google DeepMind 的職缺 - Google DeepMind"
+    "title_zh": "Google DeepMind 的職業 - Google DeepMind"
   },
   {
     "id": "8ba5b0ef7554f00b",
