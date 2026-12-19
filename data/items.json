@@ -1,5 +1,676 @@
 [
   {
+    "id": "d7417a9d3d0c707f",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
+    "published_at": "2026-12-19T04:48:46.542404+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 81,
+    "raw_summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+    "summary": "我們擴展了 Google Antigravity 的跨領域機器人支援，從規劃和控制、模擬、硬體設計到人機交互，幫助開發人員使用 Gemini Helium 更快地建立。",
+    "highlights": [
+      "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster w…"
+    ],
+    "title_zh": "使用 Gemini Helium 和 Google Antigravity 跨越機器人領域 Agentic"
+  },
+  {
+    "id": "3a50ff8a2bd44672",
+    "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
+    "published_at": "2026-12-19T04:48:46.542373+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 81,
+    "raw_summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+    "summary": "這篇文章研究了六個企業領域的遞歸自我改進AI (RSI) 架構模式，包括 Agent 線束演化、系統最佳化、網路安全防禦和內容工作流程。它詳細介紹了閉環…",
+    "highlights": [
+      "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity def…"
+    ],
+    "title_zh": "實踐中自我進化的AI：六種新興企業模式"
+  },
+  {
+    "id": "45990b87076caa50",
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
+    "published_at": "2026-12-19T04:48:46.542338+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 81,
+    "raw_summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
+    "summary": "這篇文章詳細介紹了 Google 如何使用端到端強化學習 (RL) 和群組相對策略最佳化 (GRPO) 來微調 Gemma 4 31B 以實現 BigQuery 會話分析。在 Cloud TPU v6e (Trillium) 上使用 Google Tunix，...",
+    "highlights": [
+      "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analyti…"
+    ],
+    "title_zh": "思考更少，回答更快：RL Fine-tuning Gemma 4 在 TPUs 上使用 Tunix 進行 BigQuery 對話式分析"
+  },
+  {
+    "id": "80ef39dd700d8f47",
+    "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+    "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
+    "published_at": "2026-12-19T04:48:46.542286+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 69,
+    "raw_summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+    "summary": "了解從 TensorFlow Lite 升級到 LiteRT 如何透過 ML Drift、專用 NPU 加速以及移動和邊緣設備的無縫跨平台部署解鎖更快的 GPU 推理。本遷移指南涵蓋保留您現有的…",
+    "highlights": [
+      "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge…"
+    ],
+    "title_zh": "從 TensorFlow Lite 升級到 LiteRT，以獲得更快、更小、更強大的應用程式"
+  },
+  {
+    "id": "804d6958c587a662",
+    "title": "Expanding our safeguards on AI research - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+    "published_at": "2026-12-19T01:45:19+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "Expanding our safeguards on AI research Anthropic",
+    "summary": "擴大AI研究的保障 Anthropic",
+    "highlights": [
+      "Expanding our safeguards on AI research Anthropic"
+    ],
+    "title_zh": "擴大我們對AI研究的保障 - Anthropic"
+  },
+  {
+    "id": "ea2adad4b04c4692",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "published_at": "2026-12-18T23:43:27+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "summary": "安德森霍洛維茨的明星AI投資者馬丁卡薩多 (Martin Casado) 表示，談到所有讓他困擾的AI問題（他有自己的清單），網路安全並沒有嚇到他。",
+    "highlights": [
+      "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    ],
+    "title_zh": "a16z 明星 Martin Casado 談為什麼我們不應該擔心AI安全災難"
+  },
+  {
+    "id": "a6e5a764e5dc6f4a",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "published_at": "2026-12-18T23:04:08+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "重大發布"
+    ],
+    "score": 54,
+    "raw_summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+    "summary": "OpenAI 本週稍早剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在 OpenAI 也可在 Windows 的 ChatGPT 桌面應用程式上使用，OpenAI 今天宣布。該公司還開放跳傘訪問更多…",
+    "highlights": [
+      "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.…"
+    ],
+    "title_zh": "ChatGPT 的 Skydive 語音控制現已在 Windows 上使用"
+  },
+  {
+    "id": "459b9f1e320ff2ad",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "published_at": "2026-12-18T22:37:33+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+    "summary": "一家公司從另一家公司收購人才和技術的交易對於科技巨頭吞併新創公司來說已經很常見，特別是在AI時代。現在聯邦貿易委員會（FTC）和司法部（DOJ）...",
+    "highlights": [
+      "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal T…"
+    ],
+    "title_zh": "FTC 和 DOJ 表示反向收購需要經過反托拉斯審查"
+  },
+  {
+    "id": "6bb47aa7dbc37f25",
+    "title": "Google Workspace Weekly Recap - December 18, 2026",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+    "published_at": "2026-12-18T22:31:56.440000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能",
+      "功能變更"
+    ],
+    "score": 75,
+    "raw_summary": "Easily view your Google Calendar in another time zone\nWe’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | Learn more .\nFind your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage\nWe’re making three updates for Google Meet on the web that make your homepage easier to scan, personalize, and act. | Learn more .\nMore control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers\nWe’re introducing several updates in Google Workspace Studio to give flow creators finer control over how automations are triggered, reviewed, and connected to external services. | Learn more .\nExpanded nested filtering across Google Workspace log events in the Admin console\nWe are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both the linear filter and the condition builder. | Learn more .\nMake and receive 1:1 calls across Google Meet in Gmail\nUsers can now make and answe",
+    "summary": "輕鬆查看其他時區的 Google 日曆 我們推出了一種快速方法，可以在網路上臨時查看其他時區的 Google 日曆 - 無需更改您的主要時區設定或重新載入頁面。 |學習…",
+    "highlights": [
+      "Easily view your Google Calendar in another time zone",
+      "We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | L…",
+      "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage"
+    ],
+    "title_zh": "Google Workspace 每週回顧 - 2026 年 12 月 18 日"
+  },
+  {
+    "id": "4f5141162926b656",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "published_at": "2026-12-18T22:19:44+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "功能變更"
+    ],
+    "score": 48,
+    "raw_summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "summary": "該數位版權組織還推出了免費的瀏覽器擴充程序，可以從 Google 和 Bing 中刪除AI生成的摘要。",
+    "highlights": [
+      "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    ],
+    "title_zh": "EFF 呼籲谷歌讓所有人關閉搜尋中的AI，並推出AI刪除擴充功能"
+  },
+  {
+    "id": "284621559cdd7e8e",
+    "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+    "published_at": "2026-12-18T22:14:01.686000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 87,
+    "raw_summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information.\nWith this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats based on the provided sources to help get users started, or they can customize their own and tailor it to how they learn best. For example, learners and professionals can generate Immersive Audio Overviews to turn dense notes or research into audio recaps for commutes. This feature is available to users who are 18 years and older.\nComics in Gemini Notebook turn notes and ideas into visual stories or concept explanations grounded in selected materials, using our latest image model, Nano Banana 3. People can create and revise comics on web and mobile, choosing a visual style, language, format, and length. On mobile, portrait comics scroll smoothly page by page. Educators and professionals can create source-grounded comics to clarify complex concepts, support varied learning",
+    "summary": "Gemini Notebook 正在擴展 Studio Artifacts，以音訊概述測試版的沉浸式格式和由 Nano Banana 3 提供支援的新漫畫創作體驗。這兩個更新都支援人們處理複雜資訊的不同方式。 ……",
+    "highlights": [
+      "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates suppor…",
+      "With this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats ba…",
+      "Comics in Gemini Notebook turn notes and ideas into visual stories or concept explanations grounded in selected materials, using our latest image model, Nano Banana 3. People can c…"
+    ],
+    "title_zh": "透過 Gemini Notebook 中的沉浸式音訊概述和漫畫進行學習的更多方法"
+  },
+  {
+    "id": "786585bea01d5786",
+    "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+    "published_at": "2026-12-18T21:07:37.097000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 100,
+    "raw_summary": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI.\nNew Workspace MCP tools and CLI commands for Google Tasks and Google Chat\nWe’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place):\nGoogle Tasks (3 new tools):\ncreate_task_list — create a new task list\nupdate_task_list — rename a task list\nmove_task — move a task to another list or reorder it within a list\nExisting Tasks tools also add support for starring tasks, setting task order on creation, attaching Gmail emails, and viewing read-only source links.\nGoogle Chat (5 new tools):\nadd_reaction — add an emoji reaction to a message\ncreate_conversation — create a space, DM, or group chat, optionally with members\nadd_membership — add a member to a space\nremove_membership — remove a member or leave a space\nupdate_membership — change a member's role\nIn the Workspace CLI\nNew Tasks and Chat commands: the actions above are available as command",
+    "summary": "我們正在跨 Google Tasks 和 Chat 擴展 Google Workspace 模型上下文協議 (MCP) 工具集和 Workspace CLI 命令，並為使用者在 Workspace Studio 中使用 MCP 和 CLI 提供對第三方 AI AgentsQ 的新可見性和控制...",
+    "highlights": [
+      "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Wo…",
+      "New Workspace MCP tools and CLI commands for Google Tasks and Google Chat",
+      "We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place):"
+    ],
+    "title_zh": "新的 Workspace MCP 和 CLI 更新以及 Workspace Studio 審核控制項"
+  },
+  {
+    "id": "fa60cc525b0186ad",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+    "published_at": "2026-12-18T20:48:26+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 67,
+    "raw_summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "summary": "儘管AI公司、安全研究人員和立法者正在努力限制日益強大的AI模型的開發速度，但華爾街預計 Anthropic 的收入將達到萬億美元。",
+    "highlights": [
+      "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasin…"
+    ],
+    "title_zh": "Anthropic 希望加速AI的發展。華爾街押注加速發展。"
+  },
+  {
+    "id": "4c4897cedac81cde",
+    "title": "Claude Code Releases: v2.1.353",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "published_at": "2026-12-18T20:34:55+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ ",
+    "summary": "## 更改內容 - MCP 伺服器的技能現在普遍可用 - 在“Claude -p --output-format json”中添加了“earlier_results”：當後台工作開始另一個回合時，先前回合的答案 - 添加了“ctrl+x d”以拒絕…",
+    "highlights": [
+      "Skills from MCP servers are now generally available",
+      "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+      "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.353"
+  },
+  {
+    "id": "3da5baa7a44d168d",
+    "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+    "published_at": "2026-12-18T18:54:16.004000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 63,
+    "raw_summary": "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal French, and Tokyo Japanese. The voices are powered by Gemini text-to-speech, for natural-sounding narration that's easy to follow.\nWith more accents, dialects, and languages to choose from, you can pick a voice that sounds local to your audience, whether you're making a training video for a global team or a promo for a specific market.\nKey capabilities include:\nFind the right voice faster: Filter voices by language, region, or pitch. Voices that match your account's language show up first.\nPreview before you insert: Listen to a voice sample before adding it to your video.\nUse them across Vids: Regional voices are available in voiceovers, Docs-to-Vids and Slides-to-Vids.\nRegional voices can help:\nGlobal teams: Create training and onboarding videos in the language and accent your team speaks.\nMarketing teams: Make localized promos and social videos that resonate with each market.\nGetting started\nAdmins: There is no admin control for this feature.\nEnd users: There is no end user setting for this feature. Visit",
+    "summary": "我們在 Google Vids 的畫外音中新增了 186 種新的區域預設語音。 Vids 現在提供 84 種語言和 47 個地區的 216 種預設語音，例如達拉斯英語、蒙特利爾法語和東京日語。聲音由 Gemini 提供動力...",
+    "highlights": [
+      "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal Fr…",
+      "With more accents, dialects, and languages to choose from, you can pick a voice that sounds local to your audience, whether you're making a training video for a global team or a pr…",
+      "Key capabilities include:"
+    ],
+    "title_zh": "從 200 多種地區聲音中進行選擇，用於 Google 影片中的配音"
+  },
+  {
+    "id": "c7c4f19bdac41e46",
+    "title": "Anthropic SDK Releases: v2.23.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+    "published_at": "2026-12-18T18:43:12+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "anthropic-sdk-releases",
+    "source_name": "Anthropic SDK Releases",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 83,
+    "raw_summary": "### Features\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add each user's tagged request count to the analytics users report\n* **api:** add images in MCP tool results\nSend `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add organization_mcp_servers_disabled and organization_media_urls_disabled error codes\n* **api:** add resource-named ID fields to Claude Tag delete responses and deprecate `id`\n* **api:** add the schema_compilation_rate_limit_exceeded error code\n### Bug Fixes\n* **api:** declare organization_mcp_servers_disabled and organization_media_urls_disabled as 403 errors\n* **bedrock:** send betas, including those set for the whole client, in the request body\n* **client:** raise when middleware sets a header to `None`\n* **deps:** require truststore 0.10.5 for TLS fixes on macOS and Windows\nWith truststore 0.10.5,",
+    "summary": "### 功能 * **API:** 將 Claude Science 新增至使用情況和成本報告的產品過濾器 * **API:** 將連接器檔案計數加入分析數...",
+    "highlights": [
+      "api:** add Claude Science to the product filter of the usage and cost reports",
+      "api:** add connector file upload and download counts to user analytics",
+      "api:** add each user's tagged request count to the analytics users report"
+    ],
+    "title_zh": "Anthropic SDK 版本：v2.23.0"
+  },
+  {
+    "id": "d6b72981a8d1d3c9",
+    "title": "Anthropic Adds Dictation and Live Translation Features to Claude - PYMNTS.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUR6ZVl5UGo5RXo3d1BnSWZvYnZvS3N3dDU3LTdKYnhpa2N5UHJVQ2w2R0pDbUpfN0xEcVJ1YWtXczcwaktMQkxxSFlJemFOMGE4cDZxN0l4czkwOFhISXN5UVRrenpxeGE2dDlMNVdSVDRITk9IVDZmeVVBUHhnSW9qUm1pdDl0bERPRU1JUmNpSjYzdVhrTU5wUDgzXy12b3VhWmxCSHZKdjZEV3AzM2x6TzhFQQ?oc=5",
+    "published_at": "2026-12-18T18:42:11+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 73,
+    "raw_summary": "Anthropic Adds Dictation and Live Translation Features to Claude PYMNTS.com",
+    "summary": "Anthropic 為 Claude 新增聽寫和即時翻譯功能 PYMNTS.com",
+    "highlights": [
+      "Anthropic Adds Dictation and Live Translation Features to Claude PYMNTS.com"
+    ],
+    "title_zh": "Anthropic 為 Claude 新增聽寫和即時翻譯功能 - PYMNTS.com"
+  },
+  {
+    "id": "6406f56cbac5110b",
+    "title": "Gemini Helium - Model Card - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZlFTSEJZZzJBTGR0U1R5YzJlamR1emNBdkhyTXZseGo5ZDNNUmRTUTh0Zk50bWY4TDBNUDhwMWUtdmVoOVBFME1VR2R1d3g1dDF6NW9RZ2ZlYjE1LUdFUTBUclJ5cmt1?oc=5",
+    "published_at": "2026-12-18T17:59:14+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 67,
+    "raw_summary": "Gemini Helium - Model Card Google DeepMind",
+    "summary": "Gemini 氦氣 - 型號卡 Google DeepMind",
+    "highlights": [
+      "Gemini Helium - Model Card Google DeepMind"
+    ],
+    "title_zh": "Gemini 氦氣 - 型號卡 - Google DeepMind"
+  },
+  {
+    "id": "011607935d16d91f",
+    "title": "Anthropic launches Claude Quick Write and live translation - TestingCatalog AI News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXFqRTBfS2QtSXhaVl9uaW5SbDlrQUNWS3pXNE1BR2ZSSVU3VGdNWUViNUlBMHlSNDBCb210QWNVdXBnSFFMZEFiWHZrWWhqRDRKSUI5ZndUYWZoX3pQbmZTOTBwTEluVnlKd1VLQ3NIUnk4R2ZNc2g4ZTJ6cGhNWHp3SHBVd1hZRUgxa3dXWXlCTExa?oc=5",
+    "published_at": "2026-12-18T17:49:35+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic launches Claude Quick Write and live translation TestingCatalog AI News",
+    "summary": "Anthropic 推出 Claude 快速寫入與即時翻譯 TestCatalog AI 新聞",
+    "highlights": [
+      "Anthropic launches Claude Quick Write and live translation TestingCatalog AI News"
+    ],
+    "title_zh": "Anthropic 推出 Claude 快速書寫和即時翻譯 - TestingCatalog AI 新聞"
+  },
+  {
+    "id": "68afe40ce9832896",
+    "title": "Introducing Gemini Helium in Google Workspace",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+    "published_at": "2026-12-18T16:41:46.842000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 91,
+    "raw_summary": "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and across select features in Google Docs, Sheets, Slides, and Apps Script.\nGemini Helium excels at high-volume workloads and complex everyday tasks — delivering quicker help on multi-step to-dos, more reliable replies, and stronger reasoning.\nTry using Gemini Helium in the Gemini app for everyday knowledge work, analysis, and content creation:\n\"Analyze the attached quarterly review deck and supporting notes. Provide a one-paragraph executive summary of key progress and risks, then list every open action item with owner and target date in a table.\"\n\"Compare these two vendor proposals and highlight material differences in scope, timeline, and compliance commitments.\"\n\"Review this customer feedback log and group the top recurring themes by impact, with two direct quotes supporting each theme.\"\n\"Turn my rough meeting notes into a clear, concise follow-up email to stakeholders confirming our agreed decisions and next steps.\"\nYou can access Gemini Helium in the Gemini app on web, mobile, and desktop. Gemini Helium is a",
+    "summary": "從今天開始，我們將在 Gemini 應用程式中以及 Google 文件、表格、幻燈片和應用程式中的精選功能中向 Google Workspace 客戶推出 Gemini Helium，這是我們的最新型號，可實現一流的智慧速度和效率...",
+    "highlights": [
+      "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and acros…",
+      "Gemini Helium excels at high-volume workloads and complex everyday tasks — delivering quicker help on multi-step to-dos, more reliable replies, and stronger reasoning.",
+      "Try using Gemini Helium in the Gemini app for everyday knowledge work, analysis, and content creation:"
+    ],
+    "title_zh": "在 Google Workspace 中引入 Gemini 氦氣"
+  },
+  {
+    "id": "410bfb8a5a4580a4",
+    "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+    "published_at": "2026-12-18T16:18:56.232000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "新增功能",
+      "開發工具"
+    ],
+    "score": 77,
+    "raw_summary": "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation list in Google Chat on desktop, Android, and iOS.\nThe Agents section gives you one place to find all your conversations with agents. It appears automatically once you have one or more agents available in Google Chat. On desktop, it sits below shortcuts and on mobile, it appears at the top of your sections tab. You can pin your favorite agents and reorder, sort, resize, and filter the section like any other section in the conversation list.\nThe Agents section includes:\nGemini agent: Your primary personal agent, previously found in shortcuts, has moved to this section. As you gain access to the new Gemini agent in Workspace , you will also see the name change from ‘Ask Gemini’ to ‘Gemini.’\nTeam minis: Team minis are dedicated coworker agents that collaborate across your team. As you gain access to the new Gemini agent in Workspace, these team minis will also show up in the new Agents section.\nCustom and third-party AI agents: AI agents that you or your organization create and third-party agents will also appe",
+    "summary": "Agents 正在成為團隊和個人完成工作的重要組成部分。為了使它們更易於找到和使用，我們在桌面版 Google Chat、Android 和 iOS 的對話清單中新增了專用的 Agents 部分。 Agents…",
+    "highlights": [
+      "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation li…",
+      "The Agents section gives you one place to find all your conversations with agents. It appears automatically once you have one or more agents available in Google Chat. On desktop, i…",
+      "The Agents section includes:"
+    ],
+    "title_zh": "在 Google Chat 的新 Agents 部分中尋找並整理您的 AI Agents"
+  },
+  {
+    "id": "d343c101dd6490b1",
+    "title": "Anthropic’s Claude can now write your emails and run tasks by voice — targeting ChatGPT, Gemini and boring busywork - Tom's Guide",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1FmZjNFbkRtb1JhSnhfVExDWWR6WndXUVNyLWJnNXV6Uk5sRDgzc1JzUnJDeDJYTzJUNDdIUVBzSWUtREJOaGlVRzJOdzVkNDhoX05Hb0hVN0RkcVNHNnA4Q3l2Smw1M0VQcVNjTFRrWEI2MVZOV2FiQThGZEo3LV9xMURYZnZiQWlFNFg1a2x2Q0lfNXJuYlcyMjhTVlltZHpZc2R5UnA2endoNFJhUGdYNFU0TnlMS2F6TUJ1OXRCSzdPR0RHeG1zMXdYd29LOHVhR0k3MFg3cjNRQUQ5Nw?oc=5",
+    "published_at": "2026-12-18T16:10:54+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Anthropic’s Claude can now write your emails and run tasks by voice — targeting ChatGPT, Gemini and boring busywork Tom's Guide",
+    "summary": "Anthropic 的 Claude 現在可以透過語音編寫電子郵件並運行任務 - 針對 ChatGPT、Gemini 和無聊的忙碌工作 湯姆指南",
+    "highlights": [
+      "Anthropic’s Claude can now write your emails and run tasks by voice — targeting ChatGPT, Gemini and boring busywork Tom's Guide"
+    ],
+    "title_zh": "Anthropic 的 Claude 現在可以透過語音撰寫電子郵件和運行任務 - 針對 ChatGPT、Gemini 和無聊的忙碌工作 - Tom's Guide"
+  },
+  {
+    "id": "4f3661a595576792",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-blog-ai",
+    "source_name": "Google Blog (AI)",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 89,
+    "raw_summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "summary": "2026 年研究視覺效果的拼貼畫，包括廚房裡的機器人、蜂鳥以及 Gemini Neon 和 Gemma 4 的瓷磚。",
+    "highlights": [
+      "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+    ],
+    "title_zh": "Google2026年回顧：Agentic時代的研究突破"
+  },
+  {
+    "id": "536ab1248283decb",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "開發工具"
+    ],
+    "score": 38,
+    "raw_summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "summary": "這意味著使用者可以透過手機相機向 ChatGPT 展示周圍的情況，以便根據他們所看到的情況獲得答案。",
+    "highlights": [
+      "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    ],
+    "title_zh": "OpenAI 為 ChatGPT 新增即時影片聊天功能"
+  },
+  {
+    "id": "3dd9b9d8ad784ef2",
+    "title": "More reliable refreshes for complex BigQuery queries in Connected Sheets",
+    "url": "http://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html",
+    "published_at": "2026-12-18T15:41:02.168000+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "google-workspace-updates",
+    "source_name": "Google Workspace Updates",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 57,
+    "raw_summary": "Connected Sheets now reuses running and recently completed BigQuery queries across manual and scheduled refreshes, making it easier to work with large datasets and complex queries in Google Sheets.\nPreviously, if a BigQuery query in Connected Sheets took longer than 30 minutes to finish, the refresh timed out in Sheets and clicking Refresh started a new BigQuery job from the beginning. With this update:\nCheck status on long-running manual refreshes: When a query takes longer than 30 minutes, the timeout message in Sheets now includes a Check status button. Selecting this reconnects to the existing BigQuery job and automatically loads the results upon completion without starting a duplicate query.\nAutomatic query reuse for scheduled refreshes: If a scheduled refresh times out while its query is still running in BigQuery, the next scheduled run within 24 hours automatically picks up the completed results.\nGetting started\nAdmins: There is no admin control for this feature.\nEnd users: This feature is ON by default for new scheduled refreshes. You can manage this setting in Sheets by going to Refresh options > Scheduled refresh > Edit > Advanced and checking or unchecking Reuse a query ",
+    "summary": "Connected Sheets 現在可以在手動和排程刷新之間重複使用正在執行和最近完成的 BigQuery 查詢，從而可以更輕鬆地在 Google Sheets 中處理大型資料集和複雜查詢。以前，如果 BigQuery 查詢...",
+    "highlights": [
+      "Connected Sheets now reuses running and recently completed BigQuery queries across manual and scheduled refreshes, making it easier to work with large datasets and complex queries …",
+      "Previously, if a BigQuery query in Connected Sheets took longer than 30 minutes to finish, the refresh timed out in Sheets and clicking Refresh started a new BigQuery job from the …",
+      "Check status on long-running manual refreshes: When a query takes longer than 30 minutes, the timeout message in Sheets now includes a Check status button. Selecting this reconnect…"
+    ],
+    "title_zh": "對關聯工作表中的複雜 BigQuery 查詢進行更可靠的刷新"
+  },
+  {
+    "id": "7d4d9ecdf3e68684",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "published_at": "2026-12-18T13:00:03+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 75,
+    "raw_summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+    "summary": "Anthropic 表示，其 Claude AI Agents 已經在生物學領域產生了「數以萬計」的潛在發現。現在，該公司需要人類科學家來幫助在現實世界中測試 Claude 的“猜想”，並提供高達 100 美元…",
+    "highlights": [
+      "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectur…"
+    ],
+    "title_zh": "Anthropic 希望科學家測試 Claude 的數千項生物學“發現”"
+  },
+  {
+    "id": "719c26e77136aa50",
+    "title": "Claude Quick Write Brings Dictation to Any App - Technology Org",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzE5dTVzVlp4VWVzUjgzaU1RRlJwQkk3Q1NBNVhTc1VfOV9MRll5ZlhmalVxT3huS2FaTEFGR3R4anlPYUZIclBRb1hBVkloSEw3dVFtTGhpUGFDR1NyWk1FX19KSWV0S1U1WmJ2NHVpazJfNTBSTVVvTjFfMS1nMFYxOE9XS2YyZ2dsb1Y0enQyR3BxaU81OWhqdF9RelZvRDJlZTdrWjd5c19OaDQwdUpFUTBuUQ?oc=5",
+    "published_at": "2026-12-18T12:29:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Claude Quick Write Brings Dictation to Any App Technology Org",
+    "summary": "Claude Quick Write 為任何應用技術組織帶來聽寫功能",
+    "highlights": [
+      "Claude Quick Write Brings Dictation to Any App Technology Org"
+    ],
+    "title_zh": "Claude Quick Write 為任何應用程式帶來聽寫功能 - Technology Org"
+  },
+  {
+    "id": "88f5bfc0a828ea1a",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "published_at": "2026-12-18T11:30:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 34,
+    "raw_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "summary": "OpenAI 衡量AI研究中的人類監督，追蹤 Codex 在設計實驗時所做的決策以及研究人員識別這些決策的頻率。",
+    "highlights": [
+      "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    ],
+    "title_zh": "隨時了解情況：衡量 Agent 介導的AI研究的人類監督"
+  },
+  {
+    "id": "59a3bc9939b05d6b",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 68,
+    "raw_summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "summary": "GPT-Live-1.2 為 ChatGPT 和 OpenAI API 帶來全雙工影片。它可以在即時聆聽和回覆您的同時查看您分享的內容。",
+    "highlights": [
+      "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    ],
+    "title_zh": "推出全雙工影片的 GPT-Live-1.2"
+  },
+  {
+    "id": "88243b2551bd3a7b",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 34,
+    "raw_summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "summary": "了解 OpenAI 如何使用新的回應格式、伺服器端編譯器、使用者端執行時間和平臺本機渲染器在 ChatGPT 中建立智慧型 UI。",
+    "highlights": [
+      "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    ],
+    "title_zh": "我們如何在 ChatGPT 中建立智慧型 UI"
+  },
+  {
+    "id": "bfb1dfb3f52ab1a9",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "published_at": "2026-12-18T05:00:13+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 36,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（重大發布），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "使用 NVIDIA Nemotron 3.5 轉錄的阿拉伯語 ASR：為什麼 Prompt 語言很重要"
+  },
+  {
     "id": "124766f0cd35ff0e",
     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
@@ -172,6 +843,26 @@
     "title_zh": "Gemini CLI 發布：發布 v0.76.0-nightly.20261218.gd2cc59adf"
   },
   {
+    "id": "d2a327ed056973be",
+    "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation - MacRumors",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxanNFLXdkcWh0N2dYSmlsTWxtQnlFelV6bFRSbTdDV3JZS1FhQmRvU3E1VUJsX0dwemVqV1Zjcm16YnBpbFNoUk9pSHpMUUlkOW5HRE1veEUwV2hfNjdEcWU3cTlEdGR4cUdUS0lFN1k0aXBH?oc=5",
+    "published_at": "2026-12-18T01:10:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic's Claude Gains Quick Write Dictation and Live Translation MacRumors",
+    "summary": "Anthropic 的 Claude 獲得快速書寫聽寫和即時翻譯功能",
+    "highlights": [
+      "Anthropic's Claude Gains Quick Write Dictation and Live Translation MacRumors"
+    ],
+    "title_zh": "Anthropic 的 Claude 獲得快速書寫聽寫和即時翻譯 - MacRumors"
+  },
+  {
     "id": "019c9b4a2a8a02e5",
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
@@ -212,6 +903,107 @@
       "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u…"
     ],
     "title_zh": "人們正在將 GPT-6.3 Astra 變成監控機器"
+  },
+  {
+    "id": "cafa28babd98a68f",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 48,
+    "raw_summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "summary": "與 GPT-5.5 相比，GPT-5.6 加快了審核速度並減少了 Token 的使用，而 GPT-6 將使用者採取行動的錯誤發現比例提高了 20%。",
+    "highlights": [
+      "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    ],
+    "title_zh": "Qodo 審核程式碼的速度提高了 1.5 倍，審核速度減少了 50% Tokens"
+  },
+  {
+    "id": "5bd559d3620895a8",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 46,
+    "raw_summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "summary": "Abundance Wealth Counselors 利用AI實現文書工作自動化、建立自訂工具並在問題出現之前發現問題。",
+    "highlights": [
+      "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    ],
+    "title_zh": "小型財富公司如何運用 ChatGPT、Codex 和點"
+  },
+  {
+    "id": "30bc467cf00aa228",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 40,
+    "raw_summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "summary": "OpenAI 模型加快了蝕刻晶片上的推理速度。他們在 28 小時內構建並優化了 Kimi-K3 內核，使其達到了預期性能上限的 97%。",
+    "highlights": [
+      "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    ],
+    "title_zh": "使用 Etched 從更好的模型到更快的推理"
+  },
+  {
+    "id": "69748ed582278ac1",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "huggingface-blog",
+    "source_name": "Hugging Face Blog",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 40,
+    "raw_summary": "",
+    "summary": "來自 Hugging Face Blog 的最新更新（模型更新、開發工具），點擊原文查看完整內容。",
+    "highlights": [],
+    "title_zh": "最好的 Qwen4 線束適配器：單一 LoRA 適配器可在每個推理層級實現高效 Agentic 編碼"
+  },
+  {
+    "id": "d83a856607b58afd",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 34,
+    "raw_summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "summary": "使用 ChatGPT 進行行銷，透過新的行銷外掛程式將客戶研究轉化為活動簡報、品牌電子郵件、廣告和影片。",
+    "highlights": [
+      "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    ],
+    "title_zh": "市場超越你的能力"
   },
   {
     "id": "2a314de7e8671607",
@@ -271,6 +1063,27 @@
       "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redi…"
     ],
     "title_zh": "國會發現了一個比黃仁勳更讓他們生氣的人"
+  },
+  {
+    "id": "d5f24f938d766472",
+    "title": "Anthropic asks scientists to put Claude's biology ideas to the test - Mashable",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
+    "published_at": "2026-12-17T21:15:21+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Anthropic asks scientists to put Claude's biology ideas to the test Mashable",
+    "summary": "Anthropic 要求科學家將 Claude 的生物學想法付諸測試 Mashable",
+    "highlights": [
+      "Anthropic asks scientists to put Claude's biology ideas to the test Mashable"
+    ],
+    "title_zh": "Anthropic 要求科學家測試 Claude 的生物學想法 - Mashable"
   },
   {
     "id": "1b4a1f6b47e4e7e4",
@@ -675,6 +1488,26 @@
     "title_zh": "Lovable 現在可讓您對本機 iOS 和 Android 應用程式進行振動編碼"
   },
   {
+    "id": "48ab7df1553abb45",
+    "title": "Anthropic rolls out dictation tool for desktop, expands language support - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5",
+    "published_at": "2026-12-17T18:05:30+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 47,
+    "raw_summary": "Anthropic rolls out dictation tool for desktop, expands language support Reuters",
+    "summary": "Anthropic 推出桌面聽寫工具，擴大語言支援 路透社",
+    "highlights": [
+      "Anthropic rolls out dictation tool for desktop, expands language support Reuters"
+    ],
+    "title_zh": "Anthropic 推出桌面聽寫工具，擴大語言支援 - 路透社"
+  },
+  {
     "id": "628f07185602d7a6",
     "title": "Meta’s Muse wants to be the voice of your app",
     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
@@ -835,6 +1668,47 @@
       "Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explorer."
     ],
     "title_zh": "將 Google Workspace 審核日誌事件直接串流到 Google Cloud Logging"
+  },
+  {
+    "id": "a6135fc2deba8964",
+    "title": "Introducing Claude Conjectures - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+    "published_at": "2026-12-17T17:02:10+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Introducing Claude Conjectures Anthropic",
+    "summary": "介紹 Claude 猜想 Anthropic",
+    "highlights": [
+      "Introducing Claude Conjectures Anthropic"
+    ],
+    "title_zh": "介紹 Claude 猜想 - Anthropic"
+  },
+  {
+    "id": "65ac078da90a38a5",
+    "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
+    "published_at": "2026-12-17T17:00:07+00:00",
+    "fetched_at": "2026-12-19T04:48:44.716590+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 53,
+    "raw_summary": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times",
+    "summary": "Anthropic 發布了由AI產生的一系列生物學假設紐約時報",
+    "highlights": [
+      "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times"
+    ],
+    "title_zh": "Anthropic 發布了由AI產生的一系列生物學假設。 - 紐約時報"
   },
   {
     "id": "4b512fbdde871c84",
@@ -3692,7 +4566,7 @@
     "highlights": [
       "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year shattered.io"
     ],
-    "title_zh": "Claude Pro 與 ChatGPT Plus：每年 $200 與 $240 - shattered.io"
+    "title_zh": "Claude Pro 與 ChatGPT Plus：每年 200 美元 vs 240 美元 - shattered.io"
   },
   {
     "id": "062ab09e0119b326",
@@ -6639,7 +7513,7 @@
       "chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16"
     ],
-    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261209.g47337ee16"
+    "title_zh": "Gemini CLI 發佈：Release v0.73.0-nightly.20261209.g47337ee16"
   },
   {
     "id": "c0912c266e1ed231",
@@ -8419,7 +9293,7 @@
       "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI 發佈：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
   },
   {
     "id": "d60c96e50bc49186",
@@ -10450,7 +11324,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI 版本：v0.73.0-preview.2 版本"
+    "title_zh": "Gemini CLI 版本： v0.73.0-preview.2"
   },
   {
     "id": "dfe05684ff60fa2d",
@@ -15904,840 +16778,5 @@
       "Previewing the Model Hardware Standard Anthropic"
     ],
     "title_zh": "預覽模型硬體標準 - Anthropic"
-  },
-  {
-    "id": "a07cd9dff04987af",
-    "title": "Expanding our support for scientists - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Tc2JIOXRYSDB1Z05hSi1UdjkxN1UyZWFyMHBxQzdPMTlRbXJIVkp0Q04tVFFVX29fT3RUN2tMTEhTdlBQWmFyZlVMTTBVNVhhVFZiNXNsTnpncnFWZzE4R1I0d3ZjUTF5UmlhWG1FOEY?oc=5",
-    "published_at": "2026-08-27T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能"
-    ],
-    "score": 69,
-    "raw_summary": "Expanding our support for scientists Anthropic",
-    "summary": "擴大我們對科學家的支援 Anthropic",
-    "highlights": [
-      "Expanding our support for scientists Anthropic"
-    ],
-    "title_zh": "擴大我們對科學家的支援 - Anthropic"
-  },
-  {
-    "id": "415bababba8f0014",
-    "title": "How Claude's text watermarking works - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xMjZ5Ynd3TkptcUFtRGZxalN0VUxKTWRxSktRTkhsa1llV0w0OUphLXRYWDkyaGJvendtY0drMTRCTWV1QjJxeVc5MzFxb2NXQVpXRWhRZDY3eC1Zak5QZWV3?oc=5",
-    "published_at": "2026-08-14T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "How Claude's text watermarking works Anthropic",
-    "summary": "Claude 的文字浮水印如何運作 Anthropic",
-    "highlights": [
-      "How Claude's text watermarking works Anthropic"
-    ],
-    "title_zh": "Claude的文字浮水印如何運作 - Anthropic"
-  },
-  {
-    "id": "4f8f42bd0d04ae3f",
-    "title": "Putting sign language AI into users’ hands - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KVXNiQ3JHU1hzMG1la1dyWTRUenFiaF9NelVKYUgxd2RteUhHQWlUSC1FdUtIeFVpTkl1TnAyclE0cUFQclFQVG45M0MtYnkyOXZaMDhaSjNhekV0ZGhWTE84ckdXM3NHcWJHX1MyWGVNTjJ0UktFRXVBZw?oc=5",
-    "published_at": "2026-08-12T07:00:00+00:00",
-    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 55,
-    "raw_summary": "Putting sign language AI into users’ hands Google DeepMind",
-    "summary": "將手語AI交到使用者手中 Google DeepMind",
-    "highlights": [
-      "Putting sign language AI into users’ hands Google DeepMind"
-    ],
-    "title_zh": "將手語AI交到使用者手中 - Google DeepMind"
-  },
-  {
-    "id": "f2bb407fadaf059f",
-    "title": "Tino Cuéllar joins as Chief Global Affairs Officer - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vODE3REpJODF0TzhuZTBCTFpEdTNMNXFsV2QtOHhzZ0NUVUlmTDVESzZQM2ZHQWl4MkxaSzY1Z0pNSWVUaTB4NzRsX0dUVGxqWWIwVkFB?oc=5",
-    "published_at": "2026-08-04T07:00:00+00:00",
-    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Tino Cuéllar joins as Chief Global Affairs Officer Anthropic",
-    "summary": "Tino Cuéllar 加入擔任首席全球事務長 Anthropic",
-    "highlights": [
-      "Tino Cuéllar joins as Chief Global Affairs Officer Anthropic"
-    ],
-    "title_zh": "Tino Cuéllar 加入擔任首席全球事務官 - Anthropic"
-  },
-  {
-    "id": "2ab89e11a188521c",
-    "title": "Investigating three real-world incidents in our cybersecurity evaluations - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zdnpHN3VXRHJaYjZ1T01TOUZqaXJHa1VoZC1TTUZaRkk4dnhfdkhHT2xpTUpwVXZfYTFSZHE4Vk5icGh2RmF5aHhKcDlicWJ5Sy1SalVLOGhXVlhVcFJGbFBqSG4xSG5KaWh5dnlWQTQ1NUR4THQxM05nanBUVTg?oc=5",
-    "published_at": "2026-07-30T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 75,
-    "raw_summary": "Investigating three real-world incidents in our cybersecurity evaluations Anthropic",
-    "summary": "在我們的網路安全評估中調查三起現實事件 Anthropic",
-    "highlights": [
-      "Investigating three real-world incidents in our cybersecurity evaluations Anthropic"
-    ],
-    "title_zh": "在我們的網路安全評估中調查三個現實事件 - Anthropic"
-  },
-  {
-    "id": "031eda91269a8b5a",
-    "title": "Introducing Claude Opus 5 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iczRhdUZaZWkyQ2RXakhsM1ViSF8wclZFX25KdEF6WU1UTEtMQXJhYnpiZnJRUWd2LXNoSkF0TnFQWEpBZzN2b0Z5TmhNZExyTVJUZDR3cw?oc=5",
-    "published_at": "2026-07-24T07:00:00+00:00",
-    "fetched_at": "2026-11-28T16:23:09.825635+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Opus 5 Anthropic",
-    "summary": "介紹 Claude Opus 5 Anthropic",
-    "highlights": [
-      "Introducing Claude Opus 5 Anthropic"
-    ],
-    "title_zh": "隆重介紹 Claude Opus 5 - Anthropic"
-  },
-  {
-    "id": "ad4f38ebac577af4",
-    "title": "A research agenda for the Economic Futures Research Fund - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMldWaTVQMzdleERTR0FWVGR2eHIwY3lqQ3VwM2c5MnVlSS14WWFzSTlSQmJ0RG5ER3VSemFVaUYxVjg4NVE5Q2hqcko5cFgyTGtod2J5MFl6RmNoaGdfdld4aUxrR29IY3QxTDZJUXpTcjlRWXdV?oc=5",
-    "published_at": "2026-07-22T07:00:00+00:00",
-    "fetched_at": "2026-12-09T10:54:44.749616+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "A research agenda for the Economic Futures Research Fund Anthropic",
-    "summary": "經濟期貨研究基金Anthropic的研究議程",
-    "highlights": [
-      "A research agenda for the Economic Futures Research Fund Anthropic"
-    ],
-    "title_zh": "經濟期貨研究基金的研究議程 - Anthropic"
-  },
-  {
-    "id": "fe530176e103176b",
-    "title": "Introducing Claude for Teachers - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qdmFxWUxkdG9wTlNsZXE4ZVhfWUU0QjMtMmRvenk1cTVCb1B6dmgzMnR3ZWJRNGcxUWRiRDRGbVdzTkdWUUNIUF91Ml9ZZzVmTjRtc3dzNHdIWklWREUw?oc=5",
-    "published_at": "2026-07-14T07:00:00+00:00",
-    "fetched_at": "2026-12-10T14:07:20.706611+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude for Teachers Anthropic",
-    "summary": "為教師介紹 Claude Anthropic",
-    "highlights": [
-      "Introducing Claude for Teachers Anthropic"
-    ],
-    "title_zh": "為教師介紹 Claude - Anthropic"
-  },
-  {
-    "id": "ffbd582f5e4111de",
-    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-    "url": "https://github.com/juggler-ai/juggler",
-    "published_at": "2026-07-12T18:28:15+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "hackernews-ai",
-    "source_name": "Hacker News (AI 熱門)",
-    "category": "ai_industry",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 25,
-    "raw_summary": "Hacker News 熱門討論（280 分 / 118 則留言）。",
-    "summary": "黑客新聞熱門討論（280分 / 118則留言）。",
-    "highlights": [
-      "Hacker News 熱門討論（280 分 / 118 則留言）。"
-    ],
-    "title_zh": "顯示 HN：Juggler – 一個開源 GUI，編碼 Agent，由 JUCE 的創建者設計"
-  },
-  {
-    "id": "2140d5bc1994b2ae",
-    "title": "Introducing a way to reflect on how you use Claude - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uQmgzMW5SUGNxN3VQLUJmU3YtcEhCVXpyUl9aOVRMVEFDZU94NGJyVS1yV1NUMGoyY2Fycm1iamhuNVBNUlFEQjd2djFiRGRXSmRiZW14akhXdS1XZlNB?oc=5",
-    "published_at": "2026-07-09T07:00:00+00:00",
-    "fetched_at": "2026-11-29T14:57:44.542784+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing a way to reflect on how you use Claude Anthropic",
-    "summary": "介紹一種反思您如何使用 Claude Anthropic 的方法",
-    "highlights": [
-      "Introducing a way to reflect on how you use Claude Anthropic"
-    ],
-    "title_zh": "介紹一種反思您如何使用 Claude - Anthropic 的方式"
-  },
-  {
-    "id": "d7d46ab267439c42",
-    "title": "Redeploying Claude Fable 5 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ESzFvR1hURE9ERWlNc0pNaFg3UEtxbGJza2FfQXItRWpGckpVTUpiU0lVN1VvZXBSVzZ3LVBobEJNQUhFOHBlcWVOSkFndkZfckF1T3l1eDI3N3NGYVFJ?oc=5",
-    "published_at": "2026-06-30T07:00:00+00:00",
-    "fetched_at": "2026-11-28T16:14:04.819886+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "Redeploying Claude Fable 5 Anthropic",
-    "summary": "重新部署 Claude 《神鬼寓言 5》Anthropic",
-    "highlights": [
-      "Redeploying Claude Fable 5 Anthropic"
-    ],
-    "title_zh": "重新部署 Claude 《寓言 5》- Anthropic"
-  },
-  {
-    "id": "f896b6496ef12555",
-    "title": "Claude Science, an AI workbench for scientists - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81R0J0dXluYzJGcmxVb3dDY0Z2UjVYT2I5ZkYwSVRrWTBSUm5HZXpWRkFsQ2k5bm1jbVU5cENOY0xkX0tybV9FbnhRcFVac1dncWtqTF85OTZyd3o1dlRXenJkd1h3T1pTSGc?oc=5",
-    "published_at": "2026-06-30T07:00:00+00:00",
-    "fetched_at": "2026-11-30T07:44:19.794387+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "Claude Science, an AI workbench for scientists Anthropic",
-    "summary": "Claude Science，科學家的 AI 工作平台 Anthropic",
-    "highlights": [
-      "Claude Science, an AI workbench for scientists Anthropic"
-    ],
-    "title_zh": "Claude Science，科學家的 AI 工作平台 - Anthropic"
-  },
-  {
-    "id": "71ce333d080b80db",
-    "title": "Introducing Claude Tag - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iZjJCVWRWdnpWLWtMTGVEcy1RbmFuWGY3UHhfVmFlQkRZalpoOFZMMzhLeEZhYVBTcjhKR0FZaEF5QlpNVzB2bXVIczF0X0RWbmN4NDM4VmUtZGxyU2dHbGRSWQ?oc=5",
-    "published_at": "2026-06-23T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Tag Anthropic",
-    "summary": "介紹 Claude 標籤 Anthropic",
-    "highlights": [
-      "Introducing Claude Tag Anthropic"
-    ],
-    "title_zh": "推出 Claude 標籤 - Anthropic"
-  },
-  {
-    "id": "aeba494c14962b44",
-    "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zenRuR1poOHZpSXNMMjRsVXBlelkwNWlNdjM0TEx2b3hYS0F3UWtDUUVFN0NVZUFtWlRrT1NTZlNLVkpZVERwbVBVOWxKR1NLNEdGNUV0S3E4eWlBWXBB?oc=5",
-    "published_at": "2026-06-12T07:00:00+00:00",
-    "fetched_at": "2026-11-28T16:02:51.457964+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 Anthropic",
-    "summary": "關於美國政府暫停訪問《神鬼寓言 5》和《神話 5》Anthropic 的指令的聲明",
-    "highlights": [
-      "Statement on the US government directive to suspend access to Fable 5 and Mythos 5 Anthropic"
-    ],
-    "title_zh": "關於美國政府暫停訪問《神鬼寓言 5》和《神話 5》的指令的聲明 - Anthropic"
-  },
-  {
-    "id": "ef33cf22e9598a83",
-    "title": "Introducing Claude Corps - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YzY4elpuaVY0ZWtDbmhNal8wc2pEWWJ1QW5MbHNOLXR3azdxNU0wLWhLOURycWd5NWNlVGZiZzR5aEd2amozaXlBQk9pQ3Y2TjZvWDJn?oc=5",
-    "published_at": "2026-06-11T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Corps Anthropic",
-    "summary": "介紹 Claude 軍團 Anthropic",
-    "highlights": [
-      "Introducing Claude Corps Anthropic"
-    ],
-    "title_zh": "介紹 Claude 軍團 - Anthropic"
-  },
-  {
-    "id": "249fec739a9e8ea9",
-    "title": "Introducing the Services Track and Partner Hub of the Claude Partner Network - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSHlhS1hiNk9fQmJqWTJpQVpvRHFqNFNnSmVQemlpX0xBZWkxS0tGNVFxelhxTG1jR0NZRG9aNERIN3liMXZNdV9jRkJqRUw4b0pIUDdPX0psSlRtbFhNV21LeVJ4MjRP?oc=5",
-    "published_at": "2026-06-03T07:00:00+00:00",
-    "fetched_at": "2026-12-04T00:47:57.271087+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing the Services Track and Partner Hub of the Claude Partner Network Anthropic",
-    "summary": "Claude 合作夥伴網路的服務軌和合作夥伴中心簡介 Anthropic",
-    "highlights": [
-      "Introducing the Services Track and Partner Hub of the Claude Partner Network Anthropic"
-    ],
-    "title_zh": "介紹 Claude 合作夥伴網路的服務軌道和合作夥伴中心 - Anthropic"
-  },
-  {
-    "id": "16a11e5750f51113",
-    "title": "Introducing Claude Opus 4.8 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeFZoaVpfX1hnTlJPS05nQWZYRnB6bUdOc3pzSmlyX3dpN3BleUlVQm53Z3Bxd29JOUw1MENDMWk5VF9CX1VSU0Q2eV9zMXZWNUVOb2V4N2VaUQ?oc=5",
-    "published_at": "2026-05-28T07:00:00+00:00",
-    "fetched_at": "2026-11-28T16:23:09.825635+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Opus 4.8 Anthropic",
-    "summary": "隆重介紹 Claude Opus 4.8 Anthropic",
-    "highlights": [
-      "Introducing Claude Opus 4.8 Anthropic"
-    ],
-    "title_zh": "隆重介紹 Claude Opus 4.8 - Anthropic"
-  },
-  {
-    "id": "3131dc67d138d883",
-    "title": "Gemini Audio – Speech generation - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkWUI0NUVkdTZOaXZjVGxzMTFsanQ2bXR2NkxLMExSTHh1Z1hiUE5ZLXJ5WkRFUWtlSkF4MFVZck8ycEE0S0t4WndHTTNtMkNTUEV4ZGloem1WS1AxaURZdmZhWVBqZWlSNkFvZEdOYw?oc=5",
-    "published_at": "2026-05-19T19:36:23+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Gemini Audio – Speech generation Google DeepMind",
-    "summary": "Gemini 音訊 – 語音產生 Google DeepMind",
-    "highlights": [
-      "Gemini Audio – Speech generation Google DeepMind"
-    ],
-    "title_zh": "Gemini 音訊 – 語音產生 - Google DeepMind"
-  },
-  {
-    "id": "bb9f88184940c600",
-    "title": "Gemini Omni - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOODFjQ09uNVVPQnp1ZFBfVkt2Uks2T1IyS1pkM2Fqb2R4NmNZYTV3b0g0ZWo0UnBNQ0o4aGFhYW55dlh4elA4dXJmWUExVkZpVHI3am1R?oc=5",
-    "published_at": "2026-05-19T17:49:46+00:00",
-    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Gemini Omni Google DeepMind",
-    "summary": "Gemini 全部 Google DeepMind",
-    "highlights": [
-      "Gemini Omni Google DeepMind"
-    ],
-    "title_zh": "Gemini 全向 - Google DeepMind"
-  },
-  {
-    "id": "fdef112b4f5000af",
-    "title": "Co-Scientist: A multi-agent AI partner to accelerate research - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTElhcjFZQ01fYUNkb3JieU52ZVU3dWJ0ZUlQMGZuOFo1WlA2ZGdhYmtJZy1CaERYX01ZOERWZnlfZkszam9lVDdocFdZb3JqTHpwS042YjJCRW1yeXF2b2tJQWJRNGRXUE9PT2RNREVGSnJ2Uk1vaU5lay1IaS1NcTlxNVpaM3VZOGhleGc2bTB2Q0dh?oc=5",
-    "published_at": "2026-05-19T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 61,
-    "raw_summary": "Co-Scientist: A multi-agent AI partner to accelerate research Google DeepMind",
-    "summary": "聯合科學家：加速研究的多 Agent AI 合作夥伴 Google DeepMind",
-    "highlights": [
-      "Co-Scientist: A multi-agent AI partner to accelerate research Google DeepMind"
-    ],
-    "title_zh": "聯合科學家：加速研究的多 Agent AI 合作夥伴 - Google DeepMind"
-  },
-  {
-    "id": "8a61afdfc258e8d5",
-    "title": "Introducing Claude for Small Business - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaGlNU1BTa0ZESnJCcWhQVnB6anhtUDJOU28wYVhGTEJNcnNUbWdIeFRyUGpzMkFhR0dMbmg5Y2lCa3JHcDBmQ1NGYnZRcjJhOWdMMHVHUHp1V2dmZmtRcU9qTVpCOXM?oc=5",
-    "published_at": "2026-05-13T07:00:00+00:00",
-    "fetched_at": "2026-11-28T16:02:51.457964+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude for Small Business Anthropic",
-    "summary": "推出適用於小型企業的 Claude Anthropic",
-    "highlights": [
-      "Introducing Claude for Small Business Anthropic"
-    ],
-    "title_zh": "推出小型企業的 Claude - Anthropic"
-  },
-  {
-    "id": "59a7d82b262f22e7",
-    "title": "Claude for Creative Work - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iUlZoVHFnVnNVdnZGeFBkUWJidEU0TnJ0aGdBTGNucDR2a1FLalhDT3d6emV4b1dQcGItWTc3eHZIVEt4MkN5NFVwblVmNmpURXEwX3pRZS1rdXpNX0gtbktQYVpSZw?oc=5",
-    "published_at": "2026-04-28T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "Claude for Creative Work Anthropic",
-    "summary": "Claude 用於創意工作 Anthropic",
-    "highlights": [
-      "Claude for Creative Work Anthropic"
-    ],
-    "title_zh": "Claude 適用於創意工作 - Anthropic"
-  },
-  {
-    "id": "9d70ae50cdc345ea",
-    "title": "An update on recent Claude Code quality reports - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fbGtBekJzZUdTdWREenUzZnNsOFQwU0VUaFpOM0dOQ25KRUREYnBVbFlWYkVIdk5BWkV2SlZmNnVXMmh2ZkZ3ZTBxNklkMFk5eGFoZy1XZlZBUEJ5ZGhpb2JubU8?oc=5",
-    "published_at": "2026-04-23T07:00:00+00:00",
-    "fetched_at": "2026-12-06T07:01:45.093236+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 79,
-    "raw_summary": "An update on recent Claude Code quality reports Anthropic",
-    "summary": "最近 Claude Code 品質報告的更新 Anthropic",
-    "highlights": [
-      "An update on recent Claude Code quality reports Anthropic"
-    ],
-    "title_zh": "最近 Claude Code 品質報告的更新 - Anthropic"
-  },
-  {
-    "id": "07b13007401f9678",
-    "title": "Introducing Claude Opus 4.7 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rS2xYRnJxOV9fQjgxWkl0OHlJRFhxMktsVmtTdGV6dnhPTXQzSXcwRE5hQXhOUGdVMXNwVVBZb01wYTVlY0tCT3VKZTBVQzZtVXRGY25XME5rUQ?oc=5",
-    "published_at": "2026-04-16T07:00:00+00:00",
-    "fetched_at": "2026-12-04T00:47:57.271087+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Opus 4.7 Anthropic",
-    "summary": "介紹 Claude Opus 4.7 Anthropic",
-    "highlights": [
-      "Introducing Claude Opus 4.7 Anthropic"
-    ],
-    "title_zh": "隆重推出 Claude Opus 4.7 - Anthropic"
-  },
-  {
-    "id": "c64721dae1a1bdce",
-    "title": "$100 million for the Claude Partner Network - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYWd0QXY3MGNWNnVCLUNwbVloUFpSTDd2cThsNC1JeTNxMDFlY1dvVDBWZHlLNDZidDBMbWdoU3JrMGE2M1ZRdnIyMFlOcUQ3bTRqc1p5M0pGbjlTNEhKa0w5WQ?oc=5",
-    "published_at": "2026-03-12T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "$100 million for the Claude Partner Network Anthropic",
-    "summary": "1 億美元用於 Claude 合作夥伴網路 Anthropic",
-    "highlights": [
-      "$100 million for the Claude Partner Network Anthropic"
-    ],
-    "title_zh": "1 億美元用於 Claude 合作夥伴網路 - Anthropic"
-  },
-  {
-    "id": "cf01b67a45b16726",
-    "title": "Introducing Claude Opus 4.6 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90b09UTmFMU3laaUE4WGQ0ejltUDEtZHdHMjlSY1pDTUhjX1A3VF9qRU56ejhuRkR3eFFvUFB4UV9ZTjMzaklkTkczSEJZWXRNOE1UX3hDd3dHdw?oc=5",
-    "published_at": "2026-02-05T08:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 89,
-    "raw_summary": "Introducing Claude Opus 4.6 Anthropic",
-    "summary": "隆重介紹 Claude Opus 4.6 Anthropic",
-    "highlights": [
-      "Introducing Claude Opus 4.6 Anthropic"
-    ],
-    "title_zh": "隆重介紹 Claude Opus 4.6 - Anthropic"
-  },
-  {
-    "id": "8741ec4b57211212",
-    "title": "How to create effective prompts with Genie 4 - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4WDZmYmhhNXJldFNlRG9zUHZnOGtIVnRUMGtrZ3pCci1RbXBuVDZJaGJuUGZwZV83ZWRqM2Q4MVh4RWdUTmZIV3dfV050WjU4MVJMaG5yQzZhNko0MGg4?oc=5",
-    "published_at": "2026-01-29T17:45:16+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 71,
-    "raw_summary": "How to create effective prompts with Genie 4 Google DeepMind",
-    "summary": "如何使用 Genie 4 Google DeepMind 建立有效的 Prompts",
-    "highlights": [
-      "How to create effective prompts with Genie 4 Google DeepMind"
-    ],
-    "title_zh": "如何使用 Genie 4 建立有效的 Prompts - Google DeepMind"
-  },
-  {
-    "id": "005e901a315d59c6",
-    "title": "Claude's new constitution - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2SEFxVlhIUGhqcGNaYkcxTDVEeGs3c2tVU2Y5QUR2MXY1dnpGWDJ0dVZDYjMyci1NYm9oZVRxNDVlM2syUVlIdE80U01ac2FaVmkxaGxnSHVJVnR4OGVnTFM3MFo?oc=5",
-    "published_at": "2026-01-22T08:00:00+00:00",
-    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 75,
-    "raw_summary": "Claude's new constitution Anthropic",
-    "summary": "Claude的新憲法Anthropic",
-    "highlights": [
-      "Claude's new constitution Anthropic"
-    ],
-    "title_zh": "Claude的新憲法—Anthropic"
-  },
-  {
-    "id": "cd334e54b282cfdd",
-    "title": "Advancing Claude in healthcare and the life sciences - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56M0lEWFluUlhtNGd5NTVRS0NkaHByVUdVRDRKWHotRWY1MTdsd2k2bjFneE5UWTUxbE5LSVpETmVEejB0ZVlTUDF3SGg3SUxnQXU2UlpXNkd1eTM1VmJpdllkZUIzQQ?oc=5",
-    "published_at": "2026-01-11T08:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "Advancing Claude in healthcare and the life sciences Anthropic",
-    "summary": "推動 Claude 在醫療保健和生命科學領域的發展 Anthropic",
-    "highlights": [
-      "Advancing Claude in healthcare and the life sciences Anthropic"
-    ],
-    "title_zh": "推動 Claude 在醫療保健和生命科學領域的發展 - Anthropic"
-  },
-  {
-    "id": "8bf68cc909b728b3",
-    "title": "Gemini Audio - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zd29uREN3SVlYTmljQk45Z2pGcU0yeHpXTXVoYzR4c3JDREJjZmd1ekV2Z2NrMTlzcl9ZUy1aSnZXY2xyTUxRdzNjaTlRTlNiYWhGRWFXZw?oc=5",
-    "published_at": "2025-12-12T17:41:59+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Gemini Audio Google DeepMind",
-    "summary": "Gemini 音訊 Google DeepMind",
-    "highlights": [
-      "Gemini Audio Google DeepMind"
-    ],
-    "title_zh": "Gemini 音訊 - Google DeepMind"
-  },
-  {
-    "id": "dce73d8f46530294",
-    "title": "Disrupting an AI-orchestrated cyber espionage campaign - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5dFRNdGRsMmVuU1RsMmI2dUlFUG9fUVEweEJsQ0hZUTFTNnk5NVk1a3QzWG5jUFVnVFY2bGEwSnlhQWk3bHd0c0NnOXAyS0hMelA3MW9ZTldsOXJ5VURESHJYNWg?oc=5",
-    "published_at": "2025-11-13T08:00:00+00:00",
-    "fetched_at": "2026-11-29T06:57:02.820349+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Disrupting an AI-orchestrated cyber espionage campaign Anthropic",
-    "summary": "破壞AI精心策劃的網路間諜活動 Anthropic",
-    "highlights": [
-      "Disrupting an AI-orchestrated cyber espionage campaign Anthropic"
-    ],
-    "title_zh": "破壞AI精心策劃的網路間諜活動 - Anthropic"
-  },
-  {
-    "id": "d611e1dba42f9ef6",
-    "title": "Student Researcher Program - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Kd0hyTUh6WGl0aUhFQWRrVmtmYjBwVGNfcmFhT0FpeG5vYmw1cTBPQUJ6Mi1rUHY1UFBtM2NvT2dTbmFTd0NzNTRIX0hyalFsRFNJaE9JQzJNdlFIdEhJeg?oc=5",
-    "published_at": "2025-11-03T18:44:02+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 71,
-    "raw_summary": "Student Researcher Program Google DeepMind",
-    "summary": "學生研究員計畫 Google DeepMind",
-    "highlights": [
-      "Student Researcher Program Google DeepMind"
-    ],
-    "title_zh": "學生研究員計畫 - Google DeepMind"
-  },
-  {
-    "id": "e4e4f472f589c2e9",
-    "title": "Google SynthID - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKdG5EaDBoNVh0NVRCRFJMUTc2aHZGclJjcktuNWplMm1WakFFVFB6U3J5NmZSSjZVT05XbEpDWE9reVFDUVFpVXY2eC1vcTVu?oc=5",
-    "published_at": "2025-11-03T17:37:44+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 55,
-    "raw_summary": "Google SynthID Google DeepMind",
-    "summary": "Google SynthID Google DeepMind",
-    "highlights": [
-      "Google SynthID Google DeepMind"
-    ],
-    "title_zh": "Google SynthID - Google DeepMind"
-  },
-  {
-    "id": "14ceb7f92fa7e4a3",
-    "title": "Introducing CodeMender: an AI agent for code security - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1BWkt1eGJfblgwaUZKZFdJWmZVYmVPSzVIRld5ZjFRMTEzY05YVnBpRDYzVEhjS3pmQkhrNEJ1WGIwb0ZXNURtMklwSXZFQ2dCN21VdFgyS04zTW1zX0k4SDlIR3Qxam96dWJETjdjQXNFeHFYYk5jckVUUVJnUmxWR1VmRXpYblE?oc=5",
-    "published_at": "2025-10-06T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "新增功能",
-      "開發工具"
-    ],
-    "score": 81,
-    "raw_summary": "Introducing CodeMender: an AI agent for code security Google DeepMind",
-    "summary": "CodeMender 簡介：用於程式碼安全的 AI Agent Google DeepMind",
-    "highlights": [
-      "Introducing CodeMender: an AI agent for code security Google DeepMind"
-    ],
-    "title_zh": "CodeMender 簡介：用於程式碼安全的 AI Agent - Google DeepMind"
-  },
-  {
-    "id": "fdd9edb485306263",
-    "title": "Updates to Consumer Terms and Privacy Policy - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yOFZlUkhKcnM5SUktbmNBUzNpYmIzczlxNl9yTEpBdGtkczcxbDdtM3hpOFhELURpX1NfeWdBNGtMOTZxRmFzRjZIQWNWSGdPS2hZWVR1TWpNYW1NNmpmcWJDU0ZyRV85d1BCVg?oc=5",
-    "published_at": "2025-08-28T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更"
-    ],
-    "score": 67,
-    "raw_summary": "Updates to Consumer Terms and Privacy Policy Anthropic",
-    "summary": "消費者條款與隱私權政策更新 Anthropic",
-    "highlights": [
-      "Updates to Consumer Terms and Privacy Policy Anthropic"
-    ],
-    "title_zh": "消費者條款與隱私權政策更新 - Anthropic"
-  },
-  {
-    "id": "71e8f590bb658175",
-    "title": "Veo 3.1 - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BOWpsb25lakNNeko5aHFvbklQclJ5MlpobzUxb25HeDNKS09wcmsycXhYRDR0ZVlWc1JSZnVma2JiV2hPajFqMHA3Yw?oc=5",
-    "published_at": "2025-05-20T17:49:55+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Veo 3.1 Google DeepMind",
-    "summary": "Veo 3.1 Google DeepMind",
-    "highlights": [
-      "Veo 3.1 Google DeepMind"
-    ],
-    "title_zh": "Veo 3.1 - Google DeepMind"
-  },
-  {
-    "id": "a3fcb56becbf0a1c",
-    "title": "Gemma - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tUm1mVU1Gb2haSWdGN2plTFh6aGJTUnJXMkQ5MWg3SFZSakJCcEh4Y3ZBUmM4SlhZcHFoSmt2SFA2bzl0MjE5dk5nRjQzUQ?oc=5",
-    "published_at": "2025-05-20T17:49:47+00:00",
-    "fetched_at": "2026-12-04T00:47:57.271087+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Gemma Google DeepMind",
-    "summary": "Gemma Google DeepMind",
-    "highlights": [
-      "Gemma Google DeepMind"
-    ],
-    "title_zh": "Gemma - Google DeepMind"
-  },
-  {
-    "id": "8b1a7987f3b4306f",
-    "title": "Gemini 4 - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSXdpSTJ6RVNZcE5tU2N5c0F3dVBQblBxR3MzTWhNeS1qZThfc25kMU9RNXo3M1FQRE9GV2ZITTJacTkzaHBJdVd2aXNFLVk?oc=5",
-    "published_at": "2025-05-20T17:49:29+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Gemini 4 Google DeepMind",
-    "summary": "Gemini 4 Google DeepMind",
-    "highlights": [
-      "Gemini 4 Google DeepMind"
-    ],
-    "title_zh": "Gemini 4 - Google DeepMind"
-  },
-  {
-    "id": "1953657af3f72295",
-    "title": "Lyria 3.5 - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mVUxrWGNRVDEzeFp3aXM2OS1qMGhRWGxmM29jbTAxNVBIVzNzUGQ5RTFTTDgxNEtJN2ZEUTJ3WG45b19qN0JUNGRJVHBHUQ?oc=5",
-    "published_at": "2025-05-20T17:49:27+00:00",
-    "fetched_at": "2026-11-30T07:44:19.794387+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 55,
-    "raw_summary": "Lyria 3.5 Google DeepMind",
-    "summary": "路利亞 3.5 Google DeepMind",
-    "highlights": [
-      "Lyria 3.5 Google DeepMind"
-    ],
-    "title_zh": "路利亞 3.5 - Google DeepMind"
-  },
-  {
-    "id": "b6afb8e0e88acdd6",
-    "title": "Models - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5iOFBoNmtGbDRsanVkWE1JMmN1TktzbnlLNGxUR0UxWk4tU2ZSWkxWbTFTWXBHS21QRWpsZDg4T3EwZXR5S1E?oc=5",
-    "published_at": "2025-05-20T17:48:57+00:00",
-    "fetched_at": "2026-11-29T19:52:59.145906+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Models Google DeepMind",
-    "summary": "型號 Google DeepMind",
-    "highlights": [
-      "Models Google DeepMind"
-    ],
-    "title_zh": "型號 - Google DeepMind"
-  },
-  {
-    "id": "bcf5db5b44c257f5",
-    "title": "Introducing Anthropic's AI for Science Program - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00ZDdFMFBwQWdCY3JUQWNZUlZOODFlbmxMNzcwWjZCRzdCcDF5eE02UjlvLThJOVowUU5iZG5oSW1FOTl0VFVzMlU5dkpLenAyOTJmNUZxMVRvYThyX3FBc0Fzbw?oc=5",
-    "published_at": "2025-05-05T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "重大發布"
-    ],
-    "score": 87,
-    "raw_summary": "Introducing Anthropic's AI for Science Program Anthropic",
-    "summary": "介紹 Anthropic 的 AI for Science 計畫 Anthropic",
-    "highlights": [
-      "Introducing Anthropic's AI for Science Program Anthropic"
-    ],
-    "title_zh": "隆重介紹 Anthropic 的「AI for Science」計畫 - Anthropic"
   }
 ]
