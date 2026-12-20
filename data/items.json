@@ -1,5 +1,46 @@
 [
   {
+    "id": "9fbc684402e29424",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+    "published_at": "2026-12-20T16:10:00+00:00",
+    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 28,
+    "raw_summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "highlights": [
+      "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\"…"
+    ],
+    "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+  },
+  {
+    "id": "8eb530568dbecf8e",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "published_at": "2026-12-20T11:59:15+00:00",
+    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 42,
+    "raw_summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
+    "highlights": [
+      "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, …"
+    ],
+    "title_zh": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+  },
+  {
     "id": "a077186f78fc98de",
     "title": "The year AI got better, and the backlash got worse",
     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -59,6 +100,26 @@
       "Anthropic said, \"We expect this approach to be unpopular.\""
     ],
     "title_zh": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  },
+  {
+    "id": "331853f3fa92e950",
+    "title": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
+    "published_at": "2026-12-19T19:33:00+00:00",
+    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 47,
+    "raw_summary": "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance",
+    "summary": "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance",
+    "highlights": [
+      "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance"
+    ],
+    "title_zh": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance"
   },
   {
     "id": "b90502634573b200",
@@ -121,6 +182,26 @@
       "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more Endpoints News"
     ],
     "title_zh": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News"
+  },
+  {
+    "id": "bd6649bee26b9e52",
+    "title": "Anthropic expands Claude safeguards on AI research - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW9jTWhDclE2UEZEMG1wRE55ZnowT2tLdXplTVBnVzBsVExkOF8wQVREWUI1ME53UFJodk1HdS1VaWVfNGNSRkZNRFlISGYzMjcyRVlxVFB5azlCN054N3lvUmVLNTdsaW1TTUhzQU5hTmR5dmZWSjZISVlaX000MV9vRkpWSkJyVTVxS2Z2bHrSAZYBQVVfeXFMTjd2Z3JQMGp4UHJoMlp5dm14bFU0d0xUcV9OLTNwRGtjVUtRaEVHVGZhMnNQa0RyLVVXZVZmMzVRUGM4ZHNjck9mY2pqUUUyNGIweWdkTWJ1cHJvT2NLbW5NQzFTd0ZmNHRoc3ZSbVNMdnl6RUdHaFhYQmQtM2R0MkoxWFF4SEZYdGx2NEJjd0dUNWdPRldB?oc=5",
+    "published_at": "2026-12-19T07:32:09+00:00",
+    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic expands Claude safeguards on AI research CNBC",
+    "summary": "Anthropic expands Claude safeguards on AI research CNBC",
+    "highlights": [
+      "Anthropic expands Claude safeguards on AI research CNBC"
+    ],
+    "title_zh": "Anthropic expands Claude safeguards on AI research - CNBC"
   },
   {
     "id": "d7417a9d3d0c707f",
@@ -16660,6 +16741,26 @@
     "title_zh": "Announcements - Anthropic"
   },
   {
+    "id": "9aaf8eb6bc51d6ee",
+    "title": "An update on independent evaluators - Anthropic",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
+    "published_at": "2026-10-15T07:00:00+00:00",
+    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
+    "source_id": "anthropic-news-rss",
+    "source_name": "Anthropic Official News",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 67,
+    "raw_summary": "An update on independent evaluators Anthropic",
+    "summary": "An update on independent evaluators Anthropic",
+    "highlights": [
+      "An update on independent evaluators Anthropic"
+    ],
+    "title_zh": "An update on independent evaluators - Anthropic"
+  },
+  {
     "id": "0a80dc472fb6c009",
     "title": "Strengthening our defenses against distillation attacks - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
@@ -16678,107 +16779,5 @@
       "Strengthening our defenses against distillation attacks Anthropic"
     ],
     "title_zh": "加強我們對蒸餾攻擊的防禦 - Anthropic"
-  },
-  {
-    "id": "0728b024fd0707f8",
-    "title": "2026 Usage Policy update - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Jb0FYSC1vRGpQd1BEeXA2TFdubUUwZnJlY19xQjI1X21oZ2xrYzFiZ2dfU283YXVGX2pxU05kUGZCV0lLUE5GZ2pjcnBQbFFGb2dHSDdtd1Zhd1NaZUJ6b1lIQXlGQQ?oc=5",
-    "published_at": "2026-10-08T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更"
-    ],
-    "score": 67,
-    "raw_summary": "2026 Usage Policy update Anthropic",
-    "summary": "2026 年使用政策更新 Anthropic",
-    "highlights": [
-      "2026 Usage Policy update Anthropic"
-    ],
-    "title_zh": "2026 年使用政策更新 - Anthropic"
-  },
-  {
-    "id": "fa8f3879c05ffc24",
-    "title": "Introducing Claude Haiku 5.5 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
-    "published_at": "2026-10-07T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 79,
-    "raw_summary": "Introducing Claude Haiku 5.5 Anthropic",
-    "summary": "隆重介紹 Claude Haiku 5.5 Anthropic",
-    "highlights": [
-      "Introducing Claude Haiku 5.5 Anthropic"
-    ],
-    "title_zh": "隆重介紹 Claude Haiku 5.5 - Anthropic"
-  },
-  {
-    "id": "b4eaa76e2abbeb64",
-    "title": "Expanding the Cyber Verification Program - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HZElZMTI1d1F3R09RWTFKLU1xMXViLW9fRF92bDNFcjZxTzViUHprTmRCOVR5WGJHOWNEdS1IaEZsZjBPRU0ycFB6M1Rpd2h0ZkZwdk1wZWJUdzc5cFB3bG93RWRYQzFI?oc=5",
-    "published_at": "2026-10-06T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 73,
-    "raw_summary": "Expanding the Cyber Verification Program Anthropic",
-    "summary": "擴展網路驗證計劃 Anthropic",
-    "highlights": [
-      "Expanding the Cyber Verification Program Anthropic"
-    ],
-    "title_zh": "擴展網路驗證計畫 - Anthropic"
-  },
-  {
-    "id": "714d2b413f2faf6a",
-    "title": "Claude Frontier Academy: $100M to train 10,000 engineers - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FNlFxVHBSRkl5bVF0c253UE5sUEFac3dDZmQ4bzFjc2lER0hNcjFmUUxPVFI5T0xQcldFTXhsd1diR2h4UUVoRnl4TWxEVnp5WXpCMFdkZHNKdlA1bFV4QTVqUDI?oc=5",
-    "published_at": "2026-10-02T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 69,
-    "raw_summary": "Claude Frontier Academy: $100M to train 10,000 engineers Anthropic",
-    "summary": "Claude Frontier Academy：1 億美元訓練 10,000 名工程師 Anthropic",
-    "highlights": [
-      "Claude Frontier Academy: $100M to train 10,000 engineers Anthropic"
-    ],
-    "title_zh": "Claude Frontier Academy：1 億美元訓練 10,000 名工程師 - Anthropic"
-  },
-  {
-    "id": "52f7c2794781e75b",
-    "title": "Introducing Claude Opus 5.5 - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xbTN1a0tOdm9kT0JxbVBHMU9XYUhpUjd0MHNFYm8yd2pRMnhjdEYzdjF3ckZEY1V0a2ZQTXlyRUhteVozMlhDbVQ3Mm1KWlRYbUVF?oc=5",
-    "published_at": "2026-09-22T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 79,
-    "raw_summary": "Introducing Claude Opus 5.5 Anthropic",
-    "summary": "隆重介紹 Claude Opus 5.5 Anthropic",
-    "highlights": [
-      "Introducing Claude Opus 5.5 Anthropic"
-    ],
-    "title_zh": "隆重介紹 Claude Opus 5.5 - Anthropic"
   }
 ]
