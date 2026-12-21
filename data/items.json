@@ -1,5 +1,127 @@
 [
   {
+    "id": "07e44abd1b4fe77c",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "published_at": "2026-12-21T02:08:49+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "theverge-ai",
+    "source_name": "The Verge AI",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 50,
+    "raw_summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+    "summary": "在 OpenAI 的一個專案駭客攻擊 Hugging Face 和其他專案後，幾個月後 OpenAI 改進了測試AI模型的安全控制，該公司在周日晚上表示，另一個實驗性內部模型 EIM1「配置錯誤」並且「...",
+    "highlights": [
+      "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experi…"
+    ],
+    "title_zh": "OpenAI 稱實驗性AI模型意外訓練「女兒」並寫詩"
+  },
+  {
+    "id": "6533b85e72a4e380",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+    "published_at": "2026-12-21T01:00:00+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "summary": "1 月至 11 月期間，印度的占星應用程式下載量年增超過 100%，而約會應用程式下載量下降了 15%。",
+    "highlights": [
+      "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    ],
+    "title_zh": "在印度，在AI的推動下，占星應用程式已經超越了約會應用程式"
+  },
+  {
+    "id": "0862516e6ecb2380",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+    "published_at": "2026-12-20T21:48:42+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 28,
+    "raw_summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "summary": "「如果它取代了人類的創造力，那就有問題了。 」",
+    "highlights": [
+      "\"If it replaces human creativity, then there's a problem.\""
+    ],
+    "title_zh": "《沙丘》導演表示“電影中沒有AI”"
+  },
+  {
+    "id": "998e9911033b9622",
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+    "published_at": "2026-12-20T21:05:06+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 24,
+    "raw_summary": "The House could take up the bill on Monday.",
+    "summary": "眾議院可能會在周一審議該法案。",
+    "highlights": [
+      "The House could take up the bill on Monday."
+    ],
+    "title_zh": "美國參議院透過新晶片出口管制"
+  },
+  {
+    "id": "b5bdaa771a247345",
+    "title": "Anthropic Blocks LLM Research On Next Claude Opus - theoptimist.news",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGbHNRT1pjRTdSX19xUmFqMktUbUNRSEhYczNYc1B4dUZPajJOb2xLbzhiM1Y5dGlraWFOSEZMczg4TWVKMmxiTTBnTU5IOFYtaGUzMk9weGpYVHMzMm5YQTJjUUhBLXlaYi1v?oc=5",
+    "published_at": "2026-12-20T20:24:40+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic Blocks LLM Research On Next Claude Opus theoptimist.news",
+    "summary": "Anthropic 阻止 LLM 對下一代 Claude Opus 的研究 theoptimist.news",
+    "highlights": [
+      "Anthropic Blocks LLM Research On Next Claude Opus theoptimist.news"
+    ],
+    "title_zh": "Anthropic 阻止 LLM 對下一代 Claude Opus 的研究 - theoptimist.news"
+  },
+  {
+    "id": "030052648d12f39b",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "published_at": "2026-12-20T17:26:34+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "techcrunch-ai",
+    "source_name": "TechCrunch AI",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 18,
+    "raw_summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "summary": "Timothée Chalamet 以一句髒話和對AI產業的呼籲結束了他第四次主持《週六夜現場》。",
+    "highlights": [
+      "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+    ],
+    "title_zh": "Timothée Chalamet 因呼籲AI護欄而關閉 SNL"
+  },
+  {
     "id": "9fbc684402e29424",
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
@@ -13,11 +135,11 @@
     ],
     "score": 28,
     "raw_summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "summary": "馬丁·卡薩多 (Martin Casado) 如此全心投入AI，以至於他正在建立一個受《西部世界》啟發的持久世界，他將自己的房子移交給 Grokbot，讓它建造一個「怪異科學」之家。",
     "highlights": [
       "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\"…"
     ],
-    "title_zh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+    "title_zh": "a16z 的 Martin Casado 在AI領域非常成功，他正在打造自己的西部世界"
   },
   {
     "id": "8eb530568dbecf8e",
@@ -34,11 +156,11 @@
     ],
     "score": 42,
     "raw_summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
+    "summary": "OpenAI 表示，它已經解決了數學中最棘手的開放性問題之一，克服了幾十年來世界上一些最優秀的數學家一直未能解決的挑戰。如果得到驗證，它將添加到一系列不斷增長的突破性AI中…",
     "highlights": [
       "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, …"
     ],
-    "title_zh": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    "title_zh": "OpenAI 聲稱已經解決了另一個著名的數學千禧年獎問題"
   },
   {
     "id": "a077186f78fc98de",
@@ -55,11 +177,11 @@
     ],
     "score": 38,
     "raw_summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
+    "summary": "今天，Verge 高級AI記者 Hayden Field 回來參加我們的年終AI回顧，我們將深入探討您對AI的問題以及我們如何報導它。我們有很多事情要講。今年是AI從聊天機器人發展到 Agents 的一年，當時…",
     "highlights": [
       "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This w…"
     ],
-    "title_zh": "The year AI got better, and the backlash got worse"
+    "title_zh": "這一年AI變得更好，但反對聲音變得更嚴重"
   },
   {
     "id": "ab0fb5c294ff6c65",
@@ -75,11 +197,11 @@
     ],
     "score": 30,
     "raw_summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "summary": "美國聯邦航空管理局的一名空中交通管制員表示，一種名為 SMART 系統的AI工具的「倉促整合」讓他的同事們「感到困惑和沮喪」。",
     "highlights": [
       "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrat…"
     ],
-    "title_zh": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    "title_zh": "美國聯邦航空局舉報人稱AI的推出讓空中交通管制員“感到困惑和沮喪”"
   },
   {
     "id": "0a7cb7050698551f",
@@ -95,11 +217,11 @@
     ],
     "score": 53,
     "raw_summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "summary": "Anthropic 表示：“我們預計這種方法不會受歡迎。”",
     "highlights": [
       "Anthropic said, \"We expect this approach to be unpopular.\""
     ],
-    "title_zh": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    "title_zh": "Anthropic 是為了安全而限制AI研究，還是為了「壓制」其競爭對手？"
   },
   {
     "id": "331853f3fa92e950",
@@ -115,11 +237,11 @@
     ],
     "score": 47,
     "raw_summary": "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance",
-    "summary": "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance",
+    "summary": "Anthropic 剛剛加大了其 OpenAI 競爭對手雅虎財經的音量",
     "highlights": [
       "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance"
     ],
-    "title_zh": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance"
+    "title_zh": "Anthropic 剛剛加大了與 OpenAI 競爭的力度 - 雅虎財經"
   },
   {
     "id": "b90502634573b200",
@@ -136,11 +258,11 @@
     ],
     "score": 36,
     "raw_summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
+    "summary": "嗨，朋友們！歡迎來到安裝程式第 156 號，這是世界上最好、最前沿的東西的指南。 （如果您是新來的，歡迎，保持溫暖，您也可以在安裝程式主頁上閱讀所有舊版本。）本週，我......",
     "highlights": [
       "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old edit…"
     ],
-    "title_zh": "Our favorite Installer things of 2026"
+    "title_zh": "2026 年我們最喜歡的安裝程序"
   },
   {
     "id": "0b8870c38b2cb5a0",
@@ -156,11 +278,11 @@
     ],
     "score": 59,
     "raw_summary": "Anthropic boosting safeguards for using Claude in AI research TradingView",
-    "summary": "Anthropic boosting safeguards for using Claude in AI research TradingView",
+    "summary": "Anthropic 加強在AI研究中使用 Claude 的保障 TradingView",
     "highlights": [
       "Anthropic boosting safeguards for using Claude in AI research TradingView"
     ],
-    "title_zh": "Anthropic boosting safeguards for using Claude in AI research - TradingView"
+    "title_zh": "Anthropic 加強在AI研究中使用 Claude 的保障 - TradingView"
   },
   {
     "id": "9c11cf3810633c17",
@@ -177,11 +299,11 @@
     ],
     "score": 79,
     "raw_summary": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more Endpoints News",
-    "summary": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more Endpoints News",
+    "summary": "Anthropic推出Claude猜想；生物製藥的贏家和輸家；以及更多端點新聞",
     "highlights": [
       "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more Endpoints News"
     ],
-    "title_zh": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News"
+    "title_zh": "Anthropic推出Claude猜想；生物製藥的贏家和輸家；以及更多 - 端點新聞"
   },
   {
     "id": "bd6649bee26b9e52",
@@ -197,11 +319,11 @@
     ],
     "score": 59,
     "raw_summary": "Anthropic expands Claude safeguards on AI research CNBC",
-    "summary": "Anthropic expands Claude safeguards on AI research CNBC",
+    "summary": "Anthropic 擴大了 Claude 對 AI 研究 CNBC 的保護",
     "highlights": [
       "Anthropic expands Claude safeguards on AI research CNBC"
     ],
-    "title_zh": "Anthropic expands Claude safeguards on AI research - CNBC"
+    "title_zh": "Anthropic 擴大 Claude 對AI研究的保障 - CNBC"
   },
   {
     "id": "d7417a9d3d0c707f",
@@ -325,11 +447,11 @@
     ],
     "score": 38,
     "raw_summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement,…",
+    "summary": "今年最大、最具影響力的文化之所以引人注目，很大程度上是因為它是由人們創造的。 Grand Theft Auto VI 是美國有史以來發行量最大的電玩遊戲，是一項巨大的技術成就…",
     "highlights": [
       "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any vi…"
     ],
-    "title_zh": "Of course AI can’t make GTA VI"
+    "title_zh": "當然AI無法製作GTA VI"
   },
   {
     "id": "ea2adad4b04c4692",
@@ -530,7 +652,7 @@
       "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
       "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt"
     ],
-    "title_zh": "Claude Code Releases: v2.1.353"
+    "title_zh": "Claude Code 版本：v2.1.353"
   },
   {
     "id": "3da5baa7a44d168d",
@@ -576,7 +698,7 @@
       "api:** add connector file upload and download counts to user analytics",
       "api:** add each user's tagged request count to the analytics users report"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.23.0"
+    "title_zh": "Anthropic SDK 版本：v2.23.0"
   },
   {
     "id": "d6b72981a8d1d3c9",
@@ -1065,7 +1187,7 @@
       "fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893",
       "fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.76.0-nightly.20261218.gd2cc59adf"
+    "title_zh": "Gemini CLI 發布：發布 v0.76.0-nightly.20261218.gd2cc59adf"
   },
   {
     "id": "d2a327ed056973be",
@@ -1290,6 +1412,27 @@
     "title_zh": "國會發現了一個比黃仁勳更讓他們生氣的人"
   },
   {
+    "id": "4362d63e2df73a7a",
+    "title": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude - CNET",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFdqeDg2cUhydVpoWVhIQXNFRXRoMWd1M1NzTldVRUFkZHBOX3VLb21EYUpJa2dfYlktVEpTcy0tbTJRLXBjOGRRRm5RenhTeVY5NFdBckI2NDdLNVBJaS1KcTVxUUZ3aHZPMjd4ZUVCS2szMmFEblg1d1hRbXA3WWI4U0hiMnJyRDFWY19BUG9tV0dfRUpmY1BIVVlxTWNHbGthTEpjX09KVUc0ME10eHZPaWRjUG8?oc=5",
+    "published_at": "2026-12-17T21:38:05+00:00",
+    "fetched_at": "2026-12-21T05:04:38.827403+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude CNET",
+    "summary": "Anthropic 為 Claude 新增新的語音、書寫和任務執行工具 CNET",
+    "highlights": [
+      "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude CNET"
+    ],
+    "title_zh": "Anthropic 為 Claude 新增新的語音、書寫和任務執行工具 - CNET"
+  },
+  {
     "id": "d5f24f938d766472",
     "title": "Anthropic asks scientists to put Claude's biology ideas to the test - Mashable",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
@@ -1352,7 +1495,7 @@
       "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.…",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-preview.1"
+    "title_zh": "Gemini CLI 發布：版本 v0.75.0-preview.1"
   },
   {
     "id": "5956159c363735e0",
@@ -1395,7 +1538,7 @@
       "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/p…",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.74.1"
+    "title_zh": "Gemini CLI 版本： v0.74.1"
   },
   {
     "id": "ea2fbd265a559330",
@@ -1628,7 +1771,7 @@
       "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
       "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
     ],
-    "title_zh": "Claude Code Releases: v2.1.352"
+    "title_zh": "Claude Code 版本：v2.1.352"
   },
   {
     "id": "b40d4ba4fb880c40",
@@ -2205,7 +2348,7 @@
       "fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30871",
       "fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30870"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.76.0-nightly.20261217.g34a994f4e"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.76.0-nightly.20261217.g34a994f4e"
   },
   {
     "id": "c414574a156a1941",
@@ -2345,7 +2488,7 @@
     "highlights": [
       "Bug fixes and reliability improvements"
     ],
-    "title_zh": "Claude Code Releases: v2.1.351"
+    "title_zh": "Claude Code 版本：v2.1.351"
   },
   {
     "id": "d84eb9253b7fa70a",
@@ -2486,7 +2629,7 @@
     "highlights": [
       "Gemini Live 1 - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini Live 1 - Model Card - Google DeepMind"
+    "title_zh": "Gemini Live 1 - 模型卡 - Google DeepMind"
   },
   {
     "id": "4f754e2a41a9af21",
@@ -2530,7 +2673,7 @@
     "highlights": [
       "Bug fixes and reliability improvements"
     ],
-    "title_zh": "Claude Code Releases: v2.1.350"
+    "title_zh": "Claude Code 版本：v2.1.350"
   },
   {
     "id": "0089c32502ed78a0",
@@ -2597,7 +2740,7 @@
       "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`",
       "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
     ],
-    "title_zh": "Claude Code Releases: v2.1.349"
+    "title_zh": "Claude Code 版本：v2.1.349"
   },
   {
     "id": "79bb3e7a622907c9",
@@ -2747,7 +2890,7 @@
       "api:** add plugin IDs to organization plugin analytics",
       "api:** add support for telemetry destinations outside beta"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.22.0"
+    "title_zh": "Anthropic SDK 版本：v2.22.0"
   },
   {
     "id": "ee75322c80809248",
@@ -3059,7 +3202,7 @@
       "Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853",
       "chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.76.0-nightly.20261216.g92fd5619b"
+    "title_zh": "Gemini CLI 發佈：發布 v0.76.0-nightly.20261216.g92fd5619b"
   },
   {
     "id": "b9e09e746230010f",
@@ -3314,7 +3457,7 @@
       "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
       "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-preview.0"
+    "title_zh": "Gemini CLI 發布：版本 v0.75.0-preview.0"
   },
   {
     "id": "8e77cb9a926838a5",
@@ -3400,7 +3543,7 @@
       "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
       "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting"
     ],
-    "title_zh": "Claude Code Releases: v2.1.348"
+    "title_zh": "Claude Code 版本：v2.1.348"
   },
   {
     "id": "a107087618c69c6e",
@@ -3549,7 +3692,7 @@
     "highlights": [
       "Lyria 4 - Model Card Google DeepMind"
     ],
-    "title_zh": "Lyria 4 - Model Card - Google DeepMind"
+    "title_zh": "Lyria 4 - 模型卡 - Google DeepMind"
   },
   {
     "id": "bc4c4e133b2003d9",
@@ -3674,7 +3817,7 @@
     "highlights": [
       "Anthropic – 43,000 Claude Agents vs 5,300 Staff Meteora Web"
     ],
-    "title_zh": "Anthropic – 43,000 Claude Agents vs 5,300 Staff - Meteora Web"
+    "title_zh": "Anthropic – 43,000 Claude Agents vs 5,300 員工 - Meteora Web"
   },
   {
     "id": "ec5f38dad6d7f707",
@@ -4258,7 +4401,7 @@
     "highlights": [
       "Physical AI Anthropic"
     ],
-    "title_zh": "Physical AI - Anthropic"
+    "title_zh": "物理AI - Anthropic"
   },
   {
     "id": "6ae923bb2a943de6",
@@ -4283,7 +4426,7 @@
       "fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738",
       "fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261215.ga637190d5"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261215.ga637190d5"
   },
   {
     "id": "81c010e82a679ce9",
@@ -4306,7 +4449,7 @@
       "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.…",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0-preview.0...v0.74.0-preview.1"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.74.0-preview.1"
+    "title_zh": "Gemini CLI 版本： v0.74.0-preview.1"
   },
   {
     "id": "76639dc6ff450761",
@@ -4448,7 +4591,7 @@
       "api:** add allow_on_chats_and_sessions to Project tag keys",
       "api:** add chat and session tags to the usage and cost reports"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.21.0"
+    "title_zh": "Anthropic SDK 版本：v2.21.0"
   },
   {
     "id": "e993c71bf6652b9b",
@@ -4517,7 +4660,7 @@
       "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to al…",
       "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
     ],
-    "title_zh": "Claude Code Releases: v2.1.347"
+    "title_zh": "Claude Code 版本：v2.1.347"
   },
   {
     "id": "2ee69351b67c6834",
@@ -4791,7 +4934,7 @@
     "highlights": [
       "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year shattered.io"
     ],
-    "title_zh": "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year - shattered.io"
+    "title_zh": "Claude Pro 與 ChatGPT Plus：每年 200 美元 vs 240 美元 - shattered.io"
   },
   {
     "id": "062ab09e0119b326",
@@ -4855,7 +4998,7 @@
       "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261214.g1ae374fd5"
+    "title_zh": "Gemini CLI 發佈：發布 v0.75.0-nightly.20261214.g1ae374fd5"
   },
   {
     "id": "cf43bdf1328935a6",
@@ -5083,7 +5226,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261213.g2ecf9dce4"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261213.g2ecf9dce4"
   },
   {
     "id": "1fdd10391b26468c",
@@ -5248,7 +5391,7 @@
       "fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722",
       "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261212.g2ecf9dce4"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261212.g2ecf9dce4"
   },
   {
     "id": "491ca8157d3b3263",
@@ -5400,7 +5543,7 @@
       "Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
       "Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
     ],
-    "title_zh": "Claude Code Releases: v2.1.346"
+    "title_zh": "Claude Code 版本：v2.1.346"
   },
   {
     "id": "c530ccf1893932c2",
@@ -5422,7 +5565,7 @@
     "highlights": [
       "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
     ],
-    "title_zh": "Introducing GPT‑6.3 Astra"
+    "title_zh": "GPT-6.3 Astra 簡介"
   },
   {
     "id": "b4c4f5f47d5b139b",
@@ -5818,7 +5961,7 @@
       "fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712",
       "fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261211.g3b93d2ada"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261211.g3b93d2ada"
   },
   {
     "id": "b3cba180a81f7dd0",
@@ -6001,7 +6144,7 @@
       "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
       "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`"
     ],
-    "title_zh": "Claude Code Releases: v2.1.345"
+    "title_zh": "Claude Code 版本：v2.1.345"
   },
   {
     "id": "9d5126d864ba81b8",
@@ -6234,7 +6377,7 @@
       "api:** add delivery_health.traces to beta telemetry destinations",
       "api:** add Project tag filtering and grouping to the usage and cost reports"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.20.0"
+    "title_zh": "Anthropic SDK 版本：v2.20.0"
   },
   {
     "id": "6b94948123ab2faa",
@@ -6297,7 +6440,7 @@
     "highlights": [
       "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card - Google DeepMind"
+    "title_zh": "Gemini Transcribe 1 和 Gemini Transcribe Live 1 - 型號卡 - Google DeepMind"
   },
   {
     "id": "90f433e9987082c7",
@@ -6800,7 +6943,7 @@
       "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
       "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261210.g35ffa2f5c"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261210.g35ffa2f5c"
   },
   {
     "id": "89f3a849866f862a",
@@ -7070,7 +7213,7 @@
       "Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode",
       "Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code"
     ],
-    "title_zh": "Claude Code Releases: v2.1.341"
+    "title_zh": "Claude Code 版本：v2.1.341"
   },
   {
     "id": "0de491219cfa48d4",
@@ -7193,7 +7336,7 @@
       "Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on c…",
       "api:** add Claude Tag Bundle repositories and plugins endpoints"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.19.0"
+    "title_zh": "Anthropic SDK 版本：v2.19.0"
   },
   {
     "id": "d20655e32f2d49c9",
@@ -7738,7 +7881,7 @@
       "chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261209.g47337ee16"
+    "title_zh": "Gemini CLI 發佈：Release v0.73.0-nightly.20261209.g47337ee16"
   },
   {
     "id": "c0912c266e1ed231",
@@ -7866,7 +8009,7 @@
       "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601",
       "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.74.0-preview.0"
+    "title_zh": "Gemini CLI 發布：版本 v0.74.0-preview.0"
   },
   {
     "id": "0d4d5620146bc5f1",
@@ -7914,7 +8057,7 @@
       "Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
       "Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript"
     ],
-    "title_zh": "Claude Code Releases: v2.1.340"
+    "title_zh": "Claude Code 版本：v2.1.340"
   },
   {
     "id": "35070fc1b986d54b",
@@ -8744,7 +8887,7 @@
       "chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261208.g1de1add13"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261208.g1de1add13"
   },
   {
     "id": "21baa3a3dd6fd4ff",
@@ -8831,7 +8974,7 @@
       "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
       "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#…"
     ],
-    "title_zh": "Claude Code Releases: v2.1.339"
+    "title_zh": "Claude Code 版本：v2.1.339"
   },
   {
     "id": "833f21d04afa9e5b",
@@ -8938,7 +9081,7 @@
       "api:** add policy attestations and eligibility lists to beta user profiles",
       "The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollme…"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.18.0"
+    "title_zh": "Anthropic SDK 版本：v2.18.0"
   },
   {
     "id": "cc0676b033594f75",
@@ -9129,7 +9272,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261207.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261207.g8ba1fdb29"
   },
   {
     "id": "d46886757902f8d6",
@@ -9291,7 +9434,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261206.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261206.g8ba1fdb29"
   },
   {
     "id": "ea1ea82aff364a7e",
@@ -9518,7 +9661,7 @@
       "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29"
   },
   {
     "id": "d60c96e50bc49186",
@@ -9688,7 +9831,7 @@
       "Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away",
       "Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control"
     ],
-    "title_zh": "Claude Code Releases: v2.1.337"
+    "title_zh": "Claude Code 版本：v2.1.337"
   },
   {
     "id": "0924b22abc76a465",
@@ -9938,7 +10081,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a"
   },
   {
     "id": "94a5ae381b618498",
@@ -10232,7 +10375,7 @@
       "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Con…",
       "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` ad…"
     ],
-    "title_zh": "Claude Code Releases: v2.1.336"
+    "title_zh": "Claude Code 版本：v2.1.336"
   },
   {
     "id": "f895eca9c5759cf5",
@@ -10362,7 +10505,7 @@
       "api:** add the organization_url_fetch_disabled error code",
       "client:** do not retry a dropped response body when x-should-retry is false"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.17.0"
+    "title_zh": "Anthropic SDK 版本：v2.17.0"
   },
   {
     "id": "72d476df9eea9c27",
@@ -10879,7 +11022,7 @@
       "@sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261203.gd2d10b90a"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a"
   },
   {
     "id": "97276f5c115fb4da",
@@ -10904,7 +11047,7 @@
       "Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless yo…",
       "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat,…"
     ],
-    "title_zh": "Claude Code Releases: v2.1.335"
+    "title_zh": "Claude Code 版本：v2.1.335"
   },
   {
     "id": "4b4eeb6803c1c753",
@@ -11549,7 +11692,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-preview.2"
+    "title_zh": "Gemini CLI 版本： v0.73.0-preview.2"
   },
   {
     "id": "dfe05684ff60fa2d",
@@ -11574,7 +11717,7 @@
       "fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568",
       "@azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261202.ge98c23e8a"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.73.0-nightly.20261202.ge98c23e8a"
   },
   {
     "id": "1e64b36b869d8d72",
@@ -11787,7 +11930,7 @@
       "Windows: Added `/desktop` and `claude --desktop` on Arm computers",
       "Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets"
     ],
-    "title_zh": "Claude Code Releases: v2.1.334"
+    "title_zh": "Claude Code 版本：v2.1.334"
   },
   {
     "id": "66a6e4d78cb91123",
@@ -11955,7 +12098,7 @@
       "fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.…",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0-preview.0...v0.72.0-preview.1"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.72.0-preview.1"
+    "title_zh": "Gemini CLI 版本： v0.72.0-preview.1"
   },
   {
     "id": "d489fe19609db937",
@@ -12020,7 +12163,7 @@
       "api:** add the storage_not_ready error code",
       "tools:** add `max_concurrent_calls` to the session tool runner and the environment worker"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.16.0"
+    "title_zh": "Anthropic SDK 版本：v2.16.0"
   },
   {
     "id": "0578a492dd719d53",
@@ -12244,7 +12387,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261201.g60f8082b1"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261201.g60f8082b1"
   },
   {
     "id": "8c0f0380fae13f4b",
@@ -12289,7 +12432,7 @@
       "Added the ability for Claude to stop one running agent of a workflow while the others continue",
       "Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit"
     ],
-    "title_zh": "Claude Code Releases: v2.1.333"
+    "title_zh": "Claude Code 版本：v2.1.333"
   },
   {
     "id": "10d2162787d225eb",
@@ -12433,7 +12576,7 @@
       "api:** add error codes for cost report size limits",
       "api:** add the user_profile_cleared error code to workspace updates"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.15.0"
+    "title_zh": "Anthropic SDK 版本：v2.15.0"
   },
   {
     "id": "42757c88f5c49ab5",
@@ -12457,7 +12600,7 @@
       "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
       "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.73.0-nightly.20261130.g60f8082b1"
+    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261130.g60f8082b1"
   },
   {
     "id": "a16376fdc2dab780",
@@ -14412,7 +14555,7 @@
       "Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at …",
       "Added \"Always deliver\" to the prompt for held messages from other sessions"
     ],
-    "title_zh": "Claude Code Releases: v2.1.332"
+    "title_zh": "Claude Code 版本：v2.1.332"
   },
   {
     "id": "cd26d95554d7ee3a",
@@ -14539,7 +14682,7 @@
       "api:** add Google-managed data controls for user profiles",
       "api:** add support for compliance review cases, notices, and items"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.14.0"
+    "title_zh": "Anthropic SDK 版本：v2.14.0"
   },
   {
     "id": "555529a69b5d605c",
@@ -14844,7 +14987,7 @@
       "fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261123.geecccfcd5...v0.71.0-nightly.20261124.gaafdfdfb5"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.71.0-nightly.20261124.gaafdfdfb5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261124.gaafdfdfb5"
   },
   {
     "id": "2d8f7043fb6cf84f",
@@ -14868,7 +15011,7 @@
       "fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370",
       "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.72.0-preview.0"
+    "title_zh": "Gemini CLI 發布：版本 v0.72.0-preview.0"
   },
   {
     "id": "a3c9028eefd69cfd",
@@ -14975,7 +15118,7 @@
       "Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)",
       "Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested"
     ],
-    "title_zh": "Claude Code Releases: v2.1.331"
+    "title_zh": "Claude Code 版本：v2.1.331"
   },
   {
     "id": "b0689cf87ab570a4",
@@ -15021,7 +15164,7 @@
       "api:** add External Storage to the Admin API beta",
       "api:** add webhook events for external storage failure and recovery"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.13.0"
+    "title_zh": "Anthropic SDK 版本：v2.13.0"
   },
   {
     "id": "693bf69619e918b9",
@@ -15172,7 +15315,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.71.0-nightly.20261123.geecccfcd5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5"
   },
   {
     "id": "00d52199bef25f9e",
@@ -15212,7 +15355,7 @@
     "highlights": [
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.71.0-nightly.20261122.geecccfcd5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261122.geecccfcd5"
   },
   {
     "id": "1a10f1676d46fc01",
@@ -15258,7 +15401,7 @@
       "fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389",
       "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261120.gd4cb1713f...v0.71.0-nightly.20261121.geecccfcd5"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.71.0-nightly.20261121.geecccfcd5"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261121.geecccfcd5"
   },
   {
     "id": "fdc4cffb6fa79465",
@@ -15283,7 +15426,7 @@
       "Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic cha…",
       "Added `CLAUDE_CODE_FULL_SIGN_IN_LINK=1` to print the full sign-in link, if the short one shows an error or a script reads values from it"
     ],
-    "title_zh": "Claude Code Releases: v2.1.330"
+    "title_zh": "Claude Code 版本：v2.1.330"
   },
   {
     "id": "967f5a7ae5dbb8c1",
@@ -15424,7 +15567,7 @@
       "bedrock:** send the user profile ID in the request body",
       "Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` or `AsyncAnthropicBedro…"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.12.0"
+    "title_zh": "Anthropic SDK 版本：v2.12.0"
   },
   {
     "id": "ff42e72154dec8f2",
@@ -15489,7 +15632,7 @@
       "feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30135",
       "fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30138"
     ],
-    "title_zh": "Gemini CLI Releases: Release v0.71.0-nightly.20261120.gd4cb1713f"
+    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261120.gd4cb1713f"
   },
   {
     "id": "701a571706ec6c00",
@@ -15597,7 +15740,7 @@
       "Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load",
       "Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking"
     ],
-    "title_zh": "Claude Code Releases: v2.1.329"
+    "title_zh": "Claude Code 版本：v2.1.329"
   },
   {
     "id": "d2214c900a68b8c5",
@@ -15645,7 +15788,7 @@
       "api:** add the sandbox_egress_restricted error to Admin API plugin methods",
       "client:** encode spaces in query strings as %20"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.11.0"
+    "title_zh": "Anthropic SDK 版本：v2.11.0"
   },
   {
     "id": "f663f63b28444483",
@@ -15804,7 +15947,7 @@
       "Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action",
       "Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session"
     ],
-    "title_zh": "Claude Code Releases: v2.1.328"
+    "title_zh": "Claude Code 版本：v2.1.328"
   },
   {
     "id": "17b7a2b39f098895",
@@ -16022,7 +16165,7 @@
       "Added `claude mcp add-json -` to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session",
       "Added a line when a resumed session's earlier messages can't be loaded"
     ],
-    "title_zh": "Claude Code Releases: v2.1.327"
+    "title_zh": "Claude Code 版本：v2.1.327"
   },
   {
     "id": "8dc839ee9693568f",
@@ -16047,7 +16190,7 @@
       "api:** add contract_spend_limit_reached error code to messages",
       "api:** add error codes for linked billing refusals"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.10.0"
+    "title_zh": "Anthropic SDK 版本：v2.10.0"
   },
   {
     "id": "830da74434e8505c",
@@ -16093,7 +16236,7 @@
       "Added a startup warning when an `--allowedTools`, `--disallowedTools` or `--tools` value has an entry that doesn't look like a complete rule",
       "Added a message explaining why MCP servers stop loading when an administrator adds `managed-mcp.json` during a session"
     ],
-    "title_zh": "Claude Code Releases: v2.1.326"
+    "title_zh": "Claude Code 版本：v2.1.326"
   },
   {
     "id": "7b30e0d510db4989",
@@ -16117,7 +16260,7 @@
       "api:** add Update Bundle, which sets a Claude Tag Bundle's instructions, and return instructions on Bundle",
       "credentials:** write the credentials file on Windows with Python 3.12 and earlier"
     ],
-    "title_zh": "Anthropic SDK Releases: v2.9.0"
+    "title_zh": "Anthropic SDK 版本：v2.9.0"
   },
   {
     "id": "11608d311d004779",
@@ -16178,7 +16321,7 @@
       "Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook",
       "Added a line under the error shown when your organization's policy blocks a request, saying how to continue: run `/rewind` and change the message, or run `/clear`"
     ],
-    "title_zh": "Claude Code Releases: v2.1.325"
+    "title_zh": "Claude Code 版本：v2.1.325"
   },
   {
     "id": "fbb92a6abb818d40",
@@ -16264,7 +16407,7 @@
     "highlights": [
       "Anthropic launches ‘Claude for Manufacturing’ Manufacturing Dive"
     ],
-    "title_zh": "Anthropic launches ‘Claude for Manufacturing’ - Manufacturing Dive"
+    "title_zh": "Anthropic 推出「Claude for Manufacturing」 - Manufacturing Dive"
   },
   {
     "id": "a518b21e6b2e75ab",
@@ -16284,7 +16427,7 @@
     "highlights": [
       "Gemini 4 Hydrogen - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini 4 Hydrogen - Model Card - Google DeepMind"
+    "title_zh": "Gemini 4 氫 - 模型卡 - Google DeepMind"
   },
   {
     "id": "02bfed5e7aa817ea",
@@ -16639,145 +16782,5 @@
       "Early progress on accelerating drug development with Claude Anthropic"
     ],
     "title_zh": "Claude - Anthropic 加速藥物開發的早期進展"
-  },
-  {
-    "id": "7fe8a2aa6621b8cc",
-    "title": "Genie 4: A new generation of world simulation - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSHE1Q2pvLWgzQk5SaDNUVjcwWnpNLUoteDhJZVRLU3RPZjFhX2dtSGdSRW9OVGdLbUZRQ2dyd3pMeWRqNEtUM080azFBX2l6RGZCd2diZkxYU19LSE9HNUNoTUFHa3NLMUN4SjhwMmRXdFFHVW1hVEpsZkxnWTA?oc=5",
-    "published_at": "2026-10-27T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 71,
-    "raw_summary": "Genie 4: A new generation of world simulation Google DeepMind",
-    "summary": "精靈4：新一代世界模擬Google DeepMind",
-    "highlights": [
-      "Genie 4: A new generation of world simulation Google DeepMind"
-    ],
-    "title_zh": "精靈4：新一代世界模擬-Google DeepMind"
-  },
-  {
-    "id": "f265e0e217458a69",
-    "title": "Anthropic files S-1 with the SEC for proposed initial public offering - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnZUdLN3hwaXFFbndLU0FTMC1INVZzenp4cl92WXJqM3VDWTZUSXN2S1NTdzBjeTBDaUZmRHFud1M1azhBX3pmcFAxR3Nzdw?oc=5",
-    "published_at": "2026-10-26T07:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 73,
-    "raw_summary": "Anthropic files S-1 with the SEC for proposed initial public offering Anthropic",
-    "summary": "Anthropic 向 SEC 提交 S-1 擬議首次公開發行 Anthropic",
-    "highlights": [
-      "Anthropic files S-1 with the SEC for proposed initial public offering Anthropic"
-    ],
-    "title_zh": "Anthropic 向 SEC 提交 S-1 擬議首次公開發行 - Anthropic"
-  },
-  {
-    "id": "e26c876f440b032f",
-    "title": "Donating Agent Skills to the Agentic AI Foundation - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEZpcUwyanBJN3AtN3hwdGdNeS1obVZxc1c5c2lWZ3ZZUWFWM2M2SHFKNHB2Z3ZlQndXWUNMU3NGU3g1NElZeEw1M1pHaUJOZzZqeWsxSlFDSzUwcGFVUmxOUDhuZklpeDZ1ODVQc2dHNnZkUnVSTjE1dzU5R1ZVcjJURHl6RW1z?oc=5",
-    "published_at": "2026-10-22T07:00:00+00:00",
-    "fetched_at": "2026-12-08T10:41:13.734226+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 63,
-    "raw_summary": "Donating Agent Skills to the Agentic AI Foundation Anthropic",
-    "summary": "向 Agentic AI基金會捐贈 Agent 技能 Anthropic",
-    "highlights": [
-      "Donating Agent Skills to the Agentic AI Foundation Anthropic"
-    ],
-    "title_zh": "向 Agentic AI基金會捐贈 Agent 技能 - Anthropic"
-  },
-  {
-    "id": "2c00c6806dedca59",
-    "title": "Open call for guest investigators in the life sciences - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93eS1EdWp1NUVXZG1jYXF5OHRWZjgtakZ2WXh6WmY3OHRfWndmTEZlVmRaZGJjSExGdGZvZDZjSEgwbDVKNmZ4WlZxVUliWGdRdE82VzdzVFF6OE0xNEtDeXdaaFJlUXNzdDRNNzJic2lSeHhKWHhKZ3l5MkVGaWc?oc=5",
-    "published_at": "2026-10-22T07:00:00+00:00",
-    "fetched_at": "2026-12-05T07:15:28.010923+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Open call for guest investigators in the life sciences Anthropic",
-    "summary": "公開招募生命科學客座研究員 Anthropic",
-    "highlights": [
-      "Open call for guest investigators in the life sciences Anthropic"
-    ],
-    "title_zh": "公開招募生命科學客座研究員 - Anthropic"
-  },
-  {
-    "id": "00180edd0d4fa4b7",
-    "title": "Announcements - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Kck1SMnp3Z1lwZ1VjWk1hMm9lYW1GRnhuODNtTWJuVS1TNUtPdzU2YVdrRXRmbEdYVWlJM2Y1cVo0QzRpR1dBM2hpRnl3ZEs2WmlGSmUwcw?oc=5",
-    "published_at": "2026-10-20T17:03:24+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Announcements Anthropic",
-    "summary": "公告 Anthropic",
-    "highlights": [
-      "Announcements Anthropic"
-    ],
-    "title_zh": "Announcements - Anthropic"
-  },
-  {
-    "id": "9aaf8eb6bc51d6ee",
-    "title": "An update on independent evaluators - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
-    "published_at": "2026-10-15T07:00:00+00:00",
-    "fetched_at": "2026-12-20T16:45:50.704028+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更"
-    ],
-    "score": 67,
-    "raw_summary": "An update on independent evaluators Anthropic",
-    "summary": "An update on independent evaluators Anthropic",
-    "highlights": [
-      "An update on independent evaluators Anthropic"
-    ],
-    "title_zh": "An update on independent evaluators - Anthropic"
-  },
-  {
-    "id": "0a80dc472fb6c009",
-    "title": "Strengthening our defenses against distillation attacks - Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhWjFvMDhlcHFwVkRUdVF0NVlFT3JVaHBxTmpLMUFlZUhtM3U1ZExneVRhVnlnNDQ2a0dndjM5UWF5R1FaOWxHbkVfUHo5QmRBZGRFQ2xlTkpKRDJQOGIzbjRR?oc=5",
-    "published_at": "2026-10-12T07:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-news-rss",
-    "source_name": "Anthropic Official News",
-    "category": "claude_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Strengthening our defenses against distillation attacks Anthropic",
-    "summary": "加強對蒸餾攻擊的防禦 Anthropic",
-    "highlights": [
-      "Strengthening our defenses against distillation attacks Anthropic"
-    ],
-    "title_zh": "加強我們對蒸餾攻擊的防禦 - Anthropic"
   }
 ]
