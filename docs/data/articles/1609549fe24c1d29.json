@@ -1,0 +1,17 @@
+{
+  "id": "1609549fe24c1d29",
+  "title": "Claude Code Releases: v2.1.354",
+  "title_zh": "Claude Code 版本：v2.1.354",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+  "published_at": "2026-12-21T19:35:06+00:00",
+  "source_name": "Claude Code Releases",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "## 更改內容 - 新增了 Claude Opus 5.6 (`Claude-Opus-5-6`)，現在是大多數計劃和提供者的預設 Opus 模型 — 1M 上下文，每個 Mtok 4 美元/20 美元 - 新增了 Claude Sonnet 5.6 (`Claude-Sonnet-5-6`)，現在是預設值大多數方案中的 Sonnet 型號...",
+  "content_zh": "## 更改內容 - 新增了 Claude Opus 5.6 (`Claude-Opus-5-6`)，現在是大多數計劃和提供者的預設 Opus 模型 — 1M 上下文，每個 Mtok 4 美元/20 美元 - 新增了 Claude Sonnet 5.6 (`Claude-Sonnet-5-6`)，現在是預設值大多數計劃和提供者的 Sonnet 模型 — 1M 環境，每個 Mtok 2 美元/10 美元 — 更改了保存到您帳戶中的 Opus 5.5 和 QX005X 5.中的型號 ID"
+}

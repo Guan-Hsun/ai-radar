@@ -107,4 +107,36 @@ def summarize_items(items: list[dict[str, Any]], max_ai_calls: int = 15) -> str:
         for it, tr in zip(need_summary_tr, translated_summaries):
             it["summary"] = tr
 
+    # Translate full article bodies into Traditional Chinese paragraphs for top recent items
+    body_targets: list[tuple[dict[str, Any], list[str]]] = []
+    for item in items[:60]:
+        if item.get("content_zh") and is_mostly_chinese(item["content_zh"]):
+            continue
+        source_body = (item.get("full_text") or item.get("raw_summary") or "").strip()
+        if len(source_body) < 120:
+            continue
+        paras = [p.strip() for p in re.split(r"\n{2,}", source_body) if len(p.strip()) >= 15][:16]
+        if not paras:
+            continue
+        if is_mostly_chinese(source_body):
+            item["content_zh"] = "\n\n".join(paras)
+        else:
+            body_targets.append((item, paras))
+        if len(body_targets) >= 24:
+            break
+
+    if body_targets:
+        flat_paras: list[str] = []
+        slices: list[tuple[dict[str, Any], int, int]] = []
+        for item, paras in body_targets:
+            start = len(flat_paras)
+            flat_paras.extend(paras)
+            slices.append((item, start, len(flat_paras)))
+
+        translated_paras = translate_batch_zh_tw(flat_paras, chunk_size=6, max_workers=6)
+        for item, start, end in slices:
+            joined = "\n\n".join(p for p in translated_paras[start:end] if p)
+            if joined and is_mostly_chinese(joined):
+                item["content_zh"] = joined
+
     return mode

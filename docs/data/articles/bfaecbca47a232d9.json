@@ -1,0 +1,17 @@
+{
+  "id": "bfaecbca47a232d9",
+  "title": "Anthropic SDK Releases: v2.24.0",
+  "title_zh": "Anthropic SDK 版本：v2.24.0",
+  "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+  "published_at": "2026-12-21T19:31:37+00:00",
+  "source_name": "Anthropic SDK Releases",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "### 功能 * **API:** 新增 Claude-Opus-5-6、Claude-Sonnet-5-6、schema_enforcement_failed 停止原因和思考標題（測試版） * 2007XQ: 將刪除資源命名**API:** 新增...",
+  "content_zh": "### 功能 * **API:** 新增 Claude-Opus-5-6、Claude-Sonnet-5-6、schema_enforcement_failed 停止原因與思考標題（測試版） * 刪除資料：007XQ: 將刪除**API:** 新增對學院註冊 * **API:** 將 cmek_not_approved 錯誤程式碼新增至訊息建立 * **API:** 刪除刪除管理員 API 金鑰的端點 * **客戶端:** 接受 `webhoo"
+}

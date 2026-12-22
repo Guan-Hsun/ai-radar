@@ -1,0 +1,15 @@
+{
+  "id": "185177abc14da3a3",
+  "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+  "title_zh": "Anthropic發布新的Sonnet和Opus模型，具有增強的3D技能",
+  "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+  "published_at": "2026-12-21T19:30:00+00:00",
+  "source_name": "TechCrunch AI",
+  "category": "claude_pro",
+  "tags": [
+    "功能變更",
+    "模型更新"
+  ],
+  "summary": "兩種型號的定價將保持不變。",
+  "content_zh": "週一，Anthropic 將其 Sonnet 和 Opus 型號更新至 5.6 版本。此次更新是在 9 月發布 5.5 版本 Sonnet 和 Opus 大約三個月後進行的。\n\n這兩個模型專注於編碼和法律工作等業務技能，在相關任務上取得了比前輩更高的 Benchmark 分數。與網路安全、生物學、密碼學研究和 LLM 預訓練相關的任務也有增強的保障措施。兩種型號的定價將保持不變。\n\n新版本的 Sonnet 和 Opus 還將配備新的 3D 建模功能，圍繞著一種稱為「3D 建置」的新型Artifacts驅動。與用於電子表格或投影片的現有 Artifacts 類似，新的 3D Build Artifacts允許 Claude 產生可編輯、共用或匯出到獨立 CAD 程式的物件的 3D 模型。\n\n雖然嚴格來說不是一項新功能，但該Artifacts為以前可能引起問題的請求建立了一個正式的框架。\n\n其中一些新設施已在遊戲引擎開發商 Unity Technologies 的早期測試中展示，該公司使用 Opus 5.6 的預發行版本來建造其蒙特利爾辦公室的即時模型。根據 Anthropic 的說法，該模型“交叉引用多個資料源並迭代，直到結果與目標匹配，設計出足夠強大的優化程式碼系統來承受這種複雜性。”\n\n更廣泛地說，這款新產品預計將使使用者更輕鬆地設計用於 3D 列印或建築規劃的家居用品。 Anthropic 提供的一個示例請求中寫道：“使用 3D Builds 製作一隻帶翅膀的獨角獸，當我推動它時，它會行走並拍打翅膀。展示齒輪，跳過電機，並確保我可以在家用 3D 列印機上打印它。”\n\n對於像 Autodesk 這樣的 CAD 軟體公司來說，這是一個潛在的令人震驚的發展，他們可能會發現他們長期存在的軟體即服務 (SaaS) 產品會被日益強大的AI所淘汰。但新的 Claude 系統在實務上如何與專業軟體相媲美還有待觀察。\n\n當您透過我們文章中的連結購買時，我們可能會賺取少量佣金。這並不影響我們的編輯獨立性。\n\na16z 的 Martin Casado 在AI領域非常成功，他正在打造自己的西部世界\n\n網路安全領導者不好\n\nThinking Machines 在有限預覽版中推出了即時AI模型\n\nPocket 表示已售出 60 萬台設備，準備推出用於工作自動化的 Agent\n\n加州大學柏克萊分校教授推出平台，幫助學者在AI時代保護和發表他們的作品\n\nVanta裁員16%，CEO表示公司發展越發低迷\n\nAI Agents 遇到了忙碌的問題"
+}

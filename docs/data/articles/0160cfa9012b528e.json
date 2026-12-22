@@ -1,0 +1,14 @@
+{
+  "id": "0160cfa9012b528e",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "title_zh": "OpenAI 尋求 GPT-Ada 的合作夥伴，這是一個強大的未發布的AI模型",
+  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+  "published_at": "2026-12-21T18:05:35+00:00",
+  "source_name": "TechCrunch AI",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新"
+  ],
+  "summary": "OpenAI 正在徵求合作者對功能強大的未發布模型 GPT-Ada 進行測試。",
+  "content_zh": "周一，OpenAI 宣布了一项名为 Voyager 的新计划，旨在允许客户访问未发布的模型。該計劃的核心模型是 GPT-Ada，這是一個未發布的前沿模型，以數學先驅 Ada Lovelace 的名字命名，它似乎是迄今為止開發的最強大的 LLMs 之一。\n\n透過 Voyager，公司和研究組織可以與 OpenAI 合作解決最棘手的問題。隨著現有的 Benchmarks 對於最新一代的 LLMs 來說變得飽和或微不足道，前沿實驗室不斷尋找新的挑戰來應對他們的模型。\n\n在這種情況下，OpenAI 正在尋找具有複雜專案的團隊，這些專案似乎過於耗時或昂貴，最好手頭上有獨特的資料。企業使用者將支付Tokens的費用（OpenAI沒有分享定價資料），其他使用者將能夠根據具體情況協商費用。\n\n與實驗室合作的公司可能會面臨對未來競爭的擔憂。目前尚不清楚這些合作受何種智慧財產權協議約束，但 Voyager 的早期合作夥伴包括晶片製造商 AMD、電子商務平台 Shopify 和 Epic Games。\n\n在發布 Voyager 的貼文中，OpenAI 描述了新模型如何能夠承擔半導體設計和核心程式設計等具有挑戰性的任務，並取得令人印象深刻的結果。使用 SemiAnalysis 的 Benchmarks 進行的一項測試表明，改進的晶片軟體可以「將相同流量的 1 億美元硬體費用削減至 2800 萬美元，具體取決於目標生成速度」。也體現了先進性\n\nOpenAI 研究員 Noam Brown 在社群媒體上寫道，他委託 GPT-Ada 建造一個撲克機器人，這是布朗在研究生時期親自完成的一項具有計算挑戰性的任務。他說，該模型開發了一種優雅的方法來決定如何投注，布朗本人此前認為這是一個死胡同。對布朗來說，這是能力的重要指標。\n\n布朗寫道：“我認為該模型今天進行AI研究的能力大致相當於 LLMs 今年早些時候開始解決開放式 Erdős 問題時的數學能力。” “我認為AI研究很有可能，甚至很可能遵循與數學類似的軌跡。”\n\n這項新計畫出台之際，前沿AI實驗室正在努力平衡其技術的獲取與安全使用和競爭地位的擔憂。\n\n由於OpenAI為受信任的組織提供了更強大的模型，Anthropic一直在採取措施限制其公共模型在AI研究中的使用，此舉引發了這些領域使用者的投訴；目前尚不清楚 Voyager 是否會包括致力於深度學習相關挑戰的團隊。\n\n同時，Anthropic 為生物學研究人員啟動了一項新的合作，以研究 Claude 提出的各種研究猜想，但一些學者表示這些想法不夠新穎，或者仍然對與實驗室的合作持懷疑態度。\n\nGPT-Ada 取得了 Vals RSI 指數記錄的最高分，這是衡量深度學習模型本身執行AI研究能力的嘗試。人們擔心模型將能夠在沒有人類控製或理解的情況下開始自我改進，這是AI安全社群的試金石。然而，該模型在與使用者一致性的內部測試中得分很高，儘管 OpenAI 似乎並沒有表現出來。"
+}

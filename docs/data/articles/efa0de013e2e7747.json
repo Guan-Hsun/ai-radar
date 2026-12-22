@@ -1,0 +1,15 @@
+{
+  "id": "efa0de013e2e7747",
+  "title": "Claude quick write 怎麼用？按住一個鍵，在任何 App 用講的打字",
+  "title_zh": "Claude quick write 怎麼用？按住一個鍵，在任何 App 用講的打字",
+  "url": "https://www.aiposthub.com/claude-quick-write-dictate-anywhere-live-translation",
+  "published_at": "2026-12-21T17:45:16+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "模型更新"
+  ],
+  "summary": "Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。",
+  "content_zh": "Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。\n\nClaude 這週最多人轉的更新，不是新模型，是一個快捷鍵。\n\nAnthropic 推出 quick write ：在電腦上幾乎任何 App，按住一個鍵講話，字就直接打在游標的位置。你也可以直接對它說「幫我回這封信」，Claude 寫好放進去。不用再從 Claude 視窗複製、貼上。\n\n同一天還有兩個更新：手機上的 即時口譯 ，以及聽寫和語音模式大幅增加支援的語言。這篇整理怎麼開、誰能用、有哪些限制。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n簡單說，就是把 Claude 的聽寫和寫作，搬到你正在用的每個 App 裡。Gmail、Slack、Word、Notion，游標停在哪裡，字就打在哪裡。\n\n誰能用： Free、Pro、Max、Ultra，目前是 beta。Team 和 Enterprise 還沒有。\n\n在哪裡用： Claude 桌面版 Mac、Windows、Linux。版本要 19.28495.0 以上，Mac 要 macOS 14 以上。\n\n能做三件事： 照你說的打字、講一個要求請 Claude 寫、打字下指令請 Claude 寫。\n\n打開 Claude 桌面版的 Settings → Desktop app。\n\n在 Quick write 區塊，打開「Dictate anywhere」。\n\nMac 會跳出輔助使用（Accessibility）和麥克風權限，兩個都要允許。\n\n快捷鍵可以在同一個區塊改掉或關掉。聽寫講到兩分鐘會自動停。\n\n在程式編輯器裡，多行文字會變成一個「Copy」按鈕，不會直接打進去。\n\n隱私的部分：音檔不保存，整理過的文字會存在你的 quick write 紀錄裡，可以自己刪。官方說不會拿來訓練模型，被標記做安全審查的除外。\n\n可以。這次聽寫從 23 種語言增加到 60 種，語音模式從 15 種增加到 50 種， 官方清單 裡都有「Chinese (Mandarin)」和粵語。英文以外的語言目前都是 beta。"
+}

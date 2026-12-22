@@ -1,0 +1,15 @@
+{
+  "id": "330def6cec5a330b",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "title_zh": "Instinct 是第一個獲得亞馬遜清單的 AI Agent",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "published_at": "2026-12-21T13:30:22+00:00",
+  "source_name": "The Verge AI",
+  "category": "ai_industry",
+  "tags": [
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "Instinct 與亞馬遜建立了合作夥伴關係，允許其 AI Agent 在產品推薦中包含亞馬遜清單。這使得 Instinct 成為第一個提供經批准的亞馬遜購物整合的第三方個人AI助手，…",
+  "content_zh": "Instinct 與亞馬遜建立了合作夥伴關係，允許其 AI Agent 在產品推薦中包含亞馬遜清單。這使得 Instinct 成為第一個提供亞馬遜批准的購物整合的第三方個人AI助手，此前亞馬遜阻止了其他 Agents 在其平台上購物，包括 Meta 的 Muse。這是《本能》的重大成就，[…]"
+}

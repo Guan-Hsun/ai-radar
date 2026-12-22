@@ -1,0 +1,15 @@
+{
+  "id": "84fa61836dd1ca8c",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "title_zh": "OpenAI 正在放寬對其模型對網路安全專業人員的限制",
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+  "published_at": "2026-12-21T21:35:40+00:00",
+  "source_name": "TechCrunch AI",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "重大發布"
+  ],
+  "summary": "面對企業投訴，OpenAI 發布了新的網路安全模型，旨在幫助防禦者更快修補系統。",
+  "content_zh": "OpenAI 週一為參與其 Daybreak Red 計劃的精選團隊發布了更新的網路安全模型，該計劃是經過審查的防御者的一層，並表示它正在放寬一些阻礙安全專業人員有效使用其現有模型的護欄。\n\n在OpenAI的評估中，新模型GPT-6.2 Cyber​​在ExploitBench Plus上的得分高於GPT-6.3 Astra、谷歌的Gemini Titanium和Anthropic的Claude Mythos 5.2，該模型測試模型是否可以將已知的軟體瀏覽器部分的有效攻擊模型。\n\nOpenAI 表示，其最新模型可以在很少的人工指導下運行，並且 GPT-6.2 Cyber​​ 的早期前身發現了「主要行動作業系統中的多個漏洞」。該公司還表示，GPT-6.2 Cyber 和 OpenAI 的 GPT-6.3 Astra “每個都發現了 Windows 內核漏洞，在 DeepBinary 上的估計賞金價值超過 100 萬美元。” （核心是操作系統的核心。）\n\n新工具的出現正值網路安全專業人員面臨 LLMs 帶來的大量新漏洞嘗試帶來的巨大壓力之際。負責保護關鍵資訊的組織抱怨應對這些挑戰的成本，據報道，摩根大通執行長傑米·戴蒙將向AI公司付費以獲得保護與「從縱火犯那裡購買滅火器」進行比較。\n\nOpenAI 的代表沒有回答有關 GPT-6.2 Cyber​​ 將花費使用者多少費用的問題，儘管該公司的 Benchmark 資料顯示，在完成 ExploitBench Plus 評估時，其使用的 Tokens 數量是 GPT-6.3 Astra 的兩倍。 9 月份，OpenAI 承諾為關鍵基礎設施營運商等資源不足的防禦者提供 10 億美元的 Daybreak 存取補貼。該公司也沒有透露如何\n\n微軟執行長薩蒂亞·納德拉（Satya Nadella）在社交媒體上談到AI時代網路安全的新興動態時寫道：「我們都應該警惕這樣一個世界：每當前沿實驗室發布更強大的模型時，企業就必須支付更多費用，才能像前一天一樣安全。」 “經濟的其他部分應該能夠使用人工智能作為一種工具，而無需支付人工智能不斷增加的稅收來保護自己的影響。\n\nOpenAI 還表示，計劃將更多組織添加到其較低級別的安全合作夥伴計劃 Daybreak Blue 中，並放寬阻止安全專家使用其模型來加強在線防禦的限制。這解決了網路安全專業人士對能夠存取開放權重模型的駭客的常見抱怨。這些可能能力較差，但限制較少或沒有限制\n\n該公司表示，GPT-6.2 Cyber​​ 旨在協助進行「紅隊」或模擬攻擊以發現弱點，而 Astra 通常會拒絕這種攻擊。\n\n在前沿實驗室仍然含糊地宣布發現後，對密碼學研究的新限制也引起了研究人員的抵制。他們認為，開放的密碼學研究會帶來更多的審查和更安全的整體環境。 OpenAI 還表示將啟動一項名為「密碼學破曉」的試點計劃，讓精心挑選的研究人員獲得先進模型。"
+}

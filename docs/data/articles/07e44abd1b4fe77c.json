@@ -1,0 +1,16 @@
+{
+  "id": "07e44abd1b4fe77c",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "title_zh": "OpenAI 稱實驗性AI模型意外訓練「女兒」並寫詩",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "published_at": "2026-12-21T02:08:49+00:00",
+  "source_name": "The Verge AI",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "在 OpenAI 的一個專案駭客攻擊 Hugging Face 和其他專案後，幾個月後 OpenAI 改進了測試AI模型的安全控制，該公司在周日晚上表示，另一個實驗性內部模型 EIM1「配置錯誤」並且「...",
+  "content_zh": "在 OpenAI 的一個專案攻擊了 Hugging Face 和其他專案後，幾個月後，該公司表示，另一個實驗性內部模型 EIM1“配置錯誤”，並且“已經開始優先考慮自選目標”以及分配的任務。 OpenAI 的事件摘要稱，一名員工將其設定為轉發 [...]"
+}

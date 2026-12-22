@@ -1,0 +1,16 @@
+{
+  "id": "48563e6cfd429872",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "title_zh": "Anthropic推出新模型，對AI研究有爭議的限制",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "published_at": "2026-12-21T20:35:21+00:00",
+  "source_name": "The Verge AI",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "模型更新",
+    "重大發布"
+  ],
+  "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「適合日常編碼和專業工作的更智慧型號」。但關於模型發布的最大新聞可以說是宣布了…",
+  "content_zh": "Anthropic 聯合創始人在談到這些變化時寫道：“我們預計這種方法不會受歡迎。”\n\n週一，Anthropic 推出了兩款新型號——Claude Opus 5.6 和 Claude Sonnet 5.6——並將它們描述為「適合日常編碼和專業工作的更智慧型號」。但有關模型發布的最大新聞可以說是在幾天前宣布的：從下一個模型發布開始，Anthropic 正在阻止其模型幫助比以往更多形式的AI研究。\n\nAnthropic 聯合創始人 Sam McCandlish 在周五的部落格文章中將這一決定定義為“擴大使用 Claude 進行AI研究的保障措施”，從阻止預訓練研究（這是開發大型語言模型的最早階段）開始。他表示，這項決定是為了幫助減緩AI研發的某些方面，或是AI自我提升的能力。\n\n「AI越來越擅長尋找讓AI變得更強大的演算法，」麥坎德利甚寫道。 「當這樣的演算法被發現時，它們就很難保密。我不希望 Claude 幫助建立沒有保障措施的危險模型，或助長人類無法控制的智慧爆炸。”\n\n但自該消息公佈以來，人們普遍批評 Anthropic 的限制歸結為故意削弱競爭對手，而 Anthropic 在官方部落格文章中明確表示外部限制不適用於公司自己的內部模型，這也於事無補。一位駭客新聞使用者寫道：「如果AI系統太危險而無法向公眾開放，那麼它也太危險了。\n\n麥坎德利甚在周五的部落格文章中回應了這一猜測：「我們不會訓練 Claude 來破壞工作、隱藏其能力或誤導人們。有些人對此持懷疑態度，這在一定程度上是我們的錯：6 月份，我們推出了一項保護措施，削弱了 Claude 的回應，但沒有告訴使用者它何時影響了他們的請求。 」不過，與過去不同的是，在這種情況下，他寫道，「訓練變化不是由\n\nAnthropic 產品保障主管 Emily Dalton Smith 在接受 The Verge 採訪時表示，這一決定“完全是出於安全考慮”，並補充說，目標是防止其他人在沒有相應保障措施的情況下構建和發布具有類似功能的模型。\n\nIBM AI工程師 Tejas Kumar 撰寫了一篇博文，對 Anthropic 的推理進行了分析，質疑這是否相當於“AI審查”，如果 Anthropic 不限制自己，那麼“豁免剩下的就是‘相信我們’”。他補充說，儘管 Anthropic 承認實施了麥坎德利甚提到的保障措施，但在沒有任何事先聲明的情況下，該保障措施實質上惡化了 Claude 的反應。\n\n在 Anthropic 新聞稿中，該公司寫道，新的安全措施將以現有的生物學和網路安全措施的形式出現，以及「防止密碼分析的新措施，以及針對先進AI研發（僅限 Opus 5.6）和視覺輸出中的濫用的保護措施。」該公司表示，安全團隊和生命科學家可以透過 AnthropicQ 的豁免程序申請。 com"
+}

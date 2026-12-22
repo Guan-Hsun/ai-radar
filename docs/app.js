@@ -73,6 +73,88 @@ function renderSimpleMarkdown(md = "") {
   return out.join("\n");
 }
 
+const articleCache = new Map();
+
+function openArticleReader(itemId) {
+  if (!state.data) return;
+  const item = state.data.items.find((it) => it.id === itemId);
+  if (!item) return;
+
+  const backdrop = document.getElementById("reader-backdrop");
+  const metaEl = document.getElementById("drawer-meta");
+  const titleEl = document.getElementById("drawer-title");
+  const origTitleEl = document.getElementById("drawer-orig-title");
+  const tagsEl = document.getElementById("drawer-tags");
+  const bodyEl = document.getElementById("drawer-body");
+  const origLink = document.getElementById("drawer-orig-link");
+  const origLinkBottom = document.getElementById("drawer-orig-link-bottom");
+
+  const meta = CAT_META[item.category] || { label: item.category, dot: "dot-industry" };
+  const titleZh = item.title_zh || item.title;
+
+  metaEl.innerHTML = `
+    <span class="hl-cat"><span class="dot ${meta.dot}"></span>${meta.label}</span>
+    <span>·</span>
+    <span>${escapeHtml(item.source_name)}</span>
+    <span>·</span>
+    <span class="mono-meta">${formatDateShort(item.published_at)}</span>
+  `;
+  titleEl.textContent = titleZh;
+  origTitleEl.textContent = item.title && titleZh !== item.title ? `原文標題：${item.title}` : "";
+  origTitleEl.style.display = origTitleEl.textContent ? "block" : "none";
+  tagsEl.innerHTML = (item.tags || []).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("");
+
+  origLink.href = item.url;
+  origLinkBottom.href = item.url;
+
+  backdrop.hidden = false;
+  document.body.style.overflow = "hidden";
+
+  const renderBody = (contentZh, isFull) => {
+    const text = (contentZh || item.summary || "").trim();
+    const paras = text
+      .split(/\n{2,}/)
+      .map((p) => p.trim())
+      .filter(Boolean);
+    const htmlParas = paras.length
+      ? paras.map((p) => `<p>${escapeHtml(p)}</p>`).join("")
+      : `<p>此項目暫無詳細內文，請點擊上方「前往原文」查看。</p>`;
+    const note = isFull
+      ? `<div class="drawer-note">以上為系統自動整理的繁體中文閱讀版；若需查看原始圖片、程式碼區塊或完整互動內容，請點擊「前往原文」。</div>`
+      : `<div class="drawer-note">此篇為摘要預覽（來源僅提供簡短摘要或為歷史項目）；點擊「前往原文」可直接閱讀原站完整內容。</div>`;
+    bodyEl.innerHTML = htmlParas + note;
+  };
+
+  if (!item.has_article) {
+    renderBody(item.summary, false);
+    return;
+  }
+
+  if (articleCache.has(item.id)) {
+    renderBody(articleCache.get(item.id).content_zh, true);
+    return;
+  }
+
+  bodyEl.innerHTML = `<p class="mono-meta">載入繁體中文內文中…</p>`;
+  fetch(`data/articles/${encodeURIComponent(item.id)}.json`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+    .then((doc) => {
+      articleCache.set(item.id, doc);
+      renderBody(doc.content_zh, true);
+    })
+    .catch(() => {
+      renderBody(item.summary, false);
+    });
+}
+
+function closeArticleReader() {
+  const backdrop = document.getElementById("reader-backdrop");
+  if (!backdrop.hidden) {
+    backdrop.hidden = true;
+    document.body.style.overflow = "";
+  }
+}
+
 function renderHighlights() {
   const section = document.getElementById("highlights-section");
   const grid = document.getElementById("highlights-grid");
@@ -116,7 +198,7 @@ function renderHighlights() {
             <span class="mono-meta">${formatDateShort(it.published_at).slice(5, 10)}</span>
           </div>
           <h2 class="hl-title">
-            <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(title)}</a>
+            <button type="button" class="reader-trigger" data-open-id="${escapeHtml(it.id)}">${escapeHtml(title)}</button>
           </h2>
           <p class="hl-summary">${escapeHtml(it.summary || "")}</p>
         </div>
@@ -178,14 +260,16 @@ function renderFeed() {
         </div>
         <div class="stream-body">
           <h3 class="stream-title">
-            <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">
-              ${escapeHtml(titleZh)}<span class="ext-arrow">↗</span>
-            </a>
+            <button type="button" class="reader-trigger" data-open-id="${escapeHtml(it.id)}">
+              ${escapeHtml(titleZh)}
+            </button>
           </h3>
           ${showOrig ? `<p class="orig-title">${escapeHtml(it.title)}</p>` : ""}
           ${it.summary ? `<p class="stream-summary">${escapeHtml(it.summary)}</p>` : ""}
           <div class="stream-tags">
+            ${it.has_article ? `<span class="tag tag-reader">繁中閱讀</span>` : ""}
             ${(it.tags || []).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
+            <a class="orig-inline-link" href="${escapeHtml(it.url)}" target="_blank" rel="noopener">原文 ↗</a>
             <span class="score-inline">權重 ${it.score}</span>
           </div>
         </div>
@@ -346,6 +430,22 @@ function bindEvents() {
     const next = cur === "light" ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", next);
     themeBtn.textContent = next === "light" ? "深色" : "淺色";
+  });
+
+  // Delegated click handler for opening in-app Traditional Chinese article reader
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-open-id]");
+    if (trigger) {
+      openArticleReader(trigger.dataset.openId);
+    }
+  });
+
+  document.getElementById("drawer-close").addEventListener("click", closeArticleReader);
+  document.getElementById("reader-backdrop").addEventListener("click", (e) => {
+    if (e.target.id === "reader-backdrop") closeArticleReader();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeArticleReader();
   });
 }
 

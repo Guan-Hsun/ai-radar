@@ -1,0 +1,16 @@
+{
+  "id": "d5c868885dc14c02",
+  "title": "Using decision models with A2UI",
+  "title_zh": "將決策模型與 A2UI 結合使用",
+  "url": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+  "published_at": "2026-12-22T06:23:05.630959+00:00",
+  "source_name": "Google Developers Blog",
+  "category": "google_ai_pro",
+  "tags": [
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "A2UI 是一種開放協議，可讓 AI Agent 顯示使用者介面而不僅僅是文字。 Agent...",
+  "content_zh": "A2UI 是一種開放協議，可讓 AI Agent 顯示使用者介面而不僅僅是文字。 Agent 描述一個螢幕，例如表單或卡片，應用程式使用自己的本機元件繪製它。 A2UI Agent SDK 幫助 Agent 撰寫該描述。對於 LLM，描述通常以 A2UI Express 編寫，這是一種緊湊格式，SDK 將其轉換為 A2UI 訊息。\n\na2ui-Agent-experimental 現已在 PyPI 上，擴展了 Agent SDK，以便決策模型在螢幕後面做出選擇，而 LLM 僅寫入內容。下面的剪輯是來自 A2UI Labs（該專案的範例儲存庫）的 Typeahead 範例：仍在輸入請求時會形成會議卡。\n\n抱歉，您的瀏覽器不支援播放該影片\n\n產生 UI 的幕後\n\n當 LLM 在 A2UI Express 中寫入 UI 時，每次表達式完成時，Agent SDK 將更新的 A2UI JSON 串流傳輸到客戶端，因此當 LLM 仍在寫入時，螢幕就會填滿。即便如此，螢幕填滿速度也無法比 LLM 產生 Tokens 的速度快。在 LLM 產生第一個 Token 之前，它還必須讀取完整的元件目錄。在我們對 16 個結構化畫面的測試中，例如表單、目錄、re\n\n在編寫螢幕時，LLM 在一代中做出五個隱式決策：\n\n轉彎是否需要掩護\n\n要包含哪些可選組件\n\n每個槽位的值是什麼。\n\n每一個都是一種選擇，很多時候它只是開發人員已經定義的元件和模板之一，但 LLM 將其中的每一個都寫出來，Token 一個 Token。\n\n決策模型會改變什麼？\n\na2ui-Agent-experimental 是 Python 中 A2UI Agent SDK 的擴充包。它讓決策模型明確地做出先前由 LLM 隱式處理的決策。這使得螢幕更快、更便宜、更可預測。 10 月的文章《具有可交換推理格式的快速、可靠的 A2UI》強調了讓決策模型做出螢幕選擇，該文章指出 jev2ui，作為一種 e\n\n決策模型是選擇的理想選擇。 SDK 向其發送一個包含鍵入問題的 DecisionBatch：一個布林值（如 gateway:needs_ui ）、一個選擇（如 route:template ）或一個分數。此模型並行地批量回答問題，並傳回每個答案的機率。它只能從問題列出的選項中進行選擇，因此它無法產生不在目錄中的元件。 Batches also chain: once route:templa\n\n並行回答批量決策可以使螢幕更快出現。在 Typeahead 樣本的 Benchmark 的 30 個批次中，大約 5 個問題的批次在 Jev（來自 TypeSafe 的決策模型）上花費了 113 毫秒，在 Google 於 12 月 15 日發布的 Gemini Decision 2 (QX0002) 上花費了 317 毫秒。對於簡單工作負載，Jev 在 Benchmark 上的速度更快。對於更大的目錄和請求，包括"
+}

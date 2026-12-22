@@ -1,0 +1,14 @@
+{
+  "id": "d99bc342ab3ae096",
+  "title": "Anthropic 為什麼擋 Claude 幫忙研究 AI？黃仁勳、馬斯克都跳出來反對",
+  "title_zh": "Anthropic 為什麼擋 Claude 幫忙研究 AI？黃仁勳、馬斯克都跳出來反對",
+  "url": "https://www.aiposthub.com/anthropic-claude-ai-research-safeguards-jensen-huang-musk",
+  "published_at": "2026-12-21T17:45:15+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "模型更新"
+  ],
+  "summary": "Anthropic 宣布從下一代 Opus 開始，擋下用 Claude 研究大型語言模型預訓練的工作。NVIDIA 隔天貼出黃仁勳的片段：「想限制研究，讓我們很困惑。」一般人會不會被擋？這篇一次講清楚。",
+  "content_zh": "Anthropic 宣布從下一代 Opus 開始，擋下用 Claude 研究大型語言模型預訓練的工作。NVIDIA 隔天貼出黃仁勳的片段：「想限制研究，讓我們很困惑。」一般人會不會被擋？這篇一次講清楚。\n\n這週 AI 圈吵最兇的，不是新模型，是一條新規定。\n\nAnthropic 台灣時間 12 月 19 日 宣布 ：從下一代 Opus 模型開始，Claude 不再幫忙做「訓練大型語言模型」的研究。隔天，NVIDIA 的 AI 官方帳號貼出黃仁勳一段 24 秒的影片，配文只有一句： 「Trying to restrict research confuses us.」 （想限制研究，讓我們很困惑。）\n\n先講結論： 一般寫信、做報表、寫程式，不會被擋。 真正受影響的，是做 AI 模型研究的工程師。但這件事一般人也值得看懂，因為它講的是：你每天用的 AI，規則是誰定的。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n公告標題是〈Expanding our safeguards on AI research〉，由共同創辦人 Sam McCandlish 署名。重點有四個：\n\n擋的範圍： 大型語言模型的預訓練資料、tokenizer（把文字切成模型讀得懂的單位）、模型架構、optimizer 和規模化（scaling），不分模型大小。\n\n其實早就開始了： 從 11 月的 Claude Fable 5.2 起，Anthropic 已經調整訓練方式，讓新模型在預訓練方法、AI 架構和 kernel（直接跑在 GPU 上的底層程式）這些題目上，進步不要超過 Opus 5.5 太多。\n\n自家不受限： Anthropic 內部做研究用的模型，沒有這些限制。這一點也是後來被罵最兇的地方。\n\n大部分不會。官方原文寫，寫程式，以及大型語言模型以外的機器學習工作，例如金融模型、推薦系統、防詐工具，都不是目標。公告也附了測試：Fable 5.2 在一般寫程式和傳統機器學習的分數，跟沒調整過的版本差不多。\n\n在 Claude App 裡，會自動換成較舊的 Claude 模型繼續做。\n\n用 API 的開發者，可以自己選要不要開這個自動換回。\n\n不過官方也承認： 會誤擋一些正當的研究，有時連不相關的工作也會被擋。 而且之後的模型可能擋更多，例如強化學習（RL）。\n\n公告裡還有一段少見的自白。Anthropic 說，6 月曾上線一個會悄悄削弱 Claude 回答、卻沒告訴使用者的防護，「讓它在看不見的地方觸發，是錯的選擇」。所以這次改成，被擋一定看得到。\n\n官方的理由是，AI 越來越會找「compute multiplier」，也就是讓訓練模型省下大量算力的方法。公告寫，一個以前要人類花一年以上才找到的方法，現在最先進的模型可能幾小時就找到。\n\n這種方法一旦外流就收不回來。Anthropic 擔心三件事："
+}

@@ -1,0 +1,15 @@
+{
+  "id": "74d4494e074def2b",
+  "title": "Google Sheets 批次呼叫 AI API 不撞 429：Apps Script 分批節流與重試範本教學",
+  "title_zh": "Google Sheets 批次呼叫 AI API 不撞 429：Apps Script 分批節流與重試範本教學",
+  "url": "https://www.aiposthub.com/google-sheets-urlfetchapp-429-rate-limit-fix",
+  "published_at": "2026-12-21T14:47:24+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。",
+  "content_zh": "在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。"
+}

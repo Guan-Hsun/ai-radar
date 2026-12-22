@@ -129,6 +129,28 @@
     </div>
   </footer>
 
+  <!-- In-app Traditional Chinese Article Reader Drawer -->
+  <div id="reader-backdrop" class="reader-backdrop" hidden>
+    <div class="reader-modal" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-topbar">
+        <div class="drawer-meta" id="drawer-meta"></div>
+        <div class="drawer-actions">
+          <a id="drawer-orig-link" class="solid-btn" href="#" target="_blank" rel="noopener">前往原文 ↗</a>
+          <button id="drawer-close" class="outline-btn" aria-label="關閉閱讀視窗">關閉</button>
+        </div>
+      </div>
+      <div class="drawer-scroll">
+        <h2 id="drawer-title" class="drawer-title"></h2>
+        <p id="drawer-orig-title" class="drawer-orig-title"></p>
+        <div id="drawer-tags" class="stream-tags drawer-tags"></div>
+        <div id="drawer-body" class="drawer-body"></div>
+        <div class="drawer-footer">
+          <a id="drawer-orig-link-bottom" class="outline-btn" href="#" target="_blank" rel="noopener">前往原文網站閱讀完整內容 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>

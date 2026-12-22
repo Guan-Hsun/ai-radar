@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from classifier import process_and_merge_items
-from fetcher import fetch_all_sources
+from fetcher import enrich_articles_full_text, fetch_all_sources
 from notion_sync import sync_report_to_notion
 from report_generator import build_dashboard_bundle, generate_daily_report, generate_weekly_report
 from summarizer import summarize_items
@@ -60,9 +60,10 @@ def main() -> int:
             it["title_zh"] = ""
             it["summary"] = ""
     merged, new_items = process_and_merge_items(fetched, existing, config, now_utc.isoformat())
+    enriched_count = enrich_articles_full_text(merged[:40], max_fetch=24)
     summarizer_mode = summarize_items(merged)
     save_json(DATA_PATH, merged)
-    print(f"[AI Radar] New items: {len(new_items)}, total stored: {len(merged)}, summarizer: {summarizer_mode}")
+    print(f"[AI Radar] New items: {len(new_items)}, full-text fetched: {enriched_count}, total stored: {len(merged)}, summarizer: {summarizer_mode}")
 
     generated_reports = []
     if args.mode in ("daily", "both"):

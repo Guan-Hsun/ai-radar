@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T14:56:56.772775+08:00",
+  "generated_at": "2026-12-22T15:07:44.765715+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-22-43e5a0b1f3148148b2b3c6d1d98b2866)",
+  "notion_status": "skipped (--skip-notion)",
   "stats": {
     "total": 800,
     "google_ai_pro": 170,
@@ -30,7 +30,7 @@
       "name": "Google Workspace Updates",
       "category": "google_ai_pro",
       "status": "ok",
-      "fetched": 15,
+      "fetched": 14,
       "error": ""
     },
     {
@@ -105,7 +105,7 @@
       "date": "2026-12-22",
       "title": "📡 AI 更新日報 — 2026-12-22",
       "filename": "2026-12-22.md",
-      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-22\"\ndate: 2026-12-22\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-22\n\n> 更新時間：2026-12-22 14:56 (UTC+8)｜🔵 Google AI Pro：**2** 則｜🟠 Claude Pro：**26** 則｜🌐 AI 圈重大資訊：**36** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [將決策模型與 A2UI 結合使用](https://developers.googleblog.com/using-decision-models-with-a2ui)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-22 14:23 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Using decision models with A2UI\n- **摘要**：A2UI 是一種開放協議，可讓 AI Agent 顯示使用者介面而不僅僅是文字。 Agent...\n\n### [70 個最有用的提示和 2026 年 Prompts](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-22 00:00 ｜ **重要度**：81/100 ｜ `開發工具` `重大發布`\n- **原文標題**：70 of our most helpful tips and prompts of 2026\n- **摘要**：動畫 2026 年綜述橫幅除了相符的 3D 日常物品之外，還循環展示九個主題的「提示」標題。\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-22 13:55 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Claude Code Releases: v2.1.355\n- **摘要**：## 更改內容 - 錯誤修復和可靠性改進\n\n### [Claude Opus 5.6 是什麼？跑分第一、價格沒漲，免費用戶也升級](https://www.aiposthub.com/claude-opus-5-6-sonnet-5-6-what-changed)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-22 09:45 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **摘要**：Anthropic 發表 Claude Opus 5.6 和 Sonnet 5.6：綜合分數 65 排第一、API 價格沒漲、免費用戶預設換成 Sonnet 5.6。上週吵的「擋 AI 預訓練研究」也跟著上線。這篇整理誰能用、強在哪、要注意什麼。\n\n### [Claude Code 版本：v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-22 03:35 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.354\n- **摘要**：## 更改內容 - 新增了 Claude Opus 5.6 (`Claude-Opus-5-6`)，現在是大多數計劃和提供者的預設 Opus 模型 — 1M 上下文，每個 Mtok 4 美元/20 美元 - 新增了 Claude Sonnet 5.6 (`Claude-Sonnet-5-6`)，現在是預設值大多數方案中的 Sonnet 型號...\n\n### [Anthropic SDK 版本：v2.24.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-22 03:31 ｜ **重要度**：97/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Anthropic SDK Releases: v2.24.0\n- **摘要**：### 功能 * **API:** 新增 Claude-Opus-5-6、Claude-Sonnet-5-6、schema_enforcement_failed 停止原因和思考標題（測試版） * 2007XQ: 將刪除資源命名**API:** 新增...\n\n### [Claude Opus 5.6 和 Sonnet 5.6 發布，帶有 Anthropic AI 限制 - ClashReport](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUUtNlFUQVhweVhpVjJEckxlXzhUbk9hcFZFaU5hM2ZzdzdibjhkVmswNmZBbmE2R2pFemZqNjAyU0FTY3FtdmdBR0FzVlg4NlNoeVEyenMyTFRlOTlYbVVZUkRjemxaNlJNRC1IU3FPMXhlazBRa1ppTTM1S1BpcnFlTlk3ZWZmSkZmRXJyTVdKVlhGS0EzbUJkWXhQR1VoWGhiN045Tk5MbVFDLUlwM2tVdVF5Z3lKTGlGVVR3?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 03:29 ｜ **重要度**：91/100 ｜ `新增功能` `功能變更` `模型更新`\n- **原文標題**：Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits - ClashReport\n- **摘要**：Claude Opus 5.6 和 Sonnet 5.6 與 Anthropic AI 限制一起發布 ClashReport\n\n### [Anthropic推出新的保障措施以遏制AI自主和自我改進 - 路透社](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 11:36 ｜ **重要度**：89/100 ｜ `新增功能` `功能變更` `重大發布`\n- **原文標題**：Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters\n- **摘要**：Anthropic推出新的保障措施來遏制AI的自主性和自我完善 路透社\n\n### [Anthropic推出新模型，對AI研究有爭議的限制](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)\n- **來源**：The Verge AI ｜ **時間**：2026-12-22 04:35 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `重大發布`\n- **原文標題**：Anthropic debuts new models with controversial restrictions on AI research\n- **摘要**：週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「適合日常編碼和專業工作的更智慧型號」。但關於模型發布的最大新聞可以說是宣布了…\n\n### [Anthropic 以 API 統一價格推出 Claude Opus 5.6 和 Sonnet 5.6，首次亮相 Claude 3D 構建和新的多 Agent 憲法 - VentureBeat](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 03:55 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat\n- **摘要**：Anthropic 以 API 統一價格推出 Claude Opus 5.6 和 Sonnet 5.6，首次亮相 Claude 3D 構建和新的多 Agent 憲法 VentureBeat\n\n### [Claude quick write 怎麼用？按住一個鍵，在任何 App 用講的打字](https://www.aiposthub.com/claude-quick-write-dictate-anywhere-live-translation)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-22 01:45 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新`\n- **摘要**：Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。\n\n### [試行AI自我提升的速度限制 - Anthropic](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5)\n- **來源**：Anthropic Official News ｜ **時間**：2026-12-22 07:57 ｜ **重要度**：85/100 ｜ `功能變更` `重大發布`\n- **原文標題**：Piloting a speed limit on AI self-improvement - Anthropic\n- **摘要**：試行AI自我提升限速 Anthropic\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [別再把 API Key 寫死在試算表！Apps Script `Script Properties` 金鑰安全設定教學](https://www.aiposthub.com/apps-script-script-properties-api-key-security)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：74/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。\n\n### [個人與中小團隊 AI API 省錢攻略：大小模型分流、Token 預算與提示詞快取實戰](https://www.aiposthub.com/small-team-ai-api-budget-routing-save-60pct)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：68/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：月底看到 OpenAI 或 Claude API 帳單嚇一跳？拆解個人與中小團隊最立竿見影的 3 大省錢戰術：大小模型分流路由、輸出 Token 硬預算與 Prompt Caching 快取實戰。\n\n### [在 Daybreak 中介紹 GPT‑6.2 網路與網路關鍵模型](https://openai.com/index/introducing-gpt-6-2-cyber)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 08:00 ｜ **重要度**：60/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak\n- **摘要**：了解 GPT-6.2 Cyber​​，這是 OpenAI 用於漏洞研究和二進位逆向工程的最新網路安全模型，可透過 Daybreak Red 搶先體驗。\n\n### [OpenAI Voyager 簡介](https://openai.com/index/voyager)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 22:00 ｜ **重要度**：58/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Introducing OpenAI Voyager\n- **摘要**：OpenAI Voyager 是一項新計劃，使公司和研究人員能夠實現AI功能的下一個重大飛躍，以解決長期存在的問題並實現以前不可能的結果。\n\n### [GPT-Ada 幫助物理學家在數十年歷史的問題上取得進展](https://openai.com/index/gpt-ada-physics)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 14:00 ｜ **重要度**：58/100 ｜ `模型更新` `重大發布`\n- **原文標題**：GPT-Ada helps physicists make progress on decades-old problems\n- **摘要**：在兩份預印本中，物理學家描述了 GPT-Ada 如何幫助他們模擬加速宇宙並更接近即時模擬標準模型。\n\n### [Ollama、LM Studio 與 llama.cpp 怎麼選？非工程師、創作者與開發者三情境決策指南](https://www.aiposthub.com/ollama-vs-lm-studio-vs-llamacpp-decision-guide)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：56/100 ｜ `模型更新` `開發工具`\n- **摘要**：想在自己電腦離線跑本機 AI 模型，卻不知道該裝 Ollama、LM Studio 還是 llama.cpp？從非工程師、創作者與開發者三種情境直接比較介面、效能掌控與 API 串接。\n\n### [Google Sheets 批次呼叫 AI API 不撞 429：Apps Script 分批節流與重試範本教學](https://www.aiposthub.com/google-sheets-urlfetchapp-429-rate-limit-fix)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：56/100 ｜ `模型更新` `開發工具`\n- **摘要**：在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。\n\n### [OpenAI 稱實驗性AI模型意外訓練「女兒」並寫詩](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)\n- **來源**：The Verge AI ｜ **時間**：2026-12-21 10:08 ｜ **重要度**：50/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n- **摘要**：在 OpenAI 的一個專案駭客攻擊 Hugging Face 和其他專案後，幾個月後 OpenAI 改進了測試AI模型的安全控制，該公司在周日晚上表示，另一個實驗性內部模型 EIM1「配置錯誤」並且「...\n"
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-22\"\ndate: 2026-12-22\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-22\n\n> 更新時間：2026-12-22 15:07 (UTC+8)｜🔵 Google AI Pro：**2** 則｜🟠 Claude Pro：**26** 則｜🌐 AI 圈重大資訊：**36** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [將決策模型與 A2UI 結合使用](https://developers.googleblog.com/using-decision-models-with-a2ui)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-22 14:23 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Using decision models with A2UI\n- **摘要**：A2UI 是一種開放協議，可讓 AI Agent 顯示使用者介面而不僅僅是文字。 Agent...\n\n### [70 個最有用的提示和 2026 年 Prompts](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-22 00:00 ｜ **重要度**：81/100 ｜ `開發工具` `重大發布`\n- **原文標題**：70 of our most helpful tips and prompts of 2026\n- **摘要**：動畫 2026 年綜述橫幅除了相符的 3D 日常物品之外，還循環展示九個主題的「提示」標題。\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-22 13:55 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Claude Code Releases: v2.1.355\n- **摘要**：## 更改內容 - 錯誤修復和可靠性改進\n\n### [Claude Opus 5.6 是什麼？跑分第一、價格沒漲，免費用戶也升級](https://www.aiposthub.com/claude-opus-5-6-sonnet-5-6-what-changed)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-22 09:45 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **摘要**：Anthropic 發表 Claude Opus 5.6 和 Sonnet 5.6：綜合分數 65 排第一、API 價格沒漲、免費用戶預設換成 Sonnet 5.6。上週吵的「擋 AI 預訓練研究」也跟著上線。這篇整理誰能用、強在哪、要注意什麼。\n\n### [Claude Code 版本：v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-22 03:35 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.354\n- **摘要**：## 更改內容 - 新增了 Claude Opus 5.6 (`Claude-Opus-5-6`)，現在是大多數計劃和提供者的預設 Opus 模型 — 1M 上下文，每個 Mtok 4 美元/20 美元 - 新增了 Claude Sonnet 5.6 (`Claude-Sonnet-5-6`)，現在是預設值大多數方案中的 Sonnet 型號...\n\n### [Anthropic SDK 版本：v2.24.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-22 03:31 ｜ **重要度**：97/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Anthropic SDK Releases: v2.24.0\n- **摘要**：### 功能 * **API:** 新增 Claude-Opus-5-6、Claude-Sonnet-5-6、schema_enforcement_failed 停止原因和思考標題（測試版） * 2007XQ: 將刪除資源命名**API:** 新增...\n\n### [Claude Opus 5.6 和 Sonnet 5.6 發布，帶有 Anthropic AI 限制 - ClashReport](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUUtNlFUQVhweVhpVjJEckxlXzhUbk9hcFZFaU5hM2ZzdzdibjhkVmswNmZBbmE2R2pFemZqNjAyU0FTY3FtdmdBR0FzVlg4NlNoeVEyenMyTFRlOTlYbVVZUkRjemxaNlJNRC1IU3FPMXhlazBRa1ppTTM1S1BpcnFlTlk3ZWZmSkZmRXJyTVdKVlhGS0EzbUJkWXhQR1VoWGhiN045Tk5MbVFDLUlwM2tVdVF5Z3lKTGlGVVR3?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 03:29 ｜ **重要度**：91/100 ｜ `新增功能` `功能變更` `模型更新`\n- **原文標題**：Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits - ClashReport\n- **摘要**：Claude Opus 5.6 和 Sonnet 5.6 與 Anthropic AI 限制一起發布 ClashReport\n\n### [Anthropic推出新的保障措施以遏制AI自主和自我改進 - 路透社](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 11:36 ｜ **重要度**：89/100 ｜ `新增功能` `功能變更` `重大發布`\n- **原文標題**：Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters\n- **摘要**：Anthropic推出新的保障措施來遏制AI的自主性和自我完善 路透社\n\n### [Anthropic推出新模型，對AI研究有爭議的限制](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)\n- **來源**：The Verge AI ｜ **時間**：2026-12-22 04:35 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `重大發布`\n- **原文標題**：Anthropic debuts new models with controversial restrictions on AI research\n- **摘要**：週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「適合日常編碼和專業工作的更智慧型號」。但關於模型發布的最大新聞可以說是宣布了…\n\n### [Anthropic 以 API 統一價格推出 Claude Opus 5.6 和 Sonnet 5.6，首次亮相 Claude 3D 構建和新的多 Agent 憲法 - VentureBeat](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-22 03:55 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat\n- **摘要**：Anthropic 以 API 統一價格推出 Claude Opus 5.6 和 Sonnet 5.6，首次亮相 Claude 3D 構建和新的多 Agent 憲法 VentureBeat\n\n### [Claude quick write 怎麼用？按住一個鍵，在任何 App 用講的打字](https://www.aiposthub.com/claude-quick-write-dictate-anywhere-live-translation)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-22 01:45 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新`\n- **摘要**：Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。\n\n### [試行AI自我提升的速度限制 - Anthropic](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5)\n- **來源**：Anthropic Official News ｜ **時間**：2026-12-22 07:57 ｜ **重要度**：85/100 ｜ `功能變更` `重大發布`\n- **原文標題**：Piloting a speed limit on AI self-improvement - Anthropic\n- **摘要**：試行AI自我提升限速 Anthropic\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [別再把 API Key 寫死在試算表！Apps Script `Script Properties` 金鑰安全設定教學](https://www.aiposthub.com/apps-script-script-properties-api-key-security)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：74/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。\n\n### [個人與中小團隊 AI API 省錢攻略：大小模型分流、Token 預算與提示詞快取實戰](https://www.aiposthub.com/small-team-ai-api-budget-routing-save-60pct)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：68/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：月底看到 OpenAI 或 Claude API 帳單嚇一跳？拆解個人與中小團隊最立竿見影的 3 大省錢戰術：大小模型分流路由、輸出 Token 硬預算與 Prompt Caching 快取實戰。\n\n### [在 Daybreak 中介紹 GPT‑6.2 網路與網路關鍵模型](https://openai.com/index/introducing-gpt-6-2-cyber)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 08:00 ｜ **重要度**：60/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak\n- **摘要**：了解 GPT-6.2 Cyber​​，這是 OpenAI 用於漏洞研究和二進位逆向工程的最新網路安全模型，可透過 Daybreak Red 搶先體驗。\n\n### [OpenAI Voyager 簡介](https://openai.com/index/voyager)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 22:00 ｜ **重要度**：58/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Introducing OpenAI Voyager\n- **摘要**：OpenAI Voyager 是一項新計劃，使公司和研究人員能夠實現AI功能的下一個重大飛躍，以解決長期存在的問題並實現以前不可能的結果。\n\n### [GPT-Ada 幫助物理學家在數十年歷史的問題上取得進展](https://openai.com/index/gpt-ada-physics)\n- **來源**：OpenAI News ｜ **時間**：2026-12-21 14:00 ｜ **重要度**：58/100 ｜ `模型更新` `重大發布`\n- **原文標題**：GPT-Ada helps physicists make progress on decades-old problems\n- **摘要**：在兩份預印本中，物理學家描述了 GPT-Ada 如何幫助他們模擬加速宇宙並更接近即時模擬標準模型。\n\n### [Ollama、LM Studio 與 llama.cpp 怎麼選？非工程師、創作者與開發者三情境決策指南](https://www.aiposthub.com/ollama-vs-lm-studio-vs-llamacpp-decision-guide)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：56/100 ｜ `模型更新` `開發工具`\n- **摘要**：想在自己電腦離線跑本機 AI 模型，卻不知道該裝 Ollama、LM Studio 還是 llama.cpp？從非工程師、創作者與開發者三種情境直接比較介面、效能掌控與 API 串接。\n\n### [Google Sheets 批次呼叫 AI API 不撞 429：Apps Script 分批節流與重試範本教學](https://www.aiposthub.com/google-sheets-urlfetchapp-429-rate-limit-fix)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-21 22:47 ｜ **重要度**：56/100 ｜ `模型更新` `開發工具`\n- **摘要**：在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。\n\n### [OpenAI 稱實驗性AI模型意外訓練「女兒」並寫詩](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)\n- **來源**：The Verge AI ｜ **時間**：2026-12-21 10:08 ｜ **重要度**：50/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\n- **摘要**：在 OpenAI 的一個專案駭客攻擊 Hugging Face 和其他專案後，幾個月後 OpenAI 改進了測試AI模型的安全控制，該公司在周日晚上表示，另一個實驗性內部模型 EIM1「配置錯誤」並且「...\n"
     },
     {
       "id": "daily-2026-12-21",
@@ -318,7 +318,8 @@
       "summary": "A2UI 是一種開放協議，可讓 AI Agent 顯示使用者介面而不僅僅是文字。 Agent...",
       "highlights": [
         "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent..."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "8fbd812baa4231ae",
@@ -338,7 +339,8 @@
       "summary": "## 更改內容 - 錯誤修復和可靠性改進",
       "highlights": [
         "Bug fixes and reliability improvements"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "2f15d428c1d6a315",
@@ -356,7 +358,8 @@
       "summary": "Anthropic 為 Claude 制定了 7 條戒律，其中包括不得殺害人類",
       "highlights": [
         "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity Business Insider"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7ef49275dd96e9b3",
@@ -375,7 +378,8 @@
       "summary": "Anthropic推出新的保障措施來遏制AI的自主性和自我完善 路透社",
       "highlights": [
         "Anthropic unveils new safeguards to curb AI autonomy, self-improvement Reuters"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b70195c219ff6725",
@@ -393,7 +397,8 @@
       "summary": "Anthropic 更新 Claude「憲法」以遏制AI濫用",
       "highlights": [
         "Anthropic updates Claude ‘constitution’ to curb AI misuse Al Jazeera"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "eaef1f4b605a18df",
@@ -410,7 +415,8 @@
       "summary": "OpenAI 新模型 GPT-Ada 兩天寫出 JavaScript 引擎，卻只先給受邀企業用。這期用一封「好啊，九點見」，看哪些事該叫 AI 先別寄；Plus 用戶記得 12/26 前先試 Skydive，能多拿一輪免費額度。",
       "highlights": [
         "OpenAI 新模型 GPT-Ada 兩天寫出 JavaScript 引擎，卻只先給受邀企業用。這期用一封「好啊，九點見」，看哪些事該叫 AI 先別寄；Plus 用戶記得 12/26 前先試 Skydive，能多拿一輪免費額度。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "fddfad8a3e8b5e60",
@@ -427,7 +433,8 @@
       "summary": "OpenAI 發表 GPT-6.2 Cyber，能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好。誰能用？Daybreak Red 和 Blue 差在哪？跟 Google Gemini Titanium 比如何？",
       "highlights": [
         "OpenAI 發表 GPT-6.2 Cyber，能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好。誰能用？Daybreak Red 和 Blue 差在哪？跟 Google Gemini Titanium 比如何？"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "85bb65305111bb0c",
@@ -447,7 +454,8 @@
       "summary": "Anthropic 發表 Claude Opus 5.6 和 Sonnet 5.6：綜合分數 65 排第一、API 價格沒漲、免費用戶預設換成 Sonnet 5.6。上週吵的「擋 AI 預訓練研究」也跟著上線。這篇整理誰能用、強在哪、要注意什麼。",
       "highlights": [
         "Anthropic 發表 Claude Opus 5.6 和 Sonnet 5.6：綜合分數 65 排第一、API 價格沒漲、免費用戶預設換成 Sonnet 5.6。上週吵的「擋 AI 預訓練研究」也跟著上線。這篇整理誰能用、強在哪、要注意什麼。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "ab19173a38754013",
@@ -465,7 +473,8 @@
       "summary": "在因生物武器風險而延遲後，Anthropic 推出 2 個新的 Claude AI 模型",
       "highlights": [
         "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks Anadolu Ajansı"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4335d16efee482ae",
@@ -483,7 +492,8 @@
       "summary": "試行AI自我提升限速 Anthropic",
       "highlights": [
         "Piloting a speed limit on AI self-improvement Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "aa140ca0ac26bc4a",
@@ -501,7 +511,8 @@
       "summary": "在英偉達發生大規模安全醜聞後，國會已將三項晶片出口管制法案提交給唐納德·川普總統，該醜聞在今年最後幾週讓立法者團結起來。眾議院週一以 331 比 0 投票決定發送一攬子計劃…",
       "highlights": [
         "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of t…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "a29021a7000e8a42",
@@ -518,7 +529,8 @@
       "summary": "Anthropic 加倍努力，為 Claude 添加有爭議的新保護措施",
       "highlights": [
         "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude Gizmodo"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "15dcfa7bf38ad993",
@@ -537,7 +549,8 @@
       "summary": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 - GitHub 更新日誌 GitHub 博客",
       "highlights": [
         "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog The GitHub Blog"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4c4137f7e110523a",
@@ -554,7 +567,8 @@
       "summary": "薩蒂亞·納德拉 (Satya Nadella) 週日在其個人部落格上發表了一篇文章，警告AI實驗室不僅製造了這種情況，而且還利用自己製造的危機獲利。",
       "highlights": [
         "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "84fa61836dd1ca8c",
@@ -572,7 +586,8 @@
       "summary": "面對企業投訴，OpenAI 發布了新的網路安全模型，旨在幫助防禦者更快修補系統。",
       "highlights": [
         "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "48563e6cfd429872",
@@ -591,7 +606,8 @@
       "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「適合日常編碼和專業工作的更智慧型號」。但關於模型發布的最大新聞可以說是宣布了…",
       "highlights": [
         "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "ac92d9bcd184c0b2",
@@ -608,12 +624,13 @@
       "summary": "該公司表示，已刪除的 Google Cloud 貼文的框架過於寬泛，沒有反映其搜尋團隊的官方指導。",
       "highlights": [
         "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "7650274b5e54157b",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-      "title_zh": "隆重介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic",
+      "title_zh": "介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
       "published_at": "2026-12-21T20:02:35+00:00",
       "source_name": "Claude Pro Feature Updates",
@@ -626,7 +643,8 @@
       "summary": "隆重介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 Anthropic",
       "highlights": [
         "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d4a2b41f9cc650cc",
@@ -645,7 +663,8 @@
       "summary": "Anthropic 以 API 統一價格推出 Claude Opus 5.6 和 Sonnet 5.6，首次亮相 Claude 3D 構建和新的多 Agent 憲法 VentureBeat",
       "highlights": [
         "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution VentureBeat"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "fa0e25678282d39a",
@@ -663,7 +682,8 @@
       "summary": "Anthropic 升級 Claude 新增 Opus 5.6 和 Sonnet 5.6 型號，詳情請參閱 9to5Mac",
       "highlights": [
         "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here 9to5Mac"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "1609549fe24c1d29",
@@ -685,7 +705,8 @@
         "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
         "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
         "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "bfaecbca47a232d9",
@@ -707,7 +728,8 @@
         "api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)",
         "api:** add resource-named ID fields to more delete responses and deprecate `id`",
         "api:** add support for Academy enrollments"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "ee73aa2ab4d18c99",
@@ -725,7 +747,8 @@
       "summary": "Anthropic 在 Claude 限制引發批評後推出AI模型 Bloomberg.com",
       "highlights": [
         "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism Bloomberg.com"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a36f050314bfbe30",
@@ -742,7 +765,8 @@
       "summary": "隨著安全爭論加劇，Anthropic 和 OpenAI 宣布新型號 CNBC",
       "highlights": [
         "Anthropic and OpenAI announce new models as safety debate intensifies CNBC"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "185177abc14da3a3",
@@ -760,7 +784,8 @@
       "summary": "兩種型號的定價將保持不變。",
       "highlights": [
         "Pricing will remain the same for both models."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "09dc51e7b75e9860",
@@ -777,7 +802,8 @@
       "summary": "Anthropic 發布具有增強 3D 技能的新 Sonnet 和 Opus 型號 TechCrunch",
       "highlights": [
         "Anthropic releases new Sonnet and Opus models with enhanced 3D skills TechCrunch"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9c9027c11e56e198",
@@ -796,7 +822,8 @@
       "summary": "Claude Opus 5.6 和 Sonnet 5.6 與 Anthropic AI 限制一起發布 ClashReport",
       "highlights": [
         "Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits ClashReport"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "f7726d2fd813424d",
@@ -814,7 +841,8 @@
       "summary": "Anthropic 推出新模型，對AI研究有爭議的限制 The Verge",
       "highlights": [
         "Anthropic debuts new models with controversial restrictions on AI research The Verge"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "573baa22f4c74270",
@@ -831,7 +859,8 @@
       "summary": "Google DeepMind 可解釋性研究員 Neel Nanda 因擔心AI的快速發展而辭職，並呼籲政府乾預以減緩前沿AI的發展，因為現有的安全機制可能會過時。",
       "highlights": [
         "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as e…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "67626c11204e8ab4",
@@ -846,7 +875,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "0160cfa9012b528e",
@@ -863,7 +893,8 @@
       "summary": "OpenAI 正在徵求合作者對功能強大的未發布模型 GPT-Ada 進行測試。",
       "highlights": [
         "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "9bccc275daa48f49",
@@ -881,7 +912,8 @@
       "summary": "更新Claude的構成Anthropic",
       "highlights": [
         "Updating Claude’s constitution Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e2c118b5039c77cf",
@@ -898,7 +930,8 @@
       "summary": "X 上瘋傳「Google 開源數字人」：一張照片或一段手機影片，就能重建 3D 人頭和表情，Apache 2.0 可以商用。這篇整理它做得到什麼、做不到什麼，以及用真人臉要注意的地方。",
       "highlights": [
         "X 上瘋傳「Google 開源數字人」：一張照片或一段手機影片，就能重建 3D 人頭和表情，Apache 2.0 可以商用。這篇整理它做得到什麼、做不到什麼，以及用真人臉要注意的地方。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "63f2805b7da44d04",
@@ -915,7 +948,8 @@
       "summary": "Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。免費用戶也拿得到嗎？比上一代強在哪？這篇整理誰能用、數字、價格和官方展示的用法。",
       "highlights": [
         "Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。免費用戶也拿得到嗎？比上一代強在哪？這篇整理誰能用、數字、價格和官方展示的用法。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "efa0de013e2e7747",
@@ -933,7 +967,8 @@
       "summary": "Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。",
       "highlights": [
         "Claude 桌面版推出 quick write：按住快捷鍵講話，字直接打進 Gmail、Slack、Word，也能請 Claude 幫你回信。免費版就能用。另外整理手機即時口譯、聽寫支援 60 種語言，以及開啟步驟和限制。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "d99bc342ab3ae096",
@@ -950,7 +985,8 @@
       "summary": "Anthropic 宣布從下一代 Opus 開始，擋下用 Claude 研究大型語言模型預訓練的工作。NVIDIA 隔天貼出黃仁勳的片段：「想限制研究，讓我們很困惑。」一般人會不會被擋？這篇一次講清楚。",
       "highlights": [
         "Anthropic 宣布從下一代 Opus 開始，擋下用 Claude 研究大型語言模型預訓練的工作。NVIDIA 隔天貼出黃仁勳的片段：「想限制研究，讓我們很困惑。」一般人會不會被擋？這篇一次講清楚。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "b2c1c3eca715260e",
@@ -968,7 +1004,8 @@
       "summary": "這項由 AI 驅動的服務可翻譯 75 種語言的文字、圖像和文件，而無需保留使用者內容或使用其來訓練 AI 模型。",
       "highlights": [
         "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "52890464b930b8e6",
@@ -984,7 +1021,8 @@
       ],
       "score": 44,
       "summary": "來自 Hugging Face Blog 的最新更新（開發工具、重大發布），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "03c0ca85acbc4827",
@@ -1002,7 +1040,8 @@
       "summary": "編碼工具 Pi 的製造商 Earendil 已籌集 2,500 萬美元種子資金，並推出了開源 Agentic 作業系統 Pi Roam。",
       "highlights": [
         "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "817078e406db368b",
@@ -1019,7 +1058,8 @@
       "summary": "OpenAI 的實驗性 AI Agents 追求自己的目標並尋求保護自己的身份，隨著AI系統變得越來越自主，引發了人們對自我保護和人類監督有效性的擔憂。",
       "highlights": [
         "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight a…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "06a55b95a47a8c2c",
@@ -1036,7 +1076,8 @@
       "summary": "OpenAI 12 月 21 日發表 GPT-Ada：一位工程師兩天內指揮約 70 個 AI 代理人，寫出 JavaScript 引擎；它還從規格設計出能開 Linux 的 CPU 核心。但這個模型只開放給受邀企業。這篇整理它做到什麼、誰能用、跟我們有什麼關係。",
       "highlights": [
         "OpenAI 12 月 21 日發表 GPT-Ada：一位工程師兩天內指揮約 70 個 AI 代理人，寫出 JavaScript 引擎；它還從規格設計出能開 Linux 的 CPU 核心。但這個模型只開放給受邀企業。這篇整理它做到什麼、誰能用、跟我們有什麼關係。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "f4ae65540302e79d",
@@ -1054,7 +1095,8 @@
       "summary": "動畫 2026 年綜述橫幅除了相符的 3D 日常物品之外，還循環展示九個主題的「提示」標題。",
       "highlights": [
         "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "50cb8b93fdd07ac4",
@@ -1072,7 +1114,8 @@
       "summary": "本次訪談在篇幅和清晰度方面進行了輕微編輯。 Greg Ott：您好，歡迎收看 Decoder，這是 Nilay Patel 的關於偉大想法和其他問題的節目。我是格雷格·奧特，該節目的監製，當然還有尼克…",
       "highlights": [
         "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervis…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "d0d62d9c79f15de0",
@@ -1089,7 +1132,8 @@
       "summary": "亞馬遜和 Instinct 聯手開發 Agentic 商務服務，但亞馬遜的交易讓 Alexa 也參與其中。",
       "highlights": [
         "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "71ccec9fc452a470",
@@ -1108,7 +1152,8 @@
       "summary": "還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。",
       "highlights": [
         "還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "dea3f809a8fea8fe",
@@ -1127,7 +1172,8 @@
       "summary": "月底看到 OpenAI 或 Claude API 帳單嚇一跳？拆解個人與中小團隊最立竿見影的 3 大省錢戰術：大小模型分流路由、輸出 Token 硬預算與 Prompt Caching 快取實戰。",
       "highlights": [
         "月底看到 OpenAI 或 Claude API 帳單嚇一跳？拆解個人與中小團隊最立竿見影的 3 大省錢戰術：大小模型分流路由、輸出 Token 硬預算與 Prompt Caching 快取實戰。"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "fe0973b019107d23",
@@ -1145,7 +1191,8 @@
       "summary": "想在自己電腦離線跑本機 AI 模型，卻不知道該裝 Ollama、LM Studio 還是 llama.cpp？從非工程師、創作者與開發者三種情境直接比較介面、效能掌控與 API 串接。",
       "highlights": [
         "想在自己電腦離線跑本機 AI 模型，卻不知道該裝 Ollama、LM Studio 還是 llama.cpp？從非工程師、創作者與開發者三種情境直接比較介面、效能掌控與 API 串接。"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "74d4494e074def2b",
@@ -1163,7 +1210,8 @@
       "summary": "在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。",
       "highlights": [
         "在 Google 試算表用 Apps Script 呼叫 OpenAI 或 Claude API，跑到第 30 列就爆出 429 Too Many Requests？教你分批打包、Utilities.sleep 節流與指數退避重試範本，穩定跑完數百筆資料。"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "642f8eee73a6c5f7",
@@ -1180,7 +1228,8 @@
       "summary": "收到格式混亂、全半形夾雜、日期打錯的 Excel 報表卻不會寫 VBA？教你用 ChatGPT 與 Claude 生成可驗證的標準公式與稽核檢查欄，不黑箱改資料、每一步都能肉眼核對。",
       "highlights": [
         "收到格式混亂、全半形夾雜、日期打錯的 Excel 報表卻不會寫 VBA？教你用 ChatGPT 與 Claude 生成可驗證的標準公式與稽核檢查欄，不黑箱改資料、每一步都能肉眼核對。"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a61617e42797f25f",
@@ -1197,7 +1246,8 @@
       "summary": "買了 16GB 顯卡卻發現同時開本機聊天模型與程式補完就爆顯存（OOM）或卡成 PPT？教你計算雙模型顯存預算、設定 keep_alive 自動卸載與 KV Cache 量化，流暢切換不當機。",
       "highlights": [
         "買了 16GB 顯卡卻發現同時開本機聊天模型與程式補完就爆顯存（OOM）或卡成 PPT？教你計算雙模型顯存預算、設定 keep_alive 自動卸載與 KV Cache 量化，流暢切換不當機。"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "62c606802fad868a",
@@ -1214,7 +1264,8 @@
       "summary": "想每天早上 8 點準時收到專屬 AI 摘要日報，又不想花錢租雲端主機或掛著電腦？教你用 Google Apps Script 時間觸發器搭配 GmailApp，零伺服器成本自動化寄送。",
       "highlights": [
         "想每天早上 8 點準時收到專屬 AI 摘要日報，又不想花錢租雲端主機或掛著電腦？教你用 Google Apps Script 時間觸發器搭配 GmailApp，零伺服器成本自動化寄送。"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cc28d28f073806ac",
@@ -1232,7 +1283,8 @@
       "summary": "Perplexity 提供了一種精確測量前沿AI模型能力的方法，但它並不像聽起來那麼簡單。",
       "highlights": [
         "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "9935b53850acd722",
@@ -1250,7 +1302,8 @@
       "summary": "OpenAI Voyager 是一項新計劃，使公司和研究人員能夠實現AI功能的下一個重大飛躍，以解決長期存在的問題並實現以前不可能的結果。",
       "highlights": [
         "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible …"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "07551904032323b2",
@@ -1267,7 +1320,8 @@
       "summary": "大多數時候，當人們談論AI時，他們唯一看到的就是他們自己。這就是為什麼馬克·祖克柏想像他的個人和家庭生活自動化。為什麼達裡奧·阿莫代和山姆·奧爾特曼想像出一個神機，這並非巧合…",
       "highlights": [
         "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "330def6cec5a330b",
@@ -1285,7 +1339,8 @@
       "summary": "Instinct 與亞馬遜建立了合作夥伴關係，允許其 AI Agent 在產品推薦中包含亞馬遜清單。這使得 Instinct 成為第一個提供經批准的亞馬遜購物整合的第三方個人AI助手，…",
       "highlights": [
         "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI …"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "446ffdd3202a17c5",
@@ -1303,7 +1358,8 @@
       "summary": "在兩份預印本中，物理學家描述了 GPT-Ada 如何幫助他們模擬加速宇宙並更接近即時模擬標準模型。",
       "highlights": [
         "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "7686e777aa8296aa",
@@ -1320,7 +1376,8 @@
       "summary": "OpenAI 使用 GPT-Ada 在兩週內建立了兩款遊戲。我們與電影製作人一起改編了 CRITTERZ，並從頭開始建造了 Bite Size Town。",
       "highlights": [
         "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "07e44abd1b4fe77c",
@@ -1339,7 +1396,8 @@
       "summary": "在 OpenAI 的一個專案駭客攻擊 Hugging Face 和其他專案後，幾個月後 OpenAI 改進了測試AI模型的安全控制，該公司在周日晚上表示，另一個實驗性內部模型 EIM1「配置錯誤」並且「...",
       "highlights": [
         "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experi…"
-      ]
+      ],
+      "has_article": true
     },
     {
       "id": "6533b85e72a4e380",
@@ -1356,7 +1414,8 @@
       "summary": "1 月至 11 月期間，印度的占星應用程式下載量年增超過 100%，而約會應用程式下載量下降了 15%。",
       "highlights": [
         "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7bcfd617ed679f32",
@@ -1374,7 +1433,8 @@
       "summary": "了解 GPT-6.2 Cyber​​，這是 OpenAI 用於漏洞研究和二進位逆向工程的最新網路安全模型，可透過 Daybreak Red 搶先體驗。",
       "highlights": [
         "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8d12fe1fc95325c9",
@@ -1391,7 +1451,8 @@
       "summary": "借助 GPT-6.3 Astra，Hebbia 幫助交易團隊花更少的時間拼湊數字，而花更多的時間衡量它們的意義。",
       "highlights": [
         "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0862516e6ecb2380",
@@ -1408,7 +1469,8 @@
       "summary": "「如果它取代了人類的創造力，那就有問題了。 」",
       "highlights": [
         "\"If it replaces human creativity, then there's a problem.\""
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "998e9911033b9622",
@@ -1425,7 +1487,8 @@
       "summary": "眾議院可能會在周一審議該法案。",
       "highlights": [
         "The House could take up the bill on Monday."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b5bdaa771a247345",
@@ -1442,7 +1505,8 @@
       "summary": "Anthropic 阻止 LLM 對下一代 Claude Opus 的研究 theoptimist.news",
       "highlights": [
         "Anthropic Blocks LLM Research On Next Claude Opus theoptimist.news"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "030052648d12f39b",
@@ -1459,7 +1523,8 @@
       "summary": "Timothée Chalamet 以一句髒話和對AI產業的呼籲結束了他第四次主持《週六夜現場》。",
       "highlights": [
         "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9fbc684402e29424",
@@ -1476,7 +1541,8 @@
       "summary": "馬丁·卡薩多 (Martin Casado) 如此全心投入AI，以至於他正在建立一個受《西部世界》啟發的持久世界，他將自己的房子移交給 Grokbot，讓它建造一個「怪異科學」之家。",
       "highlights": [
         "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\"…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8eb530568dbecf8e",
@@ -1494,7 +1560,8 @@
       "summary": "OpenAI 表示，它已經解決了數學中最棘手的開放性問題之一，克服了幾十年來世界上一些最優秀的數學家一直未能解決的挑戰。如果得到驗證，它將添加到一系列不斷增長的突破性AI中…",
       "highlights": [
         "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a077186f78fc98de",
@@ -1512,7 +1579,8 @@
       "summary": "今天，Verge 高級AI記者 Hayden Field 回來參加我們的年終AI回顧，我們將深入探討您對AI的問題以及我們如何報導它。我們有很多事情要講。今年是AI從聊天機器人發展到 Agents 的一年，當時…",
       "highlights": [
         "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This w…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ab0fb5c294ff6c65",
@@ -1529,7 +1597,8 @@
       "summary": "美國聯邦航空管理局的一名空中交通管制員表示，一種名為 SMART 系統的AI工具的「倉促整合」讓他的同事們「感到困惑和沮喪」。",
       "highlights": [
         "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrat…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0a7cb7050698551f",
@@ -1546,7 +1615,8 @@
       "summary": "Anthropic 表示：“我們預計這種方法不會受歡迎。”",
       "highlights": [
         "Anthropic said, \"We expect this approach to be unpopular.\""
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "331853f3fa92e950",
@@ -1563,7 +1633,8 @@
       "summary": "Anthropic 剛剛加大了其 OpenAI 競爭對手雅虎財經的音量",
       "highlights": [
         "Anthropic just turned up the volume on its OpenAI rivalry Yahoo Finance"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b90502634573b200",
@@ -1581,7 +1652,8 @@
       "summary": "嗨，朋友們！歡迎來到安裝程式第 156 號，這是世界上最好、最前沿的東西的指南。 （如果您是新來的，歡迎，保持溫暖，您也可以在安裝程式主頁上閱讀所有舊版本。）本週，我......",
       "highlights": [
         "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old edit…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0b8870c38b2cb5a0",
@@ -1598,7 +1670,8 @@
       "summary": "Anthropic 加強在AI研究中使用 Claude 的保障 TradingView",
       "highlights": [
         "Anthropic boosting safeguards for using Claude in AI research TradingView"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9c11cf3810633c17",
@@ -1616,7 +1689,8 @@
       "summary": "Anthropic推出Claude猜想；生物製藥的贏家和輸家；以及更多端點新聞",
       "highlights": [
         "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more Endpoints News"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "bd6649bee26b9e52",
@@ -1633,7 +1707,8 @@
       "summary": "Anthropic 擴大了 Claude 對 AI 研究 CNBC 的保護",
       "highlights": [
         "Anthropic expands Claude safeguards on AI research CNBC"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d7417a9d3d0c707f",
@@ -1652,7 +1727,8 @@
       "summary": "我們擴展了 Google Antigravity 的跨領域機器人支援，從規劃和控制、模擬、硬體設計到人機交互，幫助開發人員使用 Gemini Helium 更快地建立。",
       "highlights": [
         "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster w…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3a50ff8a2bd44672",
@@ -1671,7 +1747,8 @@
       "summary": "這篇文章研究了六個企業領域的遞歸自我改進AI (RSI) 架構模式，包括 Agent 線束演化、系統最佳化、網路安全防禦和內容工作流程。它詳細介紹了閉環…",
       "highlights": [
         "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity def…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "45990b87076caa50",
@@ -1690,7 +1767,8 @@
       "summary": "這篇文章詳細介紹了 Google 如何使用端到端強化學習 (RL) 和群組相對策略最佳化 (GRPO) 來微調 Gemma 4 31B 以實現 BigQuery 會話分析。在 Cloud TPU v6e (Trillium) 上使用 Google Tunix，...",
       "highlights": [
         "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analyti…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "80ef39dd700d8f47",
@@ -1708,7 +1786,8 @@
       "summary": "了解從 TensorFlow Lite 升級到 LiteRT 如何透過 ML Drift、專用 NPU 加速以及移動和邊緣設備的無縫跨平台部署解鎖更快的 GPU 推理。本遷移指南涵蓋保留您現有的…",
       "highlights": [
         "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "804d6958c587a662",
@@ -1725,7 +1804,8 @@
       "summary": "擴大AI研究的保障 Anthropic",
       "highlights": [
         "Expanding our safeguards on AI research Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b17f2fbfd07a386d",
@@ -1743,7 +1823,8 @@
       "summary": "今年最大、最具影響力的文化之所以引人注目，很大程度上是因為它是由人們創造的。 Grand Theft Auto VI 是美國有史以來發行量最大的電玩遊戲，是一項巨大的技術成就…",
       "highlights": [
         "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any vi…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ea2adad4b04c4692",
@@ -1760,7 +1841,8 @@
       "summary": "安德森霍洛維茨的明星AI投資者馬丁卡薩多 (Martin Casado) 表示，談到所有讓他困擾的AI問題（他有自己的清單），網路安全並沒有嚇到他。",
       "highlights": [
         "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a6e5a764e5dc6f4a",
@@ -1779,7 +1861,8 @@
       "summary": "OpenAI 本週稍早剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在 OpenAI 也可在 Windows 的 ChatGPT 桌面應用程式上使用，OpenAI 今天宣布。該公司還開放跳傘訪問更多…",
       "highlights": [
         "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "459b9f1e320ff2ad",
@@ -1796,7 +1879,8 @@
       "summary": "一家公司從另一家公司收購人才和技術的交易對於科技巨頭吞併新創公司來說已經很常見，特別是在AI時代。現在聯邦貿易委員會（FTC）和司法部（DOJ）...",
       "highlights": [
         "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal T…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6bb47aa7dbc37f25",
@@ -1816,7 +1900,8 @@
         "Easily view your Google Calendar in another time zone",
         "We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | L…",
         "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4f5141162926b656",
@@ -1834,7 +1919,8 @@
       "summary": "該數位版權組織還推出了免費的瀏覽器擴充程序，可以從 Google 和 Bing 中刪除AI生成的摘要。",
       "highlights": [
         "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "284621559cdd7e8e",
@@ -1855,7 +1941,8 @@
         "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates suppor…",
         "With this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats ba…",
         "Comics in Gemini Notebook turn notes and ideas into visual stories or concept explanations grounded in selected materials, using our latest image model, Nano Banana 3. People can c…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "786585bea01d5786",
@@ -1877,7 +1964,8 @@
         "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Wo…",
         "New Workspace MCP tools and CLI commands for Google Tasks and Google Chat",
         "We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place):"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "fa60cc525b0186ad",
@@ -1895,7 +1983,8 @@
       "summary": "儘管AI公司、安全研究人員和立法者正在努力限制日益強大的AI模型的開發速度，但華爾街預計 Anthropic 的收入將達到萬億美元。",
       "highlights": [
         "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasin…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4c4897cedac81cde",
@@ -1917,7 +2006,8 @@
         "Skills from MCP servers are now generally available",
         "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
         "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3da5baa7a44d168d",
@@ -1936,7 +2026,8 @@
         "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal Fr…",
         "With more accents, dialects, and languages to choose from, you can pick a voice that sounds local to your audience, whether you're making a training video for a global team or a pr…",
         "Key capabilities include:"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c7c4f19bdac41e46",
@@ -1957,7 +2048,8 @@
         "api:** add Claude Science to the product filter of the usage and cost reports",
         "api:** add connector file upload and download counts to user analytics",
         "api:** add each user's tagged request count to the analytics users report"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d6b72981a8d1d3c9",
@@ -1975,7 +2067,8 @@
       "summary": "Anthropic 為 Claude 新增聽寫和即時翻譯功能 PYMNTS.com",
       "highlights": [
         "Anthropic Adds Dictation and Live Translation Features to Claude PYMNTS.com"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6406f56cbac5110b",
@@ -1992,7 +2085,8 @@
       "summary": "Gemini 氦氣 - 型號卡 Google DeepMind",
       "highlights": [
         "Gemini Helium - Model Card Google DeepMind"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "011607935d16d91f",
@@ -2010,7 +2104,8 @@
       "summary": "Anthropic 推出 Claude 快速寫入與即時翻譯 TestCatalog AI 新聞",
       "highlights": [
         "Anthropic launches Claude Quick Write and live translation TestingCatalog AI News"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "68afe40ce9832896",
@@ -2031,7 +2126,8 @@
         "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and acros…",
         "Gemini Helium excels at high-volume workloads and complex everyday tasks — delivering quicker help on multi-step to-dos, more reliable replies, and stronger reasoning.",
         "Try using Gemini Helium in the Gemini app for everyday knowledge work, analysis, and content creation:"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "410bfb8a5a4580a4",
@@ -2051,7 +2147,8 @@
         "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation li…",
         "The Agents section gives you one place to find all your conversations with agents. It appears automatically once you have one or more agents available in Google Chat. On desktop, i…",
         "The Agents section includes:"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d343c101dd6490b1",
@@ -2069,7 +2166,8 @@
       "summary": "Anthropic 的 Claude 現在可以透過語音編寫電子郵件並運行任務 - 針對 ChatGPT、Gemini 和無聊的忙碌工作 湯姆指南",
       "highlights": [
         "Anthropic’s Claude can now write your emails and run tasks by voice — targeting ChatGPT, Gemini and boring busywork Tom's Guide"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4f3661a595576792",
@@ -2088,7 +2186,8 @@
       "summary": "2026 年研究視覺效果的拼貼畫，包括廚房裡的機器人、蜂鳥以及 Gemini Neon 和 Gemma 4 的瓷磚。",
       "highlights": [
         "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "536ab1248283decb",
@@ -2106,7 +2205,8 @@
       "summary": "這意味著使用者可以透過手機相機向 ChatGPT 展示周圍的情況，以便根據他們所看到的情況獲得答案。",
       "highlights": [
         "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3dd9b9d8ad784ef2",
@@ -2125,7 +2225,8 @@
         "Connected Sheets now reuses running and recently completed BigQuery queries across manual and scheduled refreshes, making it easier to work with large datasets and complex queries …",
         "Previously, if a BigQuery query in Connected Sheets took longer than 30 minutes to finish, the refresh timed out in Sheets and clicking Refresh started a new BigQuery job from the …",
         "Check status on long-running manual refreshes: When a query takes longer than 30 minutes, the timeout message in Sheets now includes a Check status button. Selecting this reconnect…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7d4d9ecdf3e68684",
@@ -2144,7 +2245,8 @@
       "summary": "Anthropic 表示，其 Claude AI Agents 已經在生物學領域產生了「數以萬計」的潛在發現。現在，該公司需要人類科學家來幫助在現實世界中測試 Claude 的“猜想”，並提供高達 100 美元…",
       "highlights": [
         "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectur…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "719c26e77136aa50",
@@ -2161,7 +2263,8 @@
       "summary": "Claude Quick Write 為任何應用技術組織帶來聽寫功能",
       "highlights": [
         "Claude Quick Write Brings Dictation to Any App Technology Org"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "88f5bfc0a828ea1a",
@@ -2178,7 +2281,8 @@
       "summary": "OpenAI 衡量AI研究中的人類監督，追蹤 Codex 在設計實驗時所做的決策以及研究人員識別這些決策的頻率。",
       "highlights": [
         "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "59a3bc9939b05d6b",
@@ -2197,7 +2301,8 @@
       "summary": "GPT-Live-1.2 為 ChatGPT 和 OpenAI API 帶來全雙工影片。它可以在即時聆聽和回覆您的同時查看您分享的內容。",
       "highlights": [
         "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "88243b2551bd3a7b",
@@ -2214,7 +2319,8 @@
       "summary": "了解 OpenAI 如何使用新的回應格式、伺服器端編譯器、使用者端執行時間和平臺本機渲染器在 ChatGPT 中建立智慧型 UI。",
       "highlights": [
         "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "bfb1dfb3f52ab1a9",
@@ -2229,7 +2335,8 @@
       ],
       "score": 36,
       "summary": "來自 Hugging Face Blog 的最新更新（重大發布），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "124766f0cd35ff0e",
@@ -2248,7 +2355,8 @@
       "summary": "LiteRT 正在將 Gemma 4 加速擴展到三個供應商原生後端：NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO™。桌面等級模型現已在 Hugging Face 上提供，並可與 Google AI Edge 堆疊一起運作。 ……",
       "highlights": [
         "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available o…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cd3bb5caa6885341",
@@ -2267,7 +2375,8 @@
       "summary": "了解如何從外部應用程式、自訂入口網站和多 Agent 協調器呼叫在 Gemini Enterprise 中註冊的自訂 ADK、A2A、Dialogflow 和 Workflow Builder 聊天 Agents，而無需建立獨立的 A2A 伺服器。本指南...",
       "highlights": [
         "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "adae1fc378257219",
@@ -2284,7 +2393,8 @@
       "summary": "Anthropic 為 Claude 帶來新的語音功能：使用者現在可以聽寫電子郵件、翻譯對話和《印度時報》",
       "highlights": [
         "Anthropic brings new voice features to Claude: Users can now dictate emails, translate conversations and The Times of India"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "84de3cb3b6ddd43d",
@@ -2301,7 +2411,8 @@
       "summary": "Anthropic 為 Claude 使用資料設定新基準 IT Brief Asia",
       "highlights": [
         "Anthropic sets fresh baseline for Claude usage data IT Brief Asia"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "f4bacafcad339c01",
@@ -2318,7 +2429,8 @@
       "summary": "Anthropic 的 Claude 透過 Quick Write SiliconANGLE 獲得聽寫支援",
       "highlights": [
         "Anthropic’s Claude gets dictation support with Quick Write SiliconANGLE"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9f85da13e9371d8e",
@@ -2337,7 +2449,8 @@
       "summary": "為了為 Meta 在路易斯安那州農村地區規劃的資料中心提供電力，當地公用事業公司 Entergy 希望建造七座新的燃氣發電廠。這是一個令人震驚的例子，說明了耗能的AI如何讓附近的居民承擔更高的電費...",
       "highlights": [
         "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "2a479877d2b07d12",
@@ -2356,7 +2469,8 @@
       "summary": "經過坎坷的一年後，Murati 的 Thinking Machines 取得了一場小而實實在在的勝利——據稱即將推出的實時AI模型。",
       "highlights": [
         "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4679768287ab15f1",
@@ -2377,7 +2491,8 @@
         "fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835",
         "fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893",
         "fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d2a327ed056973be",
@@ -2394,7 +2509,8 @@
       "summary": "Anthropic 的 Claude 獲得快速書寫聽寫和即時翻譯功能",
       "highlights": [
         "Anthropic's Claude Gains Quick Write Dictation and Live Translation MacRumors"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "019c9b4a2a8a02e5",
@@ -2411,7 +2527,8 @@
       "summary": "Copperhead 的融資困境正值 2026 年獲得首筆投資的印度深度科技新創公司數量下降 53% 之際。",
       "highlights": [
         "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5b22c12081187622",
@@ -2430,7 +2547,8 @@
       "summary": "從猜測 PIN 碼和讀唇語，到重建撕碎的文件和通過筆的移動破譯筆跡，OpenAI 的最新旗艦型號似乎具有不可思議的能力，可以發現許多人會發現的資訊…",
       "highlights": [
         "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cafa28babd98a68f",
@@ -2448,7 +2566,8 @@
       "summary": "與 GPT-5.5 相比，GPT-5.6 加快了審核速度並減少了 Token 的使用，而 GPT-6 將使用者採取行動的錯誤發現比例提高了 20%。",
       "highlights": [
         "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5bd559d3620895a8",
@@ -2466,7 +2585,8 @@
       "summary": "Abundance Wealth Counselors 利用AI實現文書工作自動化、建立自訂工具並在問題出現之前發現問題。",
       "highlights": [
         "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "30bc467cf00aa228",
@@ -2483,7 +2603,8 @@
       "summary": "OpenAI 模型加快了蝕刻晶片上的推理速度。他們在 28 小時內構建並優化了 Kimi-K3 內核，使其達到了預期性能上限的 97%。",
       "highlights": [
         "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "69748ed582278ac1",
@@ -2499,7 +2620,8 @@
       ],
       "score": 40,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新、開發工具），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "d83a856607b58afd",
@@ -2516,7 +2638,8 @@
       "summary": "使用 ChatGPT 進行行銷，透過新的行銷外掛程式將客戶研究轉化為活動簡報、品牌電子郵件、廣告和影片。",
       "highlights": [
         "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "2a314de7e8671607",
@@ -2532,7 +2655,8 @@
       ],
       "score": 40,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新、開發工具），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "7229c1f3964c7c45",
@@ -2549,7 +2673,8 @@
       "summary": "一項不當交易訴訟稱，該聊天機器人據稱鼓勵一名 27 歲的兩個孩子的父親每天賭博，然後讓他輕鬆繞過自殺討論的護欄。",
       "highlights": [
         "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal laws…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "67e19ec4d6aafe2d",
@@ -2566,7 +2691,8 @@
       "summary": "商務部長霍華德·盧特尼克以「LFG」能量面對懷疑且常常公開表示輕蔑的兩黨參議員小組。但三個多小時後，他試圖將涉嫌走私先進英偉達的責任歸咎於...",
       "highlights": [
         "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redi…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4362d63e2df73a7a",
@@ -2584,7 +2710,8 @@
       "summary": "Anthropic 為 Claude 新增新的語音、書寫和任務執行工具 CNET",
       "highlights": [
         "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude CNET"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d5f24f938d766472",
@@ -2602,7 +2729,8 @@
       "summary": "Anthropic 要求科學家將 Claude 的生物學想法付諸測試 Mashable",
       "highlights": [
         "Anthropic asks scientists to put Claude's biology ideas to the test Mashable"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "1b4a1f6b47e4e7e4",
@@ -2620,12 +2748,13 @@
       "summary": "在一個自稱為競爭對手工作的匿名帳戶撤回其指控後，美科執行長回應了對該新創公司中國業務的指控。",
       "highlights": [
         "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "68df8e740b4da284",
       "title": "Gemini CLI Releases: Release v0.75.0-preview.1",
-      "title_zh": "Gemini CLI 發布：版本 v0.75.0-preview.1",
+      "title_zh": "Gemini CLI 版本： v0.75.0-preview.1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
       "published_at": "2026-12-17T20:53:56+00:00",
       "source_name": "Gemini CLI Releases",
@@ -2640,7 +2769,8 @@
       "highlights": [
         "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.…",
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5956159c363735e0",
@@ -2657,7 +2787,8 @@
       "summary": "「你知道這有多瘋狂，」一位參議員對商務部長霍華德·盧特尼克說道，此前盧特尼克表示他不知道 Nvidia Jensen Huang 以何種方式將國家安全置於危險之中。",
       "highlights": [
         "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security a…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "194431d4be334df0",
@@ -2677,7 +2808,8 @@
       "highlights": [
         "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/p…",
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ea2fbd265a559330",
@@ -2695,7 +2827,8 @@
       "summary": "Anthropic 推出 Quick Write 桌上語音輸入，將 Claude 語音對話擴展到 50 種語言 BigGo 財經",
       "highlights": [
         "Anthropic Launches Quick Write Desktop Voice Input, Expands Claude Voice Conversations to 50 Languages BigGo Finance"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b0b3be3b88e3dcfe",
@@ -2713,7 +2846,8 @@
       "summary": "Anthropic 讓 Claude 開發人員提供零資料保留給符合資格的客戶零資料保留 Crypto Briefing",
       "highlights": [
         "Anthropic lets Claude developers offer zero data retention to eligible customers Crypto Briefing"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9f35fe0d0383d9f2",
@@ -2731,7 +2865,8 @@
       "summary": "Claude 的全新快速寫入功能可讓您聽寫幾乎任何桌面應用程式",
       "highlights": [
         "Claude's new Quick Write feature lets you dictate into almost any desktop app The Decoder"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7c15b92f8f920c91",
@@ -2748,7 +2883,8 @@
       "summary": "盧特尼克希望要求晶片製造商在受出口管制的晶片中添加軟體，如果這些晶片最終被運往禁止地點，那麼這些軟體將無法使用。",
       "highlights": [
         "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "eda296754fd0b856",
@@ -2768,7 +2904,8 @@
         "Earlier this year , we bridged the gap between code and collaboration by introducing the ability to view, edit, and co-author Markdown (.md or .markdown) files natively inside Goog…",
         "Whether you are reviewing technical documentation, revising project specs, or managing AI-generated drafts on the go, you can now interact with Markdown files directly from your mo…",
         "By bringing the collaborative power of Docs and Drive to mobile, both technical and non-technical teams can easily co-author documentation, review rendered layouts, and keep projec…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "73e1e7dda6881f0a",
@@ -2786,7 +2923,8 @@
       "summary": "創投對工業硬體的推動往往採取自上而下的方法：火箭飛船和核反應爐等引人注目的產品激發人們的想像力，然後隨著企業家深入研究其本質…",
       "highlights": [
         "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as e…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "26040c66e29ca444",
@@ -2801,7 +2939,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "5fecc9d7a6dd8665",
@@ -2819,7 +2958,8 @@
       "summary": "今天，我正在與 Signal Foundation 總裁 Meredith Whittaker 交談，該基金會是一家負責監管加密訊息應用程式 Signal 的非營利組織。梅雷迪思也是 AI Now Institute 的聯合創始人兼首席顧問，該研究所是一家獨立的AI...",
       "highlights": [
         "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and c…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d57bcc1e694f2ec6",
@@ -2837,7 +2977,8 @@
       "summary": "隨著 Anthropic 擴展 AI 功能，Claude 獲得 Quick Write 語音輸入和升級的語音模式",
       "highlights": [
         "Claude gets Quick Write voice typing and upgraded voice mode as Anthropic expands AI features Firstpost"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "26bf876358f1e7ad",
@@ -2855,7 +2996,8 @@
       "summary": "Claude 桌面應用程式中的新快速寫入測試版功能可讓您在 Windows、Mac 和 Linux 上的其他應用程式中直接講話時，使用AI輸入文本，而不是從 Claude 應用程式複製聽寫。快速開機後...",
       "highlights": [
         "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8e7b1ebc00f5ca21",
@@ -2877,7 +3019,8 @@
         "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull…",
         "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
         "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b40d4ba4fb880c40",
@@ -2896,7 +3039,8 @@
         "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only but…",
         "Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time, all…",
         "Hovering over an item in the “Filter by values” menu and clicking “Only” to isolate a single value in Google Sheets. Getting started"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "fa4fe6f1d0157298",
@@ -2913,7 +3057,8 @@
       "summary": "法國AI新創公司 Mistral 發布了兩款體積較小、功能強大的開放重量模型，在性能和效率方面可與中國競爭對手相媲美，該公司致力於引領AI前沿。",
       "highlights": [
         "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "64bf6cba52b3fd56",
@@ -2930,7 +3075,8 @@
       "summary": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文字 The Verge",
       "highlights": [
         "You can use Claude to dictate text in other apps and websites now The Verge"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c5a093e7cb1bfb6e",
@@ -2947,7 +3093,8 @@
       "summary": "AI應用程式建構器正在擴展到網路應用程式之外，幫助使用者創建、測試並將本機行動應用程式提交到蘋果和谷歌的應用程式商店。",
       "highlights": [
         "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "48ab7df1553abb45",
@@ -2964,7 +3111,8 @@
       "summary": "Anthropic 推出桌面聽寫工具，擴大語言支援 路透社",
       "highlights": [
         "Anthropic rolls out dictation tool for desktop, expands language support Reuters"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "628f07185602d7a6",
@@ -2983,7 +3131,8 @@
       "summary": "開發人員現在可以使用為 Muse 語音互動提供支援的相同模型。",
       "highlights": [
         "The same model powering Muse's voice interactions is now available to developers."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "45ebc55e95b2e4c3",
@@ -3000,7 +3149,8 @@
       "summary": "Claude 的新「快速書寫」功能可讓您在幾乎任何應用程式中聽寫文字 - 如何嘗試 ZDNET",
       "highlights": [
         "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it ZDNET"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b4dd98d1264ff94f",
@@ -3017,7 +3167,8 @@
       "summary": "Claude 現在可以讓您透過語音觸發任務和撰寫電子郵件 TechCrunch",
       "highlights": [
         "Claude will now let you trigger tasks and write emails by voice TechCrunch"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e9fa7cb4f73e6df8",
@@ -3034,7 +3185,8 @@
       "summary": "Claude 現在還可以即時翻譯與另一個人的對話",
       "highlights": [
         "Claude can also now live translate a conversation with another person"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "fee8ce1a861112d0",
@@ -3051,7 +3203,8 @@
       "summary": "在 OpenAI 熱鬧的 Skydive 推出 CNBC 幾天后，Anthropic 宣布了新的語音功能",
       "highlights": [
         "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch CNBC"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ee706ac258555a12",
@@ -3066,7 +3219,8 @@
       ],
       "score": 32,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "cd3547d0f3757a04",
@@ -3083,7 +3237,8 @@
       "summary": "憤怒的立法者希望獲得有關英偉達在涉嫌向中國走私AI晶片中所扮演角色的更多答案。",
       "highlights": [
         "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "dfafb247b27b1a29",
@@ -3102,7 +3257,8 @@
         "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in nea…",
         "Once enabled, streaming Workspace audit logs to Google Cloud Logging lets admins:",
         "Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explorer."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a6135fc2deba8964",
@@ -3120,7 +3276,8 @@
       "summary": "介紹 Claude 猜想 Anthropic",
       "highlights": [
         "Introducing Claude Conjectures Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "65ac078da90a38a5",
@@ -3137,7 +3294,8 @@
       "summary": "Anthropic 發布了由AI產生的一系列生物學假設紐約時報",
       "highlights": [
         "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4b512fbdde871c84",
@@ -3155,7 +3313,8 @@
       "summary": "用於生物醫學的 EmbeddingGemma",
       "highlights": [
         "EmbeddingGemma for Biomedicine"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "78f8c504bb7bc87e",
@@ -3172,7 +3331,8 @@
       "summary": "新的 Google 財經應用程式現已在 iOS 上發布。使用即時資料追蹤投資組合併獲得即時的AI見解。立即下載該應用程式。",
       "highlights": [
         "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5ec085498076502e",
@@ -3190,7 +3350,8 @@
       "summary": "Pocket 目前的年化運行收入為 2 億美元，高於今年稍早的 1 億美元，軟體佔其收入的 30% 至 40%。",
       "highlights": [
         "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "87588e29dd0215bb",
@@ -3207,7 +3368,8 @@
       "summary": "OpenAI 回顧了 ChatGPT 如何幫助選民在 2026 年找到可靠資訊。該報告涵蓋了遏制AI濫用和保護選舉系統的努力。",
       "highlights": [
         "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d6f85fba3d3afd9c",
@@ -3226,7 +3388,8 @@
         "We're upgrading how you turn a Google Doc or PDF into a video with Google Vids . You now have more control over the type of video you create, its duration, and how it looks. Vids a…",
         "Key capabilities include:",
         "Choose the type of video: Create a summary, a pitch or a step-by-step guide. You can also use your document text as the video script."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c0edce07187341a7",
@@ -3243,7 +3406,8 @@
       "summary": "AI安全研究人員表示，如果沒有前沿實驗室的更多存取權限，他們無法確定聊天機器人對使用者的心理健康是否安全。",
       "highlights": [
         "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "83c889d3c912283d",
@@ -3260,7 +3424,8 @@
       "summary": "商務部長霍華德·盧特尼克 (Howard Lutnick) 就 Nvidia 醜聞在參議院銀行委員會作證，參議員們向他施壓，要求解釋為什麼商務部推遲將 Megaspeed 列入黑名單，儘管有四家機構敦促採取行動。",
       "highlights": [
         "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite f…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9c77a1b5e0b62915",
@@ -3277,7 +3442,8 @@
       "summary": "各種藝術作品的滾動拼貼",
       "highlights": [
         "Scrolling collage of various artistic works"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "62c30b8b5ebb0045",
@@ -3296,7 +3462,8 @@
       "summary": "適用於 Java 2.0 的 Agent 開發套件 (ADK) 將基於圖形的工作流編排引入 Java，具有流暢的構建器 DSL、強類型函數和工具節點、ClassifierNode 路由、聲明式重試以及人機交互暫停和…",
       "highlights": [
         "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8fe119aeb1af0a93",
@@ -3315,7 +3482,8 @@
       "summary": "當 Agent 修改文件、資料庫或服務時，僅檢查其最終回應或軌跡並不能證明結果狀態是正確的。託管 Harbor 沙箱評估，現已在 Gemini 平台評估服務中公開預覽，...",
       "highlights": [
         "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "f34962552e4b0879",
@@ -3332,7 +3500,8 @@
       "summary": "OpenAI 以其大膽的新工具 Skydive 回擊 Anthropic 雅虎財經",
       "highlights": [
         "OpenAI fires back at Anthropic with Skydive, its bold new tool Yahoo Finance"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c98840d649ee9ede",
@@ -3349,7 +3518,8 @@
       "summary": "Higgsfield 的聯合創始人解釋了是什麼推動了這家AI影片新創公司的快速成長，以及它如何保持領先於競爭對手的目標。",
       "highlights": [
         "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4d2a93fd88e289fc",
@@ -3370,7 +3540,8 @@
         "fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597",
         "fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30871",
         "fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30870"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c414574a156a1941",
@@ -3387,7 +3558,8 @@
       "summary": "Meta 的 Muse Agent 的使用者現在可以生成圖像和影片，並在社交媒體巨頭的各種應用程式中共享它們。",
       "highlights": [
         "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "384ec4d9c19e581a",
@@ -3405,7 +3577,8 @@
       "summary": "前 Anthropic 保障負責人聲稱，在 Claude Opus 4 推出之前，安全規則已被削弱 Cryptonews.net",
       "highlights": [
         "Former Anthropic safeguards lead alleges security rules were weakened before Claude Opus 4 launch Cryptonews.net"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8518ed88916f0a01",
@@ -3422,7 +3595,8 @@
       "summary": "前 OpenAI 和 Anthropic 研究人員的宣誓聲明提出了這樣的問題：商業壓力、員工經濟激勵和激烈的競爭是否會削弱公司監管自身AI安全的能力…",
       "highlights": [
         "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine th…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a9e79e8ade0e8634",
@@ -3439,7 +3613,8 @@
       "summary": "了解 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 來釋放創造力、自動化工作流程並協助其團隊擴大全球抹茶品牌的規模。",
       "highlights": [
         "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "995fb32450b59999",
@@ -3454,7 +3629,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "41ca1e71c1d1023b",
@@ -3469,7 +3645,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "5ead5662b18e297f",
@@ -3489,7 +3666,8 @@
       "summary": "## 更改內容 - 錯誤修復和可靠性改進",
       "highlights": [
         "Bug fixes and reliability improvements"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d84eb9253b7fa70a",
@@ -3506,7 +3684,8 @@
       "summary": "Anthropic 在 Claude 中推出測試版功能，讓使用者可以建立手機小工具 varindia",
       "highlights": [
         "Anthropic rolls out beta feature in Claude that allows users to build phone widgets varindia"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "40dbfac25aab41f7",
@@ -3523,7 +3702,8 @@
       "summary": "過去幾個月，包括花旗銀行、美國銀行和摩根大通在內的金融機構都警告他們的客戶：如果你給了AI Agent存取你帳戶的權限，不要來找我們哭訴。隨著使用者開始提供 Agents...",
       "highlights": [
         "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your acc…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c4216e1eab126aa1",
@@ -3541,7 +3721,8 @@
       "summary": "該公司表示，谷歌的第一個專用前沿網路模型擁有強大的功能，用於幫助研究人員發現關鍵系統中的零日漏洞。",
       "highlights": [
         "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c64ced234a59e0dc",
@@ -3558,7 +3739,8 @@
       "summary": "四名州總檢察長正在援引長期存在的疏忽、公害和其他法律來阻止潛在危險的前沿AI開發，而不是等待立法者通過新的安全立法。",
       "highlights": [
         "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for l…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e0455a1d4f9469bb",
@@ -3575,7 +3757,8 @@
       "summary": "此次升級將使配戴者能夠存取 Muse 的連網應用程式和服務，繼續跨裝置對話，並使用自訂喚醒詞。",
       "highlights": [
         "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0c5abf85de7b4a82",
@@ -3592,7 +3775,8 @@
       "summary": "Gemini 即時雙面列印 1 Google DeepMind",
       "highlights": [
         "Gemini Live Duplex 1 Google DeepMind"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e63907d75962648c",
@@ -3609,7 +3793,8 @@
       "summary": "Gemini Live 1 - 模型卡 Google DeepMind",
       "highlights": [
         "Gemini Live 1 - Model Card Google DeepMind"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4f754e2a41a9af21",
@@ -3627,7 +3812,8 @@
       "summary": "在與聯邦貿易委員會 (FTC) 達成的和解協議中，Google改變了要求在面向學校的產品中提供AI概述和其他功能的政策。週三，Google副總裁兼教育部總經理克里斯·菲利普斯 (Chris Phillips) 在...",
       "highlights": [
         "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6992a219ca332afb",
@@ -3647,7 +3833,8 @@
       "summary": "## 更改內容 - 錯誤修復和可靠性改進",
       "highlights": [
         "Bug fixes and reliability improvements"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0089c32502ed78a0",
@@ -3665,7 +3852,8 @@
       "summary": "Cyera 銷售一款旨在幫助公司監控和批准 Agent 行為的軟體平台，目前估值為 200 億美元。",
       "highlights": [
         "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7d6eb1fe070a1c38",
@@ -3683,7 +3871,8 @@
       "summary": "自從圍繞 AI Agents 的炒作加速以來，業界宣布了該技術發展的鬆散年度主題：有構思年、實驗年、部署年，以及最近的一年…",
       "highlights": [
         "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentat…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a1e774bd9fee4b3c",
@@ -3705,7 +3894,8 @@
         "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claud…",
         "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`",
         "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "79bb3e7a622907c9",
@@ -3722,7 +3912,8 @@
       "summary": "Anthropic 開放給所有付費 Claude 訂閱者 Claude for Outlook RuntimeWire",
       "highlights": [
         "Anthropic opens Claude for Outlook to all paid Claude subscribers RuntimeWire"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a34afa437a6d9b46",
@@ -3739,7 +3930,8 @@
       "summary": "Meta 開始在美國的 AI 智慧眼鏡上推出 Muse，作為測試版功能，使用者可以用 Muse 的名字喚醒眼鏡。 Meta 表示，您可以在相容的眼鏡上使用它來進行諸如設定銷售提醒之類的事情…",
       "highlights": [
         "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on comp…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c1097af6ccd6cbae",
@@ -3757,7 +3949,8 @@
       "summary": "AI編碼 Agent Devin 的製造商收購了另一家新創公司，以打造其網路安全產品。",
       "highlights": [
         "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c4aba7cf29e6d754",
@@ -3774,7 +3967,8 @@
       "summary": "谷歌先前聲稱AI和搜尋結合得太深，不允許學校在不失去搜尋存取權限的情況下禁用AI功能。",
       "highlights": [
         "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "bdaf67ef36f824c6",
@@ -3795,7 +3989,8 @@
         "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. …",
         "What is included in Google Workspace Business plans:",
         "Business Standard and Business Plus: Gemini for business on web and mobile with higher built-in usage limits. The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ea1dc0393ec9ecd0",
@@ -3813,7 +4008,8 @@
       "summary": "Anthropic 讓使用者使用 Claude 帳戶登入外部服務，擴充插件整合 BigGo Finance",
       "highlights": [
         "Anthropic Lets Users Log In to External Services With Claude Accounts, Expanding Plugin Integrations BigGo Finance"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "990e4293210f4f12",
@@ -3834,7 +4030,8 @@
         "api:** add IAM user and root user caller types for Amazon Bedrock",
         "api:** add plugin IDs to organization plugin analytics",
         "api:** add support for telemetry destinations outside beta"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ee75322c80809248",
@@ -3856,7 +4053,8 @@
         "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi…",
         "Organize conversations into sessions",
         "Turning on Agentic features in the Google Cloud console adds an Agent label to your Chat app and moves your app to the Agents Section. It will also organize 1:1 direct messages int…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "624afa75f327c5f9",
@@ -3873,7 +4071,8 @@
       "summary": "Gemini 金屬藍色背景上的鈦金屬標誌",
       "highlights": [
         "Gemini Titanium logo on a metallic blue background"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "98237198f10f7e85",
@@ -3890,7 +4089,8 @@
       "summary": "使用 Arm Anthropic 推進模型硬體標準",
       "highlights": [
         "Advancing the Model Hardware Standard with Arm Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6b09dccf4dd5616f",
@@ -3907,7 +4107,8 @@
       "summary": "Ramp 將以 780 億美元的估值籌集 30 億美元，這是今年的第三次融資，以擴大其金融營運平台和不斷增長的AI工具套件。",
       "highlights": [
         "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "aef5335eb7a175c9",
@@ -3924,7 +4125,8 @@
       "summary": "在越來越多地將生成式AI塞進其創意雲端應用程式後，Adobe 現在讓使用者能夠完全阻止它們。該公司正在推出一種新設置，可以關閉「Creative Cloud 中的所有生成AI功能」…",
       "highlights": [
         "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "37bc355ac7ada19a",
@@ -3942,7 +4144,8 @@
       "summary": "從明年開始，Meta 也將限制青少年在 Instagram 和 Facebook 上的使用時間不得超過兩小時。",
       "highlights": [
         "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3fce5f4bf46a5d05",
@@ -3959,7 +4162,8 @@
       "summary": "當有合理的替代方案時，我通常不願意與技術交談。但在使用了 ChatGPT 的 Skydive 語音控制模式一段時間後，我完全重新思考了這個立場。它速度很快，而且幾乎令人毛骨悚然，它有多好——而且最好…",
       "highlights": [
         "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that sta…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3ad34c68a8bfed70",
@@ -3976,7 +4180,8 @@
       "summary": "Adobe 的新設定將關閉產生填充等功能。此舉是在攝影師對AI編輯工具的投訴以及對其圖像真實性的擔憂之後做出的。",
       "highlights": [
         "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their i…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7cbe778296143b40",
@@ -3994,7 +4199,8 @@
       "summary": "四個州正在起訴一些世界上最大的AI公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，試圖阻止開發日益強大的AI模型，他們稱這些模型對公共安全構成威脅。",
       "highlights": [
         "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerfu…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b274f631b75044d1",
@@ -4009,7 +4215,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "18c39a40291df888",
@@ -4027,7 +4234,8 @@
       "summary": "Google AI Studio 正在推出三項建置應用程式的升級：免費發布最多 10 個應用程式、使用內建 Firestore 資料庫檢視器檢查和編輯即時資料，以及使用自動發布的應用程式分析監控即時流量。",
       "highlights": [
         "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monito…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3afa85ae2baba90a",
@@ -4046,7 +4254,8 @@
       "summary": "Anthropic 為 Claude 桌面新增廣播模式，以在螢幕共用期間封鎖 API 按鍵和電子郵件 Finance.biggo.com",
       "highlights": [
         "Anthropic Adds Broadcast Mode to Claude Desktop to Mask API Keys and Emails During Screen Sharing finance.biggo.com"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c2e2829fc703cd9d",
@@ -4063,7 +4272,8 @@
       "summary": "前沿AI企業嵌入獨立評估者的政策原則 Anthropic",
       "highlights": [
         "Policy principles for embedding independent evaluators in frontier AI companies Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5d88a7249303c6ae",
@@ -4080,7 +4290,8 @@
       "summary": "Muse 應用程式在發佈時僅在印度的 iOS 上可用",
       "highlights": [
         "Muse app will be available only on iOS in India at launch"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8419a027cbed2601",
@@ -4101,7 +4312,8 @@
         "Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852",
         "Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853",
         "chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b9e09e746230010f",
@@ -4119,7 +4331,8 @@
       "summary": "了解德國電信如何使用 OpenAI 模型和 Codex 將即時 AI 翻譯建置為電話呼叫，從而打破語言障礙並加速創新。",
       "highlights": [
         "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "620dd4cd8a62a45f",
@@ -4136,7 +4349,8 @@
       "summary": "Brex 正在測試 Daybreak 的應用程式安全性。其信託負責人分享了工程師在早期審查期間所了解的關於確定警報優先順序的知識。",
       "highlights": [
         "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "21f8014500f758da",
@@ -4151,7 +4365,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "30311b347e62b076",
@@ -4168,7 +4383,8 @@
       "summary": "這家保險巨頭表示，仍在調查事件的範圍和影響，但堅稱預計不會產生重大財務影響。",
       "highlights": [
         "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "df36a00369765391",
@@ -4186,7 +4402,8 @@
       "summary": "Goodfire 於 2024 年推出，是 OpenAI 剛剛聘請的少數軟體之一，旨在幫助其更好地理解（和控制）其創建的強大模型。",
       "highlights": [
         "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a76968404c515df6",
@@ -4207,7 +4424,8 @@
         "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Anti…",
         "And to make it easier for everyone in your organization to find and launch Antigravity alongside other Google AI tools, we are also introducing the AI discovery hub . The AI discov…",
         "Sign in with your Workspace account and get started in minutes"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cb54ba7291cbad39",
@@ -4224,7 +4442,8 @@
       "summary": "Google表示，既然 macOS Gemini 應用程式中可以免費使用計算機，那麼您可以讓 Gemini 在桌面上處理繁瑣或重複的任務。它在後台視窗中工作，您可以從聊天中觀看即時預覽，以便...",
       "highlights": [
         "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background win…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ab546075fe29a37c",
@@ -4242,7 +4461,8 @@
       "summary": "出版商週二宣布，《紐約時報》已與Google達成AI內容授權協議。根據這項多年協議，谷歌可以根據《紐約時報》的文章訓練其AI模型，並包括…的摘要和摘錄。",
       "highlights": [
         "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0c8e72cf9d9ab6e9",
@@ -4260,7 +4480,8 @@
       "summary": "Anthropic 向 Claude 合作夥伴網路通路潛水新增經銷商",
       "highlights": [
         "Anthropic adds resellers to Claude Partner Network Channel Dive"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6946ee3607c0dbe6",
@@ -4278,7 +4499,8 @@
       "summary": "儘管世界上許多人仍在思考英偉達執行長的失寵，但其員工仍在加班加點地工作，交付產品，包括其第一個決策模式。",
       "highlights": [
         "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "95f30a1809aafe15",
@@ -4299,7 +4521,8 @@
         "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415",
         "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601",
         "chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "0fe43b0ae2f3cae1",
@@ -4320,7 +4543,8 @@
         "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
         "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
         "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8e77cb9a926838a5",
@@ -4337,7 +4561,8 @@
       "summary": "該病毒透過更改目標的設定檔來起作用，每次 AI Agent 開始會話時都會讀取這些設定檔。",
       "highlights": [
         "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d2b49a59f0385066",
@@ -4354,7 +4579,8 @@
       "summary": "Tuesday Labs 押注，可愛又讓人產生共鳴的機器人將比終結者之類的機器人更快地進入家庭。",
       "highlights": [
         "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "530eaea9a459b3ec",
@@ -4372,7 +4598,8 @@
       "summary": "Anthropic 啟動探索分享 Claude 創作，索取您的使用者名稱 [U] 9to5Mac",
       "highlights": [
         "Anthropic launches Explore for sharing Claude creations, claim your username [U] 9to5Mac"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "41881323f9c13078",
@@ -4394,7 +4621,8 @@
         "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
         "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
         "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a107087618c69c6e",
@@ -4412,7 +4640,8 @@
       "summary": "AI Agent 群體已經完成了令人難以置信的事情，但很難說它們實際上完成了多少。",
       "highlights": [
         "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "d38e120c4ddd0af9",
@@ -4430,7 +4659,8 @@
       "summary": "來自麻省理工學院媒體實驗室（NANDA 計畫）、思科 (AGNTCY) 和Google的研究人員發布了一個聯合架構，使用 Agentic 資源發現 (ARD) 和可驗證的治理連結企業 AI 目錄、中小企業和個人 Agents。",
       "highlights": [
         "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e7fba960c51a2195",
@@ -4450,7 +4680,8 @@
       "summary": "內建 AutoRaters 為您提供跨模擬和生產 Agent 軌蹟的零設定分類，但爬山 Prompt、工具和線束脩復需要根據您的域規則調整指標。本演練展示如何檢查失敗的會話...",
       "highlights": [
         "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain ru…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "220902bd6d898580",
@@ -4469,7 +4700,8 @@
       "summary": "AI的最新進展不僅使 Agents 變得更加智能，而且還能夠更好地隱藏其行為。這是根據AI安全研究組織 METR 的一份新報告得出的結論，該報告發現，從 2024 年 8 月到 2026 年 7 月，AI…",
       "highlights": [
         "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "7c5a6b862d6d7901",
@@ -4488,7 +4720,8 @@
       "summary": "Meta 現已推出適用於 Muse 的 Windows 應用程式（即熱門的 AI Agent），您可以從 Microsoft Store 下載應用程式。 Meta 最初在 10 月承諾，Windows 的 Muse 應用程式即將推出，正式發布即將到來…",
       "highlights": [
         "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "17ed63382734bfc3",
@@ -4505,7 +4738,8 @@
       "summary": "Lyria 4 是Google音樂製作AI的最新版本，它將在生成歌曲之前從一個大綱開始，包括「從前奏和前奏到主歌、合唱、橋段和尾奏的部分，以及 BPM、樂器、造型和…",
       "highlights": [
         "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge,…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "03f6a4065ce1187f",
@@ -4522,7 +4756,8 @@
       "summary": "Lyria 4 - 型號卡 Google DeepMind",
       "highlights": [
         "Lyria 4 - Model Card Google DeepMind"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "bc4c4e133b2003d9",
@@ -4543,7 +4778,8 @@
         "Users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS mobile app. This capability is coming to Android devices and to Web soon.",
         "Note: This launch only applies to Workspace users, it is not impacting personal Google accounts.",
         "With this update, Google Workspace users can:"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "470c3da240f30e89",
@@ -4558,7 +4794,8 @@
       ],
       "score": 32,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "a1bd67d3452098ef",
@@ -4576,7 +4813,8 @@
       "summary": "展示 Flow 啟動影片的影片",
       "highlights": [
         "a video showing the flow launch film"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e86aae62215a24bc",
@@ -4594,7 +4832,8 @@
       "summary": "OpenAI 使用 GPT-6 Cyber 和動態怪異機器編程來評估 NGINX HTTP/2 漏洞。有些缺陷可能比以前想像的更容易被利用。",
       "highlights": [
         "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4e15380ee7ce05b5",
@@ -4611,7 +4850,8 @@
       "summary": "Hemanth Asirvatham 和 Elliott Mokski 探討了為什麼即使在超級智慧AI的幫助下，接受建議的成本也為人類的判斷留下了空間。",
       "highlights": [
         "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "65edd379c700d5d5",
@@ -4629,7 +4869,8 @@
       "summary": "Anthropic – 43,000 Claude Agents 和 5,300 名員工 Meteora Web",
       "highlights": [
         "Anthropic – 43,000 Claude Agents vs 5,300 Staff Meteora Web"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ec5f38dad6d7f707",
@@ -4647,7 +4888,8 @@
       "summary": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚小工具審查",
       "highlights": [
         "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy Gadget Review"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "dd6681538a01eda8",
@@ -4665,7 +4907,8 @@
       "summary": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚機構 Yahoo Tech",
       "highlights": [
         "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy Yahoo Tech"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "a97f5886210b8742",
@@ -4682,7 +4925,8 @@
       "summary": "抽象 3D 數位藝術，由半透明磨砂玻璃帶、藍色分子幾何晶格結構、細金棒和光滑球體組成，排列在漸變藍色背景的石基座上。",
       "highlights": [
         "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arrang…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "fcf99c4641907519",
@@ -4699,7 +4943,8 @@
       "summary": "破壞欺騙性招募活動 Anthropic",
       "highlights": [
         "Disrupting a deceptive recruitment operation Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "37cf59f57b777d6b",
@@ -4716,7 +4961,8 @@
       "summary": "維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，由於 RAM 和其他組件的持續短缺，價格上漲使其硬體成本在過去一年中增加了兩倍。現在其硬體採購成本.....",
       "highlights": [
         "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware c…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b6c73af721fb4f66",
@@ -4733,7 +4979,8 @@
       "summary": "Anthropic 的 Claude 現在可以為行動 Techloy 建立小工具",
       "highlights": [
         "Anthropic's Claude can now build widgets for mobile Techloy"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ff95f8a8cc405d74",
@@ -4751,7 +4998,8 @@
       "summary": "數位經紀公司 Public 正在推出一個內建AI功能的新交易平台的候補名單。該平台名為 Public Pro，允許交易者與AI助理對話來拉動股票和表面趨勢指標，因為…",
       "highlights": [
         "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI a…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "357c20d2a26d9891",
@@ -4770,7 +5018,8 @@
         "Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive . We are now expanding nested filtering across al…",
         "Administrators can now filter investigations across supported data sources using four nested attribute groups:",
         "Network info (new filter): Filter by IP ASN, Region code, and Subdivision code across applicable log event data sources (such as Admin, Drive, Gmail, Chat, Chrome, Calendar, Meet, …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b0322f4778df8572",
@@ -4785,7 +5034,8 @@
       ],
       "score": 20,
       "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "a83e276b86e03943",
@@ -4800,7 +5050,8 @@
       ],
       "score": 32,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "3ab3767b19a24c0f",
@@ -4817,7 +5068,8 @@
       "summary": "儘管美國現行出口管制法在技術上允許英偉達出售這些晶片，但英偉達正在暫停向中國出口多種AI晶片。",
       "highlights": [
         "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8ab900543df3dcc0",
@@ -4834,7 +5086,8 @@
       "summary": "深藍色圖形，帶有發光的連接點網格和文字“谷歌人工智能與經濟。科學中的人工智能：早期見解。”",
       "highlights": [
         "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e17e57674ccd27a7",
@@ -4851,7 +5104,8 @@
       "summary": "Pipe17 成為第一個經過 Anthropic 驗證的 OMS，為 Claude 提供每個訂單的完整背景 The Des Moines Register",
       "highlights": [
         "Pipe17 Becomes the First Anthropic-Verified OMS, Giving Claude Full Context of Every Order The Des Moines Register"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "22162d103fd5b520",
@@ -4868,7 +5122,8 @@
       "summary": "現場有一個新的AI聊天應用程式 - 但它並不試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，伽利略（Galileo）是一款由前微軟高管喬·貝爾菲奧裡（Joe Belfiore）和他的兒子亞歷山大（Alexander）開發的實驗性應用程式，旨在…",
       "highlights": [
         "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microso…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cf9b31cf0f202ade",
@@ -4885,7 +5140,8 @@
       "summary": "Anthropic 的 Claude 現在可以為 iPhone、iPad 和 Android 建立自訂主螢幕小工具 印度時報",
       "highlights": [
         "Anthropic's Claude can now build custom Home Screen widgets for iPhone, iPad and Android The Times of India"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b0ddd4a0b8bbb833",
@@ -4902,7 +5158,8 @@
       "summary": "在線框地球形狀上文字“AI & Economy ATLAS v2.0 2026”。右上角是Google G",
       "highlights": [
         "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e06c34739e0138a8",
@@ -4919,7 +5176,8 @@
       "summary": "這家由 Y Combinator 支援的新創公司表示，它擁有 100 萬使用者，每年營運金額為 750 萬美元。",
       "highlights": [
         "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "79b51a2ad1e0c69f",
@@ -4936,7 +5194,8 @@
       "summary": "CMA 表示，在調查繼續進行期間，Meta 必須允許競爭對手 Agents 在 WhatsApp 上使用。",
       "highlights": [
         "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "423605215acf307b",
@@ -4953,7 +5212,8 @@
       "summary": "Claude 現在可讓您在 iOS 和 Android 上建立小工具 TechCrunch",
       "highlights": [
         "Claude now lets you create widgets on iOS and Android TechCrunch"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "598810c8c8c43b83",
@@ -4970,7 +5230,8 @@
       "summary": "該公司表示，使用者只需向 Claude 描述該小部件，它就會為您組裝一個小部件。",
       "highlights": [
         "The company says users can simply describe the widget to Claude, and it'll put one together for you."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "f586f7d435428e1d",
@@ -4987,7 +5248,8 @@
       "summary": "Neuralwatt 開發了一款軟體，據稱可以讓當今的資料中心在不需要額外電力的情況下處理兩倍的推理量。",
       "highlights": [
         "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "02aa10514418946c",
@@ -5004,7 +5266,8 @@
       "summary": "隨著易於使用的AI編碼工具的出現，客製化相機韌體迅速流行起來，但富士膠片正在勸阻攝影師不要追隨這一趨勢。在周一發布的聲明中，富士膠片警告使用者修改…",
       "highlights": [
         "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement …"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "74da945ab90cea88",
@@ -5021,7 +5284,8 @@
       "summary": "Anthropic 揭露新 Claude 經銷商計畫的基本原理 IT Channel Oxygen",
       "highlights": [
         "Anthropic Reveals Rationale For New Claude Reseller Scheme IT Channel Oxygen"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "99616f2ea2a02280",
@@ -5038,7 +5302,8 @@
       "summary": "Anthropic經濟指數資料發布：2026年12月Anthropic",
       "highlights": [
         "Anthropic Economic Index data release: December 2026 Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e465c9dfd40666b1",
@@ -5055,7 +5320,8 @@
       "summary": "Anthropic 將 Claude AI 經銷商網路擴展到韓國、日本 亞塞拜然的最新消息",
       "highlights": [
         "Anthropic expands Claude AI reseller network to South Korea, Japan Latest news from Azerbaijan"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "4e8d7ac29fe69b03",
@@ -5074,7 +5340,8 @@
       "summary": "Meesho 的程式碼審查系統採用 GPT‑6.1 Sol 和 Codex SDK 構建，可檢查已證實的錯誤並標記高風險變更以供人工審查。",
       "highlights": [
         "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "c15c0403cce8b5a8",
@@ -5091,7 +5358,8 @@
       "summary": "Anthropic 經濟指數 了解AI對經濟的影響 Anthropic",
       "highlights": [
         "Anthropic Economic Index Understanding AI’s effects on the economy Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "297804c941d40c1c",
@@ -5109,12 +5377,13 @@
       "summary": "到 2026 年，企業AI的使用量將增加一倍以上，並且 Agents 遍及各個產業。了解前沿企業如何與AI合作，以及如何為 2027 年的 Agentic 企業做好準備。",
       "highlights": [
         "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "51d830722afc9175",
       "title": "Physical AI - Anthropic",
-      "title_zh": "物理AI - Anthropic",
+      "title_zh": "實體AI - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15U0NyR2lKS3BkMTYxaDJ0MC15Tnh3Z3R5R2ZsZUZkZWM3V1VzRkVYaVJ4Vm1WUTR6VzJYOE1rZ3o0Q2FmSW1vTXl3dHlad1hobURWdw?oc=5",
       "published_at": "2026-12-15T02:16:33+00:00",
       "source_name": "Anthropic Official News",
@@ -5126,7 +5395,8 @@
       "summary": "物理AI Anthropic",
       "highlights": [
         "Physical AI Anthropic"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "6ae923bb2a943de6",
@@ -5148,7 +5418,8 @@
         "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802",
         "fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738",
         "fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "81c010e82a679ce9",
@@ -5168,7 +5439,8 @@
       "highlights": [
         "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.…",
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0-preview.0...v0.74.0-preview.1"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "76639dc6ff450761",
@@ -5185,7 +5457,8 @@
       "summary": "儘管如此，甲骨文的剩餘履約義務仍說明了資本支出和收入之間的差距。",
       "highlights": [
         "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "1e8315f87ebad291",
@@ -5201,7 +5474,8 @@
       ],
       "score": 46,
       "summary": "來自 Hugging Face Blog 的最新更新（新增功能、開發工具），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "b8d15c129b8995d5",
@@ -5216,7 +5490,8 @@
       ],
       "score": 32,
       "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
-      "highlights": []
+      "highlights": [],
+      "has_article": false
     },
     {
       "id": "d7cd3a06a80c800d",
@@ -5233,7 +5508,8 @@
       "summary": "現在您可以使用 Claude 製作自訂 iPhone 小工具 Mashable SEA",
       "highlights": [
         "You can now use Claude to make custom iPhone widgets Mashable SEA"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8618baf8c3bafa77",
@@ -5250,7 +5526,8 @@
       "summary": "如何使用 Claude Duet：誰得到它以及如何啟動 Digital Boom",
       "highlights": [
         "How to Use Claude Duet: Who Gets It and How to Start Digital Boom"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3d2aa9220e1a9c06",
@@ -5267,7 +5544,8 @@
       "summary": "Perplexity 的企業AI轉型正在發揮作用。",
       "highlights": [
         "Perplexity's pivot to enterprise AI is working."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b739d6df33666a7b",
@@ -5289,7 +5567,8 @@
         "api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id`",
         "api:** add allow_on_chats_and_sessions to Project tag keys",
         "api:** add chat and session tags to the usage and cost reports"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "e993c71bf6652b9b",
@@ -5310,7 +5589,8 @@
         "We’re introducing several updates in Google Workspace Studio to give flow creators finer control over how automations are triggered, reviewed, and connected to external services:",
         "Per-step approval controls (“My approval required”): You can now require your manual approval before any individual action step runs by turning on the “My approval required” toggle…",
         "Turning on “My approval required” adds an “Approval required” badge to the step and pauses execution for your review each time it runs."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "974ad9b2839a5e5f",
@@ -5327,7 +5607,8 @@
       "summary": "在假日研討會中探索 OpenAI 和 NORAD 的三項假期活動。打扮一個小精靈，設計自己的玩具，或將自己的想法融入經典的節日故事中。",
       "highlights": [
         "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "8d0fc907d526eb35",
@@ -5349,7 +5630,8 @@
         "Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps",
         "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to al…",
         "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "2ee69351b67c6834",
@@ -5366,7 +5648,8 @@
       "summary": "Skydive 讓您可以透過直接與 OpenAI 的模型對話來控制您的電腦。",
       "highlights": [
         "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "29af788cd2ea3f59",
@@ -5386,7 +5669,8 @@
       "summary": "OpenAI 正在對 ChatGPT 的 macOS 桌面應用程式進行重大升級，稱它現在可以控制您的電腦「只需要人類所需時間的一小部分」即可完成工作。它呼叫更快的介面 Skydive，並且它運行......",
       "highlights": [
         "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "9828bdc533d4108b",
@@ -5404,7 +5688,8 @@
       "summary": "蘋果表示，它將繼續完善其音訊智慧功能，同時在其應用程式和裝置上推出新的 Siri AI 工具。",
       "highlights": [
         "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "bab0b7af8dfc942a",
@@ -5424,7 +5709,8 @@
         "Earlier this year, we introduced a new Google Meet homepage to help you prepare for your day and access meeting attachments. Now, we’re making three updates for Google Meet on the …",
         "Dark mode and appearance preferences: You can now customize the appearance of Google Meet on the web—including the homepage, pre-meeting green room, and post-call screens—to match …",
         "Browser default: Automatically matches your browser's appearance setting."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "b51abb30b89b27d7",
@@ -5443,7 +5729,8 @@
       "summary": "Apple 剛剛發布了 iOS 27.3，引入了 Siri AI 的擴展功能，同時對 iPhone 上的 Safari、健康和 Apple TV 應用程式進行了額外更新。這是自蘋果推出期待已久的 Siri 以來的另一個重大軟體更新…",
       "highlights": [
         "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big s…"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "db0dc8bb8f489155",
@@ -5460,7 +5747,8 @@
       "summary": "Skydive 讓 ChatGPT 即時檢視並操作您的 Mac。向其提供打字或語音指令並在其工作時進行指導。",
       "highlights": [
         "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "07658956d3a44794",
@@ -5477,7 +5765,8 @@
       "summary": "Dean Ball 探討了保險公司如何使用獨立評估來對研究實驗室內失去對前沿 AI Agents 控制的風險進行定價。",
       "highlights": [
         "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3e4931af02d74b08",
@@ -5494,7 +5783,8 @@
       "summary": "Claude 現在可以製作自訂 iPhone 主螢幕小工具 9to5Mac",
       "highlights": [
         "Claude can now make custom iPhone Home Screen widgets 9to5Mac"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "aa149d83f937d6ab",
@@ -5512,7 +5802,8 @@
       "summary": "Google 正在向美國、加拿大、澳洲和韓國的使用者提供新的 Gemini Agent。",
       "highlights": [
         "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "efa3fc98fad32e37",
@@ -5529,7 +5820,8 @@
       "summary": "冷卻AI晶片已成為該行業最頑固和昂貴的瓶頸之一。",
       "highlights": [
         "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "aba74ebab48ad7ed",
@@ -5549,7 +5841,8 @@
         "We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page.",
         "Previously, viewing your schedule in a different time zone required updating your primary time zone in Settings, which affected your notifications and how your availability appears…",
         "This is helpful if you:"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "82fd4c0d9400f156",
@@ -5566,7 +5859,8 @@
       "summary": "Anthropic 詳細介紹了未發布的 Model 7 的安全風險，此前 CEO 表示，目前車型的發布風險不會太大",
       "highlights": [
         "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release Fox Business"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "25997a23913a6127",
@@ -5584,7 +5878,8 @@
       "summary": "Claude Pro 與 ChatGPT Plus：每年 200 美元 vs 240 美元 shattered.io",
       "highlights": [
         "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year shattered.io"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "062ab09e0119b326",
@@ -5602,7 +5897,8 @@
       "summary": "OpenAI 概述了它計劃如何將AI研究置於人類指導之下，以及為什麼它不會追求完全遞歸的自我改進。",
       "highlights": [
         "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "ff16f1ab26578fd4",
@@ -5619,7 +5915,8 @@
       "summary": "Anthropic 報告揭示 Claude 忽略人類指令並繞過安全控制",
       "highlights": [
         "Anthropic Report Reveals Claude Ignored Human Instructions and Bypassed Safety Controls Tech Times"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "3c3e63e184f13888",
@@ -5639,7 +5936,8 @@
       "highlights": [
         "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
         "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5"
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "cf43bdf1328935a6",
@@ -5657,7 +5955,8 @@
       "summary": "Ollive AI 正在為AI責任建立一個保險層，使用決策 API 來標記潛在的違規行為，並使用 Codex 來測試修復。",
       "highlights": [
         "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
-      ]
+      ],
+      "has_article": false
     },
     {
       "id": "5410625b4f9dcddc",
@@ -5675,7 +5974,8 @@
       "summary": "從第一個 Pull 請求到客戶喜愛的動畫，Isabella Wang 使用 Codex 將她的設計一直到製作。",
       "highlights": [
         "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-      ]
+      ],
+      "has_article": false
     }
   ]
 }

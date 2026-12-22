@@ -242,10 +242,42 @@ def build_dashboard_bundle(
     notion_status: str,
 ) -> Path:
     docs_data_dir.mkdir(parents=True, exist_ok=True)
+    articles_dir = docs_data_dir / "articles"
+    articles_dir.mkdir(parents=True, exist_ok=True)
+
     counts = {"google_ai_pro": 0, "claude_pro": 0, "ai_industry": 0}
     for it in all_items:
         cat = it.get("category", "ai_industry")
         counts[cat] = counts.get(cat, 0) + 1
+
+    # Write per-article Traditional Chinese reader JSON files for fast on-demand loading
+    visible_items = all_items[:300]
+    active_ids: set[str] = set()
+    for it in visible_items:
+        content_zh = (it.get("content_zh") or "").strip()
+        if content_zh:
+            active_ids.add(it["id"])
+            article_payload = {
+                "id": it["id"],
+                "title": it["title"],
+                "title_zh": it.get("title_zh") or it["title"],
+                "url": it["url"],
+                "published_at": it["published_at"],
+                "source_name": it["source_name"],
+                "category": it["category"],
+                "tags": it.get("tags", []),
+                "summary": it.get("summary", ""),
+                "content_zh": content_zh,
+            }
+            (articles_dir / f"{it['id']}.json").write_text(
+                json.dumps(article_payload, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+
+    # Clean up old article files no longer in visible window
+    for old_file in articles_dir.glob("*.json"):
+        if old_file.stem not in active_ids:
+            old_file.unlink(missing_ok=True)
 
     bundle = {
         "generated_at": now_local.isoformat(),
@@ -272,8 +304,9 @@ def build_dashboard_bundle(
                 "score": it.get("score", 50),
                 "summary": it.get("summary", ""),
                 "highlights": it.get("highlights", []),
+                "has_article": it["id"] in active_ids,
             }
-            for it in all_items[:300]
+            for it in visible_items
         ],
     }
     out_path = docs_data_dir / "dashboard.json"

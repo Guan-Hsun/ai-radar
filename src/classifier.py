@@ -116,7 +116,9 @@ def process_and_merge_items(
             "tags": tags,
             "score": score,
             "raw_summary": raw.get("raw_summary", "")[:1200],
+            "full_text": raw.get("full_text", "")[:3600],
             "summary": "",
+            "content_zh": "",
             "highlights": [],
         }
         existing_by_id[item_id] = enriched

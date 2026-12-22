@@ -1,0 +1,15 @@
+{
+  "id": "b2c1c3eca715260e",
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "title_zh": "Proton 推出注重隱私的翻譯服務 挑戰 Google Translate",
+  "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+  "published_at": "2026-12-21T17:42:29+00:00",
+  "source_name": "TechCrunch AI",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "重大發布"
+  ],
+  "summary": "這項由 AI 驅動的服務可翻譯 75 種語言的文字、圖像和文件，而無需保留使用者內容或使用其來訓練 AI 模型。",
+  "content_zh": "瑞士公司 Proton 週一發布了其最新的軟體產品：一款名為 Proton Translate 的私人線上翻譯器，該公司由一家非營利基金會控制，致力於打造注重隱私的線上服務。該公司表示，該工具可以翻譯 75 種語言，同時仍保護使用者的隱私。\n\n發佈時，該服務可以翻譯文字、圖像和文件，包括 PDF、Word 文件、PowerPoint 簡報、TXT 或 Markdown 文件等。使用者還可以選擇更快的翻譯模式和更慢但更準確的「小心」模式。\n\n此外，他們還可以選擇一種翻譯“風格”，例如更直白、非正式或中性的翻譯。\n\nProton Translate 由該公司專注於隱私的AI助理 Lumo 提供支援。使用者的網路瀏覽器在透過網路傳送文字或檔案進行翻譯之前對其進行加密。 Proton 的AI伺服器必須解密資料才能進行翻譯，然後重新加密結果會返回使用者的瀏覽器，從而解鎖它。對於文件，該公司表示瀏覽器還使用 tempor 重建原始佈局\n\nProton 認為，像這樣更私密的翻譯服務可以幫助使用者更輕鬆地翻譯私人文件，例如醫療記錄、商業合約、財務記錄或他們可能不想上傳到谷歌翻譯的其他文件。\n\n該公司表示，該服務是為了滿足自身需求而建立的。它在大約十幾個國家設有子公司，需要使用翻譯服務，但它不想將其敏感文件上傳到傳統翻譯服務。\n\n除了翻譯服務本身，Proton 還提供 Proton Translate API，它可以將該服務帶到開發者自己的網站和應用程式中。\n\n該服務可在網路上使用，無需帳戶即可免費翻譯一次最多 2,000 個字元。註冊使用者一次最多可以翻譯 5,000 個字符，而任何付費 Proton 計劃的使用者一次最多可以翻譯 10,000 個字符。\n\n該公司表示，如果有足夠的興趣，它將考慮在未來建立專門的 Proton Translate 行動應用程式。\n\n當您透過我們文章中的連結購買時，我們可能會賺取少量佣金。這並不影響我們的編輯獨立性。\n\na16z 的 Martin Casado 在AI領域非常成功，他正在打造自己的西部世界\n\n網路安全領導者不好\n\nThinking Machines 在有限預覽版中推出了即時AI模型\n\nPocket 表示已售出 60 萬台設備，準備推出用於工作自動化的 Agent\n\n加州大學柏克萊分校教授推出平台，幫助學者在AI時代保護和發表他們的作品\n\nVanta裁員16%，CEO表示公司發展越發低迷"
+}

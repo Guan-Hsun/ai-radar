@@ -1,7 +1,8 @@
-"""Multi-source fetcher for RSS/Atom feeds, GitHub Releases, and Hacker News."""
+"""Multi-source fetcher for RSS/Atom feeds, GitHub Releases, Hacker News, and article body extraction."""
 
 from __future__ import annotations
 
+import concurrent.futures
 import email.utils
 import html
 import json
@@ -12,13 +13,16 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from typing import Any
 
-USER_AGENT = "AI-Radar-Bot/1.0 (+https://github.com/ai-radar)"
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 
 def _http_get(url: str, timeout: int = 15, extra_headers: dict[str, str] | None = None) -> bytes:
     headers = {
         "User-Agent": USER_AGENT,
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, application/json, text/xml;q=0.9, */*;q=0.8",
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, application/json, text/html, text/xml;q=0.9, */*;q=0.8",
     }
     if extra_headers:
         headers.update(extra_headers)
@@ -28,18 +32,91 @@ def _http_get(url: str, timeout: int = 15, extra_headers: dict[str, str] | None 
 
 
 def clean_html(raw: str) -> str:
-    """Strip HTML tags and normalize whitespace."""
+    """Strip HTML tags and normalize paragraphs cleanly."""
     if not raw:
         return ""
     text = html.unescape(raw)
-    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"<(script|style|noscript|svg|nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", text, flags=re.IGNORECASE | re.DOTALL)
     text = re.sub(r"<br\s*/?>", "\n", text, flags=re.IGNORECASE)
-    text = re.sub(r"</p>|</li>|</div>|</h[1-6]>", "\n", text, flags=re.IGNORECASE)
+    text = re.sub(r"</p>|</li>|</div>|</h[1-6]>|</blockquote>", "\n\n", text, flags=re.IGNORECASE)
     text = re.sub(r"<[^>]+>", " ", text)
     text = html.unescape(text)
-    lines = [re.sub(r"\s+", " ", line).strip() for line in text.splitlines()]
-    cleaned = "\n".join(line for line in lines if line)
-    return cleaned.strip()
+    paragraphs = []
+    for block in re.split(r"\n{2,}", text):
+        cleaned = re.sub(r"\s+", " ", block).strip()
+        if cleaned:
+            paragraphs.append(cleaned)
+    return "\n\n".join(paragraphs).strip()
+
+
+def extract_article_body(url: str, timeout: int = 10) -> str:
+    """Best-effort clean article text extractor from a web page (zero external deps)."""
+    if not url or "news.google.com/rss/articles/" in url:
+        return ""
+    try:
+        raw_html = _http_get(url, timeout=timeout).decode("utf-8", errors="replace")
+    except (urllib.error.URLError, TimeoutError, OSError):
+        return ""
+
+    # Prefer <article> or <main> container when present
+    region = raw_html
+    for tag in ("article", "main"):
+        m = re.search(rf"<{tag}\b[^>]*>(.*?)</{tag}>", raw_html, flags=re.IGNORECASE | re.DOTALL)
+        if m and len(m.group(1)) > 400:
+            region = m.group(1)
+            break
+
+    # Remove noisy elements before extracting paragraphs
+    region = re.sub(r"<(script|style|noscript|svg|nav|footer|aside|form|button)[^>]*>.*?</\1>", " ", region, flags=re.IGNORECASE | re.DOTALL)
+
+    blocks = re.findall(r"<(?:p|h2|h3|li|blockquote)\b[^>]*>(.*?)</(?:p|h2|h3|li|blockquote)>", region, flags=re.IGNORECASE | re.DOTALL)
+    paragraphs: list[str] = []
+    seen: set[str] = set()
+    total_len = 0
+
+    for blk in blocks:
+        txt = clean_html(blk)
+        if len(txt) < 25:
+            continue
+        lower = txt.lower()
+        if any(noise in lower for noise in ("cookie", "subscribe to our newsletter", "privacy policy", "all rights reserved", "sign up for")):
+            continue
+        if txt in seen:
+            continue
+        seen.add(txt)
+        paragraphs.append(txt)
+        total_len += len(txt)
+        if total_len >= 3200 or len(paragraphs) >= 18:
+            break
+
+    return "\n\n".join(paragraphs)
+
+
+def enrich_articles_full_text(items: list[dict[str, Any]], max_fetch: int = 24) -> int:
+    """Fetch full article text concurrently for newly added items with short RSS bodies."""
+    targets = [
+        it for it in items
+        if not it.get("full_text")
+        and len(it.get("raw_summary", "")) < 420
+        and "news.google.com/rss/articles/" not in it.get("url", "")
+    ][:max_fetch]
+
+    if not targets:
+        return 0
+
+    fetched_count = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        future_map = {pool.submit(extract_article_body, it["url"], 10): it for it in targets}
+        for fut in concurrent.futures.as_completed(future_map):
+            it = future_map[fut]
+            try:
+                body = fut.result()
+                if body and len(body) > len(it.get("raw_summary", "")) + 60:
+                    it["full_text"] = body[:3600]
+                    fetched_count += 1
+            except Exception:
+                pass
+    return fetched_count
 
 
 def parse_datetime(raw: str | None) -> str:
@@ -47,7 +124,6 @@ def parse_datetime(raw: str | None) -> str:
     if not raw:
         return datetime.now(timezone.utc).isoformat()
     raw = raw.strip()
-    # Try ISO 8601
     try:
         iso_str = raw.replace("Z", "+00:00")
         dt = datetime.fromisoformat(iso_str)
@@ -56,7 +132,6 @@ def parse_datetime(raw: str | None) -> str:
         return dt.astimezone(timezone.utc).isoformat()
     except ValueError:
         pass
-    # Try RFC 2822
     try:
         dt = email.utils.parsedate_to_datetime(raw)
         if dt.tzinfo is None:
@@ -79,6 +154,17 @@ def _child_text(elem: ET.Element, *names: str) -> str:
     return ""
 
 
+def _longest_child_text(elem: ET.Element, *names: str) -> str:
+    target = {n.lower() for n in names}
+    best = ""
+    for child in elem:
+        if _local_name(child.tag) in target and child.text:
+            val = child.text.strip()
+            if len(val) > len(best):
+                best = val
+    return best
+
+
 def _extract_atom_link(entry: ET.Element) -> str:
     fallback = ""
     for child in entry:
@@ -95,48 +181,46 @@ def _extract_atom_link(entry: ET.Element) -> str:
 
 
 def parse_rss_or_atom(xml_bytes: bytes, source: dict[str, Any], max_items: int) -> list[dict[str, Any]]:
-    text = xml_bytes.decode("utf-8", errors="replace").strip()
-    # Strip leading BOM or stray whitespace
-    text = text.lstrip("\ufeff")
+    text = xml_bytes.decode("utf-8", errors="replace").strip().lstrip("\ufeff")
     root = ET.fromstring(text)
     root_name = _local_name(root.tag)
     items: list[dict[str, Any]] = []
 
     if root_name == "feed":
-        # Atom feed
         entries = [el for el in root if _local_name(el.tag) == "entry"]
         for entry in entries[:max_items]:
             title = clean_html(_child_text(entry, "title"))
             link = _extract_atom_link(entry)
             published = parse_datetime(_child_text(entry, "published", "updated"))
-            summary_raw = _child_text(entry, "summary", "content")
+            body_raw = _longest_child_text(entry, "content", "summary")
+            cleaned = clean_html(body_raw)
             if title and link:
                 items.append({
                     "title": title,
                     "url": link,
                     "published_at": published,
-                    "raw_summary": clean_html(summary_raw),
+                    "raw_summary": cleaned[:1200],
+                    "full_text": cleaned[:3600] if len(cleaned) > 300 else "",
                     "source_id": source["id"],
                     "source_name": source["name"],
                     "category": source["category"],
                     "source_weight": source.get("weight", 15),
                 })
     else:
-        # RSS 2.0 / RDF
         rss_items = [el for el in root.iter() if _local_name(el.tag) == "item"]
         for entry in rss_items[:max_items]:
             title = clean_html(_child_text(entry, "title"))
-            link = _child_text(entry, "link")
-            if not link:
-                link = _extract_atom_link(entry)
+            link = _child_text(entry, "link") or _extract_atom_link(entry)
             published = parse_datetime(_child_text(entry, "pubdate", "date", "published", "updated"))
-            summary_raw = _child_text(entry, "description", "encoded", "summary", "content")
+            body_raw = _longest_child_text(entry, "encoded", "content", "description", "summary")
+            cleaned = clean_html(body_raw)
             if title and link:
                 items.append({
                     "title": title,
                     "url": link,
                     "published_at": published,
-                    "raw_summary": clean_html(summary_raw),
+                    "raw_summary": cleaned[:1200],
+                    "full_text": cleaned[:3600] if len(cleaned) > 300 else "",
                     "source_id": source["id"],
                     "source_name": source["name"],
                     "category": source["category"],
@@ -159,13 +243,14 @@ def parse_github_releases(json_bytes: bytes, source: dict[str, Any], max_items: 
         title = f"{source['name']} {name}".strip() if tag_name and tag_name not in name else f"{source['name']}: {name}"
         url = rel.get("html_url") or ""
         published = parse_datetime(rel.get("published_at") or rel.get("created_at"))
-        body = (rel.get("body") or "").strip()
+        body = clean_html((rel.get("body") or "").strip())
         if title and url:
             items.append({
                 "title": title,
                 "url": url,
                 "published_at": published,
-                "raw_summary": clean_html(body),
+                "raw_summary": body[:1200],
+                "full_text": body[:3600] if len(body) > 150 else "",
                 "source_id": source["id"],
                 "source_name": source["name"],
                 "category": source["category"],
@@ -190,6 +275,7 @@ def parse_hn_algolia(json_bytes: bytes, source: dict[str, Any], max_items: int) 
                 "url": url,
                 "published_at": published,
                 "raw_summary": f"Hacker News 熱門討論（{points} 分 / {comments} 則留言）。",
+                "full_text": "",
                 "source_id": source["id"],
                 "source_name": source["name"],
                 "category": source["category"],

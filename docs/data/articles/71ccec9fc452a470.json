@@ -1,0 +1,16 @@
+{
+  "id": "71ccec9fc452a470",
+  "title": "別再把 API Key 寫死在試算表！Apps Script `Script Properties` 金鑰安全設定教學",
+  "title_zh": "別再把 API Key 寫死在試算表！Apps Script `Script Properties` 金鑰安全設定教學",
+  "url": "https://www.aiposthub.com/apps-script-script-properties-api-key-security",
+  "published_at": "2026-12-21T14:47:24+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。",
+  "content_zh": "還在把 OpenAI 或 Claude API Key 直接貼在 Google Sheets 儲存格或 `.gs` 程式碼裡？教你用 Apps Script 內建的 `Script Properties` 安全存放金鑰，並檢查共用權限與輪換策略。"
+}

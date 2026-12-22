@@ -1,0 +1,15 @@
+{
+  "id": "03c0ca85acbc4827",
+  "title": "Earendil releases Pi Roam, an open source agentic operating system",
+  "title_zh": "Earendil 發布開源 Agentic 作業系統 Pi Roam",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+  "published_at": "2026-12-21T17:00:00+00:00",
+  "source_name": "TechCrunch AI",
+  "category": "ai_industry",
+  "tags": [
+    "新增功能",
+    "開發工具"
+  ],
+  "summary": "編碼工具 Pi 的製造商 Earendil 已籌集 2,500 萬美元種子資金，並推出了開源 Agentic 作業系統 Pi Roam。",
+  "content_zh": "Pi（流行的開源AI模型工具）背後的新創公司正在發布 Pi Roam，這是一個允許多個使用者構建、共享和運行 AI Agents 的新穎平台。\n\n總部位於維也納的 Earendil 也宣布獲得由 USV、Accel 和 Balderton 領投的 2,500 萬美元種子輪融資。這筆資金將使該公司能夠擴大其團隊並圍繞其開源軟體建立業務。\n\n線束是一種提供使用大型語言模型的上下文和工具的軟體，是人與AI模型之間的關鍵介面。 Anthropic 的 Claude Code 和 OpenAI 的 ChatGPT Codex 已成為軟體工程師和電腦工作者的關鍵工具，但它們並不是唯一的選擇。\n\nPi 是由 Mario Zechner 建造的開源替代工具，他於 2026 年 4 月加入了 Earendil 並隨身攜帶 Pi。 Zechner 的目標是建立一個極其最小但高度可自訂的工具來使用 LLMs，他的方法很快就吸引了粉絲。值得注意的是，Agentic 工具中第一個引起轟動的 OpenClaw 是圍繞 Pi 構建的；它的創始人 Peter Steinberger 是 Earendil 的天使投資人。\n\nDatabricks 在夏天進行了一項研究，發現 Pi 是各種 LLMs 最有效的線束之一，而該線束在當代 Benchmarks 上得分很高。它很快就贏得了使用者的青睞——Shopify 首席執行官 Tobi Lutke 是它的粉絲，他將 Pi 與支援 Unix 計算的早期標準進行了比較。 DeepSeek、Cloudflare、Vercel 和 Hugging Face 等公司基於 Pi 構建，而包括 Microsoft 在內的主要參與者\n\nPi 對企業客戶尤其有吸引力：它保留了不同模型之間的可選性，其活動更加透明，並且其優化可以節省成本——最近的一項研究發現，使用相同模型執行相同編碼任務，Claude Code 的成本是 Pi 的兩倍，並且成功率沒有統計上的顯著差異。\n\n10 月份，該公司發布了 Pi Durable，這是一個旨在支援長期運行的 Agents 的軟體版本，執行長 Colin Daymond Hanna 告訴 TechCrunch，該軟體每週的下載量為 240 萬次。 Pi Roam 向前邁出了一步：現在，可以遠端協作地存取長期運行的 Agents。\n\nEarendil 聯合創始人 Armin Ronacher 表示：“你可以把它想像成一個 Agentic 操作系統，你可以在其中啟動應用程式，但它可以以同樣安全的方式將自身重新編程為其他體驗。” “你可以在你擁有的空間內擁有不同的角色和不同的權限。”\n\n他舉了幾個例子：最平淡的是，Pi Roam 已經成為協調 Earendil 內部使用的 Agents 的平台，就像一個機器人對他們的軟體報告的問題進行分類。\n\n在另一個專案中，團隊成員正在修改字體，因此 Pi Roam 啟動了一個字形編輯器，並邀請同事一起即時編輯它 - “而不是我說，我需要一個要在內部創建和部署的永久字形編輯器，這就像，現在我們需要一個字形編輯器，”Ronacher 解釋道。 「讓我們一起努力，然後我們拿到文件，然後我們繼續前進。」他們採取了類似的"
+}

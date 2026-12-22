@@ -1,0 +1,14 @@
+{
+  "id": "fddfad8a3e8b5e60",
+  "title": "GPT-6.2 Cyber 是什麼？OpenAI 資安模型會找漏洞也會修，但你用不到",
+  "title_zh": "GPT-6.2 Cyber 是什麼？OpenAI 資安模型會找漏洞也會修，但你用不到",
+  "url": "https://www.aiposthub.com/openai-gpt-6-2-cyber-daybreak-red-blue",
+  "published_at": "2026-12-22T01:45:29+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新"
+  ],
+  "summary": "OpenAI 發表 GPT-6.2 Cyber，能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好。誰能用？Daybreak Red 和 Blue 差在哪？跟 Google Gemini Titanium 比如何？",
+  "content_zh": "OpenAI 發表 GPT-6.2 Cyber，能在沒有原始碼的情況下找漏洞、寫修補、再攻擊一次確認修好。誰能用？Daybreak Red 和 Blue 差在哪？跟 Google Gemini Titanium 比如何？\n\nOpenAI 台灣時間 12 月 22 日清晨發表 GPT-6.2 Cyber ，官方說它是目前最會「找漏洞、寫修補、再自己攻擊一次確認修好了」的模型。\n\n先講結論： 一般人用不到。 只有通過審核的資安組織，而且還要再額外核准，才能用。上週 Google 發表的 Gemini Titanium 也是這樣，只給審核過的單位。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nOpenAI 把它的工作流程寫成四步：掃描、修補、測試、出貨。根據 官方公告 ，它可以在沒有原始碼、只有執行檔的情況下找漏洞，寫出修補，再攻擊一次確認漏洞真的補起來了。\n\nOpenAI 總裁 Greg Brockman 自己試了一次 ：叫模型去找一台熱門裝置的漏洞。模型寫好韌體修補、裝進裝置、在裝置上確認原本的攻擊失效了，最後還寫好要給廠商的漏洞報告。官方說他也在路由器和一支熱門手機上找到可以遠端利用的漏洞，品牌型號都沒公開。\n\n兩件事要看清楚。第一，跟 Google、Anthropic 的比較是 OpenAI 自己公布的，不是第三方評測。第二，有幾項 GPT-6.3 Astra 其實很接近；Cyber 版真正拉開差距的，是一般模型會拒絕的「授權攻擊測試」。\n\n誰能用？Daybreak Red 和 Blue 是什麼？\n\nDaybreak 是 OpenAI 的資安工具總稱。一般人可以在 Codex 裡用 Daybreak 外掛掃自己的程式碼。進階的分兩層：\n\nGPT-6.2 Cyber 只開放給「一小群審核過的 Daybreak Red 會員」，而且 存取頁 寫明就算已經是 Red 會員，也要再額外核准。部分客戶可以透過 Amazon Bedrock 使用。\n\n就算核准了也會擋： 工業控制、民生服務、選舉系統、關鍵基礎設施相關的高風險請求。\n\n帳號要求： 要有 SSO 等組織控管，API 要設 IP 白名單。\n\n風險等級： system card 把它在資安上評為最高的 Critical。\n\n跟 Google Gemini Titanium 有什麼不同？\n\n定位很像：Google 12 月 16 日發表的 Gemini Titanium ，也只給少數審核過的單位，例如關鍵基礎設施和政府。不同的是，OpenAI 同一天也放寬了幾個一般模型：通過申請的防守團隊，用 GPT-6 Astra 和 GPT-6.1 Sol 時，比較不會被拒答。\n\n同一天，No Priors 主持人 Sarah Guo 放出 黃仁勳專訪的片段 。黃仁勳說，公司 99% 的資安工作，應該交給開放、免費的模型。"
+}

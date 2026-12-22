@@ -1,0 +1,14 @@
+{
+  "id": "63f2805b7da44d04",
+  "title": "Gemini Helium 是什麼？跟 Opus 5.5 一樣聰明，成本只要三分之一",
+  "title_zh": "Gemini Helium 是什麼？跟 Opus 5.5 一樣聰明，成本只要三分之一",
+  "url": "https://www.aiposthub.com/gemini-helium-google-new-model-opus-5-5-third-cost",
+  "published_at": "2026-12-21T17:45:17+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "模型更新"
+  ],
+  "summary": "Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。免費用戶也拿得到嗎？比上一代強在哪？這篇整理誰能用、數字、價格和官方展示的用法。",
+  "content_zh": "Google 發表 Gemini Helium，第三方評測分數和 Claude Opus 5.5 一樣，跑一題成本約三分之一。免費用戶也拿得到嗎？比上一代強在哪？這篇整理誰能用、數字、價格和官方展示的用法。\n\nGoogle 台灣時間 12 月 19 日發表 Gemini Helium 。最多人轉的一句話來自第三方評測機構 Artificial Analysis：它的綜合分數跟 Claude Opus 5.5 一樣，但跑一題的成本大約只要三分之一。\n\n先講跟一般人最有關的： Gemini app 免費用戶也拿得到，但只有在系統判斷適合時，才會自動用 Helium 回答。 Google AI Pro 和 Ultra 訂閱者，app 裡的 Hydrogen 會直接換成 Helium。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nHelium 是 Gemini 系列裡主打「又快又省」的模型，用來處理大量、日常的工作。Google DeepMind 的 模型卡 寫，它是從 Gemini 4 Hydrogen 改良而來。\n\n上下文長度： 100 萬 token，大約可以一次讀進好幾本書。\n\nAPI 價格： 每百萬 token 輸入 1.5 美元、輸出 7.5 美元，跟 Hydrogen 一樣。\n\n以下是 Google 官方公告 列出的數字，對照的是上一代 Hydrogen：\n\n長文件那一項進步最多。官方也說，預設思考模式下輸出的 token 少了四成以上，寫程式時每一回合最多快兩倍。\n\n「跟 Opus 5.5 一樣聰明，成本三分之一」是真的嗎？\n\n分數是真的：Artificial Analysis 綜合指數，Helium 55 分，Claude Opus 5.5 也是 55 分。成本的部分，根據 OfficeChai 轉述 Artificial Analysis 的數字 ，Helium 跑一題約 3.8 美元，Opus 5.5 約 12 美元，大約三分之一。\n\n但同一份比較裡，OpenAI 的 GPT-6.2 Sol 拿 54 分，一題只要約 1.1 美元，比 Helium 還便宜。所以比較公平的說法是： Helium 是「便宜又夠強」那一群的新成員，不是唯一的便宜選擇。\n\n25 個分身一起抓 bug： 比較大的 Gemini Neon 負責規劃，派出 25 個 Helium 同時去測一款 3D 遊戲、回報問題。\n\n幫你填資料，最後交還給你： 從 Gmail 找出貓的看診紀錄、比較寵物保險方案，經你同意後在瀏覽器填好投保資料，最後一步交還給你自己按。\n\n第二個例子很值得注意。它跟我們這期一直在講的事一樣：讓 AI 準備好，最後送出那一下，留給人。\n\nGemini 4 Neon： 11 月發表的中階模型，比 Helium 強、也比較貴。"
+}
