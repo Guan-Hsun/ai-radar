@@ -112,6 +112,15 @@
       "enabled": true
     },
     {
+      "id": "aiposthub",
+      "name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "type": "rss",
+      "url": "https://www.aiposthub.com/rss/",
+      "weight": 34,
+      "enabled": true
+    },
+    {
       "id": "openai-news",
       "name": "OpenAI News",
       "category": "ai_industry",
@@ -127,7 +136,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "weight": 18,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "techcrunch-ai",
@@ -136,7 +145,7 @@
       "type": "rss",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "weight": 16,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "theverge-ai",
@@ -145,7 +154,7 @@
       "type": "rss",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "weight": 16,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "hackernews-ai",
@@ -154,7 +163,7 @@
       "type": "hn_algolia",
       "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=AI%20OR%20LLM%20OR%20Claude%20OR%20Gemini%20OR%20OpenAI&numericFilters=points>150&hitsPerPage=12",
       "weight": 15,
-      "enabled": true
+      "enabled": false
     }
   ],
   "tag_rules": [
