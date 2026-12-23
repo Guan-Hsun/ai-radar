@@ -1,5 +1,338 @@
 [
   {
+    "id": "039e875e65cd9b2e",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+    "published_at": "2026-12-23T05:42:23.670998+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 69,
+    "raw_summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+    "full_text": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+    "summary": "協調 Google 資料中心供應鏈中 100 多個資料來源需要確定性控制和嚴格治理。這篇文章介紹了我們如何透過 Spanner 建立統一的 Agent 開發套件和遠端 MCP 平台…",
+    "content_zh": "協調 Google 資料中心供應鏈中 100 多個資料來源需要確定性控制和嚴格治理。這篇文章介紹了我們如何在 Gemini 中透過 Spanner、BigQuery 和 Agent 搜尋建立統一的 Agent 開發套件和遠端 MCPQQ 平台，透過一個入口邊界 IAM 護欄和概念第一語意路由器為營運團隊和 IDEXXX004XQXX 服務。",
+    "highlights": [
+      "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent De…"
+    ],
+    "title_zh": "Google 如何使用 ADK 和 MCP 建立資料中心供應鏈 AI 平台"
+  },
+  {
+    "id": "19e5bf25f88546e5",
+    "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+    "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
+    "published_at": "2026-12-23T05:42:23.670909+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "google-developers-ai",
+    "source_name": "Google Developers Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 69,
+    "raw_summary": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.",
+    "full_text": "In this post, we walk through the end-to-end engineering journey for serving GLM-5.3-Flash (45 layers: 34 KDA linear-attention layers, 11 DSA full-attention layers, 42 MoE layers, plus multi-token prediction) on Ironwood TPU with SGLang-TorchTPU : from runtime kernel heuristics and XLA fusions, to prefill and decode topology choices, capacity-matched P/D ratios, and the unique challenges of scaling past a single prefill host.\n\nHeadline performance: Disaggregated P/D serving for GLM-5.3-Flash on Ironwood TPU reaches 45,481 tok/s/chip at 71.6 p90 interactivity on 1P2D (12 chips), outperforming colocated TP8/EP1 by +15% to +62% throughput per chip across the 80–230 interactivity range with identical accuracy.\n\nKernel and host optimizations: Replacing manual tuning with runtime heuristics—a 4-slot VMEM MoE ring kernel (1.8x–2.0x over gmm_v2), a cost-model-sized bounded page-table gather (4.3x faster on short context at 1M limit), and eliminating a 15–20 ms eager-op storm (−38% TTFT, +14% interactivity)—due to batch size change unlocked high utilization on both prefill and decode pools.\n\nOptimal single-host topologies: PP8 with async buffered P2P hand-off dominates single-host prefill (3x higher uncached ceiling than TP8/EP8), while TP8/EP1 + 8-way DCP dominates decode.\n\nP/D ratio and 2P scaling: Optimal P/D ratios follow a simple capacity-matching rule (1P ceiling / 1D throughput), while scaling past a single prefill host on 1M-context agentic workloads hits a ~20% cache-split tax that routing policy alone cannot close.\n\nAcross 1-hour steady-state benchmarks on a 1M-context agentic coding workload (~97% theoretical prefix cache hit rate, real speculative decoding), disaggregated serving on Ironwood TPU reaches 45,481 tok/s/chip at 71.6 p90 interactivity on 1P2D (12 chips) and outperforms co-located TP8/EP1 serving by +15% to +62% throughput per chip across the 80–230 interactivity range. All production configurations\n\nThe chart below summarizes all 11 evaluated 1-hour disaggregated operating points across our five topologies, labeled by layout and concurrency.\n\nGLM-5.3-Flash architecture\n\nBefore diving into kernels and topologies, it helps to map GLM-5.3-Flash's hybrid architecture directly to the serving bottlenecks we encountered on Ironwood TPU:\n\nSorry, your browser doesn't support playback for this video\n\nKernel optimizations: runtime heuristics and targeted XLA fusion\n\nManual kernel tuning does not scale when a single model spans multiple parallelism layouts, hybrid attention types, and variable speculative decode depths. Our first priority was replacing fragile hand-tuned parameters with runtime cost-model heuristics, then fusing the highest-leverage latency hotspots on both prefill and decode.\n\nRuntime heuristics that remove manual tuning\n\nFused MoE ring kernel with adaptive VMEM-budgeted ring depth\n\nUnder EP1, each decode step touches many distinct experts with only a few rows each; standard two-kernel grouped matmul (gmm_v2) round-trips intermediate routed rows through HBM between its gate_up and down projections. Our fused Pallas MoE ring kernel keeps 3 upcoming FP8 experts streaming asynchronously through a 4-slot VMEM DMA ring while computing the active expert once for only its routed rows and accumulating weighted outputs on chip—delivering a 1.8x to 2.0x speedup over gmm_v2 (454 to 240 us at 64 tokens; 623 to 330 us at 256 tokens) with bit-identical per-(token, expert) outputs. Because wider experts under higher EP consume more VMEM per slot, a runtime VMEM heuristic evaluates the exact tiled VMEM footprint at startup agains",
+    "summary": "本次技術深入探討使用 SGLang-TorchTPU 在 Ironwood TPU 上提供 GLM-5.3-Flash。我們詳細介紹了運行時內核啟發式、有針對性的 XLA 融合以及可實現高達 45k 的單主機預填/解碼拓撲選擇...",
+    "content_zh": "在這篇文章中，我們將介紹使用 SGLang-TorchTPU 在 Ironwood TPU 上提供 GLM-5.3-Flash（45 層：34 個 KDA 線性注意層、11 個 DSA 全注意層、42 個 MoE 層以及多 QX000XLA 預測端、42 個 MoE 層以及多 QX000XLA 階段融合，到預填充和解碼拓撲選擇、容量匹配的 P/D 比率以及超越單一偏好的獨特挑戰\n\n頭條效能：為 Ironwood TPU 上的 GLM-5.3-Flash 提供的分解 P/D 在 1P2D（12 個晶片）上以 71.6 p90 交互性達到 45,481 tok/s/chip，在 80-230 交互性達到 45,481 tok/s/chip，在 80-230 交互性範圍內並置，每個晶片的吞吐量+62%，且精度相同。\n\n核心與主機最佳化：以運行時啟發式方法取代手動調整 — 4 插槽 VMEM MoE 環形核心（比 gmm_v2 提高 1.8 倍到 2.0 倍）、成本模型大小的有界頁表收集（在 1M 限制的短上下文上速度急切提高 4.3 倍），並消除 15 15% 到風暴互動性）－由於大量大小的變化解鎖了預填和解碼池的高利用率。\n\n最佳單主機拓撲：具有非同步緩衝 P2P 切換的 PP8 在單主機預填充中占主導地位（未快取上限比 TP8/EP8 高 3 倍），而 TP8/EP1 + 8 路 DCP 在解碼中占主導地位。\n\nP/D 比率和 2P 擴展：最佳 P/D 比率遵循簡單的容量匹配規則（1P 上限 / 1D 吞吐量），而在 1M 上下文 Agentic 工作負載上擴展超過單個預填充主機時，會產生約 20% 的緩存分割稅，而單靠路由策略無法解決這一問題。\n\n在 1M 上下文 Agentic 編碼工作負載上的 1 小時穩態 Benchmarks 中（~97% 的理論前綴緩存命中率，真實推測解碼），Ironwood TPU 上的分類服務在 1P2D（12 個晶片）上以 71.6 p90 交互性地達到 1142D（12 個晶片）上以 71.6 p90 交互性地達到1/p /p，、8/p，、8/p，、84/p，、84/p TP8/EP1 服務在 80-230 交互範圍內，每個晶片的吞吐量提高了 15% 至 62%。所有生產配置\n\n下圖總結了我們五個拓撲中所有 11 個評估的 1 小時分類操作點，按佈局和並發性進行標記。\n\nGLM-5.3-快閃記憶體架構\n\n在深入研究核心和拓撲之前，它有助於將 GLM-5.3-Flash 的混合架構直接映射到我們在 Ironwood TPU 上遇到的服務瓶頸：\n\nSorry, your browser doesn't support playback for this video\n\n核心最佳化：運行時啟發式和有針對性的 XLA 融合\n\n當單一模型跨越多個平行佈局、混合注意力類型和可變推測解碼深度時，手動核心調整無法擴展。我們的首要任務是用運行時成本模型啟發法取代脆弱的手動調整參數，然後融合預填充和解碼上的最高槓桿延遲熱點。\n\n運行時啟發式消除了手動調整\n\n具有自適應 VMEM 預算環深度的融合 MoE 環內核\n\n在 EP1 下，每個解碼步驟都會涉及許多不同的專家，每個專家只有幾行；標準雙核心分組 matmul (gmm_v2) 在其 gateway_up 和 down 投影之間透過 HBM 往返中間路由行。我們的融合 Pallas MoE 環核心讓 3 個即將到來的 FP8 專家透過 4 槽 VMEM DMA 環異步串流傳輸，同時僅針對其路由行計算一次活動專家並累積 w",
+    "highlights": [
+      "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/d…"
+    ],
+    "title_zh": "混合 MoE 型號的分類服務：使用 SGLang-TorchTPU 在 Ironwood TPU 上擴展 GLM-5.3-Flash"
+  },
+  {
+    "id": "fcbd02882238bac9",
+    "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+    "published_at": "2026-12-23T03:30:13+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research Bitcoin News",
+    "full_text": "",
+    "summary": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research Bitcoin News",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research Bitcoin News"
+    ],
+    "title_zh": "Anthropic 的 Claude 透過量子研究點燃比特幣和 Zcash 反彈 - 比特幣新聞"
+  },
+  {
+    "id": "74dfb01fcec61866",
+    "title": "Claude Code Releases: v2.1.357",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "published_at": "2026-12-23T03:05:04+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n\n- Bug fixes and reliability improvements",
+    "full_text": "Sorry, something went wrong.\n\nThere was an error while loading. Please reload this page .\n\nBug fixes and reliability improvements",
+    "summary": "## 更改內容 - 錯誤修復和可靠性改進",
+    "content_zh": "抱歉，出了點問題。\n\n載入時出錯。請重新載入此頁面。\n\n錯誤修復和可靠性改進",
+    "highlights": [
+      "Bug fixes and reliability improvements"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.357"
+  },
+  {
+    "id": "6117f55a7faf56d7",
+    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade - Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5",
+    "published_at": "2026-12-22T21:07:24+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 89,
+    "raw_summary": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Bitcoin Magazine",
+    "full_text": "",
+    "summary": "Anthropic 的 Claude 發表評論審查比特幣擬議的量子密碼學升級 比特幣雜誌",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Bitcoin Magazine"
+    ],
+    "title_zh": "Anthropic 的 Claude 發表評論比特幣擬議的量子加密升級 - Bitcoin Magazine"
+  },
+  {
+    "id": "cfccc946b3426c67",
+    "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
+    "published_at": "2026-12-22T20:31:25+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 CNET",
+    "full_text": "",
+    "summary": "Anthropic 發布 Claude Opus 5.6 和 Claude Sonnet 5.6 CNET",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 CNET"
+    ],
+    "title_zh": "Anthropic 發佈 Claude Opus 5.6 和 Claude Sonnet 5.6 - CNET"
+  },
+  {
+    "id": "485b3725f878d0a2",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "published_at": "2026-12-22T19:00:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 70,
+    "raw_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "full_text": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\n\nEarlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.\n\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\n\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\n\n“ At Evercore, we believe financial services requires more than just powerful technology. It requires tools built around the way financial professionals work. We are working with OpenAI to help their models become a more natural extension of our teams, integrated into how we work and helping us deliver the best advice to our clients. ”\n\nStronger financial reasoning with GPT‑6.3 Astra\n\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance.\n\nWe evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.\n\nInternal investment banking eval\n\n“ Financial teams don’t need another place to look for information. They need a better way to turn it into analysis they can check and use. That’s what we want to solve with ChatGPT for Financial Services at BBVA. ”\n\nImproved financial search\n\nFinancial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs.",
+    "summary": "使用 GPT-6.3 Astra 探索用於金融服務的全新 ChatGPT：更強大的財務推理、改進的財務搜尋、公司篩選工具和擴展的財務資料。",
+    "content_zh": "更強大的財務推理和判斷、改進的財務搜尋和新工具可幫助財務專業人士更深入地評估更多機會。\n\n本月早些時候，我們發布了 GPT-6.3 Astra ⁠，它在財務推理和判斷方面帶來了重大改進。作為開發模型的一部分，我們還訓練它更有效地使用金融搜尋工具，幫助它在複雜的金融文件中找到和綜合資訊。\n\n今天，我們在這些進步的基礎上更新了金融服務 ChatGPT。公司篩選器和更精確的財務搜尋可協助投資者找到符合其投資標準的公司並了解推動其績效的因素。我們還添加了 LSEG 的共識估計和 Grata Intelligence 的私人公司資料。\n\n透過與 BBVA ⁠ 、 Evercore 、 Millennium ⁠ 、 Cantor Fitzgerald 和 a16z 等領先金融機構和投資公司的合作，我們知道，利用AI創造價值的最大挑戰之一是將前沿智慧應用於金融工作的細微差別。為了縮小這一差距，我們與金融專家密切合作，將他們的見解融入我們如何訓練模型、評估績效方面\n\n「在 Evercore，我們相信金融服務需要的不僅僅是強大的技術。它需要圍繞金融專業人士工作方式構建的工具。我們正在與 OpenAI 合作，幫助他們的模型成為我們團隊更自然的延伸，融入我們的工作方式，並幫助我們為客戶提供最佳建議。”\n\nGPT-6.3 Astra 提供更強大的財務推理\n\n財務分析通常需要超越公司報告的績效。例如，一家公司可能會報告兩位數的營收成長，其中大部分成長來自最近的收購。了解成長有多少來自基礎業務可以大幅改變分析師對公司的評估。 GPT-6.3 Astra 為這些問題帶來了更強的推理和判斷，幫助\n\n我們在 56 項內部投資銀行任務上評估了 GPT-6.3 Astra。每個模型都收到了完成任務所需的所有資訊，使我們能夠專注於其推理財務問題和進行判斷的能力。 GPT-6.3 Astra 平均得分為 50.9%，而 Claude Fable 5.2 的平均得分為 46.8%，每項任務的成本降低了約 70%。\n\n內部投資銀行評估\n\n“財務團隊不需要另一個地方來查找資訊。他們需要一種更好的方法將其轉化為可以檢查和使用的分析。這就是我們希望透過 BBVA 金融服務 ChatGPT 解決的問題。”\n\n改進的金融搜索\n\n金融研究通常需要尋找和連接分散在數百頁文件、財報電話會議記錄和投資者簡報中的資訊。一個腳註就可以大大改變分析師對公司財務狀況的理解。例如，一家公司的年度報告可能會顯示第二年到期的 8 億美元債務。隨後的季度備案文件中的註腳 c",
+    "highlights": [
+      "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    ],
+    "title_zh": "搭載 GPT-6.3 Astra 的全新 ChatGPT for Financial Services 更為智慧"
+  },
+  {
+    "id": "bb45041cbcc5558b",
+    "title": "Claude Code Releases: v2.1.356",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+    "published_at": "2026-12-22T18:45:18+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-code-releases",
+    "source_name": "Claude Code Releases",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 100,
+    "raw_summary": "## What's changed\n\n- Bug fixes and reliability improvements",
+    "full_text": "Sorry, something went wrong.\n\nThere was an error while loading. Please reload this page .\n\nBug fixes and reliability improvements",
+    "summary": "## 更改內容 - 錯誤修復和可靠性改進",
+    "content_zh": "抱歉，出了點問題。\n\n載入時出錯。請重新載入此頁面。\n\n錯誤修復和可靠性改進",
+    "highlights": [
+      "Bug fixes and reliability improvements"
+    ],
+    "title_zh": "Claude Code 版本：v2.1.356"
+  },
+  {
+    "id": "97907c0bf6815f28",
+    "title": "Anthropic SDK Releases: v2.25.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+    "published_at": "2026-12-22T18:33:11+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "anthropic-sdk-releases",
+    "source_name": "Anthropic SDK Releases",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 97,
+    "raw_summary": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts\n\nSend the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add BetaAutoResumeMiddleware * **streaming:** handle incomplete blocks and replayed output\n\nThe `content_block` of the beta `content_block_stop` event can now also be a `BetaIncompleteContentBlock`, which it is when a block was cut off with `resumption` enabled.\n\n* **threads:** resume a turn from its token\n\n### Bug Fixes\n\n* **client:** always send raw requests from the cloud platform clients * **client:** correct recent regressions in local file handling * **client:** hide the methods that a cloud platform lacks from its client * **tools:** continue a paused turn before a new tool runner sends tool changes or",
+    "full_text": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts\n\nSend the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add BetaAutoResumeMiddleware * **streaming:** handle incomplete blocks and replayed output\n\nThe `content_block` of the beta `content_block_stop` event can now also be a `BetaIncompleteContentBlock`, which it is when a block was cut off with `resumption` enabled.\n\n* **threads:** resume a turn from its token\n\n### Bug Fixes\n\n* **client:** always send raw requests from the cloud platform clients * **client:** correct recent regressions in local file handling * **client:** hide the methods that a cloud platform lacks from its client * **tools:** continue a paused turn before a new tool runner sends tool changes or a compaction * **vertex:** send raw requests for `/v1/` paths to the right URL\n\n### Chores\n\n* **docs:** describe how analytics reports round date ranges\n\n### Documentation\n\n* **api:** describe who can set Workspace safeguards_storage to none * **api:** say when analytics reports withhold a former member's email address * **examples:** use Claude Opus 5.6 and Sonnet 5.6",
+    "summary": "### 功能 * **API:** 將 schema_enforcement_failed 新增至 beta stop_details 類型 * **API:** 新增對 Claude 標籤包憑證和網域的支援 * **API:** 新增對建立標籤和重新命名包憑證和網域的支援 * **API:** 新增對建立標籤和重新命名包",
+    "content_zh": "* **API:** 將 schema_enforcement_failed 新增至 beta stop_details 類型 * **API:** 新增對 Claude 標籤包憑證和網域的支援 * **API:** 新增對建立和重新命名伺服器\n\n發送“resuming-2026-10-08”測試版並啟用“resume”以繼續在限制處停止的回應。 `server_timeout_minutes` 設定伺服器處理請求的時間。在測試版類型中，「stop_details」現在是一個聯合，因此在讀取拒絕欄位之前檢查其類型。\n\n* **中間件：** 新增 BetaAutoResumeMiddleware * **串流：** 處理不完整的區塊和重播輸出\n\n測試版“content_block_stop”事件的“content_block”現在也可以是“BetaIncompleteContentBlock”，也就是在啟用「復原」的情況下切割區塊時的情況。\n\n* **線程：** 從 Token 恢復轉動\n\n* **客戶端：** 始終從雲平台客戶端發送原始請求 * **客戶端：** 糾正本地文件處理中最近的回歸 * **客戶端：** 隱藏雲平台在客戶端中缺少的方法 * **工具：** 在新工具運行程序發送工具更改或壓縮之前繼續暫停的轉向 * **頂點：** 將“/v1/”路徑的原始請求發送到正確的 URL\n\n* **文件：** 描述分析報告如何舍入日期範圍\n\n### 文件\n\n* **API：** 描述誰可以將 Workspaceguards_storage 設定為 none * **API：** 說明分析報告何時保留前成員的電子郵件地址 * **範例：** 使用 Claude Opus 5.6 和 Sonnet 5.6",
+    "highlights": [
+      "api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and ren…",
+      "Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. …",
+      "middleware:** add BetaAutoResumeMiddleware * **streaming:** handle incomplete blocks and replayed output"
+    ],
+    "title_zh": "Anthropic SDK 版本：v2.25.0"
+  },
+  {
+    "id": "3ab05d3470cf9726",
+    "title": "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta - Unite.AI",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb2ZYOUVBQm9pTUtBZ1dnZ2xZOTN1V3gwdjZoOWdpbXNzUlpJNFAyc3dMcG9UTTVlSVFqb1Q3TTFwSVFMN1dBN0dOMWJrZWVQcVZXSC1wZ0FHR18zZmFhQldzQU85SUFtVDl0QnR0bHFaRDhHSW02WUM0bnFWd1VzenREcFNROVcxVEtB?oc=5",
+    "published_at": "2026-12-22T15:20:05+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新",
+      "重大發布"
+    ],
+    "score": 91,
+    "raw_summary": "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta Unite.AI",
+    "full_text": "",
+    "summary": "Anthropic 在 Beta Unite.AI 中為 Claude 應用程式新增跨專案訊息傳遞",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta Unite.AI"
+    ],
+    "title_zh": "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta - Unite.AI"
+  },
+  {
+    "id": "9e81ac19572c5a6c",
+    "title": "Claude Opus 5.6 and GPT-Ada: OpenAI and Anthropic Launch Four AI Models in One Day - Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aYTlvamk1REctWmFKczlCUDNWSDZVMEs0czZ1OHZlWlNjT2VPU25Wa05mOVhQdjB4NENn?oc=5",
+    "published_at": "2026-12-22T12:46:36+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Claude Opus 5.6 and GPT-Ada: OpenAI and Anthropic Launch Four AI Models in One Day Howl.link",
+    "full_text": "",
+    "summary": "Claude Opus 5.6 and GPT-Ada: OpenAI and Anthropic Launch Four AI Models in One Day Howl.link",
+    "content_zh": "",
+    "highlights": [
+      "Claude Opus 5.6 and GPT-Ada: OpenAI and Anthropic Launch Four AI Models in One Day Howl.link"
+    ],
+    "title_zh": "Claude Opus 5.6 和 GPT-Ada：OpenAI 和 Anthropic 一天推出四個 AI 模型 - Howl.link"
+  },
+  {
+    "id": "c42962966a11c129",
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+    "published_at": "2026-12-22T12:01:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News",
+    "full_text": "",
+    "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities The Hacker News"
+    ],
+    "title_zh": "Anthropic和OpenAI推出具有更強網路進攻能力的新AI模型 - 駭客新聞"
+  },
+  {
+    "id": "bcb138e2775990be",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "published_at": "2026-12-22T12:00:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 64,
+    "raw_summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "full_text": "Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.\n\nToday, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\n\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\n\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\n\nHow aligned are the model checkpoints used in the workload?\n\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\n\nCan we monitor the model during the workload to detect undesired behavior?\n\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.\n\nRolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review.\n\nIn this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case ⁠ (opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run.\n\nSafety cases as part of everyday research workloads\n\nResearchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case.\n\nReviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off.\n\nIn response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence.",
+    "summary": "OpenAI 使用安全案例來決定何時開始或暫停訓練運行。我們解釋團隊如何評估一致性、遏制和監控。",
+    "content_zh": "自 Hugging Face 事件以來，我們開始要求新的研究工作負載提供安全案例。安全案例幫助我們建立信心，相信我們的調整、監控和安全保障措施可以管理訓練和部署期間引入新功能的風險。\n\n如今，OpenAI 涉及推理的每項研究工作都必須經過批准的安全案例才能運作。 Control Room 是一個追蹤我們研究基礎架構中模型工作負載的中央系統，它會自動執行此要求。\n\n我們並不是第一個提出安全案例作為在高風險工作負載中建立信心的核心機制的人。其他安全關鍵產業的工程組織也使用相同的方法。雖然我們仍在不斷發展支撐安全案例的保障措施背後的科學，以及我們的模型能力發展，但我們相信該機製本身提供了一種結構化的方式來建立信任\n\n在 OpenAI，研究人員和審查人員使用安全案例來測試他們的假設，並就開始訓練運行或為模型提供新工具之前所需的保障措施達成一致。基於我們在 9 月推出的方法，每個安全案例現在都回答三個問題：\n\n工作負載中使用的模型檢查點的對齊程度如何？\n\n我們是否有效地保護工作負載的邊界，以限制模型的流出以進行遏制？\n\n我們可以在工作負載期間監控模型以檢測不良行為嗎？\n\n工作負載所有者透過紅隊活動、評估和其他盡職調查的證據來支援他們的安全案例。每個案例均由研究和安全主管以及其他治理機構根據需要進行審查，例如我們的內部安全諮詢小組 (SAG) 以及 OpenAI 基金會董事會的安全和安保委員會 (SSC)。\n\n推出安全案例對我們的研究速度造成了巨大的損失。在早期，研究人員有時必須等待多個安全案例才能獲得批准才能進行單一實驗。隨著我們收集到更多關於我們的保障措施效果如何的證據，我們已經能夠對哪些實驗需要額外審查做出更準確的判斷。\n\n在這篇文章中，我們分享瞭如何將安全案例付諸實踐的最新資訊以及迄今為止所學到的知識。我們還為最近的一次前沿訓練發布了一份經過編輯的安全案例 ⁠（在新視窗中開啟），展示了團隊在訓練開始前進行的更改以及我們如何提前確定什麼會觸發跑步停止。\n\n安全案例作為日常研究工作的一部分\n\n提出新的擬議工作量的研究人員首先檢查現有的安全案例是否涵蓋了擬議的工作。如果它超出了現有案例的範圍，研究人員需要批准修改或新案例。\n\n審查可能涉及安全、研究和安全領導，並可以幫助確定團隊在繼續前進之前必須解決的差距。對於前沿運行，SAG 會檢查證據並就是否繼續進行向領導層提供建議。 SSC 也在啟動前審查了前沿 RL 運作的案例。\n\n作為回饋過程的一部分，為了回應審查者對建議安全案例的回饋，團隊擴大了一致性評估，修補了漏洞，加強了運行模型的系統的安全性，並縮小了超出證據範圍的主張。",
+    "highlights": [
+      "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    ],
+    "title_zh": "OpenAI 安全性案例方法的更新"
+  },
+  {
+    "id": "4b9b24212b983b4c",
+    "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide - The Decoder",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1lrU2ZoTDltbHFCUUp5dENOcUJzWXFoTHZhSGZtNkgyZGdOVHlKNWxIU0VLcEZ2TVozU280MFBVR0hUNDZpb2ZIQldzT0dwSHVKVlNPNUZKVVVzSWpjNUpZbWUybWpVcVVVcmVnTWczdlViTl9pM0lPdUJKZGFNSjZMNU11ZnhOaG5vMHZjQmJuQQ?oc=5",
+    "published_at": "2026-12-22T11:47:55+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 85,
+    "raw_summary": "How to prompt Claude Opus 5.6 according to Anthropic's new guide The Decoder",
+    "full_text": "",
+    "summary": "如何根據Anthropic的新指南解碼Prompt Claude Opus 5.6",
+    "content_zh": "",
+    "highlights": [
+      "How to prompt Claude Opus 5.6 according to Anthropic's new guide The Decoder"
+    ],
+    "title_zh": "如何根據 Anthropic 的新指南 - 解碼器來 Prompt Claude Opus 5.6"
+  },
+  {
     "id": "d5c868885dc14c02",
     "title": "Using decision models with A2UI",
     "url": "https://developers.googleblog.com/using-decision-models-with-a2ui",
@@ -203,6 +536,28 @@
     "title_zh": "在因生物武器風險而推遲後，Anthropic 推出 2 個新的 Claude AI 車型 - Anadolu Ajansı"
   },
   {
+    "id": "f0d10c2831494cc6",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 28,
+    "raw_summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "full_text": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy.\n\nToronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.\n\n“Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.”\n\n—George Osborne, Head of OpenAI for Countries\n\n“OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.”\n\n—Sonia Sennik, CEO of Creative Destruction Lab\n\n“We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.”\n\n—Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade\n\nOpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.\n\nThe office opening also builds on our partnership with Creative Destruction Lab ⁠ (opens in a new window) , which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses\n\nWe also partner with Village Media ⁠ (opens in a new window) , a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.\n\nWe’re hiring in Toronto. Explore opportunities to join our team on our careers page ⁠ .\n\nGlobal Affairs Dec 9, 2026",
+    "summary": "OpenAI 在多倫多開設辦事處並在當地招募。了解加拿大公司如何使用AI來管理庫存和審查財務文件。",
+    "content_zh": "我們很高興宣佈在多倫多設立新辦事處，加深我們對加拿大及其經濟的承諾。\n\n多倫多傑出的人才和充滿活力的技術社群使其成為 OpenAI 自然成長的地方。我們的擴張將為加拿大人創造新的機會，為我們確保通用AI造福全人類的使命做出貢獻。\n\n「加拿大是當今的首選地之一。它擁有傑出的人才，並且在全球舞台上發揮人工智能領導作用的悠久歷史。我們很高興能夠大幅發展我們在多倫多的團隊，創造新的就業機會，並為加拿大人在國內發展人工智能職業提供更多機會。OpenAI 對我們在加拿大技術和商業界的現有合作夥伴關係以及我們與政府的對話感到自豪\n\n—George Osborne，OpenAI 國家/地區負責人\n\n“OpenAI 將其國際辦事處從倫敦擴展到新加坡，現在又擴展到多倫多，這認識到了多倫多作為人工智能研究和創新中心的全球重要性。將 OpenAI 的網絡引入多倫多將為加拿大人才在人工智能前沿工作創造新的機會。”\n\n——索尼婭·森尼克，創意破壞實驗室首席執行官\n\n「我們很高興看到 OpenAI 在加拿大拓展業務，在多倫多設立新辦事處，創造高薪就業機會，並鞏固安大略省作為全球創新中心的地位。擁有超過 26,000 家科技和AI公司，僱用了 45 萬名員工，OpenAI 的投資是對安大略省充滿活力的科技和AI生態系統投票下的決定性生態系統。\n\n—Vic Fedeli，安大略省經濟發展、創造就業和貿易部長\n\nOpenAI 在加拿大的業務持續成長，該國現已躋身 API 開發商全球十大市場之列。 Loblaw ⁠（在新視窗中開啟）使用我們的模型建立了 Robin，這是一款AI助手，可以幫助商店經理發現問題，例如產品放在後面的房間而不是商店貨架上。畢馬威加拿大 ⁠（在新視窗中開啟）已向 3,000 多名員工推出 ChatGPT Enterprise，並且\n\n該辦事處的開設也建立在我們與 Creative Destruction Lab ⁠（在新視窗中開啟）的合作夥伴關係的基礎上，該實驗室讓其全球網路的創始人能夠獲得 OpenAI 積分和技術專業知識，以幫助發展和發展他們的業務\n\n我們也與加拿大當地新聞網 Village Media ⁠（在新視窗中開啟）合作，讓可信賴的當地資訊更容易找到並支援 Open Door 等工具，該工具旨在幫助人們與食品援助、住房和醫療保健等當地服務建立聯繫。\n\n我們正在多倫多招募。在我們的職業頁面上探索加入我們團隊的機會 ⁠ 。\n\n全球事務 2026 年 12 月 9 日",
+    "highlights": [
+      "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+    ],
+    "title_zh": "在加拿大開設 OpenAI 辦事處"
+  },
+  {
     "id": "4335d16efee482ae",
     "title": "Piloting a speed limit on AI self-improvement - Anthropic",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
@@ -398,7 +753,7 @@
     "highlights": [
       "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic"
     ],
-    "title_zh": "介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic"
+    "title_zh": "隆重介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic"
   },
   {
     "id": "d4a2b41f9cc650cc",
@@ -443,6 +798,29 @@
       "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here 9to5Mac"
     ],
     "title_zh": "Anthropic 升級 Claude，推出新的 Opus 5.6 和 Sonnet 5.6 型號，詳細資訊請參閱此處 - 9to5Mac"
+  },
+  {
+    "id": "6f17c3603faf253b",
+    "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+    "published_at": "2026-12-21T19:39:43+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
+    "full_text": "",
+    "summary": "Anthropic推出Claude 5.6型號，保障更嚴格 路透社",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic launches Claude 5.6 models with tighter safeguards Reuters"
+    ],
+    "title_zh": "Anthropic推出Claude 5.6型號，保障更嚴格 - 路透社"
   },
   {
     "id": "1609549fe24c1d29",
@@ -600,7 +978,7 @@
     "highlights": [
       "Claude Opus 5.6 and Sonnet 5.6 Launch With Anthropic AI Limits ClashReport"
     ],
-    "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 發布，帶有 Anthropic AI 限制 - ClashReport"
+    "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 推出，並附有 Anthropic AI 限制 - ClashReport"
   },
   {
     "id": "f7726d2fd813424d",
@@ -1200,6 +1578,28 @@
     ],
     "title_zh": "Instinct 是第一個獲得亞馬遜清單的 AI Agent",
     "content_zh": "Instinct 與亞馬遜建立了合作夥伴關係，允許其 AI Agent 在產品推薦中包含亞馬遜清單。這使得 Instinct 成為第一個提供亞馬遜批准的購物整合的第三方個人AI助手，此前亞馬遜阻止了其他 Agents 在其平台上購物，包括 Meta 的 Muse。這是《本能》的重大成就，[…]"
+  },
+  {
+    "id": "ccf90c22e60b0a2d",
+    "title": "Bringing real-time security oversight to AI agents - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5",
+    "published_at": "2026-12-21T08:00:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 61,
+    "raw_summary": "Bringing real-time security oversight to AI agents Google DeepMind",
+    "full_text": "",
+    "summary": "為 AI Agents Google DeepMind 帶來即時安全監督",
+    "content_zh": "",
+    "highlights": [
+      "Bringing real-time security oversight to AI agents Google DeepMind"
+    ],
+    "title_zh": "為 AI Agents 帶來即時安全監督 - Google DeepMind"
   },
   {
     "id": "446ffdd3202a17c5",
@@ -4406,6 +4806,28 @@
     "title_zh": "Google AI Studio：發布更多內容、查看您的資料、追蹤使用情況"
   },
   {
+    "id": "2c587014ec18b20c",
+    "title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents - Google DeepMind",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00R1JjUW9kTjdya2FBWE5VeXRsYU9Fa0U5dUFXRXdueUJzYUMwQUo3eURsU2tRbHBMSDgySWJuSDFOSEE2SXZnUExheE9STlp3S1h5OHhUR1ZLQnN1UmtGY2dFQVBxWEI0VjZHbGV3RG8?oc=5",
+    "published_at": "2026-12-16T08:00:00+00:00",
+    "fetched_at": "2026-12-23T05:42:22.508616+00:00",
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind Blog",
+    "category": "google_ai_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 61,
+    "raw_summary": "A stateful neuro-symbolic security oversight agent for autonomous coding agents Google DeepMind",
+    "full_text": "",
+    "summary": "A stateful neuro-symbolic security oversight agent for autonomous coding agents Google DeepMind",
+    "content_zh": "",
+    "highlights": [
+      "A stateful neuro-symbolic security oversight agent for autonomous coding agents Google DeepMind"
+    ],
+    "title_zh": "用於自主編碼的狀態神經符號安全監督 Agent Agents - Google DeepMind"
+  },
+  {
     "id": "3afa85ae2baba90a",
     "title": "Anthropic Adds Broadcast Mode to Claude Desktop to Mask API Keys and Emails During Screen Sharing - finance.biggo.com",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82V0FDZzFyektiR2ZGeWNTZ2h2RWM3MTdsaUhJRll5VXJDczBzRS1NWUFJN0tvWGFXdHMwenBYSldWY2dtS0ttblg5NExRZVRFWUFLTVBMRGg3aXIyRmVmQWFvVG9zV1QxZkplNlpOZE1ucmdQMEE?oc=5",
@@ -4489,7 +4911,7 @@
       "Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853",
       "chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854"
     ],
-    "title_zh": "Gemini CLI 發佈：發布 v0.76.0-nightly.20261216.g92fd5619b"
+    "title_zh": "Gemini CLI Releases: Release v0.76.0-nightly.20261216.g92fd5619b"
   },
   {
     "id": "b9e09e746230010f",
@@ -4830,7 +5252,7 @@
       "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
       "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting"
     ],
-    "title_zh": "Claude Code 版本：v2.1.348"
+    "title_zh": "Claude Code Releases: v2.1.348"
   },
   {
     "id": "a107087618c69c6e",
@@ -5688,7 +6110,7 @@
     "highlights": [
       "Physical AI Anthropic"
     ],
-    "title_zh": "實體AI - Anthropic"
+    "title_zh": "物理AI - Anthropic"
   },
   {
     "id": "6ae923bb2a943de6",
@@ -6221,7 +6643,7 @@
     "highlights": [
       "Claude Pro vs ChatGPT Plus: $200 vs $240 a Year shattered.io"
     ],
-    "title_zh": "Claude Pro 與 ChatGPT Plus：每年 200 美元 vs 240 美元 - shattered.io"
+    "title_zh": "Claude Pro 與 ChatGPT Plus：每年 $200 與 $240 - shattered.io"
   },
   {
     "id": "062ab09e0119b326",
@@ -6678,7 +7100,7 @@
       "fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722",
       "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750"
     ],
-    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261212.g2ecf9dce4"
+    "title_zh": "Gemini CLI 版本：v0.75.0-nightly.20261212.g2ecf9dce4 版"
   },
   {
     "id": "491ca8157d3b3263",
@@ -6830,7 +7252,7 @@
       "Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
       "Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
     ],
-    "title_zh": "Claude Code 版本：v2.1.346"
+    "title_zh": "Claude Code Releases: v2.1.346"
   },
   {
     "id": "c530ccf1893932c2",
@@ -7248,7 +7670,7 @@
       "fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712",
       "fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737"
     ],
-    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261211.g3b93d2ada"
+    "title_zh": "Gemini CLI Releases: Release v0.75.0-nightly.20261211.g3b93d2ada"
   },
   {
     "id": "b3cba180a81f7dd0",
@@ -7431,7 +7853,7 @@
       "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
       "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`"
     ],
-    "title_zh": "Claude Code 版本：v2.1.345"
+    "title_zh": "Claude Code Releases: v2.1.345"
   },
   {
     "id": "9d5126d864ba81b8",
@@ -16406,406 +16828,5 @@
       "Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested"
     ],
     "title_zh": "Claude Code 版本：v2.1.331"
-  },
-  {
-    "id": "b0689cf87ab570a4",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "published_at": "2026-11-23T21:20:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "category": "ai_industry",
-    "tags": [
-      "新增功能",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 60,
-    "raw_summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "summary": "OpenAI 和 Cisco 推出了 Shirudo，一個 Linux 開源運行時。它可以幫助團隊在推出補丁時保護正在運行的系統。",
-    "highlights": [
-      "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-    ],
-    "title_zh": "OpenAI與思科推出Shirudo"
-  },
-  {
-    "id": "eb8d6c92b28dd998",
-    "title": "Anthropic SDK Releases: v2.13.0",
-    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-    "published_at": "2026-11-23T18:34:26+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "anthropic-sdk-releases",
-    "source_name": "Anthropic SDK Releases",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 83,
-    "raw_summary": "### Features\n* **api:** add an error code to Message Batches creation\n* **api:** add External Storage to the Admin API beta\n* **api:** add webhook events for external storage failure and recovery\n### Bug Fixes\n* **client:** build the right class for tool results with unknown values\n### Chores\n* **api:** mark Claude Opus 4.5 as deprecated (end-of-life January 22, 2027)\n* **client:** read deprecated models from generated data and stop warning on retired ones\n* **docs:** clarify when plugin archive downloads are recorded and who gave a share\n* **docs:** correct organization-type notes in usage and cost reports\n* **docs:** describe the user profile endpoints and link to the guide\n* **docs:** use realistic example values in more request bodies\n### Documentation\n* **api:** shorten the human_review description",
-    "summary": "### 功能 * **API:** 在訊息批次建立中新增錯誤程式碼 * **API:** 將外部儲存體新增至管理 API beta * **API:** 新增用於外部儲存故障和復原的 Webhook 事件 ### 錯誤修復 客戶端：****",
-    "highlights": [
-      "api:** add an error code to Message Batches creation",
-      "api:** add External Storage to the Admin API beta",
-      "api:** add webhook events for external storage failure and recovery"
-    ],
-    "title_zh": "Anthropic SDK 版本：v2.13.0"
-  },
-  {
-    "id": "693bf69619e918b9",
-    "title": "Finding faster quantum algorithms with agents and formal verification - Google DeepMind",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHgtLVdkZ2RMbU9jQTdrTS1ZeVpJaTBSTERLM2RObThRYmRtQW9kNW8ycUxLX3ozSXJDcTM5cHdsMjNYME5hWmM4anJUREVMMG9ndzQwdlVWVS1DdVhHcnZqclBQUDNoNmtmeEYwbWxqdlB0ZkpVMWVXUnpEb0oxcHJFUTd2bzcwd1phVWtPRzRiSEFmWFdNNzBsSmNYWVlX?oc=5",
-    "published_at": "2026-11-23T17:00:25+00:00",
-    "fetched_at": "2026-11-28T08:12:29.025392+00:00",
-    "source_id": "google-deepmind",
-    "source_name": "Google DeepMind Blog",
-    "category": "google_ai_pro",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 61,
-    "raw_summary": "Finding faster quantum algorithms with agents and formal verification Google DeepMind",
-    "summary": "使用 Agents 和形式驗證 Google DeepMind 尋找更快的量子演算法",
-    "highlights": [
-      "Finding faster quantum algorithms with agents and formal verification Google DeepMind"
-    ],
-    "title_zh": "使用 Agents 和形式驗證尋找更快的量子演算法 - Google DeepMind"
-  },
-  {
-    "id": "4f5fe20de68e9dfd",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-    "published_at": "2026-11-23T17:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-blog-ai",
-    "source_name": "Google Blog (AI)",
-    "category": "google_ai_pro",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 57,
-    "raw_summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-    "summary": "Google 搜尋欄，文字為“個人情報”，周圍環繞著 Google 錢包、Google 雲端硬碟、GMail、Google 相簿、Google 日曆和 Google G 標誌圖標",
-    "highlights": [
-      "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons"
-    ],
-    "title_zh": "更適合您的 Google 搜尋"
-  },
-  {
-    "id": "a5d5e5e53bed0872",
-    "title": "Google Meet on the web now supports sending 1080p video for all users, enabled by default",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/google-meet-on-web-now-supports-sending-1080p-video-for-all-users-enabled-by-default.html",
-    "published_at": "2026-11-23T16:16:33.518000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "開發工具"
-    ],
-    "score": 69,
-    "raw_summary": "We’re expanding 1080p Full HD video sending in Google Meet on the web (previously limited to select paid editions) to all users. It is now enabled by default on computers with a 1080p camera and sufficient compute and bandwidth.\nMeet transmits 1080p only when a participant's video tile is large enough to display it, and automatically scales resolution down when CPU or bandwidth is constrained.\nGetting started\nAdmins: The default video quality can be configured at the OU or group level in the Admin console, and existing bandwidth-limit settings remain applied. Visit the Help Center to learn more about configuring default video quality .\nEnd users: 1080p will be ON by default under Auto on eligible computers (unless restricted by your admin) and can be changed anytime in Settings > Video. Visit the Help Center to learn more about improving your video and audio experience .\nRollout pace\nRapid Release and Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) started on November 11, 2026\nAvailability\nAvailable to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts.\nResources\nGoogle Works",
-    "summary": "我們正在將網路版 Google Meet 中的 1080p 全高清影片發送範圍擴展到所有使用者（之前僅限於部分付費版本）。現在，在具有 1080p 攝影機以及足夠的計算和頻寬的電腦上預設啟用它。見面…",
-    "highlights": [
-      "We’re expanding 1080p Full HD video sending in Google Meet on the web (previously limited to select paid editions) to all users. It is now enabled by default on computers with a 10…",
-      "Meet transmits 1080p only when a participant's video tile is large enough to display it, and automatically scales resolution down when CPU or bandwidth is constrained.",
-      "Getting started"
-    ],
-    "title_zh": "網頁版 Google Meet 現在支援向所有使用者發送 1080p 影片，預設為啟用"
-  },
-  {
-    "id": "3ac1e7e1b5b2bf37",
-    "title": "Make messages in Google Chat from apps and agents easier to read with tables and headings",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/make-messages-in-google-chat-from-apps-and-agents-easier-to-read-with-tables-and-headings.html",
-    "published_at": "2026-11-23T14:53:48.742000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 81,
-    "raw_summary": "Agents and apps in Google Chat can now send messages formatted with tables and headings. Tables make it easy to compare options, share status trackers, and present data in rows and columns. Headings provide a way to separate long messages, like summaries, reports, and plans, into clear, scannable sections.\nDevelopers can add both through the Google Chat API using standard Markdown. Headings support three levels (#, ##, and ###). Text in tables and headings can use formatting like bold, italics, links, and emoji.\nEveryone in the conversation will see tables and headings when an app or agent sends them. On the web, tables appear in the message, and you can scroll to see wider tables. On Android and iOS, tap \"Show table\" to see the full table. Support for viewing tables directly in the message on Android and iOS will follow.\nTables and headings can't be created in the Chat message compose box.\nGetting started\nAdmins: There is no admin control for this feature.\nEnd users: There is no end user setting for this feature.\nDevelopers: Chat apps can send tables and headings using standard Markdown syntax through the Google Chat API. Visit the Google Chat API documentation to learn more .\nRol",
-    "summary": "Agents 和 Google Chat 中的應用程式現在可以發送採用表格和標題格式化的訊息。透過表格可以輕鬆比較選項、共享狀態追蹤器以及以行和列的形式呈現資料。標題提供了一種分隔長訊息的方法，...",
-    "highlights": [
-      "Agents and apps in Google Chat can now send messages formatted with tables and headings. Tables make it easy to compare options, share status trackers, and present data in rows and…",
-      "Developers can add both through the Google Chat API using standard Markdown. Headings support three levels (#, ##, and ###). Text in tables and headings can use formatting like bol…",
-      "Everyone in the conversation will see tables and headings when an app or agent sends them. On the web, tables appear in the message, and you can scroll to see wider tables. On Andr…"
-    ],
-    "title_zh": "透過表格和標題，使來自應用程式和 Agents 的 Google Chat 中的訊息更易於閱讀"
-  },
-  {
-    "id": "1259b534687dd8b3",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "published_at": "2026-11-23T08:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "category": "ai_industry",
-    "tags": [
-      "模型更新",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 60,
-    "raw_summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "summary": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 為其 AI 支援 Agents 配備工具和程序，並使用 GPT-6 Luna 進行對話。",
-    "highlights": [
-      "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-    ],
-    "title_zh": "Richpanel 幫助公司在 30 天內自動化實現 50% 的支援"
-  },
-  {
-    "id": "10878202550bbbf9",
-    "title": "Connected intelligence for in-house legal",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "published_at": "2026-11-23T08:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "category": "ai_industry",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 34,
-    "raw_summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-    "summary": "觀看 OpenAI 的 Stacey Wang 和 Craig Bruney、LECG 的 Mary O’Carroll 和 Cooley 的 Richard Segal 探索AI如何幫助內部法律團隊連接業務環境、建立可重複使用的工作流程並從外部顧問那裡獲得更多收益。",
-    "highlights": [
-      "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusabl…"
-    ],
-    "title_zh": "內部法律的互聯智能"
-  },
-  {
-    "id": "59ae3c27052dbd64",
-    "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261123.geecccfcd5",
-    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
-    "published_at": "2026-11-23T01:21:53+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "gemini-cli-releases",
-    "source_name": "Gemini CLI Releases",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 85,
-    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5",
-    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.",
-    "highlights": [
-      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5"
-    ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261123.geecccfcd5"
-  },
-  {
-    "id": "00d52199bef25f9e",
-    "title": "How to build and maintain an agentic evaluation",
-    "url": "https://huggingface.co/blog/agentic-evals",
-    "published_at": "2026-11-23T00:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "category": "ai_industry",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 26,
-    "raw_summary": "",
-    "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
-    "highlights": [],
-    "title_zh": "如何建置和維護 Agentic 評估"
-  },
-  {
-    "id": "7dba2c3590057215",
-    "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261122.geecccfcd5",
-    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5",
-    "published_at": "2026-11-22T01:20:22+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "gemini-cli-releases",
-    "source_name": "Gemini CLI Releases",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 85,
-    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5",
-    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.2026112185。",
-    "highlights": [
-      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5"
-    ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261122.geecccfcd5"
-  },
-  {
-    "id": "1a10f1676d46fc01",
-    "title": "Perplexity and Intelligence",
-    "url": "https://openai.com/index/perplexity-and-intelligence",
-    "published_at": "2026-11-22T00:00:00+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "category": "ai_industry",
-    "tags": [
-      "模型更新",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 60,
-    "raw_summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "summary": "Perplexity 如何衡量AI模型的進展，以及為什麼它可以幫助開發人員建立評估新興功能的共享方法。",
-    "highlights": [
-      "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
-    ],
-    "title_zh": "Perplexity與智能"
-  },
-  {
-    "id": "0f2b9bd047af65bd",
-    "title": "Gemini CLI Releases: Release v0.71.0-nightly.20261121.geecccfcd5",
-    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261121.geecccfcd5",
-    "published_at": "2026-11-21T01:19:21+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "gemini-cli-releases",
-    "source_name": "Gemini CLI Releases",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 85,
-    "raw_summary": "## What's Changed\n* fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376\n* fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261120.gd4cb1713f...v0.71.0-nightly.20261121.geecccfcd5",
-    "summary": "## 更改內容 * 修復（CLI）：使用波浪號和反斜杠擴展 Windows 主相對路徑，由 @urielefrenvirtusa 在 https://GitHub.com/google-Gemini/Gemini-CLI.com/google-Gemini/Gemini-CLI/pull/3005XQ/Gemini-CLI/pull/303Q19035357000535725535353353353353353年（QQ3）…",
-    "highlights": [
-      "fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376",
-      "fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389",
-      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261120.gd4cb1713f...v0.71.0-nightly.20261121.geecccfcd5"
-    ],
-    "title_zh": "Gemini CLI 發布：發布 v0.71.0-nightly.20261121.geecccfcd5"
-  },
-  {
-    "id": "fdc4cffb6fa79465",
-    "title": "Claude Code Releases: v2.1.330",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-    "published_at": "2026-11-20T22:32:56+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "claude-code-releases",
-    "source_name": "Claude Code Releases",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 100,
-    "raw_summary": "## What's changed\n- Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway\n- Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in `/config`\n- Added `CLAUDE_CODE_FULL_SIGN_IN_LINK=1` to print the full sign-in link, if the short one shows an error or a script reads values from it\n- Self-hosted runner: Added `--start-dir` / `SELF_HOSTED_RUNNER_START_DIR` to have Claude start its work in a folder of a repository, while settings and hooks load as without it\n- Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can't be fetched because its repository isn't one of the session's\n- Self-hosted runner: Added a notice when Anthropic-managed git refuses a plugin's own repository, naming the plugin and what to do\n- Added `commandPrinted` to `claude plugin install --json` results, true when the plugin's install command wrote to stderr, and `commandFailed` when it exited with an error, was kille",
-    "summary": "## 更改內容 - 新增了對 Anthropic 企業管理控制台中管理的組織的登入：在「Claude 驗證登入」之後，Claude Code 應用組織的設定並使用其雲端提供者或網關 - 新增了畫架，內建...",
-    "highlights": [
-      "Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provid…",
-      "Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic cha…",
-      "Added `CLAUDE_CODE_FULL_SIGN_IN_LINK=1` to print the full sign-in link, if the short one shows an error or a script reads values from it"
-    ],
-    "title_zh": "Claude Code 版本：v2.1.330"
-  },
-  {
-    "id": "967f5a7ae5dbb8c1",
-    "title": "Google Workspace Weekly Recap - November 20, 2026",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
-    "published_at": "2026-11-20T21:21:00.382000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 71,
-    "raw_summary": "Schedule meetings with a default 5-minute buffer in Google Calendar\nBack-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings. | Learn more\nEasily customize and extend Google Workspace with Gemini in Apps Script\nNow, with the Gemini side panel in Apps Script generally available, anyone across your organization can easily create, customize, and troubleshoot scripts using plain language with no coding experience required. | Learn more\nReview edits across Microsoft Word and Google Docs without converting files\nGoogle Docs makes it easy to work across file formats, letting you view and edit Microsoft Office files directly in Docs without converting them. Now, we’re making cross-platform collaboration even easier by adding Microsoft Word (.docx) support to the Compare documents tool. | Learn more\nMore detail for Google Classroom log events in the Admin console\nGoogle Classroom log events now include two additional fields, Actor application name and User device ID, as new columns in both the audit and investigation tool and the",
-    "summary": "在 Google 日曆中安排會議，預設有 5 分鐘緩衝時間 連續召開的會議會讓您一天中沒有休息時間。為了幫助您建立短暫的休息時間，我們將 Google 日曆中的「快速會議」設定擴展到…",
-    "highlights": [
-      "Schedule meetings with a default 5-minute buffer in Google Calendar",
-      "Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-c…",
-      "Easily customize and extend Google Workspace with Gemini in Apps Script"
-    ],
-    "title_zh": "Google Workspace 每週回顧 - 2026 年 11 月 20 日"
-  },
-  {
-    "id": "6c4c77e456de9d63",
-    "title": "Expanded Google Vault support for external spaces and group conversations in Google Chat",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/expanded-google-vault-support-for-external-spaces-and-group-conversations-in-Google-Chat.html",
-    "published_at": "2026-11-20T19:17:44.967000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "新增功能"
-    ],
-    "score": 63,
-    "raw_summary": "To give organizations more consistent visibility and help support their compliance requirements, we’re expanding Google Vault support in Google Chat. Starting mid-February 2027, Vault admins can retain, hold, search, and export messages from external spaces and group direct messages that include Workspace users from their organization. This brings these conversations to parity with how external 1:1 direct messages work today. There is no change to conversations with history off, as they are not available in Vault.\nPreviously, only the organization that created an external space or group direct message could retain a copy of its messages using Vault. Now, every organization with a member in the conversation keeps its own copy:\nRetention and holds: Your Vault retention rules and legal holds preserve your organization’s copy of messages and attachments.\nSearch and export: You can search and export your organization’s copy in Vault. Search results for a user reflect what your organization holds, not what that user saw. Results can include previous versions of messages or deleted messages from before the user joined, if another of your users was a member at the time.\nCoverage period: Yo",
-    "summary": "為了給組織更一致的可見性並協助支援其合規性要求，我們正在 Google Chat 中擴展 Google 保險箱支援。從 2027 年 2 月中旬開始，Vault 管理員可以保留、保留、搜尋和匯出訊息…",
-    "highlights": [
-      "To give organizations more consistent visibility and help support their compliance requirements, we’re expanding Google Vault support in Google Chat. Starting mid-February 2027, Va…",
-      "Previously, only the organization that created an external space or group direct message could retain a copy of its messages using Vault. Now, every organization with a member in t…",
-      "Retention and holds: Your Vault retention rules and legal holds preserve your organization’s copy of messages and attachments."
-    ],
-    "title_zh": "擴展了 Google Chat 中對外部空間和群組對話的 Google 保險箱支援"
-  },
-  {
-    "id": "82844525a2c5dca3",
-    "title": "Google Vids now lets you reuse your media in video generation",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
-    "published_at": "2026-11-20T17:59:59.965000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "模型更新",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 83,
-    "raw_summary": "When generating videos with Gemini Omni in Google Vids , your media is now stored in a new “Assets” section, letting you easily reuse media for future video generations within the same project.\nThe Assets section supports a variety of multimedia formats across images, videos, and audio, and is integrated directly into the AI video generation experience for quick access.\nPick from recent assets to use as ingredients for video generation Getting started\nAdmins: There is no admin control for this feature.\nEnd users: This feature will be available by default. There is no end user setting for this feature. Visit the Help Center to learn more about how to store & reuse media files in Google Vids .\nRollout pace\nRapid Release domains: Gradual rollout (up to 15 days for feature visibility) starting on Tuesday, November 17, 2026\nScheduled Release domains: Full rollout (1–3 days for feature visibility) starting on Wednesday, December 2, 2026\nAvailability\nBusiness: Business Starter, Standard, and Plus\nEnterprise: Enterprise Starter, Standard, and Plus\nEducation: Education Standard, Fundamentals, Plus\nConsumer: Users with personal Google accounts; Google AI Pro and Ultra\nOther Editions: Essenti",
-    "summary": "在 Google Vids 中使用 Gemini Omni 產生影片時，您的媒體現在儲存在新的「資產」部分中，讓您可以輕鬆地在同一專案中重複使用媒體以用於未來的影片生成。資產部分支援各種...",
-    "highlights": [
-      "When generating videos with Gemini Omni in Google Vids , your media is now stored in a new “Assets” section, letting you easily reuse media for future video generations within the …",
-      "The Assets section supports a variety of multimedia formats across images, videos, and audio, and is integrated directly into the AI video generation experience for quick access.",
-      "Pick from recent assets to use as ingredients for video generation Getting started"
-    ],
-    "title_zh": "Google Vids 現在允許您在影片生成中重複使用媒體"
-  },
-  {
-    "id": "f65539fda624b626",
-    "title": "Now available in beta: Collaborate in real-time on client-side encrypted (CSE) Google Docs",
-    "url": "http://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
-    "published_at": "2026-11-20T17:11:09.802000+00:00",
-    "fetched_at": "2026-11-28T08:11:56.614559+00:00",
-    "source_id": "google-workspace-updates",
-    "source_name": "Google Workspace Updates",
-    "category": "google_ai_pro",
-    "tags": [
-      "新增功能",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 83,
-    "raw_summary": "Client-side encryption (CSE) provides organizations control over access to their confidential data, with encryption that makes data indecipherable to unauthorized third-parties, including Google, and encryption keys that remain under the sole control of the customer.\nOrganizations no longer have to choose between the highest level of privacy and real-time collaboration. Previously, working in client-side encrypted Google Docs meant editing one user at a time. For the first time, teams can write, edit, and comment together, live, just as they would in any other Google Doc—while their content stays encrypted with keys only they control.\nEligible Google Workspace admins can sign up for the real-time collaboration beta program today, and choose to enroll their test or production domains.\nMultiple users simultaneously editing and commenting in a client-side encrypted Doc Getting started\nAdmins: This feature is available in beta to eligible customers across test and production domains. To request access, complete the real-time collaboration for CSE Docs beta registration form with your domain information. This form also outlines beta compliance details to help guide your domain selection",
-    "summary": "客戶端加密 (CSE) 使組織能夠控制對其機密資料的訪問，加密使未經授權的第三方（包括 Google）無法解密資料，並且加密金鑰仍保留在...",
-    "highlights": [
-      "Client-side encryption (CSE) provides organizations control over access to their confidential data, with encryption that makes data indecipherable to unauthorized third-parties, in…",
-      "Organizations no longer have to choose between the highest level of privacy and real-time collaboration. Previously, working in client-side encrypted Google Docs meant editing one …",
-      "Eligible Google Workspace admins can sign up for the real-time collaboration beta program today, and choose to enroll their test or production domains."
-    ],
-    "title_zh": "現已推出測試版：在使用者端加密 (CSE) Google 文件上即時協作"
   }
 ]

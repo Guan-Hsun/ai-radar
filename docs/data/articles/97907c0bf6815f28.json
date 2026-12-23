@@ -1,0 +1,17 @@
+{
+  "id": "97907c0bf6815f28",
+  "title": "Anthropic SDK Releases: v2.25.0",
+  "title_zh": "Anthropic SDK 版本：v2.25.0",
+  "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+  "published_at": "2026-12-22T18:33:11+00:00",
+  "source_name": "Anthropic SDK Releases",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "### 功能 * **API:** 將 schema_enforcement_failed 新增至 beta stop_details 類型 * **API:** 新增對 Claude 標籤包憑證和網域的支援 * **API:** 新增對建立標籤和重新命名包憑證和網域的支援 * **API:** 新增對建立標籤和重新命名包",
+  "content_zh": "* **API:** 將 schema_enforcement_failed 新增至 beta stop_details 類型 * **API:** 新增對 Claude 標籤包憑證和網域的支援 * **API:** 新增對建立和重新命名伺服器\n\n發送“resuming-2026-10-08”測試版並啟用“resume”以繼續在限制處停止的回應。 `server_timeout_minutes` 設定伺服器處理請求的時間。在測試版類型中，「stop_details」現在是一個聯合，因此在讀取拒絕欄位之前檢查其類型。\n\n* **中間件：** 新增 BetaAutoResumeMiddleware * **串流：** 處理不完整的區塊和重播輸出\n\n測試版“content_block_stop”事件的“content_block”現在也可以是“BetaIncompleteContentBlock”，也就是在啟用「復原」的情況下切割區塊時的情況。\n\n* **線程：** 從 Token 恢復轉動\n\n* **客戶端：** 始終從雲平台客戶端發送原始請求 * **客戶端：** 糾正本地文件處理中最近的回歸 * **客戶端：** 隱藏雲平台在客戶端中缺少的方法 * **工具：** 在新工具運行程序發送工具更改或壓縮之前繼續暫停的轉向 * **頂點：** 將“/v1/”路徑的原始請求發送到正確的 URL\n\n* **文件：** 描述分析報告如何舍入日期範圍\n\n### 文件\n\n* **API：** 描述誰可以將 Workspaceguards_storage 設定為 none * **API：** 說明分析報告何時保留前成員的電子郵件地址 * **範例：** 使用 Claude Opus 5.6 和 Sonnet 5.6"
+}

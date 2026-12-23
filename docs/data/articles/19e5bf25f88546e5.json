@@ -1,0 +1,15 @@
+{
+  "id": "19e5bf25f88546e5",
+  "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+  "title_zh": "混合 MoE 型號的分類服務：使用 SGLang-TorchTPU 在 Ironwood TPU 上擴展 GLM-5.3-Flash",
+  "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
+  "published_at": "2026-12-23T05:42:23.670909+00:00",
+  "source_name": "Google Developers Blog",
+  "category": "google_ai_pro",
+  "tags": [
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "本次技術深入探討使用 SGLang-TorchTPU 在 Ironwood TPU 上提供 GLM-5.3-Flash。我們詳細介紹了運行時內核啟發式、有針對性的 XLA 融合以及可實現高達 45k 的單主機預填/解碼拓撲選擇...",
+  "content_zh": "在這篇文章中，我們將介紹使用 SGLang-TorchTPU 在 Ironwood TPU 上提供 GLM-5.3-Flash（45 層：34 個 KDA 線性注意層、11 個 DSA 全注意層、42 個 MoE 層以及多 QX000XLA 預測端、42 個 MoE 層以及多 QX000XLA 階段融合，到預填充和解碼拓撲選擇、容量匹配的 P/D 比率以及超越單一偏好的獨特挑戰\n\n頭條效能：為 Ironwood TPU 上的 GLM-5.3-Flash 提供的分解 P/D 在 1P2D（12 個晶片）上以 71.6 p90 交互性達到 45,481 tok/s/chip，在 80-230 交互性達到 45,481 tok/s/chip，在 80-230 交互性範圍內並置，每個晶片的吞吐量+62%，且精度相同。\n\n核心與主機最佳化：以運行時啟發式方法取代手動調整 — 4 插槽 VMEM MoE 環形核心（比 gmm_v2 提高 1.8 倍到 2.0 倍）、成本模型大小的有界頁表收集（在 1M 限制的短上下文上速度急切提高 4.3 倍），並消除 15 15% 到風暴互動性）－由於大量大小的變化解鎖了預填和解碼池的高利用率。\n\n最佳單主機拓撲：具有非同步緩衝 P2P 切換的 PP8 在單主機預填充中占主導地位（未快取上限比 TP8/EP8 高 3 倍），而 TP8/EP1 + 8 路 DCP 在解碼中占主導地位。\n\nP/D 比率和 2P 擴展：最佳 P/D 比率遵循簡單的容量匹配規則（1P 上限 / 1D 吞吐量），而在 1M 上下文 Agentic 工作負載上擴展超過單個預填充主機時，會產生約 20% 的緩存分割稅，而單靠路由策略無法解決這一問題。\n\n在 1M 上下文 Agentic 編碼工作負載上的 1 小時穩態 Benchmarks 中（~97% 的理論前綴緩存命中率，真實推測解碼），Ironwood TPU 上的分類服務在 1P2D（12 個晶片）上以 71.6 p90 交互性地達到 1142D（12 個晶片）上以 71.6 p90 交互性地達到1/p /p，、8/p，、8/p，、84/p，、84/p TP8/EP1 服務在 80-230 交互範圍內，每個晶片的吞吐量提高了 15% 至 62%。所有生產配置\n\n下圖總結了我們五個拓撲中所有 11 個評估的 1 小時分類操作點，按佈局和並發性進行標記。\n\nGLM-5.3-快閃記憶體架構\n\n在深入研究核心和拓撲之前，它有助於將 GLM-5.3-Flash 的混合架構直接映射到我們在 Ironwood TPU 上遇到的服務瓶頸：\n\nSorry, your browser doesn't support playback for this video\n\n核心最佳化：運行時啟發式和有針對性的 XLA 融合\n\n當單一模型跨越多個平行佈局、混合注意力類型和可變推測解碼深度時，手動核心調整無法擴展。我們的首要任務是用運行時成本模型啟發法取代脆弱的手動調整參數，然後融合預填充和解碼上的最高槓桿延遲熱點。\n\n運行時啟發式消除了手動調整\n\n具有自適應 VMEM 預算環深度的融合 MoE 環內核\n\n在 EP1 下，每個解碼步驟都會涉及許多不同的專家，每個專家只有幾行；標準雙核心分組 matmul (gmm_v2) 在其 gateway_up 和 down 投影之間透過 HBM 往返中間路由行。我們的融合 Pallas MoE 環核心讓 3 個即將到來的 FP8 專家透過 4 槽 VMEM DMA 環異步串流傳輸，同時僅針對其路由行計算一次活動專家並累積 w"
+}

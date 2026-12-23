@@ -1,0 +1,15 @@
+{
+  "id": "039e875e65cd9b2e",
+  "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+  "title_zh": "Google 如何使用 ADK 和 MCP 建立資料中心供應鏈 AI 平台",
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+  "published_at": "2026-12-23T05:42:23.670998+00:00",
+  "source_name": "Google Developers Blog",
+  "category": "google_ai_pro",
+  "tags": [
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "協調 Google 資料中心供應鏈中 100 多個資料來源需要確定性控制和嚴格治理。這篇文章介紹了我們如何透過 Spanner 建立統一的 Agent 開發套件和遠端 MCP 平台…",
+  "content_zh": "協調 Google 資料中心供應鏈中 100 多個資料來源需要確定性控制和嚴格治理。這篇文章介紹了我們如何在 Gemini 中透過 Spanner、BigQuery 和 Agent 搜尋建立統一的 Agent 開發套件和遠端 MCPQQ 平台，透過一個入口邊界 IAM 護欄和概念第一語意路由器為營運團隊和 IDEXXX004XQXX 服務。"
+}
