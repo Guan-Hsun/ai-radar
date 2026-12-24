@@ -1,0 +1,14 @@
+{
+  "id": "d244cead8e3a45f8",
+  "title": "Zoom 接上 WordPress 預約與 WooCommerce AI 客服：免費網站之外，還要付什麼？",
+  "title_zh": "Zoom 接上 WordPress 預約與 WooCommerce AI 客服：免費網站之外，還要付什麼？",
+  "url": "https://www.aiposthub.com/zoom-wordpress-scheduler-woocommerce-ai-customer-support-guide",
+  "published_at": "2026-12-23T07:57:07+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "開發工具"
+  ],
+  "summary": "顧客在網站找到服務，下一步卻要另外傳訊息問時段，或等店家查訂單。對同時做諮詢和網路商店的小團隊，這些來回常比多放一個漂亮首頁更花時間。 Zoom 十二月十七日宣布與 Automattic 的兩項整合：在 WordPress.com 網站內預約，以及讓 WooCommerce 商店接上 Zoom Virtual Agent。前者安排可預訂時間，後者用商店資料回答客服問題。 兩條流程可以放在同一個網站，卻不是同一項免費功能。WordPress.com…",
+  "content_zh": "顧客在網站找到服務，下一步卻要另外傳訊息問時段，或等店家查訂單。對同時做諮詢和網路商店的小團隊，這些來回常比多放一個漂亮首頁更花時間。\n\nZoom 十二月十七日宣布與 Automattic 的兩項整合：在 WordPress.com 網站內預約，以及讓 WooCommerce 商店接上 Zoom Virtual Agent。前者安排可預訂時間，後者用商店資料回答客服問題。\n\n兩條流程可以放在同一個網站，卻不是同一項免費功能。WordPress.com 的網站和預約區塊可免費開始，背後的 Zoom Scheduler 仍需要自己的帳號、預約頁與相應付費資格。\n\n這次整合公告也不能讀成所有 WordPress 網站都能照同一套操作。官方預約指南明確針對 WordPress.com，不適用自架 WordPress.org。既有預約區塊這次與商店客服一起，接進同一條顧客流程。\n\n對台灣顧問、課程與服務型商家，我會先確認訪客能看到正確會議類型與時段，再評估是否需要商店客服。若最常見的是退款爭議或個案判斷，能回答政策不代表可以代替人決定退款。\n\n以下依兩家官方公告與操作說明整理，沒有建立網站、串接商店或提交預約。先拆清兩種整合，再確認自己要用哪一段。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nZoom 與 WordPress 這次整合什麼，預約和 AI 客服怎麼分？\n\n預約區塊把時段選擇留在網站內，Virtual Agent 則從商店脈絡回答問題，兩者處理不同的顧客需求。把它們放在一起，可以減少顧客切換入口，卻還是需要分別設定服務。\n\n一條安排見面，另一條處理商店問題\n\nZoom 官方公告 把這次合作分成兩項：WordPress.com 的 Zoom Scheduler 區塊，以及 Zoom App Marketplace 上的 WooCommerce 連接應用。\n\n前者讓訪客在網站頁面內選日期與時間，不必先跳去另一個預約頁。對顧問、教練或接案者，網站也能同時交代服務對象、內容與價格，讓顧客知道自己在約什麼。\n\n後者則使用 WooCommerce 商店資料回答問題。WooCommerce 是 WordPress 生態中的電商系統，Virtual Agent 可以根據商品與訂單脈絡處理客服，不是把所有提問都導向一份固定常見問答。\n\n例如顧客想約諮詢，應看到合適的預約類型。若他問已買商品的出貨狀態，則需要另一條有權限查訂單的流程。兩種需求都從網站開始，並不表示背後是同一個帳號或同一種資料。\n\n顧客端串起來，店家端仍有不同責任\n\nZoom 舉例描述，商家可以在 WordPress.com 建站、用 WooCommerce 開店，再加入預約與客服。這是供應商提出的使用情境，不是所有店家已驗證能省下相同工時的統計。"
+}

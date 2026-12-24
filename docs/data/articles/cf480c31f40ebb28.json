@@ -1,0 +1,17 @@
+{
+  "id": "cf480c31f40ebb28",
+  "title": "Claude Code Releases: v2.1.358",
+  "title_zh": "Claude Code 版本：v2.1.358",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "published_at": "2026-12-24T03:55:01+00:00",
+  "source_name": "Claude Code Releases",
+  "category": "claude_pro",
+  "tags": [
+    "功能變更",
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "## 更改內容 - Windows：改進了自動模式，以檢查 Git Bash 中未寫出目標的 `rm`，例如 `cd out && rm -rf *`，而不是詢問或拒絕",
+  "content_zh": "## 發生了什麼變化\n\n- Windows：改進了自動模式，以檢查 Git Bash 中未寫出目標的“rm”，例如“cd out && rm -rf *”，而不是詢問或拒絕"
+}
