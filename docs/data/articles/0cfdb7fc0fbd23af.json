@@ -1,0 +1,16 @@
+{
+  "id": "0cfdb7fc0fbd23af",
+  "title": "Claude Artifacts 開放相機與麥克風：免費版也能用，3 組提示詞範例與隱私未解問題",
+  "title_zh": "Claude Artifacts 開放相機與麥克風：免費版也能用，3 組提示詞範例與隱私未解問題",
+  "url": "https://www.aiposthub.com/claude-artifacts-camera-microphone-20261224",
+  "published_at": "2026-12-25T04:08:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "功能變更",
+    "模型更新",
+    "重大發布"
+  ],
+  "summary": "揉麵團揉到一半，計時器響了，兩隻手都是麵粉，只好用手肘去按手機。如果有一個計時器聽到拍手就會停，這個小麻煩就不存在。以前要做出這種東西得會寫程式，現在可以打開 Claude，用一段話請它試做，因為 Claude Artifacts 開始能使用你電腦的相機和麥克風。 Anthropic 的開發者帳號 ClaudeDevs 在美國時間 12 月 22 日公布這項功能，舉的用途有三種：跟著你的動作反應、回應你的聲音、隨音樂變化…",
+  "content_zh": "揉麵團揉到一半，計時器響了，兩隻手都是麵粉，只好用手肘去按手機。如果有一個計時器聽到拍手就會停，這個小麻煩就不存在。以前要做出這種東西得會寫程式，現在可以打開 Claude，用一段話請它試做，因為 Claude Artifacts 開始能使用你電腦的相機和麥克風。\n\nAnthropic 的開發者帳號 ClaudeDevs 在美國時間 12 月 22 日公布這項功能，舉的用途有三種：跟著你的動作反應、回應你的聲音、隨音樂變化。所有方案都能用，包含免費版，平台是網頁版和桌面版；企業版 Enterprise 則要由組織選擇開啟。台灣在 Anthropic 的支援地區內，貼文沒有另外列出地區限制。\n\n相機和麥克風牽涉的東西比一般小工具敏感。每個 artifact 使用之前都會先詢問，不過到 12 月 24 日為止，公開的官方依據只有這則貼文，說明中心和更新紀錄都還沒有解釋影像與聲音怎麼處理。所以除了三組可以拿去試的提示詞，怎麼授權、怎麼收回，也要一起弄懂。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n先弄懂 Artifacts 是什麼，以及這次多了什麼\n\nArtifact 是 Claude 替你做出來、可以單獨打開使用的成品，可能是一份文件、一張圖表，也可能是能操作的小工具。它會在對話旁邊的視窗打開，你用文字說要改哪裡，Claude 就更新內容。做過的東西會存在 claude.ai/artifacts，之後可以再打開。\n\n過去這些小工具主要靠點擊、打字、上傳檔案和你連接的 App 取得內容。加上相機和麥克風之後，它可以「看到」鏡頭前的動作、「聽到」環境裡的聲音，互動方式就從點擊擴大到揮手、拍手和播放音樂。官方貼文附了示範影片，看過一次會比較容易想像能做什麼。\n\nYou can now use your camera and microphone in artifacts!\n\nBuild apps that follow your movement, respond to your voice, react to music, and more.\n\nEach artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise).\n\n— ClaudeDevs (@ClaudeDevs) December 22, 2026\n\nClaudeDevs 示範 artifact 使用相機與麥克風（來源：Anthropic 官方） 項目 官方目前的說法 還沒說明的部分 方案 所有方案，Enterprise 需選擇開啟 Enterprise 的開關位置 平台 網頁版、桌面版 手機 App 是否支援 授權 每個 artifact 先詢問 授權會保留多久 影像與聲音 可跟著動作、聲音與音樂反應 在哪裡處理、是否保存 分享 一般 artifact 可用連結分享 使用相機的作品有沒有額外限制 右欄都是截至 12 月 24 日查不到官方文件的項目，會直接影響你適合拿它做什麼。自己在家玩的小遊戲影響不大，要拿到教室、診所或門市使用，就得等官方補上說明，或先請懂技術的同事檢查。\n\n開始之前：三項設定與第一次授權\n\n官方還沒有這項功能的操作教學，下面的順序是依 artifact、Chrome 與 macOS 的既有說明整理，實際畫面可能略有不同：\n\n用電腦打開 claude.ai 或 Claude 桌面版並登入。\n\n到 Settings > Capabilities，確認「Cloud code execution and file creation」已開啟，新版設定畫面的名稱是「Create and edit files」。沒有開啟的話，無法在對話中建立或修改 artifact。"
+}

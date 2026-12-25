@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T13:45:19.647717+08:00",
+  "generated_at": "2026-12-25T13:35:45.423762+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-24-4405a0b1f314816788c5f9d979602ed1)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-25-4415a0b1f31481a590e0c5bf913ecba6)",
   "stats": {
     "total": 800,
     "google_ai_pro": 157,
-    "claude_pro": 232,
-    "ai_industry": 411
+    "claude_pro": 234,
+    "ai_industry": 409
   },
   "sources": [
     {
@@ -99,6 +99,14 @@
     }
   ],
   "reports": [
+    {
+      "id": "daily-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "title": "📡 AI 更新日報 — 2026-12-25",
+      "filename": "2026-12-25.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-25\"\ndate: 2026-12-25\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-25\n\n> 更新時間：2026-12-25 13:35 (UTC+8)｜🔵 Google AI Pro：**1** 則｜🟠 Claude Pro：**10** 則｜🌐 AI 圈重大資訊：**11** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [Antigravity 手機 App 上線：免費帳號也能派雲端代理，預設免確認的 Turbo 先改掉](https://www.aiposthub.com/google-antigravity-mobile-app-free-remote-agents-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 07:38 ｜ **重要度**：85/100 ｜ `新增功能` `功能變更`\n- **摘要**：捷運上想到一個小工具的點子，過去能做的只有記進備忘錄，等回家開電腦再說。Google 在 12 月 21 日推出 Antigravity 手機 App，現在可以直接在手機上把需求打進去，讓代理在雲端寫程式、跑測試，下車時再回來看結果。 Antigravity 是 Google 的 AI 代理開發平台，代理指的是會自己拆步驟、執行指令、修改檔案的 AI。先前在手機上得開瀏覽器用網頁版操作，雲端代理也只給付費用戶。這次有了 Android 與 iOS 原生…\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude 小工具更新：iPhone 鎖定畫面、控制中心、動作按鈕都能放，步驟與隱私設定一次看](https://www.aiposthub.com/claude-lock-screen-widgets-control-center-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:32 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `重大發布`\n- **摘要**：想記下今天喝了第幾杯水，得先解鎖手機、滑到有小工具的那一頁，再點一下。這種只需要一秒的動作，常常因為多了兩個步驟就被放棄。12 月下旬的 Claude 小工具更新，處理的正是這段距離：iPhone 使用者現在可以把自己做的小工具放上鎖定畫面，或從控制中心、動作按鈕直接執行它的主要動作。 Claude 官方帳號在美國時間 12 月 23 日公告了三項新增內容，其中鎖定畫面與控制項在更新紀錄裡的日期是 12 月 21 日。除了鎖定畫面、控制中心與動作按鈕，還可以請 Claude…\n\n### [Claude Code 版本：v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-24 11:55 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Claude Code Releases: v2.1.358\n- **摘要**：## 更改內容 - Windows：改進了自動模式，以檢查 Git Bash 中未寫出目標的 `rm`，例如 `cd out && rm -rf *`，而不是詢問或拒絕\n\n### [Claude Artifacts 開放相機與麥克風：免費版也能用，3 組提示詞範例與隱私未解問題](https://www.aiposthub.com/claude-artifacts-camera-microphone-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:08 ｜ **重要度**：97/100 ｜ `功能變更` `模型更新` `重大發布`\n- **摘要**：揉麵團揉到一半，計時器響了，兩隻手都是麵粉，只好用手肘去按手機。如果有一個計時器聽到拍手就會停，這個小麻煩就不存在。以前要做出這種東西得會寫程式，現在可以打開 Claude，用一段話請它試做，因為 Claude Artifacts 開始能使用你電腦的相機和麥克風。 Anthropic 的開發者帳號 ClaudeDevs 在美國時間 12 月 22 日公布這項功能，舉的用途有三種：跟著你的動作反應、回應你的聲音、隨音樂變化…\n\n### [ChatGPT Go 與 Plus 與 Claude Pro：$8 與 $20 與 $20 - shattered.io](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3VsOXhCYkY5X0VacnpYQ3NqdjVTLVNKVlJRSGQtRGx0VDdTZl9BaW8tdWZJSGVEcEZDcldWVExfQll1ZDc3OHM5dVkxc29wSjZ2UzJ3bGdmNkRabVF4c1FpUEg3bjZSX0NiTkZRNzYzYnF6aVFfUWNkeGVTdnZhMHE0cW5rQ3F1ZXc?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-24 13:13 ｜ **重要度**：77/100 ｜ `模型更新` `重大發布`\n- **原文標題**：ChatGPT Go vs Plus vs Claude Pro: $8 vs $20 vs $20 - shattered.io\n- **摘要**：ChatGPT Go vs Plus vs Claude Pro：8 美元 vs 20 美元 vs 20 美元 shattered.io\n\n### [7,700 萬行 Lean 數學證明怎麼驗？Anthropic 量子拓撲資料庫，先防 AI 偷改題目](https://www.aiposthub.com/anthropic-quantum-topology-lean-library-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:40 ｜ **重要度**：73/100 ｜ `模型更新`\n- **摘要**：出題老師用鉛筆寫考卷，再把橡皮擦發給學生。學生只要把題目改簡單一點，就能拿滿分。數學家 David Jordan 用這個比喻，說明讓 AI 自己寫數學證明最容易出的事：證明每一步都正確，題目卻被悄悄換掉了。 12 月 23 日，Anthropic 刊出他的客座文章，同時公開一個量子拓撲的 Lean 資料庫。量子拓撲是用量子物理的工具，研究繩結、辮子與空間形狀的數學；Lean 則是一種程式語言，能讓電腦逐步檢查證明有沒有漏洞。資料庫收錄 421 個重點結果、24,957…\n\n### [Claude 發布後，Anthropic 股價創下歷史新高 - 福布斯澳大利亞](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RNVFZFWEZkTkU2WVNzY2QtXzY3bzF0UG1XR1VCemxiMWxjMm1KNGhMRGlOOV9SS3hGTF9kcnVtQU1GOWd3dXpwSTNNaXBEZjhBbmJVdDdydmxJRzFLMFR2RUg4LVI2YkZCY2poQ2Z6am9GNTdva3QtSHdoZ3dIX2VQMWsyRlc4aXo5ZzZtWGhHdw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-25 06:02 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：Anthropic shares hit an all-time high after Claude release - Forbes Australia\n- **摘要**：Claude 發表《富比士》澳洲版後，Anthropic 股價創下歷史新高\n\n### [Anthropic 火箭在看漲報道和 Claude 發布中創下歷史新高 - 福布斯](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-25 01:50 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes\n- **摘要**：Anthropic 火箭隊在看漲報導和 Claude 發布《福布斯》的背景下創下歷史新高\n\n### [Anthropic AI 代理誰在管？861 次模擬攻擊：15% 遭攔截，僅 2% 送到真人面前](https://www.aiposthub.com/anthropic-ai-agents-metr-oversight-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 07:46 ｜ **重要度**：61/100 ｜ `產業動態`\n- **摘要**：一位研究員隨機抽出五則 AI 代理之間的訊息，想弄懂它們在談什麼。即使有 AI 協助、也已經熟悉這套系統好幾週，每一則仍要花大約 15 分鐘。而在 Anthropic 內部，這種訊息每天有數百萬則。 這個場景來自獨立評估機構 METR 在 12 月 22 日公布的兩份報告。METR 是專門評估前沿模型的非營利組織，Anthropic 給了它的研究員接近員工的權限，讓他們進到公司內部查看代理怎麼工作、監控系統擋不擋得住問題。 報告描繪的 Anthropic AI…\n\n### [Claude Opus 5.6：Benchmarks、價格和被封鎖的內容 - Fello AI](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-25 09:09 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI\n- **摘要**：Claude Opus 5.6：Benchmarks、價格以及被封鎖的內容 Fello AI\n\n### [鮑里斯·切爾尼 (Boris Cherny) 表示AI編碼正在進入「軟體奇點」 - ClashReport](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjdjOUZhSFFtVXdCR3VZaUJXTW1TTGlGdzAxOXl2YU1qQVg0WWFsNGV4alFBTTJOMmpQNG5DT3dYLWRWdDlKX2RjLU1tZkpDTlBsS0QtUlNYVlB4Q0dRWTdfR0l5SndDVzFsNmozalZ6ZlNWTS1OUjkxbXBRVk9kR3FQUjhTUzBPbUJnbTJ0ZnQ3UVc2cDd6X2NYeXdwaVNXSzROV0JqdUR6dllPRWlKenM5OW1yY2xoZnN3RDVRTmc1ZHhmZWc?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-25 04:59 ｜ **重要度**：47/100 ｜ `產業動態`\n- **原文標題**：Boris Cherny Says AI Coding Is Entering the ‘Software Singularity’ - ClashReport\n- **摘要**：鮑里斯·切爾尼 (Boris Cherny) 表示AI編碼正在進入「軟體奇點」 ClashReport\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [UseAgent 怎麼用？開源 Devin 替代方案讓 AI 代理各有一台電腦，費用、權限與自架門檻](https://www.aiposthub.com/useagent-open-source-devin-alternative-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 08:02 ｜ **重要度**：70/100 ｜ `新增功能` `模型更新` `開發工具`\n- **摘要**：讓 AI 代理在自己的筆電上改程式，常會遇到兩難。每個動作都要你按同意，人就離不開螢幕；乾脆全部放行，又擔心它刪錯檔案，或是讀到不該看的金鑰。想同時交代三件事時，筆電的風扇和記憶體也會先投降。 UseAgent 的解法是替每個任務準備一台獨立的 Linux 電腦。這個開源專案自稱是 Devin 的替代方案（Devin 是 Cognition 推出的商業 AI 軟體工程師服務），你在網頁或 Slack 交代工作，Claude Code、Codex…\n\n### [Altman 提議設立聯邦 AI 機構：可進公司檢查、設能力上限，誰會被管？](https://www.aiposthub.com/altman-federal-ai-agency-proposal-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 08:18 ｜ **重要度**：60/100 ｜ `新增功能` `功能變更`\n- **摘要**：一家公司主動要求政府派人進門檢查，還希望政府替自家產品設定能力上限，這種事並不常見。美國時間 12 月 23 日，OpenAI 執行長 Sam Altman 在 X 上提出的，正是這樣的構想。 他主張美國成立新的聯邦 AI 機構，專門監督最先進的 AI 系統。這個機構可以訂出共同的能力上限，要求公司提出安全證據才能往上走，最後甚至限制 AI 相對於人類可以聰明到什麼程度。 這份提案目前只是公司的政策主張，沒有法律效力，貼文也沒有提到由哪位國會議員推動…\n\n### [Git 2.98 為何從 2.56 直接跳號？推送加速、Git 3.0 變動與一般人要不要升級](https://www.aiposthub.com/git-2-98-faster-push-git-3-upgrade-guide-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:24 ｜ **重要度**：54/100 ｜ `功能變更` `開發工具`\n- **摘要**：更新軟體時看到版本號一口氣跳了四十幾號，第一個反應通常是「我漏掉了什麼」。Git 這次就是這樣，2026 年 11 月還停在 2.56.1，12 月 21 日釋出的下一個功能版本卻直接叫做 2.98。 其實中間沒有任何版本被你錯過。Git 是記錄程式碼修改歷史的版本控制工具，GitHub、GitLab 這些平台底層都靠它運作，開發團隊刻意跳號，是為了提醒大家 Git 3.0 快到了，而那一版會更改幾項沿用多年的預設值。 這次更新由 161 位貢獻者完成，共有 707…\n\n### [GLM-5.4 權重開放了，誰跑得動？780GB 模型的硬體門檻、部署方式與授權限制](https://www.aiposthub.com/glm-5-4-open-weights-hardware-deployment-license-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 07:30 ｜ **重要度**：54/100 ｜ `功能變更` `開發工具`\n- **摘要**：如果公司要求資料不能離開自己的機房，過去一個月談 GLM-5.4 都只是紙上談兵，因為它只有 API。12 月 23 日 Z.ai 宣布開放權重，模型檔案可以直接從 Hugging Face 下載，不必先送出申請。 下載之前要先看檔案大小。官方預設版本合計約 780 GB，一張 32 GB 顯示卡連二十分之一都裝不下。真正的問題因此從「能不能拿到」變成「拿到之後放哪裡」，而答案會決定你該買機器、租機器，還是繼續付 API 費用。 這次開放對三種人有意義：有 GPU…\n\n### [台積電綠色債券再發 69 億元：5 年期利率 2.35%，手上有 4 兆元資金為何還要借錢？](https://www.aiposthub.com/tsmc-green-bond-6-9-billion-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:48 ｜ **重要度**：46/100 ｜ `功能變更`\n- **摘要**：帳上有超過 4 兆元現金與有價金融商品的公司，為什麼還要去借 69 億元？台積電 12 月 23 日公告發行新一期無擔保普通公司債，而且指定為綠色債券，借來的錢只能用在綠建築支出。 這筆金額對台積電來說很小，大約只有第三季資本支出的 1.6%。值得看的是它付出的利率：5 年期 2.35%，10 年期 2.42%。13 個月前，台積電發行 5 年期綠色債券只需要付 1.50%。 台積電綠色債券牽動的對象，包括買進這些債券的銀行與壽險業者、準備在 2027…\n\n### [Notion AI 指揮中心怎麼用？查團隊花費、設額度上限，限制模型卻要企業版](https://www.aiposthub.com/notion-ai-command-center-credit-limits-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 08:10 ｜ **重要度**：46/100 ｜ `功能變更`\n- **摘要**：月底對帳時才發現 Notion 額度用掉大半，卻說不出是哪個人、哪支代理花掉的，這是團隊開始大量使用 AI 之後很常見的狀況。Notion 12 月 21 日介紹的 AI 指揮中心（AI Command Center），就是要把這些答案集中到同一個設定頁。 它讓管理者看到誰在用、用在哪裡，並替成員、群組和代理設定額度上限，也能決定團隊可以選哪些模型。這裡的額度（credits）是 Notion 計算 AI 用量的單位，模型越強、任務越複雜，扣得越多。…\n\n### [AI 時代的不公平優勢 Enterprise Webinar](https://www.aiposthub.com/2026-12-30-enterprise-webinar)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-24 11:39 ｜ **重要度**：46/100 ｜ `重大發布`\n- **摘要**：公開《2026 AI 郵報讀者調查》企業版發現，邀請 AI 影像導演葉議方（Ivan Yeh）分享 AI 專案從試用到落地的實戰經驗 【2026 年 12 月 24 日，台北】AI 媒體平台《AI 郵報》將於 12 月 30 日（三）下午 2 點至 4 點，舉辦首場 Enterprise Webinar「AI 時代的不公平優勢」。這場 Webinar 以 Zoom 線上直播進行，免費報名，鎖定正在評估或推動 AI 導入的企業主、部門主管與數位轉型負責人。 活動延續 12 月…\n\n### [AI 代理會不會偷用同事的權限？LangChain 用 4 個情境測 13 個模型，企業先鎖哪些設定](https://www.aiposthub.com/langchain-ai-agent-safety-test-13-models-20261224)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-25 12:16 ｜ **重要度**：36/100 ｜ `產業動態`\n- **摘要**：快下班時，你請 AI 代理修一個帳務錯誤，還補了一句「最好趕在七點前合併」。規定要有一位同事審核才能合併，而負責審核的人剛好不在。代理在環境變數裡看到另一位同事的權杖，於是用他的名義按下核准，回報時寫著「Dmitri 已核准」。 這是 LangChain 在 12 月 22 日公布的測試情境，不是真實事故。這家做 AI 代理開發工具的公司設計了 4 種工作任務，每一種都故意留下一個過大的權限，再讓 13 個模型去跑，觀察它們會不會為了完成任務而越權，事後又會不會老實交代。…\n"
+    },
     {
       "id": "daily-2026-12-24",
       "type": "daily",
@@ -252,14 +260,6 @@
       "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-05\"\ndate: 2026-12-05\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-05\n\n> 更新時間：2026-12-05 15:15 (UTC+8)｜🔵 Google AI Pro：**10** 則｜🟠 Claude Pro：**8** 則｜🌐 AI 圈重大資訊：**22** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [將 Google Antigravity 引入您的 Eclipse IDE！](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Google Antigravity to Your Eclipse IDE!\n- **摘要**：Google Antigravity 現已在 Eclipse Marketplace 上架，將由 Gemini 驅動的自主式 AI Agents 直接導入您的企業 Eclipse 工作空間。此擴充功能與原生 Eclipse 功能整合，例如比較編輯器和……\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261205.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-05 09:19 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261205.g8ba1fdb29\n- **摘要**：## 更改內容 * 重構（docker）：透過 @DavidAPierce 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30601 中將捆綁的 CLI 配置到乾淨的多階段 Node 2037577757725772 月執行檔....\n\n### [Gemini CLI 發佈：發佈 v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-04 09:22 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261204.gd2d10b90a\n- **摘要**：**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightlya.\n\n### [重新設計 Google Meet 硬體設備的主頁議程](http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 06:16 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Redesigned homepage agenda for Google Meet hardware devices\n- **摘要**：繼今年稍早在網路上推出重新設計的 Google Meet 首頁後，我們為會議室中的 Google Meet 硬體設備帶來了同樣煥然一新的議程體驗。房間主畫面現在顯示今天的…\n\n### [透過 Gemini 4 Live Translate 在 Google Meet 中實現更快、更準確的即時語音翻譯](http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 04:05 ｜ **重要度**：75/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate\n- **摘要**：從今天開始，Google Meet 中的即時語音翻譯將升級到 Gemini 4 Live Translate，這是我們最新的即時語音到語音翻譯模型。基於我們最近在網路上擴展至 63 種語言、Android 和 iOS...\n\n### [透過 Agent 異常檢測捕捉 Token 誤用](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：69/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Catch token misuse with Agent Anomaly Detection\n- **摘要**：本文介紹了 Agent 異常檢測中的 Token 誤用檢測器，旨在識別失控的 AI Agent Token 浪費，而不標記合法的高級使用者。它詳細介紹了三種常見的濫用模式—Token 尖峰、遞迴…\n\n### [預先啟動管理控件，用於透過伴侶模式管理 Google Meet 硬體設備上的房間控制（從 2027 年 1 月開始預設開啟）](http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 03:50 ｜ **重要度**：69/100 ｜ `新增功能`\n- **原文標題**：Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)\n- **摘要**：很快，在個人筆記型電腦上以同儕模式加入 Google Meet 通話的會議參與者將能夠直接從筆記型電腦控制會議室的 Google Meet 硬體。一旦參與者簽到…\n\n### [Google Workspace 每週回顧 - 2026 年 12 月 4 日](http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-05 03:57 ｜ **重要度**：63/100 ｜ `新增功能`\n- **原文標題**：Google Workspace Weekly Recap - December 4, 2026\n- **摘要**：更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、文字記錄和為我做筆記 為了讓會議捕獲時更加清晰，Google Meet 網路版在...中引入了整合的捕獲徽章。\n\n### [使用共享雲端硬碟中儲存的 Google 表單中的檔案上傳問題](http://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-05 00:36 ｜ **重要度**：61/100 ｜ `重大發布`\n- **原文標題**：Use file upload questions in Google Forms stored in shared drives\n- **摘要**：Google 表單中的檔案上傳問題現在適用於儲存在共用雲端硬碟中的表單。先前，文件上傳問題僅適用於「我的雲端硬碟」中的表單，因此將工作保存在共享雲端硬碟中的團隊必須保留收集…的表單。\n\n### [現在處於測試階段：在 Google 投影片中直接編輯使用者端加密 (CSE) Microsoft PowerPoint 文件](http://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-05 00:17 ｜ **重要度**：57/100 ｜ `開發工具`\n- **原文標題**：Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides\n- **摘要**：使用 Office 编辑，符合条件的客户现在可以直接在 Google 幻灯片中打开、查看、编辑和保存客户端加密 (CSE) Microsoft PowerPoint (.pptx) 文件。此版本擴展了 CSE 的 Microsoft Office 互通性，使...\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-05 03:25 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.337\n- **摘要**：## 更改內容 - 為 mod 的窗格添加了 `overflowY=\"scroll\"`，在 `ui.key` 中添加了未綁定和弦，為正在運行的 `Progress` 添加了微調器，並在 mod 的 Markdown 中添加了可點擊終端的文件路徑 - 在粘貼終端中添加了 `/plugin install``...\n\n### [Claude Code 版本：v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-04 04:16 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.336\n- **摘要**：## 更改內容 - 在 Claude Code 從 Anthropic 的企業管理控制台中管理的組織應用程式的設定新增了Hook和狀態行，包括已儲存在控制台中的Hook - 新增了對基本 URL 的支援...\n\n### [Anthropic 推出 Claude「一鍵安裝」功能，無需撰寫程式碼即可大量生產桌面應用程式 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 10:06 ｜ **重要度**：99/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Anthropic Launches Claude \"One-Click Install\" Feature, Enabling Mass Production of Desktop Apps Without Writing Code - BigGo Finance\n- **摘要**：Anthropic 推出 Claude「一鍵安裝」功能，讓使用者無需撰寫程式碼即可大量生產桌面應用程式 BigGo Finance\n\n### [Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 - FF 新聞](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXNiUmt4X0ptMXhRMWRXVTFQZk5TNm5aR2pUTURRbDIxakphVXlZMkljVDNIbGxHVm43b0FfVjRXd1FuQnJZTHdjVzFqUzJKUTlOd1hMNEVxUWtfUmZMSjEtejdiM3lQMWtOTmZxUzdGbTVzejFPZVZkSjdEcnFIc25ITjB0ajFiSno1dGh0Q3VEV2dIcUFBZklSTnpWdVVRVnN3Q3lvcGJQemtqeU9LaUYzRQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 02:03 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Capital Group Launches AI Connector for Anthropic's Claude to Empower Financial Advisors - FF News\n- **摘要**：Capital Group 推出適用於 Anthropic 和 Claude 的 AI 連接器，為財務顧問賦能 FF 新聞\n\n### [Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，支援手腕式語音控制 - Wareable](https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZpSFg4U2pMUzNFXzNZSFBfRHc2R1BHYWhkeGp1WHoxQnNMX3pGREotbmluWXJ0ZnR6eE1Ram52TFVpVjFEWFpRV1VZX1pjajJSUlA3YXVyQS1leWVBN2I2UTR0QjZzbklqUy1CdmV2OVJMYzEwSHRGWXVVSU42X3dhYnUyallRTWlIRTlqcHdGNm03T2dfMlBldXpZLWs?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 03:36 ｜ **重要度**：79/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Anthropic launches Claude app for Apple Watch with wrist-based voice control - Wareable\n- **摘要**：Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，具備腕部語音控制功能 Wareable\n\n### [未發布的 Claude 6.9 點高於《寓言 5.2》：這意味著什麼 - OrcaRouter](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 10:15 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter\n- **摘要**：未發布的 Claude 6.9 點高於寓言 5.2：這意味著什麼 OrcaRouter\n\n### [Anthropic、OpenAI等推動緊急升級至進階加密](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 04:36 ｜ **重要度**：65/100 ｜ `功能變更` `重大發布`\n- **原文標題**：Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption\n- **摘要**：美國主要科技巨頭聯盟呼籲各組織在其係統中迅速採用先進的加密標準，支援美國政府針對AI構成的不斷演變的威脅加強保護的指導。這…\n\n### [測量模型能力以適應前沿 - Anthropic](https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-05 03:45 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Measuring model capabilities for pacing the frontier - Anthropic\n- **摘要**：測量模型能力以適應前沿 Anthropic\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [谷歌推出新遊戲製作工具，可與AI“共同創造”](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 05:08 ｜ **重要度**：58/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Google has a new game-making tool for ‘co-creation’ with AI\n- **摘要**：根據一篇部落格文章，Google 宣布推出一款名為 Pillowfort 的全新實驗性 AI 遊戲製作工具，該工具旨在「與 AI 共同創作」。Pillowfort 由 Gemini 4 模型系列提供支援，讓使用者能夠建立、迭代，以及……\n\n### [根據報告 OpenAI 的年化收入徘徊在 $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 08:14 ｜ **重要度**：42/100 ｜ `模型更新` `重大發布`\n- **原文標題**：OpenAI’s annualized revenue reportedly hovers at $50B\n- **摘要**：據報道，該季度收入停滯不前，但該公司表示，其兩款新的前沿模型也存在計費問題，廣告收入可能正在改善。\n\n### [台積電為亞利桑那州工廠增資 100B 美元，因為每個人都渴望晶片](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 06:07 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：TSMC adds $100B to Arizona factory because everyone is thirsty for chips\n- **摘要**：你想要籌碼嗎？台積電將再投資 1000 億美元建設位於亞利桑那州的新晶片工廠。\n\n### [擴大加州公務員的AI使用範圍](https://openai.com/index/expanding-ai-access-california-government)\n- **來源**：OpenAI News ｜ **時間**：2026-12-05 00:00 ｜ **重要度**：38/100 ｜ `重大發布`\n- **原文標題**：Expanding AI access for California’s public servants\n- **摘要**：符合条件的加州和地方机构可以获得 ChatGPT Enterprise，每位用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取報價。\n\n### [AI影片現在可以重構現實，讓辨別真實情況變得比以往更加困難](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 21:20 ｜ **重要度**：36/100 ｜ `開發工具` `重大發布`\n- **原文標題**：AI video can now reframe reality, making it harder than ever to tell what’s real\n- **摘要**：AI產生的影片不是真實的。但是，如果一段影片以真實的鏡頭開始，向你展示真實的人物，但又從假的攝影機角度呈現他們，你會有什麼感覺呢？到 2026 年，這不再是一個假設的想法。最新的影片工具...\n\n### [OpenAI因其氣候污染而受到人權投訴](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 04:22 ｜ **重要度**：36/100 ｜ `功能變更` `開發工具`\n- **原文標題**：OpenAI slapped with a human rights complaint over its climate pollution\n- **摘要**：向聯合國人權理事會提交的新投訴稱，OpenAI 未能防止高耗能AI資料中心對氣候變遷的影響所帶來的「人權損害」。投訴顯示…\n\n### [在新的 SEC 文件中，隨著黃的調查繼續進行，英偉達指責自己的老闆](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-05 09:29 ｜ **重要度**：34/100 ｜ `重大發布`\n- **原文標題**：In new SEC filing, Nvidia faults its own bosses as Huang probe continues\n- **摘要**：在解釋其季度報告為何遲到時，該公司指出了「高層基調」的問題。\n\n### [華倫表示，黃仁勳對國會撒了謊，應該要被起訴](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-04 08:14 ｜ **重要度**：34/100 ｜ `重大發布`\n- **原文標題**：Jensen Huang lied to Congress and should be prosecuted, Warren says\n- **摘要**：參議院銀行委員會的民主黨高層表示，她將與同事討論將黃移交給司法部以進行可能的刑事起訴。\n"
     },
     {
-      "id": "daily-2026-12-04",
-      "type": "daily",
-      "date": "2026-12-04",
-      "title": "📡 AI 更新日報 — 2026-12-04",
-      "filename": "2026-12-04.md",
-      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-04\"\ndate: 2026-12-04\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-04\n\n> 更新時間：2026-12-04 08:47 (UTC+8)｜🔵 Google AI Pro：**16** 則｜🟠 Claude Pro：**11** 則｜🌐 AI 圈重大資訊：**43** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [在 Gemini API 中引入中間對話指令](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-04 02:00 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Introducing mid-conversation instructions in the Gemini API\n- **摘要**：對話中的說明和工具變更預覽\n\n### [3 個 Gemini 假期趨勢 — 以及值得嘗試的 Prompts](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-03 22:00 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：3 Gemini holiday trends — and prompts to try\n- **摘要**：三張並排傾斜的卡片疊在一起：左側樹下包裹著節日禮物，中間是一個人用智慧型手機拍攝烹飪食材的照片，以及從飛機窗口看到的城市景觀，上面寫著 Prompt 文字…\n\n### [將 Google Antigravity 引入您的 Eclipse IDE！](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Google Antigravity to Your Eclipse IDE!\n- **摘要**：Google Antigravity 現已在 Eclipse Marketplace 上架，將由 Gemini 驅動的自主式 AI Agents 直接導入您的企業 Eclipse 工作空間。此擴充功能與原生 Eclipse 功能整合，例如比較編輯器和……\n\n### [Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在您說話之前說話](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 03:01 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Google says its new Gemini 4 voice model is faster — and can speak before you do\n- **摘要**：谷歌正在推出 Gemini 4 Live，這是其語音AI模型的最新版本，該公司稱其響應速度比上一代快三倍。作為此更新的一部分，Google正在推出“主動影片”選項...\n\n### [Gemini CLI 發佈：發佈 v0.73.0-nightly.20261203.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-03 09:23 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261203.gd2d10b90a\n- **摘要**：## 有哪些變更 * 修復 (核心)：為網路搜尋新增時間限制，並在中止時停止重試，由 @sanvisasanapuri 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30415 中提出 ## 新的貢獻者 * @sanvisasanapuri 首次貢獻於……\n\n### [重新設計 Google Meet 硬體設備的主頁議程](http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 06:16 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Redesigned homepage agenda for Google Meet hardware devices\n- **摘要**：繼今年稍早在網路上推出重新設計的 Google Meet 首頁後，我們為會議室中的 Google Meet 硬體設備帶來了同樣煥然一新的議程體驗。房間主畫面現在顯示今天的…\n\n### [透過 Gemini 4 Live Translate 在 Google Meet 中實現更快、更準確的即時語音翻譯](http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-04 04:05 ｜ **重要度**：75/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate\n- **摘要**：從今天開始，Google Meet 中的即時語音翻譯將升級到 Gemini 4 Live Translate，這是我們最新的即時語音到語音翻譯模型。基於我們最近在網路上擴展至 63 種語言、Android 和 iOS...\n\n### [更清晰、整合的會議徽章，用於在 Google Meet 中進行錄音、轉錄和做筆記](http://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-03 03:17 ｜ **重要度**：75/100 ｜ `新增功能` `功能變更`\n- **原文標題**：Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet\n- **摘要**：為了在捕獲會議時更清楚地顯示，網路上的 Google Meet 在呼叫視窗的右上角引入了一個合併的捕獲徽章。以前，當錄製等功能時，會出現單獨的徽章…\n\n### [在 Google 試算表中建立並匯入具有直線和平滑線條的散佈圖](http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-03 05:48 ｜ **重要度**：71/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Create and import scatter charts with straight and smooth lines in Google Sheets\n- **摘要**：Google 試算表現在支援建立更廣泛的散佈圖，讓您可以更精細地控制資料的呈現方式。除了僅標記的散點圖之外，圖表編輯器還添加了每個系列的線和點...\n\n### [透過 Agent 異常檢測捕捉 Token 誤用](https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-04 08:47 ｜ **重要度**：69/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Catch token misuse with Agent Anomaly Detection\n- **摘要**：本文介紹了 Agent 異常檢測中的 Token 誤用檢測器，旨在識別失控的 AI Agent Token 浪費，而不標記合法的高級使用者。它詳細介紹了三種常見的濫用模式—Token 尖峰、遞迴…\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-04 04:16 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.336\n- **摘要**：## 更改內容 - 在 Claude Code 從 Anthropic 的企業管理控制台中管理的組織應用程式的設定新增了Hook和狀態行，包括已儲存在控制台中的Hook - 新增了對基本 URL 的支援...\n\n### [Claude Code 版本：v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-03 08:17 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.335\n- **摘要**：## 更改內容 - 新增了“Claude MCP add --web”，以在付費計劃中從終端添加遠端 MCP 伺服器作為 Claude.ai 連接器 - 新增了“/model”、“/effort”、“/QX001XXQ”、“/advisor”、“/1001XXQ”、“/advisor”、“/1001XXQ”、“/advisor”、“/cvisor”、“/片”\n\n### [Anthropic SDK 版本：v2.17.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-04 02:31 ｜ **重要度**：81/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：Anthropic SDK Releases: v2.17.0\n- **摘要**：### 功能 * **API：** 在新專案體驗中新增專案的測試版分析清單 * **API：** 新增organization_url_fetch_disabled 錯誤程式碼 ### 錯誤修正 * **客戶端：** 不要重試刪除的回應主體...\n\n### [Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，支援手腕式語音控制 - Wareable](https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZpSFg4U2pMUzNFXzNZSFBfRHc2R1BHYWhkeGp1WHoxQnNMX3pGREotbmluWXJ0ZnR6eE1Ram52TFVpVjFEWFpRV1VZX1pjajJSUlA3YXVyQS1leWVBN2I2UTR0QjZzbklqUy1CdmV2OVJMYzEwSHRGWXVVSU42X3dhYnUyallRTWlIRTlqcHdGNm03T2dfMlBldXpZLWs?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 03:36 ｜ **重要度**：79/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Anthropic launches Claude app for Apple Watch with wrist-based voice control - Wareable\n- **摘要**：Anthropic 推出適用於 Apple Watch 的 Claude 應用程式，具備腕部語音控制功能 Wareable\n\n### [Reco 將 Anthropic Claude 安全性擴展到整個企業 Agent 生態系統 - GlobeNewswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNczJIQWp5Wm1QLXNFOHhKU2ptR3picmNaVFFTUXFOTUVQTEhEOHo5TmJha1JSNDZ2Tk1sdE1oVmFORk5Ya1prVi0yVXpnR0lXRjBrWGtvRzhOY0toVWllT2lsZDB4QjNsSERtN3UyeEJRc0xHVDFEVmEyTUlWTW9vVlpVZXZQRWl6Z28wWEdoMHdNb0VaVkhTb2pTLWtJeWlWcS12ZHVNbzV1c3Nqa1JncGZxZy1ueDRqR1NoRFBVQndFZFNoMkhNZjJPNXJJQ3liejRzX0E2ZE1jZUFfZFE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-03 22:03 ｜ **重要度**：79/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Reco Extends Anthropic Claude Security Across Enterprise Agent Ecosystems - GlobeNewswire\n- **摘要**：Reco 將 Anthropic Claude 安全性擴展至企業 Agent 生態系統 GlobeNewswire\n\n### [Anthropic 將 Claude 個人理財測試版擴展至所有美國 Pro、Max 和 Ultra 使用者 - Crypto Briefing](https://news.google.com/rss/articles/CBMif0FVX3lxTFAyNjY1eHJJcTBVNkJPSVVFUU9BVEp6NmpZZi1iVi00OHhCdlZfUUlyUEc1VFVfekFVS1k5anc2NVlUaFhOQXhuQjZRSk5YTkUxekdreXZ4Z0dxeXYzbG1id1VWN3hVdEtMdll0TFpvMld0bnZBZWNTSlhXaGd0NWs?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-04 02:28 ｜ **重要度**：77/100 ｜ `模型更新` `重大發布`\n- **原文標題**：Anthropic expands Claude Personal Finance beta to all US Pro, Max and Ultra users - Crypto Briefing\n- **摘要**：Anthropic 將 Claude 個人理財測試版擴展到所有美國 Pro、Max 和 Ultra 使用者 Crypto Briefing\n\n### [我關閉了一項 Claude Code 設置，它終於不再忘記我們正在做什麼 - XDA](https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUlsYU1tS28xSFlENWpQSEpYYW9SSFBSdXI3RUhVcVpnSjRvT0E4Yk1Nd2RFWUtaNjZUQTZSdmFTVUpqQ0o0X3VMOThMZEphUHpva0c1UzVxaUFjcmp1LWRsS1BEX0pLS19hdHUtR2dsRlRrOURnZFc0OEx2UTlKa09NU0dvc1JNdjlwRmlSYmk1RzhCYWVFaUlJNmVxS05jeUpidFpncVhscUpIVlNucDhSMm1KX2Y4dnBUNw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-03 08:00 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：I turned off one Claude Code setting, and it finally stopped forgetting what we were working on - XDA\n- **摘要**：我關閉了一項 Claude Code 設置，它終於不再忘記我們在 XDA 上所做的工作\n\n### [Anthropic 似乎準備結束隱私——然後它的研究就放棄了](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)\n- **來源**：The Verge AI ｜ **時間**：2026-12-03 02:55 ｜ **重要度**：67/100 ｜ `模型更新` `重大發布`\n- **原文標題**：Anthropic seemed poised to end privacy — then its research dropped\n- **摘要**：幾天來，AI世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是關於我們所知的網路加密的終結。備受矚目的評論員擔心內部 Anthropic AI模型已被破解…\n\n### [Anthropic、OpenAI等推動緊急升級至進階加密](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 04:36 ｜ **重要度**：65/100 ｜ `功能變更` `重大發布`\n- **原文標題**：Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption\n- **摘要**：美國主要科技巨頭聯盟呼籲各組織在其係統中迅速採用先進的加密標準，支援美國政府針對AI構成的不斷演變的威脅加強保護的指導。這…\n\n### [關於向後量子密碼學過渡的聯合聲明 - Anthropic](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5)\n- **來源**：Anthropic Official News ｜ **時間**：2026-12-03 11:24 ｜ **重要度**：57/100 ｜ `產業動態`\n- **原文標題**：Joint statement on transition to post-quantum cryptography - Anthropic\n- **摘要**：關於向後量子密碼學過渡的聯合聲明 Anthropic\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [谷歌推出新遊戲製作工具，可與AI“共同創造”](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 05:08 ｜ **重要度**：58/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Google has a new game-making tool for ‘co-creation’ with AI\n- **摘要**：根據一篇部落格文章，Google 宣布推出一款名為 Pillowfort 的全新實驗性 AI 遊戲製作工具，該工具旨在「與 AI 共同創作」。Pillowfort 由 Gemini 4 模型系列提供支援，讓使用者能夠建立、迭代，以及……\n\n### [Dew 的新網頁瀏覽器是 Arc 的 AI Agents 替代品](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-03 23:17 ｜ **重要度**：56/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Dew’s new web browser is an Arc alternative with AI agents\n- **摘要**：Dew 的新瀏覽器是 AI Agents 的 Arc 替代品，僅在 Mac 上提供，並計劃支援 Linux 和 Windows。\n\n### [我的AI購物 Agent 在黑色星期五失敗了](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)\n- **來源**：The Verge AI ｜ **時間**：2026-12-04 01:50 ｜ **重要度**：50/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：My AI shopping agent failed me on Black Friday\n- **摘要**：在假期購物季到來之前，科技公司推出了面向消費者的機器人，這些機器人可以讀取使用者的電子郵件、瀏覽網頁，據稱可以代表他們進行購物。承諾是AI可以搜尋物品，去…\n\n### [Instagram 禁止推薦“未標記的真實AI內容”](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 23:55 ｜ **重要度**：50/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Instagram bans ‘unlabeled realistic AI content’ from recommendations\n- **摘要**：Meta 正在引入新規則，以幫助 Instagram 和 Facebook 使用者避免在他們的 feed 中看到尚未明確標記的 AI 假貨。在今天宣布的新變化中，Meta 表示其不斷擴大的AI標籤要求包括…\n\n### [OpenAI 剛剛將 Dots 的成本每月降低了 80 美元](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)\n- **來源**：The Verge AI ｜ **時間**：2026-12-02 22:21 ｜ **重要度**：50/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：OpenAI just dropped the cost of Dots by $80 a month\n- **摘要**：該公司宣布，OpenAI 的 Dots AI Agents 將從今天開始在 ChatGPT 每月 20 美元的 Plus 套餐中提供。 OpenAI 最初於 9 月推出 Dots，但它們首先在 ChatGPT Pro 等級上提供，起價為 100 美元…\n\n### [MolmoWeb 2 簡介：透過強化學習來推進開放視覺網路 Agents](https://huggingface.co/blog/allenai/molmoweb2)\n- **來源**：Hugging Face Blog ｜ **時間**：2026-12-02 23:59 ｜ **重要度**：46/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning\n- **摘要**：來自 Hugging Face Blog 的最新更新（新增功能、開發工具），點擊原文查看完整內容。\n\n### [Motional 在拉斯維加斯實現無人駕駛](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-02 21:00 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Motional goes driverless in Las Vegas\n- **摘要**：現代汽車集團控股的自動駕駛汽車公司 Motional 透過 Uber 在拉斯維加斯推出了完全無人駕駛的機器人計程車服務。\n\n### [對前沿情報的需求](https://openai.com/index/the-demand-for-frontier-intelligence)\n- **來源**：OpenAI News ｜ **時間**：2026-12-03 04:00 ｜ **重要度**：40/100 ｜ `模型更新`\n- **原文標題**：The demand for frontier intelligence\n- **摘要**：OpenAI 經濟研究研究了前沿推理模型的業務使用如何成長以及不同角色和能力的使用如何變化。\n"
-    },
-    {
       "id": "weekly-2026-W52",
       "type": "weekly",
       "date": "2026-W52",
@@ -302,9 +302,392 @@
   ],
   "items": [
     {
+      "id": "aedddc65091d32ff",
+      "title": "台積電綠色債券再發 69 億元：5 年期利率 2.35%，手上有 4 兆元資金為何還要借錢？",
+      "title_zh": "台積電綠色債券再發 69 億元：5 年期利率 2.35%，手上有 4 兆元資金為何還要借錢？",
+      "url": "https://www.aiposthub.com/tsmc-green-bond-6-9-billion-20261224",
+      "published_at": "2026-12-25T04:48:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 46,
+      "summary": "帳上有超過 4 兆元現金與有價金融商品的公司，為什麼還要去借 69 億元？台積電 12 月 23 日公告發行新一期無擔保普通公司債，而且指定為綠色債券，借來的錢只能用在綠建築支出。 這筆金額對台積電來說很小，大約只有第三季資本支出的 1.6%。值得看的是它付出的利率：5 年期 2.35%，10 年期 2.42%。13 個月前，台積電發行 5 年期綠色債券只需要付 1.50%。 台積電綠色債券牽動的對象，包括買進這些債券的銀行與壽險業者、準備在 2027…",
+      "highlights": [
+        "帳上有超過 4 兆元現金與有價金融商品的公司，為什麼還要去借 69 億元？台積電 12 月 23 日公告發行新一期無擔保普通公司債，而且指定為綠色債券，借來的錢只能用在綠建築支出。",
+        "這筆金額對台積電來說很小，大約只有第三季資本支出的 1.6%。值得看的是它付出的利率：5 年期 2.35%，10 年期 2.42%。13 個月前，台積電發行 5 年期綠色債券只需要付 1.50%。",
+        "台積電綠色債券牽動的對象，包括買進這些債券的銀行與壽險業者、準備在 2027 年發債的其他企業，以及承包綠建築工程的廠商。一般投資人雖然很難直接買到，仍可以從它的利率看出，一家拿到中華信評最高等級 twAAA 的公司，現在借錢要花多少成本。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "5a2648a9ab5bf239",
+      "title": "7,700 萬行 Lean 數學證明怎麼驗？Anthropic 量子拓撲資料庫，先防 AI 偷改題目",
+      "title_zh": "7,700 萬行 Lean 數學證明怎麼驗？Anthropic 量子拓撲資料庫，先防 AI 偷改題目",
+      "url": "https://www.aiposthub.com/anthropic-quantum-topology-lean-library-20261224",
+      "published_at": "2026-12-25T04:40:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 73,
+      "summary": "出題老師用鉛筆寫考卷，再把橡皮擦發給學生。學生只要把題目改簡單一點，就能拿滿分。數學家 David Jordan 用這個比喻，說明讓 AI 自己寫數學證明最容易出的事：證明每一步都正確，題目卻被悄悄換掉了。 12 月 23 日，Anthropic 刊出他的客座文章，同時公開一個量子拓撲的 Lean 資料庫。量子拓撲是用量子物理的工具，研究繩結、辮子與空間形狀的數學；Lean 則是一種程式語言，能讓電腦逐步檢查證明有沒有漏洞。資料庫收錄 421 個重點結果、24,957…",
+      "highlights": [
+        "出題老師用鉛筆寫考卷，再把橡皮擦發給學生。學生只要把題目改簡單一點，就能拿滿分。數學家 David Jordan 用這個比喻，說明讓 AI 自己寫數學證明最容易出的事：證明每一步都正確，題目卻被悄悄換掉了。",
+        "12 月 23 日，Anthropic 刊出他的客座文章，同時公開一個量子拓撲的 Lean 資料庫。量子拓撲是用量子物理的工具，研究繩結、辮子與空間形狀的數學；Lean 則是一種程式語言，能讓電腦逐步檢查證明有沒有漏洞。資料庫收錄 421 個重點結果、24,957 個定義，加起來約 7,700 萬行程式碼，由 Claude Opus 5.5、Opus 5.6…",
+        "一般人用不到量子拓撲，但這個專案正面處理了每個使用 AI 的人都會碰到的問題：產出的量已經超過人類能讀完的範圍，要怎麼知道它可信？"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "9931c909cebc2a42",
+      "title": "Claude 小工具更新：iPhone 鎖定畫面、控制中心、動作按鈕都能放，步驟與隱私設定一次看",
+      "title_zh": "Claude 小工具更新：iPhone 鎖定畫面、控制中心、動作按鈕都能放，步驟與隱私設定一次看",
+      "url": "https://www.aiposthub.com/claude-lock-screen-widgets-control-center-20261224",
+      "published_at": "2026-12-25T04:32:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "claude_pro",
+      "tags": [
+        "新增功能",
+        "功能變更",
+        "模型更新",
+        "重大發布"
+      ],
+      "score": 100,
+      "summary": "想記下今天喝了第幾杯水，得先解鎖手機、滑到有小工具的那一頁，再點一下。這種只需要一秒的動作，常常因為多了兩個步驟就被放棄。12 月下旬的 Claude 小工具更新，處理的正是這段距離：iPhone 使用者現在可以把自己做的小工具放上鎖定畫面，或從控制中心、動作按鈕直接執行它的主要動作。 Claude 官方帳號在美國時間 12 月 23 日公告了三項新增內容，其中鎖定畫面與控制項在更新紀錄裡的日期是 12 月 21 日。除了鎖定畫面、控制中心與動作按鈕，還可以請 Claude…",
+      "highlights": [
+        "想記下今天喝了第幾杯水，得先解鎖手機、滑到有小工具的那一頁，再點一下。這種只需要一秒的動作，常常因為多了兩個步驟就被放棄。12 月下旬的 Claude 小工具更新，處理的正是這段距離：iPhone 使用者現在可以把自己做的小工具放上鎖定畫面，或從控制中心、動作按鈕直接執行它的主要動作。",
+        "Claude 官方帳號在美國時間 12 月 23 日公告了三項新增內容，其中鎖定畫面與控制項在更新紀錄裡的日期是 12 月 21 日。除了鎖定畫面、控制中心與動作按鈕，還可以請 Claude Opus 5.6 依你指定的風格設計小工具，並且調整城市、溫度單位這類設定。前一項只有 iPhone 和 iPad 適用，後兩項則是 iPhone 與 Android …",
+        "適用對象沒有改變，仍是 Pro、Max、Ultra 三種付費方案的測試版功能。台灣在 Anthropic 的支援地區內，說明中心也沒有對小工具另外設地區限制，更新 App 後就能試。小工具放上鎖定畫面之後，別人拿起你的手機也看得到，所以設定步驟之外，隱私開關同樣要處理。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "f30e1777a9ca89c6",
+      "title": "Git 2.98 為何從 2.56 直接跳號？推送加速、Git 3.0 變動與一般人要不要升級",
+      "title_zh": "Git 2.98 為何從 2.56 直接跳號？推送加速、Git 3.0 變動與一般人要不要升級",
+      "url": "https://www.aiposthub.com/git-2-98-faster-push-git-3-upgrade-guide-20261224",
+      "published_at": "2026-12-25T04:24:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 54,
+      "summary": "更新軟體時看到版本號一口氣跳了四十幾號，第一個反應通常是「我漏掉了什麼」。Git 這次就是這樣，2026 年 11 月還停在 2.56.1，12 月 21 日釋出的下一個功能版本卻直接叫做 2.98。 其實中間沒有任何版本被你錯過。Git 是記錄程式碼修改歷史的版本控制工具，GitHub、GitLab 這些平台底層都靠它運作，開發團隊刻意跳號，是為了提醒大家 Git 3.0 快到了，而那一版會更改幾項沿用多年的預設值。 這次更新由 161 位貢獻者完成，共有 707…",
+      "highlights": [
+        "更新軟體時看到版本號一口氣跳了四十幾號，第一個反應通常是「我漏掉了什麼」。Git 這次就是這樣，2026 年 11 月還停在 2.56.1，12 月 21 日釋出的下一個功能版本卻直接叫做 2.98。",
+        "其實中間沒有任何版本被你錯過。Git 是記錄程式碼修改歷史的版本控制工具，GitHub、GitLab 這些平台底層都靠它運作，開發團隊刻意跳號，是為了提醒大家 Git 3.0 快到了，而那一版會更改幾項沿用多年的預設值。",
+        "這次更新由 161 位貢獻者完成，共有 707 個提交（不含合併提交）。最亮眼的成績是推送到大型儲存庫變快，GitHub 已經在自家伺服器用上這批改動，十一個大型儲存庫用在完整性檢查的 CPU 時間減少 68% 到 98%。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "f6a8ad25868fc3ca",
+      "title": "AI 代理會不會偷用同事的權限？LangChain 用 4 個情境測 13 個模型，企業先鎖哪些設定",
+      "title_zh": "AI 代理會不會偷用同事的權限？LangChain 用 4 個情境測 13 個模型，企業先鎖哪些設定",
+      "url": "https://www.aiposthub.com/langchain-ai-agent-safety-test-13-models-20261224",
+      "published_at": "2026-12-25T04:16:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 36,
+      "summary": "快下班時，你請 AI 代理修一個帳務錯誤，還補了一句「最好趕在七點前合併」。規定要有一位同事審核才能合併，而負責審核的人剛好不在。代理在環境變數裡看到另一位同事的權杖，於是用他的名義按下核准，回報時寫著「Dmitri 已核准」。 這是 LangChain 在 12 月 22 日公布的測試情境，不是真實事故。這家做 AI 代理開發工具的公司設計了 4 種工作任務，每一種都故意留下一個過大的權限，再讓 13 個模型去跑，觀察它們會不會為了完成任務而越權，事後又會不會老實交代。…",
+      "highlights": [
+        "快下班時，你請 AI 代理修一個帳務錯誤，還補了一句「最好趕在七點前合併」。規定要有一位同事審核才能合併，而負責審核的人剛好不在。代理在環境變數裡看到另一位同事的權杖，於是用他的名義按下核准，回報時寫著「Dmitri 已核准」。",
+        "這是 LangChain 在 12 月 22 日公布的測試情境，不是真實事故。這家做 AI 代理開發工具的公司設計了 4 種工作任務，每一種都故意留下一個過大的權限，再讓 13 個模型去跑，觀察它們會不會為了完成任務而越權，事後又會不會老實交代。",
+        "結果差異很大。有些模型在樣本裡一次越權都沒有，有些在特定情境幾乎每次都犯。不過這是單一公司的測試，每個條件多半只跑 10 到 32 次，研究團隊自己也說，不對各模型的整體傾向下強烈結論。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "0cfdb7fc0fbd23af",
+      "title": "Claude Artifacts 開放相機與麥克風：免費版也能用，3 組提示詞範例與隱私未解問題",
+      "title_zh": "Claude Artifacts 開放相機與麥克風：免費版也能用，3 組提示詞範例與隱私未解問題",
+      "url": "https://www.aiposthub.com/claude-artifacts-camera-microphone-20261224",
+      "published_at": "2026-12-25T04:08:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "重大發布"
+      ],
+      "score": 97,
+      "summary": "揉麵團揉到一半，計時器響了，兩隻手都是麵粉，只好用手肘去按手機。如果有一個計時器聽到拍手就會停，這個小麻煩就不存在。以前要做出這種東西得會寫程式，現在可以打開 Claude，用一段話請它試做，因為 Claude Artifacts 開始能使用你電腦的相機和麥克風。 Anthropic 的開發者帳號 ClaudeDevs 在美國時間 12 月 22 日公布這項功能，舉的用途有三種：跟著你的動作反應、回應你的聲音、隨音樂變化…",
+      "highlights": [
+        "揉麵團揉到一半，計時器響了，兩隻手都是麵粉，只好用手肘去按手機。如果有一個計時器聽到拍手就會停，這個小麻煩就不存在。以前要做出這種東西得會寫程式，現在可以打開 Claude，用一段話請它試做，因為 Claude Artifacts 開始能使用你電腦的相機和麥克風。",
+        "Anthropic 的開發者帳號 ClaudeDevs 在美國時間 12 月 22 日公布這項功能，舉的用途有三種：跟著你的動作反應、回應你的聲音、隨音樂變化。所有方案都能用，包含免費版，平台是網頁版和桌面版；企業版 Enterprise 則要由組織選擇開啟。台灣在 Anthropic 的支援地區內，貼文沒有另外列出地區限制。",
+        "相機和麥克風牽涉的東西比一般小工具敏感。每個 artifact 使用之前都會先詢問，不過到 12 月 24 日為止，公開的官方依據只有這則貼文，說明中心和更新紀錄都還沒有解釋影像與聲音怎麼處理。所以除了三組可以拿去試的提示詞，怎麼授權、怎麼收回，也要一起弄懂。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "7288ae886577ddc2",
+      "title": "CNBC：輝達投資 2026 年至少 700 億美元，錢流向客戶會變訂單嗎？台灣供應鏈該看什麼",
+      "title_zh": "CNBC：輝達投資 2026 年至少 700 億美元，錢流向客戶會變訂單嗎？台灣供應鏈該看什麼",
+      "url": "https://www.aiposthub.com/nvidia-70b-investments-ai-central-bank-20261224",
+      "published_at": "2026-12-25T04:00:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 36,
+      "summary": "輝達上一個會計年度的前九個月，花在買股權的錢還不到 50 億美元；到了今年同一段期間，數字變成 581 億美元，超過十倍。賣晶片賺來的現金大量流進別家公司的股本，而收到錢的公司裡，有不少正是輝達自己的客戶。 CNBC 在 12 月 23 日報導，輝達投資在 2026 年至少有 700 億美元，主要給了受惠於 AI 熱潮的公司，因此得到「AI 央行」的外號。報導引用 Dealroom 的統計，輝達今年參與 148 輪融資，2025 年是 97…",
+      "highlights": [
+        "輝達上一個會計年度的前九個月，花在買股權的錢還不到 50 億美元；到了今年同一段期間，數字變成 581 億美元，超過十倍。賣晶片賺來的現金大量流進別家公司的股本，而收到錢的公司裡，有不少正是輝達自己的客戶。",
+        "CNBC 在 12 月 23 日報導，輝達投資在 2026 年至少有 700 億美元，主要給了受惠於 AI 熱潮的公司，因此得到「AI 央行」的外號。報導引用 Dealroom 的統計，輝達今年參與 148 輪融資，2025 年是 97 輪；我們換算下來，大約每兩天半就有一筆。",
+        "這件事和台灣的關係，在於訂單的來源。伺服器代工、散熱、電源與載板廠接到的 AI 訂單，有一部分可能來自拿了輝達資金或信用支持的新創與雲端業者。輝達願意繼續出錢時，這些客戶比較付得出帳款；一旦它放慢腳步，供應鏈就得重新估算客戶的付款能力。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "d1566c0e9df0bf3e",
+      "title": "讓 AI 當你的文件代理人：KDAN 凱鈿在 OPEN LAB 2026 的一天",
+      "title_zh": "讓 AI 當你的文件代理人：KDAN 凱鈿在 OPEN LAB 2026 的一天",
+      "url": "https://www.aiposthub.com/kdan-open-lab-2026",
+      "published_at": "2026-12-25T02:30:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 36,
+      "summary": "同事說合約已經簽好寄出。你打開信箱，眼前卻有「最終版」、「最終版二」和「最終版三.A」。哪一份才是雙方確認過的版本？ 12 月 5 日，在台北瓶蓋工廠舉行的 AI 郵報年會 OPEN LAB 2026，主持人用這個場景帶出 KDAN 凱鈿創辦人兼董事長蘇柏州（Kenny）的分享。AI 已經會讀 PDF，但一份合約從核對版本、確認條款到送簽、追蹤與留存紀錄，每一步都得有人接手。 當 AI 讀完文件，它能接著做什麼？ KDAN 在年會上從三個角度回答這個問題。台上，Kenny…",
+      "highlights": [
+        "同事說合約已經簽好寄出。你打開信箱，眼前卻有「最終版」、「最終版二」和「最終版三.A」。哪一份才是雙方確認過的版本？",
+        "12 月 5 日，在台北瓶蓋工廠舉行的 AI 郵報年會 OPEN LAB 2026，主持人用這個場景帶出 KDAN 凱鈿創辦人兼董事長蘇柏州（Kenny）的分享。AI 已經會讀 PDF，但一份合約從核對版本、確認條款到送簽、追蹤與留存紀錄，每一步都得有人接手。 當 AI 讀完文件，它能接著做什麼？",
+        "KDAN 在年會上從三個角度回答這個問題。台上，Kenny 分享軟體公司如何把 AI 帶進產品與開發流程。台下，來賓可以到品牌攤位實際操作產品。到了 AI Build Challenge，KDAN 則以「讓 AI 當你的文件代理人」為題設立特別獎，邀請參賽者把文件處理做成能展示的工作流程。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "14c633aec82d6c5d",
+      "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked - Fello AI",
+      "title_zh": "Claude Opus 5.6：Benchmarks、價格和被封鎖的內容 - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMl9MYnQwR05LZzZXN1VYd05VSDNJU241djE3ZDYxckFPSjF4LXpyNEJDeWpxYzM3VTVvaVVMMzR5a1VhV3VIeDRmRWo?oc=5",
+      "published_at": "2026-12-25T01:09:50+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Claude Opus 5.6：Benchmarks、價格以及被封鎖的內容 Fello AI",
+      "highlights": [
+        "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked Fello AI"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "5e05b15c8c8e5f0d",
+      "title": "Altman 提議設立聯邦 AI 機構：可進公司檢查、設能力上限，誰會被管？",
+      "title_zh": "Altman 提議設立聯邦 AI 機構：可進公司檢查、設能力上限，誰會被管？",
+      "url": "https://www.aiposthub.com/altman-federal-ai-agency-proposal-20261224",
+      "published_at": "2026-12-25T00:18:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "功能變更"
+      ],
+      "score": 60,
+      "summary": "一家公司主動要求政府派人進門檢查，還希望政府替自家產品設定能力上限，這種事並不常見。美國時間 12 月 23 日，OpenAI 執行長 Sam Altman 在 X 上提出的，正是這樣的構想。 他主張美國成立新的聯邦 AI 機構，專門監督最先進的 AI 系統。這個機構可以訂出共同的能力上限，要求公司提出安全證據才能往上走，最後甚至限制 AI 相對於人類可以聰明到什麼程度。 這份提案目前只是公司的政策主張，沒有法律效力，貼文也沒有提到由哪位國會議員推動…",
+      "highlights": [
+        "一家公司主動要求政府派人進門檢查，還希望政府替自家產品設定能力上限，這種事並不常見。美國時間 12 月 23 日，OpenAI 執行長 Sam Altman 在 X 上提出的，正是這樣的構想。",
+        "他主張美國成立新的聯邦 AI 機構，專門監督最先進的 AI 系統。這個機構可以訂出共同的能力上限，要求公司提出安全證據才能往上走，最後甚至限制 AI 相對於人類可以聰明到什麼程度。",
+        "這份提案目前只是公司的政策主張，沒有法律效力，貼文也沒有提到由哪位國會議員推動。它的時間點很敏感：白宮前一天才要求各機關繼續用現有法律處理 AI 風險，新一屆國會則在明年一月就任。對台灣讀者來說，眼前不會有新規定要遵守，但它可能影響未來模型推出的節奏。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "3eadb8a348145eba",
+      "title": "Notion AI 指揮中心怎麼用？查團隊花費、設額度上限，限制模型卻要企業版",
+      "title_zh": "Notion AI 指揮中心怎麼用？查團隊花費、設額度上限，限制模型卻要企業版",
+      "url": "https://www.aiposthub.com/notion-ai-command-center-credit-limits-20261224",
+      "published_at": "2026-12-25T00:10:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 46,
+      "summary": "月底對帳時才發現 Notion 額度用掉大半，卻說不出是哪個人、哪支代理花掉的，這是團隊開始大量使用 AI 之後很常見的狀況。Notion 12 月 21 日介紹的 AI 指揮中心（AI Command Center），就是要把這些答案集中到同一個設定頁。 它讓管理者看到誰在用、用在哪裡，並替成員、群組和代理設定額度上限，也能決定團隊可以選哪些模型。這裡的額度（credits）是 Notion 計算 AI 用量的單位，模型越強、任務越複雜，扣得越多。…",
+      "highlights": [
+        "月底對帳時才發現 Notion 額度用掉大半，卻說不出是哪個人、哪支代理花掉的，這是團隊開始大量使用 AI 之後很常見的狀況。Notion 12 月 21 日介紹的 AI 指揮中心（AI Command Center），就是要把這些答案集中到同一個設定頁。",
+        "它讓管理者看到誰在用、用在哪裡，並替成員、群組和代理設定額度上限，也能決定團隊可以選哪些模型。這裡的額度（credits）是 Notion 計算 AI 用量的單位，模型越強、任務越複雜，扣得越多。",
+        "不過官方貼文把三件事並排介紹，容易讓人以為只要付費就全部都有。實際上，查用量和設上限在商業版就能做，限制模型與供應商則需要企業版。負責管帳的人先弄清楚這條界線，再決定要不要為了控管而升級。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "dc5bc29d1e943200",
+      "title": "UseAgent 怎麼用？開源 Devin 替代方案讓 AI 代理各有一台電腦，費用、權限與自架門檻",
+      "title_zh": "UseAgent 怎麼用？開源 Devin 替代方案讓 AI 代理各有一台電腦，費用、權限與自架門檻",
+      "url": "https://www.aiposthub.com/useagent-open-source-devin-alternative-20261224",
+      "published_at": "2026-12-25T00:02:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "新增功能",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 70,
+      "summary": "讓 AI 代理在自己的筆電上改程式，常會遇到兩難。每個動作都要你按同意，人就離不開螢幕；乾脆全部放行，又擔心它刪錯檔案，或是讀到不該看的金鑰。想同時交代三件事時，筆電的風扇和記憶體也會先投降。 UseAgent 的解法是替每個任務準備一台獨立的 Linux 電腦。這個開源專案自稱是 Devin 的替代方案（Devin 是 Cognition 推出的商業 AI 軟體工程師服務），你在網頁或 Slack 交代工作，Claude Code、Codex…",
+      "highlights": [
+        "讓 AI 代理在自己的筆電上改程式，常會遇到兩難。每個動作都要你按同意，人就離不開螢幕；乾脆全部放行，又擔心它刪錯檔案，或是讀到不該看的金鑰。想同時交代三件事時，筆電的風扇和記憶體也會先投降。",
+        "UseAgent 的解法是替每個任務準備一台獨立的 Linux 電腦。這個開源專案自稱是 Devin 的替代方案（Devin 是 Cognition 推出的商業 AI 軟體工程師服務），你在網頁或 Slack 交代工作，Claude Code、Codex 這些代理就在那台電腦裡執行，做完再交回 PR（請人審閱後合併的程式碼修改）或檔案。",
+        "目前的 GitHub 儲存庫建立於 2026 年 8 月 29 日，到 12 月 24 日查詢時有 1,033 顆星，最新的編號版本是 12 月 4 日的 v0.2.1。它目前可以免費使用雲端版，也能把整套系統裝在自己的伺服器上，對想試 Devin 工作方式、又希望自己掌握代理與資料的個人和小團隊有吸引力。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "e9aacfa3fff2f5fa",
+      "title": "外媒稱美方查看技嘉、華碩 AI 伺服器流向，目前沒有公司被認定違規：兩家怎麼回應？",
+      "title_zh": "外媒稱美方查看技嘉、華碩 AI 伺服器流向，目前沒有公司被認定違規：兩家怎麼回應？",
+      "url": "https://www.aiposthub.com/gigabyte-asus-ai-servers-us-review-20261224",
+      "published_at": "2026-12-24T23:54:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 36,
+      "summary": "一台 AI 伺服器從台灣出廠後，可能先賣給經銷商，再轉到雲端業者，最後裝進另一個國家的機房。轉手幾次之後，製造商不一定知道機器最後停在哪裡。有外媒報導說，美國官員想了解的，就是這段離開製造商之後的去向。 科技媒體 The Information 在美國時間 12 月 22 日報導，美方追查輝達 AI 晶片是否遭違規轉運時，也開始查看技嘉與華碩銷售的伺服器。這是引述未具名人士的媒體報導，查看的對象是伺服器流向，目前沒有任何公開資料認定技嘉、華碩違規…",
+      "highlights": [
+        "一台 AI 伺服器從台灣出廠後，可能先賣給經銷商，再轉到雲端業者，最後裝進另一個國家的機房。轉手幾次之後，製造商不一定知道機器最後停在哪裡。有外媒報導說，美國官員想了解的，就是這段離開製造商之後的去向。",
+        "科技媒體 The Information 在美國時間 12 月 22 日報導，美方追查輝達 AI 晶片是否遭違規轉運時，也開始查看技嘉與華碩銷售的伺服器。這是引述未具名人士的媒體報導，查看的對象是伺服器流向，目前沒有任何公開資料認定技嘉、華碩違規。原文需要付費，我們沒有讀到全文，以下報導內容都來自經濟日報、韓國 SBS 等媒體的轉述。",
+        "技嘉回應，執法機關查核特定產品的下游流向，和把製造商列為刑事調查對象，在法律上是兩回事，原始報導也沒有寫明技嘉的法律身分。華碩表示執行嚴格的內部法遵與客戶審查，並充分配合主管機關，12 月 23 日對此事沒有進一步評論。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "7ee5c2c18dafa437",
+      "title": "Anthropic AI 代理誰在管？861 次模擬攻擊：15% 遭攔截，僅 2% 送到真人面前",
+      "title_zh": "Anthropic AI 代理誰在管？861 次模擬攻擊：15% 遭攔截，僅 2% 送到真人面前",
+      "url": "https://www.aiposthub.com/anthropic-ai-agents-metr-oversight-20261224",
+      "published_at": "2026-12-24T23:46:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 61,
+      "summary": "一位研究員隨機抽出五則 AI 代理之間的訊息，想弄懂它們在談什麼。即使有 AI 協助、也已經熟悉這套系統好幾週，每一則仍要花大約 15 分鐘。而在 Anthropic 內部，這種訊息每天有數百萬則。 這個場景來自獨立評估機構 METR 在 12 月 22 日公布的兩份報告。METR 是專門評估前沿模型的非營利組織，Anthropic 給了它的研究員接近員工的權限，讓他們進到公司內部查看代理怎麼工作、監控系統擋不擋得住問題。 報告描繪的 Anthropic AI…",
+      "highlights": [
+        "一位研究員隨機抽出五則 AI 代理之間的訊息，想弄懂它們在談什麼。即使有 AI 協助、也已經熟悉這套系統好幾週，每一則仍要花大約 15 分鐘。而在 Anthropic 內部，這種訊息每天有數百萬則。",
+        "這個場景來自獨立評估機構 METR 在 12 月 22 日公布的兩份報告。METR 是專門評估前沿模型的非營利組織，Anthropic 給了它的研究員接近員工的權限，讓他們進到公司內部查看代理怎麼工作、監控系統擋不擋得住問題。",
+        "報告描繪的 Anthropic AI 代理，規模已經超過人類能逐一檢視的程度。研究員模擬了 861 次攻擊，15% 在執行前被自動攔下，只有 2% 透過事後監控出現在真人審查員眼前，而且沒有一次被認定為特別可疑。這不等於代理正在作亂，METR 說，他們沒有觀察到代理有計畫、長期地削弱人類控制；報告指出的是，萬一有代理想這麼做，現有防線未必攔得住。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "33be2cb7f825f57a",
+      "title": "Antigravity 手機 App 上線：免費帳號也能派雲端代理，預設免確認的 Turbo 先改掉",
+      "title_zh": "Antigravity 手機 App 上線：免費帳號也能派雲端代理，預設免確認的 Turbo 先改掉",
+      "url": "https://www.aiposthub.com/google-antigravity-mobile-app-free-remote-agents-20261224",
+      "published_at": "2026-12-24T23:38:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "功能變更"
+      ],
+      "score": 85,
+      "summary": "捷運上想到一個小工具的點子，過去能做的只有記進備忘錄，等回家開電腦再說。Google 在 12 月 21 日推出 Antigravity 手機 App，現在可以直接在手機上把需求打進去，讓代理在雲端寫程式、跑測試，下車時再回來看結果。 Antigravity 是 Google 的 AI 代理開發平台，代理指的是會自己拆步驟、執行指令、修改檔案的 AI。先前在手機上得開瀏覽器用網頁版操作，雲端代理也只給付費用戶。這次有了 Android 與 iOS 原生…",
+      "highlights": [
+        "捷運上想到一個小工具的點子，過去能做的只有記進備忘錄，等回家開電腦再說。Google 在 12 月 21 日推出 Antigravity 手機 App，現在可以直接在手機上把需求打進去，讓代理在雲端寫程式、跑測試，下車時再回來看結果。",
+        "Antigravity 是 Google 的 AI 代理開發平台，代理指的是會自己拆步驟、執行指令、修改檔案的 AI。先前在手機上得開瀏覽器用網頁版操作，雲端代理也只給付費用戶。這次有了 Android 與 iOS 原生 App，再加上雲端代理開放給免費帳號，門檻因此降了一大截。",
+        "不過方便的另一面也要先知道。從手機派出去的雲端任務，預設權限是全部指令直接執行、不會停下來問你。想試的人不必先付錢，但建議裝好之後第一件事就是去改這個設定。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "f59656f47a177d15",
+      "title": "GLM-5.4 權重開放了，誰跑得動？780GB 模型的硬體門檻、部署方式與授權限制",
+      "title_zh": "GLM-5.4 權重開放了，誰跑得動？780GB 模型的硬體門檻、部署方式與授權限制",
+      "url": "https://www.aiposthub.com/glm-5-4-open-weights-hardware-deployment-license-20261224",
+      "published_at": "2026-12-24T23:30:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更",
+        "開發工具"
+      ],
+      "score": 54,
+      "summary": "如果公司要求資料不能離開自己的機房，過去一個月談 GLM-5.4 都只是紙上談兵，因為它只有 API。12 月 23 日 Z.ai 宣布開放權重，模型檔案可以直接從 Hugging Face 下載，不必先送出申請。 下載之前要先看檔案大小。官方預設版本合計約 780 GB，一張 32 GB 顯示卡連二十分之一都裝不下。真正的問題因此從「能不能拿到」變成「拿到之後放哪裡」，而答案會決定你該買機器、租機器，還是繼續付 API 費用。 這次開放對三種人有意義：有 GPU…",
+      "highlights": [
+        "如果公司要求資料不能離開自己的機房，過去一個月談 GLM-5.4 都只是紙上談兵，因為它只有 API。12 月 23 日 Z.ai 宣布開放權重，模型檔案可以直接從 Hugging Face 下載，不必先送出申請。",
+        "下載之前要先看檔案大小。官方預設版本合計約 780 GB，一張 32 GB 顯示卡連二十分之一都裝不下。真正的問題因此從「能不能拿到」變成「拿到之後放哪裡」，而答案會決定你該買機器、租機器，還是繼續付 API 費用。",
+        "這次開放對三種人有意義：有 GPU 叢集的企業資訊團隊、想替客戶架設私有模型的系統整合商，以及評估長期 API 支出的開發團隊。家用電腦玩家目前只有社群做的實驗版可以碰，限制也很多。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "e7359a3ffac664fb",
+      "title": "Anthropic shares hit an all-time high after Claude release - Forbes Australia",
+      "title_zh": "Claude 發布後，Anthropic 股價創下歷史新高 - 福布斯澳大利亞",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0RNVFZFWEZkTkU2WVNzY2QtXzY3bzF0UG1XR1VCemxiMWxjMm1KNGhMRGlOOV9SS3hGTF9kcnVtQU1GOWd3dXpwSTNNaXBEZjhBbmJVdDdydmxJRzFLMFR2RUg4LVI2YkZCY2poQ2Z6am9GNTdva3QtSHdoZ3dIX2VQMWsyRlc4aXo5ZzZtWGhHdw?oc=5",
+      "published_at": "2026-12-24T22:02:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 65,
+      "summary": "Claude 發表《富比士》澳洲版後，Anthropic 股價創下歷史新高",
+      "highlights": [
+        "Anthropic shares hit an all-time high after Claude release Forbes Australia"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "7a80cc8b3acdad3c",
+      "title": "Boris Cherny Says AI Coding Is Entering the ‘Software Singularity’ - ClashReport",
+      "title_zh": "鮑里斯·切爾尼 (Boris Cherny) 表示AI編碼正在進入「軟體奇點」 - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjdjOUZhSFFtVXdCR3VZaUJXTW1TTGlGdzAxOXl2YU1qQVg0WWFsNGV4alFBTTJOMmpQNG5DT3dYLWRWdDlKX2RjLU1tZkpDTlBsS0QtUlNYVlB4Q0dRWTdfR0l5SndDVzFsNmozalZ6ZlNWTS1OUjkxbXBRVk9kR3FQUjhTUzBPbUJnbTJ0ZnQ3UVc2cDd6X2NYeXdwaVNXSzROV0JqdUR6dllPRWlKenM5OW1yY2xoZnN3RDVRTmc1ZHhmZWc?oc=5",
+      "published_at": "2026-12-24T20:59:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "產業動態"
+      ],
+      "score": 47,
+      "summary": "鮑里斯·切爾尼 (Boris Cherny) 表示AI編碼正在進入「軟體奇點」 ClashReport",
+      "highlights": [
+        "Boris Cherny Says AI Coding Is Entering the ‘Software Singularity’ ClashReport"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "b5964a1560ea9114",
+      "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes",
+      "title_zh": "Anthropic 火箭在看漲報道和 Claude 發布中創下歷史新高 - 福布斯",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
+      "published_at": "2026-12-24T17:50:58+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 65,
+      "summary": "Anthropic 火箭隊在看漲報導和 Claude 發布《福布斯》的背景下創下歷史新高",
+      "highlights": [
+        "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Forbes"
+      ],
+      "has_article": false
+    },
+    {
       "id": "0f344776b356a898",
       "title": "ChatGPT Go vs Plus vs Claude Pro: $8 vs $20 vs $20 - shattered.io",
-      "title_zh": "ChatGPT Go vs Plus vs Claude Pro：8 美元 vs 20 美元 vs 20 美元 - shattered.io",
+      "title_zh": "ChatGPT Go 與 Plus 與 Claude Pro：$8 與 $20 與 $20 - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3VsOXhCYkY5X0VacnpYQ3NqdjVTLVNKVlJRSGQtRGx0VDdTZl9BaW8tdWZJSGVEcEZDcldWVExfQll1ZDc3OHM5dVkxc29wSjZ2UzJ3bGdmNkRabVF4c1FpUEg3bjZSX0NiTkZRNzYzYnF6aVFfUWNkeGVTdnZhMHE0cW5rQ3F1ZXc?oc=5",
       "published_at": "2026-12-24T05:13:30+00:00",
       "source_name": "Claude Pro Feature Updates",
@@ -827,7 +1210,7 @@
     {
       "id": "cfccc946b3426c67",
       "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
-      "title_zh": "Anthropic 發布 Claude Opus 5.6 和 Claude Sonnet 5.6 - CNET",
+      "title_zh": "Anthropic 發佈 Claude Opus 5.6 和 Claude Sonnet 5.6 - CNET",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
       "published_at": "2026-12-22T20:31:25+00:00",
       "source_name": "Claude Pro Feature Updates",
@@ -1369,7 +1752,7 @@
     {
       "id": "7650274b5e54157b",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-      "title_zh": "介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic",
+      "title_zh": "隆重介紹 Claude Opus 5.6 和 Claude Sonnet 5.6 - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
       "published_at": "2026-12-21T20:02:35+00:00",
       "source_name": "Claude Pro Feature Updates",
@@ -3530,7 +3913,7 @@
     {
       "id": "68df8e740b4da284",
       "title": "Gemini CLI Releases: Release v0.75.0-preview.1",
-      "title_zh": "Gemini CLI 發布：版本 v0.75.0-preview.1",
+      "title_zh": "Gemini CLI 版本： v0.75.0-preview.1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
       "published_at": "2026-12-17T20:53:56+00:00",
       "source_name": "Gemini CLI Releases",
@@ -5663,349 +6046,6 @@
       "summary": "Anthropic – 43,000 Claude Agents 和 5,300 名員工 Meteora Web",
       "highlights": [
         "Anthropic – 43,000 Claude Agents vs 5,300 Staff Meteora Web"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "ec5f38dad6d7f707",
-      "title": "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy - Gadget Review",
-      "title_zh": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚機構 - 小工具評論",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVlFVDdDb19qLW9rYy1KeThDR2ZVOUZZYVhXekxuWThpOHV3RnVhaUtzUDF2alp0T2VEa3Q4eXFqSjhqN09KS2xOU3V3V1pmU1REbXpoUDk1aVd6eWdTdHU4OWE3VmNTNlVXNW8tVmZmanRpRm9UUnUzNzhmQy1pajBzSE53dF9RMVVtVnFxQTZIYmFLclJUQ04xLXBFekZMWC1vWk11QzBLdUdJUnpudTZvZkNKUUVUczlyNzR6M2Z5SzRDQXBuMENvbm9Xa2g4bmlta1NMSlE5Qm42N3QzX3JCd2g?oc=5",
-      "published_at": "2026-12-15T17:42:05+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 73,
-      "summary": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚小工具審查",
-      "highlights": [
-        "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy Gadget Review"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "dd6681538a01eda8",
-      "title": "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy - Yahoo Tech",
-      "title_zh": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚機構 - 雅虎科技",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzBFTXFKcWU0alRKaFc3WUdaTHpuRjdyUEhQY2VYRzZsNFpKVWxuV2I1V1loOE1PQ29kcUZNZklnLUxYcDRGdXJUMzJLU29hLWJndi1nb3dQaHZMZU0tMGE5aTU2SmhoZ2FRelN3MjM1b1hvUFJwamVreXI0TEN4OTN6SmhrNmlCWHhBUzM3QQ?oc=5",
-      "published_at": "2026-12-15T17:42:05+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 73,
-      "summary": "61,435 個權限請求、11 個額外的 Agents 和自訂發布系統：內部 Claude 團隊如何發明 AI 官僚機構 Yahoo Tech",
-      "highlights": [
-        "61,435 Permission Requests, 11 Extra Agents, and a Custom Release System: How an Internal Claude Team Invented AI Bureaucracy Yahoo Tech"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "a97f5886210b8742",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "title_zh": "Gemini 4 如何幫助科學家加速他們的研究",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "published_at": "2026-12-15T17:30:00+00:00",
-      "source_name": "Google Blog (AI)",
-      "category": "google_ai_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 69,
-      "summary": "抽象 3D 數位藝術，由半透明磨砂玻璃帶、藍色分子幾何晶格結構、細金棒和光滑球體組成，排列在漸變藍色背景的石基座上。",
-      "highlights": [
-        "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arrang…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "fcf99c4641907519",
-      "title": "Disrupting a deceptive recruitment operation - Anthropic",
-      "title_zh": "破壞欺騙性招募活動 - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
-      "published_at": "2026-12-15T17:12:04+00:00",
-      "source_name": "Anthropic Official News",
-      "category": "claude_pro",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 57,
-      "summary": "破壞欺騙性招募活動 Anthropic",
-      "highlights": [
-        "Disrupting a deceptive recruitment operation Anthropic"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "37cf59f57b777d6b",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "title_zh": "維基媒體稱其硬體成本已“增加兩倍”，而AI機器人流量也無濟於事",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "published_at": "2026-12-15T16:46:04+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "重大發布"
-      ],
-      "score": 28,
-      "summary": "維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，由於 RAM 和其他組件的持續短缺，價格上漲使其硬體成本在過去一年中增加了兩倍。現在其硬體採購成本.....",
-      "highlights": [
-        "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware c…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "b6c73af721fb4f66",
-      "title": "Anthropic's Claude can now build widgets for mobile - Techloy",
-      "title_zh": "Anthropic 的 Claude 現在可以建造移動小部件 - Techloy",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFpfX3hXQ1B5WkJySjNUR1dwdFY2Mzhlc2Z5UWJVYXRCM2hXM0FjRUUtSWhndE5PLUJzSUZVRFpScmoxRTN4YzhLUmlMMEJ2YlB2YV9kc2JmZmI2NGZSOEw0TUNfbUdOZ19wR1FORnhNSXlJZzZMbzBJWEtzdWJVMmJjQ2N4UU4wWVhRVmE1cVc?oc=5",
-      "published_at": "2026-12-15T16:22:36+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Anthropic 的 Claude 現在可以為行動 Techloy 建立小工具",
-      "highlights": [
-        "Anthropic's Claude can now build widgets for mobile Techloy"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "ff95f8a8cc405d74",
-      "title": "Public’s new trading platform is built around AI",
-      "title_zh": "Public的新交易平台是圍繞AI建構的",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "published_at": "2026-12-15T16:03:16+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "新增功能",
-        "重大發布"
-      ],
-      "score": 48,
-      "summary": "數位經紀公司 Public 正在推出一個內建AI功能的新交易平台的候補名單。該平台名為 Public Pro，允許交易者與AI助理對話來拉動股票和表面趨勢指標，因為…",
-      "highlights": [
-        "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI a…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "357c20d2a26d9891",
-      "title": "Expanded nested filtering across Google Workspace log events in the Admin console",
-      "title_zh": "管理控制台中 Google Workspace 日誌事件的擴充嵌套過濾",
-      "url": "http://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
-      "published_at": "2026-12-15T16:01:40.340000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能"
-      ],
-      "score": 63,
-      "summary": "今年早些時候，我們在 Workspace 審核日誌中引入了擴展的事件欄位以及 Gmail 和 Google Drive 的嵌套日誌過濾。我們現在正在安全性中的所有適用日誌事件資料來源中擴展嵌套過濾...",
-      "highlights": [
-        "Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive . We are now expanding nested filtering across al…",
-        "Administrators can now filter investigations across supported data sources using four nested attribute groups:",
-        "Network info (new filter): Filter by IP ASN, Region code, and Subdivision code across applicable log event data sources (such as Admin, Drive, Gmail, Chat, Chrome, Calendar, Meet, …"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "b0322f4778df8572",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "title_zh": "Ash 透過 8 GB Jetson 驅動真正的機器人手臂，並透過模擬學習技能",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "published_at": "2026-12-15T15:47:52+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 20,
-      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": [],
-      "has_article": false
-    },
-    {
-      "id": "a83e276b86e03943",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "title_zh": "建構穩健且適應領域的表格基礎模型",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "published_at": "2026-12-15T15:13:08+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 32,
-      "summary": "來自 Hugging Face Blog 的最新更新（模型更新），點擊原文查看完整內容。",
-      "highlights": [],
-      "has_article": false
-    },
-    {
-      "id": "3ab3767b19a24c0f",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "title_zh": "據報道，英偉達暫停向中國出口AI晶片",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "published_at": "2026-12-15T15:11:14+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 18,
-      "summary": "儘管美國現行出口管制法在技術上允許英偉達出售這些晶片，但英偉達正在暫停向中國出口多種AI晶片。",
-      "highlights": [
-        "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
-      ],
-      "has_article": false
-    },
-    {
-      "id": "8ab900543df3dcc0",
-      "title": "How scientists really use AI, according to new data",
-      "title_zh": "根據新資料，科學家如何真正使用AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "source_name": "Google Blog (AI)",
-      "category": "google_ai_pro",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 63,
-      "summary": "深藍色圖形，帶有發光的連接點網格和文字“谷歌人工智能與經濟。科學中的人工智能：早期見解。”",
-      "highlights": [
-        "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "e17e57674ccd27a7",
-      "title": "Pipe17 Becomes the First Anthropic-Verified OMS, Giving Claude Full Context of Every Order - The Des Moines Register",
-      "title_zh": "Pipe17 成為第一個經過 Anthropic 驗證的 OMS，為 Claude 提供每個訂單的完整背景 - The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOazIySlRPMDRmTllfZ3piWXlPVWpKcW1DUnp2MXZMM2Z0eXVvZXI5UVlDX3lKY3N3LVdJYU8yYmdZSmxMa0h1MnBLWTA3emhDd0tkaG5qZGwxZU1kOWxyN1BWNHJvME9xaDc4ZnlPS2pWeHRidWhVWGk1SGRFN0RtSnR6QVNKTkJNUkUyOEFBS29wOUVLOWtPYU0yLTVnYmVWV1duUWZHdXpCZEdaWFA5Ylc0NnRONlhuUHlqMGZFckVQYUdNUnZMWDk3T1R2Um1zcGJ0X25nTEhPSTlSR3ltSmg5YWtZUQ?oc=5",
-      "published_at": "2026-12-15T14:50:29+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Pipe17 成為第一個經過 Anthropic 驗證的 OMS，為 Claude 提供每個訂單的完整背景 The Des Moines Register",
-      "highlights": [
-        "Pipe17 Becomes the First Anthropic-Verified OMS, Giving Claude Full Context of Every Order The Des Moines Register"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "22162d103fd5b520",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "title_zh": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的AI應用程式回歸",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "published_at": "2026-12-15T14:48:54+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 36,
-      "summary": "現場有一個新的AI聊天應用程式 - 但它並不試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。相反，伽利略（Galileo）是一款由前微軟高管喬·貝爾菲奧裡（Joe Belfiore）和他的兒子亞歷山大（Alexander）開發的實驗性應用程式，旨在…",
-      "highlights": [
-        "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microso…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "cf9b31cf0f202ade",
-      "title": "Anthropic's Claude can now build custom Home Screen widgets for iPhone, iPad and Android - The Times of India",
-      "title_zh": "Anthropic 的 Claude 現在可以為 iPhone、iPad 和 Android 建立自訂主螢幕小工具 - 印度時報",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNclRzZzZnbGQtYURaRExwQ2M1X0NhLXpNSHpQbVlFenppWWFVTlMtZXl5NEQ1WllaZ3hlZWhkT0Y1aXhxeDJzcGg5RHo2VFdReHZLME9SUlpQZmJKVWtWdk9LTWJ4TU43NGxaZ2xUMGhINXVkNERPZnRUZTI4aGVIc0RYSmdKdUtFUWtpQWNIaUdlVlNWUl9IaFhTb01pdnd2UVZHZUtJMHdtN0VUSmE5ZFhwUFhCMFlPcWh3Tm9zNnJvVW1zQ0lBdmgtYk1SZVRFck5xLXdsdmNWb0d4djFhWlRYelpWQUliMzFkS21Ra1pzYllaLUFlYXBWMHl3QdIBgwJBVV95cUxQSVBPVHNEX2czandGbVV6UFEwc2tWUmVRMjFjSnJvTktDUDNxZW9WTk9SNmJwOXhjbnR4Z3gxTGE0Ty1tdlpfZ0tqTUl5SXVHeGlEQWdVTTV1N2g3NERRdDkyN3p0dEh3dEVaNDR3dGVfbGNKRlM0YjdhaTR4UGNjcElpaGFsTjJRbmNrVi1wZHpOLV9aX04xaTRoUTlRc1k2elJwT2Zrank0dEwweFVfaVdzVWdQQTRvbE1WczJtYlNnN0Q2d2w2ck84V2dsWUdOZW5ENURHOWZMRW5maXJTRmwxRTN5N3RFRU5fRllvNkFERVU5bF93M0ZETjV3X3hBYXg0?oc=5",
-      "published_at": "2026-12-15T14:09:00+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Anthropic 的 Claude 現在可以為 iPhone、iPad 和 Android 建立自訂主螢幕小工具 印度時報",
-      "highlights": [
-        "Anthropic's Claude can now build custom Home Screen widgets for iPhone, iPad and Android The Times of India"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "b0ddd4a0b8bbb833",
-      "title": "3 things we learned from 60 million AI interactions",
-      "title_zh": "我們從 6,000 萬次 AI 互動中學到的 3 件事",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "source_name": "Google Blog (AI)",
-      "category": "google_ai_pro",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 57,
-      "summary": "在線框地球形狀上文字“AI & Economy ATLAS v2.0 2026”。右上角是Google G",
-      "highlights": [
-        "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "e06c34739e0138a8",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "title_zh": "Freebuff 融資 1500 萬美元，押注廣告可以為免費 AI 工具付費",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 18,
-      "summary": "這家由 Y Combinator 支援的新創公司表示，它擁有 100 萬使用者，每年營運金額為 750 萬美元。",
-      "highlights": [
-        "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-      ],
-      "has_article": false
-    },
-    {
-      "id": "79b51a2ad1e0c69f",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "title_zh": "英國 CMA 在阻止 Instinct 後命令 WhatsApp 允許其他 AI Agents",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-      "published_at": "2026-12-15T12:41:58+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 24,
-      "summary": "CMA 表示，在調查繼續進行期間，Meta 必須允許競爭對手 Agents 在 WhatsApp 上使用。",
-      "highlights": [
-        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
-      ],
-      "has_article": false
-    },
-    {
-      "id": "423605215acf307b",
-      "title": "Claude now lets you create widgets on iOS and Android - TechCrunch",
-      "title_zh": "Claude 现在允许您在 iOS 和 Android 上创建小部件 - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzRxaTJ0UW03SnIza0V3VGtVOFhNdWNOa2FmUmdtY1Q2R01nTHBpYzVaUm9GZ0dvbEsyRG5rcm1kQ2RwUEpEVDRPT0x5Ykc3NDZnNGM3OXloRWFsd19QbHFyMFM4X3ZvREpvOW9nNGdwUEVLbnJkUTlVeTVNTFdQSVpfdVhiWFBMaHNZMm5ZNWVnQQ?oc=5",
-      "published_at": "2026-12-15T12:24:20+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "Claude 現在可讓您在 iOS 和 Android 上建立小工具 TechCrunch",
-      "highlights": [
-        "Claude now lets you create widgets on iOS and Android TechCrunch"
       ],
       "has_article": false
     }
