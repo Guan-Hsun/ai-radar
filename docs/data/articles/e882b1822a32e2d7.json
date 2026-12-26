@@ -1,0 +1,16 @@
+{
+  "id": "e882b1822a32e2d7",
+  "title": "Mistral Vibe Max 值得買嗎？74.99 美元 5 倍用量，對照 Claude、ChatGPT",
+  "title_zh": "Mistral Vibe Max 值得買嗎？74.99 美元 5 倍用量，對照 Claude、ChatGPT",
+  "url": "https://www.aiposthub.com/mistral-vibe-max-plan-price-comparison-20261224",
+  "published_at": "2026-12-26T00:10:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "模型更新",
+    "重大發布"
+  ],
+  "summary": "用 AI 寫程式的人，多半遇過這種時刻：代理改到一半，畫面跳出「用量已達上限」，手上的工作只能停在半成品。要繼續，不是等額度重置，就是升到下一級方案，而多數服務的下一級往往一口氣跳到 100 美元以上。 Mistral 在 2026 年 12 月 22 日替 Vibe 推出 Max 方案，把價格放在這個空檔裡：每月 74.99 美元，未稅，用量是 Pro 的 5 倍。Vibe 是 Mistral 的 AI 助理和程式代理，能在網頁、手機、桌面、編輯器和終端機使用，前身就是…",
+  "content_zh": "用 AI 寫程式的人，多半遇過這種時刻：代理改到一半，畫面跳出「用量已達上限」，手上的工作只能停在半成品。要繼續，不是等額度重置，就是升到下一級方案，而多數服務的下一級往往一口氣跳到 100 美元以上。\n\nMistral 在 2026 年 12 月 22 日替 Vibe 推出 Max 方案，把價格放在這個空檔裡：每月 74.99 美元，未稅，用量是 Pro 的 5 倍。Vibe 是 Mistral 的 AI 助理和程式代理，能在網頁、手機、桌面、編輯器和終端機使用，前身就是 Le Chat。\n\n單看數字，它比 Claude、ChatGPT、Gemini 最便宜的高階方案少約四分之一。不過「5 倍」是相對於各家自己的基本方案，基準不同，不能直接拿來比。真正能幫你做決定的，是 Pro 和 Max 之間那 60 美元的價差，以及你每個月會用超過多少。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nMistral Vibe Max 方案內容：5 倍用量，其他限制大多不變\n\nMax 的定位很單純，官方寫的是給整天大量使用 Vibe 的人。它包含 Pro 的全部功能，多了更快的回應、尖峰時段優先處理，以及 5 倍的用量，適用範圍涵蓋網頁、終端機工具和編輯器外掛。\n\nMax 鎖定的是把大量任務交給代理長時間執行的用法（圖片來源：Mistral AI 官方） 有兩個細節容易看漏。第一，5 倍用量同時適用於 Vibe 和 API，但兩者是分開的兩份月額度，不能互相挪用。用其他公司的程式工具串接 Mistral 模型時，扣的是 API 那一份，而不是 Vibe 那一份。\n\n第二，除了每月額度，Vibe 還有每週上限。也就是說，月初連續趕工三天，仍可能先碰到當週的牆。官方文件確認 Pro 和 Max 都有這項限制，但沒有公布上限的實際大小。速率限制（短時間內能送出多少請求）則和 Pro 相同，所以 Max 買到的是總量，不是同時跑更多任務的能力。\n\n舉例來說，你在 Vibe 終端機工具裡請代理改程式，用的是 Vibe 額度；同一天又把 Mistral 的 API 金鑰填進另一套開源代理，那邊的用量就算在 API 額度。兩邊各自有餘額，所以常混用工具的人，要分開看兩個數字，不能只看總帳。\n\n科技媒體 TestingCatalog 在 12 月 22 日的報導中，引述 Mistral 產品經理 Isidor Nikolic 在 X 上的說法，指 Max 目前的 Vibe 額度約等於 1,500 美元的 API 用量，另有每月 75 美元的 API 額度。官方價目頁和文件都沒有寫這兩個數字，下文的比較和換算也沒有採用，只能當作參考，不宜視為保證。\n\n四家高階方案比較：先看「幾倍」是跟誰比\n\n以下價格與倍數都在 2026 年 12 月 24 日從各家官方頁面查得，單位為美元，其中 Mistral 與 Claude 註明未含稅，Gemini 是美國頁面的定價。ChatGPT 和 Gemini 另有台灣定價，列在表格後面。\n\n方案 月費 官方寫的用量 倍數基準 Mistral Max 74.99 美元 5 倍 Mistral Pro（14.99 美元） Claude Max 100 美元 每 5 小時與每週皆 5 倍 Claude Pro（月繳 20 美元） Claude Ultra 200 美元 每週 10 倍 Claude Pro（月繳 20 美元） ChatGPT Pro 100、200、500 100、200、500 美元 每週用量依序增加，未寫倍數 只寫比 Plus 多 Gemini AI Ultra 99.99 美元 5 倍 Google AI Pro（19.99 美元） Gemini AI Ultra 199.99 美元 20 倍 Google AI Pro（19.99 美元） 台灣用戶在 ChatGPT 價目頁看到的 Plus 是每月 NT$690，Pro 從 NT$3,300 起。Gemini 的 AI Pro 是 NT$650，Ultra 分成 NT$3,300 和 NT$6,500 兩級。Mistral 的價目頁只有美元和歐元，Claude 以美元標示，實際扣款會受匯率、稅金和信用卡海外手續費影響。\n\n把時間拉長到一年，差距會更有感。Mistral Max 十二個月共 899.88 美元，Claude Max 是 1,200 美元，Google AI Ultra 的 5 倍級距約 1,199.88 美元，也就是一年相差約 300 美元。Claude 和 Mistral 的 Max 都沒有列出年繳折扣，因此可以先買一個月試用，不必一開始就綁長約。Mistral 文件也說明，取消付費方案後，個人帳號會回到 Free，之後仍可登入使用，只是用量變少；若另外建立過其他組織，那些組織則需要新方案或隨用隨付才能繼續運作。\n\n附帶內容也不一樣。Claude Max 每月附 100 美元的 API 額度；Ultra 附 200 美元，通過驗證的 Ultra 帳號也沒有 5 小時限制。ChatGPT Pro 同樣沒有 5 小時限制，並依等級附不同金額的 API 額度，但要符合啟用資格；Gemini Ultra 則包含大容量雲端空間和 YouTube Premium 家庭方案。如果這些本來就要花錢買，比較時應該扣掉。\n\n延伸閱讀： Claude Max、Team 每月 API 額度怎麼領？資格、團隊計算與用完後的費用"
+}
