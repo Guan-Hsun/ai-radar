@@ -1,0 +1,16 @@
+{
+  "id": "40a3898a505f1988",
+  "title": "AI Coding 專案初始化模板：AGENTS.md、CLAUDE.md 與測試規則一次設定",
+  "title_zh": "AI Coding 專案初始化模板：AGENTS.md、CLAUDE.md 與測試規則一次設定",
+  "url": "https://www.aiposthub.com/ai-coding-project-setup-agents-md-claude-md-template",
+  "published_at": "2026-12-27T14:38:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "每次開新任務都重新解釋「怎麼啟動、哪些檔案不能碰、測試怎麼跑」，不只浪費時間，也很容易因為少貼一句話得到不同結果。 但初始化也不是一開始就寫滿幾百條規則。最小可行版本只要先處理四件事：專案怎麼運作、規格在哪裡、完成如何驗證、哪些動作不能自行做。 本文寫於 2026 年 7 月 17 日，12 月 26 日公開前重新核對過來源。Claude Code 讀取 AGENTS.md 的規則已照最新版官方文件更新。 免費訂閱 AI 郵報 收到 AI…",
+  "content_zh": "每次開新任務都重新解釋「怎麼啟動、哪些檔案不能碰、測試怎麼跑」，不只浪費時間，也很容易因為少貼一句話得到不同結果。\n\n但初始化也不是一開始就寫滿幾百條規則。最小可行版本只要先處理四件事：專案怎麼運作、規格在哪裡、完成如何驗證、哪些動作不能自行做。\n\n本文寫於 2026 年 7 月 17 日，12 月 26 日公開前重新核對過來源。Claude Code 讀取 AGENTS.md 的規則已照最新版官方文件更新。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n安裝、啟動、測試、lint 與 build 命令是什麼？\n\n主要程式、測試、文件與產生檔在哪裡？\n\n哪些變更需要資料 migration？\n\n哪些操作涉及正式環境、個資或外部成本？\n\n團隊同時使用哪些 Agent？\n\n不知道的項目先標示未知，不要讓 Agent 自行補成看似合理的事實。\n\nproject/ ├── AGENTS.md ├── CLAUDE.md ├── README.md ├── docs/ │ ├── architecture.md │ └── features/ │ └── feature-name.md ├── src/ ├── tests/ └── package.json 共同事實放在 README.md 與 docs/ ；Codex 專屬工作方式放 AGENTS.md ；Claude Code 專屬規則放 CLAUDE.md 。兩個 Agent 都需要的完整規格不要複製兩份。\n\n2026 年底的規則有一處不同： 官方文件 說明，專案裡沒有 CLAUDE.md 時，Claude Code 會直接讀 AGENTS.md ；兩份都在時，預設只讀 CLAUDE.md 。所以兩個工具都用的專案，要在 CLAUDE.md 寫一行 @AGENTS.md ，把共用規則匯入。\n\n共用規格、AGENTS.md 與 CLAUDE.md 的責任比較 AGENTS.md 最小模板\n\n# Repository guide\n\n## Layout - `src/`: application code - `tests/`: automated tests - `docs/features/`: feature specs and acceptance criteria\n\n## Commands - Install: `npm ci` - Dev: `npm run dev` - Test: `npm test` - Lint: `npm run lint` - Type check: `npm run typecheck` - Build: `npm run build`"
+}

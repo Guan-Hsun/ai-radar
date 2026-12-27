@@ -1,0 +1,15 @@
+{
+  "id": "648057c7a9e17b74",
+  "title": "Adobe Firefly Precision Flow 與 AI Markup：生成圖片如何精準微調？",
+  "title_zh": "Adobe Firefly Precision Flow 與 AI Markup：生成圖片如何精準微調？",
+  "url": "https://www.aiposthub.com/adobe-firefly-precision-flow-ai-markup-image-editing",
+  "published_at": "2026-12-27T14:46:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "新增功能",
+    "重大發布"
+  ],
+  "summary": "生成式圖片最常見的挫折，往往不是完全做不出來，而是畫面已經接近需求，卻總有幾個地方不對：光線太冷、雪下得太重、人物站錯位置，或模型改了帳篷，卻連背景也一起重畫。 傳統做法是反覆修改 Prompt、重新生成，再從一堆彼此差異很大的結果中挑選。這不只消耗時間與 generative credits，也很難保留已經正確的構圖。 Adobe 在 2026 年 4 月推出兩種 Firefly 圖片編輯方式：Precision Flow 用滑桿探索從輕微到明顯的連續變化；AI…",
+  "content_zh": "生成式圖片最常見的挫折，往往不是完全做不出來，而是畫面已經接近需求，卻總有幾個地方不對：光線太冷、雪下得太重、人物站錯位置，或模型改了帳篷，卻連背景也一起重畫。\n\n傳統做法是反覆修改 Prompt、重新生成，再從一堆彼此差異很大的結果中挑選。這不只消耗時間與 generative credits，也很難保留已經正確的構圖。\n\nAdobe 在 2026 年 4 月推出兩種 Firefly 圖片編輯方式：Precision Flow 用滑桿探索從輕微到明顯的連續變化；AI Markup 則讓使用者直接在圖上放文字、畫線或圈出區域，告訴模型「哪裡要改、要怎麼改」。\n\n兩者都在解決「Prompt 不夠具體」的問題，但工作方式並不相同。前者適合找程度，後者適合找位置。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nPrecision Flow 是什麼？\n\nPrecision Flow 是 Firefly 圖片編輯器中的 beta 功能。使用者先輸入想調整的外觀，例如增加雪景、改變天候、調整色溫或改變整體氣氛，Firefly 會一次產生一組變化，並將結果排列在滑桿上。\n\n這和一次生成四張彼此獨立的候選圖不同。Precision Flow 的核心是讓使用者沿著同一個變化方向，從較細微到較強烈的結果中選擇，不必為了「再多一點」或「不要那麼重」重寫 Prompt。\n\nAdobe 官方 Precision Flow 介面。使用者可在底部 filmstrip 與滑桿中挑選較細微或較明顯的變化。圖片來源：Adobe。\n\n官方文件顯示，Precision Flow 可以將效果套用到三種範圍：\n\nEntire image：影響整張圖片。\n\nSelect：選擇可辨識的特定區域或圖層。\n\nBrush：用筆刷塗出要受影響的範圍。\n\n使用者也能在生成前調整 Edit strength，目前官方列出的範圍是 0.1～1。生成完成後，介面會顯示一排預覽圖，再由滑桿挑選結果並按下 Apply。\n\nPrecision Flow 適合解決什麼問題？"
+}

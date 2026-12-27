@@ -1,0 +1,17 @@
+{
+  "id": "4e75767507318dd9",
+  "title": "OpenFactory 串接 Claude Code 與 Codex，怎麼確認改動真的有人審？",
+  "title_zh": "OpenFactory 串接 Claude Code 與 Codex，怎麼確認改動真的有人審？",
+  "url": "https://www.aiposthub.com/openfactory-agently-claude-codex-terminal",
+  "published_at": "2026-12-27T15:50:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "claude_pro",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "五個終端機都在跑，主管指著一張結帳說明頁錯字單問：「誰看過最後一次修改？」 OpenFactory 讓團隊在同一個終端機追蹤 Claude Code 與 Codex 的分工，並用專案檔案寫明誰該審查變更。 不過在開發團隊的小規模測試裡，Codex 曾跳過這一步。 OpenFactory 是 AgentlyLabs 的開源專案，儲存庫於台灣時間 12 月 24 日深夜建立，12 月 27 日在 X 公開消息。 它的做法是把團隊已經在付費的 Claude Code、Codex…",
+  "content_zh": "五個終端機都在跑，主管指著一張結帳說明頁錯字單問：「誰看過最後一次修改？」\n\nOpenFactory 讓團隊在同一個終端機追蹤 Claude Code 與 Codex 的分工，並用專案檔案寫明誰該審查變更。\n\n不過在開發團隊的小規模測試裡，Codex 曾跳過這一步。\n\nOpenFactory 是 AgentlyLabs 的開源專案，儲存庫於台灣時間 12 月 24 日深夜建立，12 月 27 日在 X 公開消息。\n\n它的做法是把團隊已經在付費的 Claude Code、Codex 等訂閱，接到同一個終端機裡協調。\n\n它把分工、檢查與人工決定寫成專案裡的純文字檔。規劃上由一個代理負責建置、另一個代理負責審查，涉及金錢、權限、刪除與上線的決定留給人。\n\n但這份說明有兩個缺口，讀者要先知道。README 的設定段寫會自動合併，派工段卻寫合併前會暫停，官方的小規模試驗也有跳過審查的紀錄。所以它現階段不能當成審查保證。\n\n本文用同一張結帳說明頁錯字修正單，拆解六個積木在流程裡的位置，並說明安裝、額度記錄、人工退件與在無敏感資料測試專案裡的試行步驟。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nOpenFactory 安裝與單一終端機：哪些工具官方真的測過\n\n如果專案跨了兩個 AI 帳號，切換視窗時，對話脈絡容易散掉。\n\nOpenFactory 可把 Claude Code、Codex 等已接入的工具收進同一個終端機畫面，集中追蹤進行中的工作。\n\n安裝前提是電腦裝有 Git 與 Node 18 以上版本。\n\n想長期使用，執行一次 npm install -g @agentlylabs/openfactory ，之後在任何資料夾輸入 openfactory 就會開啟主畫面。\n\n只想先看看介面，可以用 npx @agentlylabs/openfactory 執行，免去全域安裝。\n\n有新版時畫面會提示，按 u 或執行 openfactory update 即可更新。"
+}

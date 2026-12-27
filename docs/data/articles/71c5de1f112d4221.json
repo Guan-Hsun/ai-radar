@@ -1,0 +1,14 @@
+{
+  "id": "71c5de1f112d4221",
+  "title": "Grok Build Browser Use Plugin 是什麼？功能、安裝教學與 Chrome 權限風險",
+  "title_zh": "Grok Build Browser Use Plugin 是什麼？功能、安裝教學與 Chrome 權限風險",
+  "url": "https://www.aiposthub.com/grok-build-browser-use-plugin",
+  "published_at": "2026-12-27T15:02:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "開發工具"
+  ],
+  "summary": "Grok Build 現在不只會讀程式碼、執行終端機指令，也能操作真實瀏覽器。安裝 Browser Use Plugin 後，它可以開啟網站、擷取資料、填寫表單、測試 Web App、截圖，還能使用本機 Chrome 已登入的網站。 這項功能真正重要的地方，是讓 Grok Build 跨過「只能處理程式與公開網頁」的界線。當資料藏在登入後的後台，或任務必須實際點擊網頁才能完成，Grok 才有機會把整段流程串起來。 不過，原始 X 貼文有一個容易誤解的地方。Browser…",
+  "content_zh": "Grok Build 現在不只會讀程式碼、執行終端機指令，也能操作真實瀏覽器。安裝 Browser Use Plugin 後，它可以開啟網站、擷取資料、填寫表單、測試 Web App、截圖，還能使用本機 Chrome 已登入的網站。\n\n這項功能真正重要的地方，是讓 Grok Build 跨過「只能處理程式與公開網頁」的界線。當資料藏在登入後的後台，或任務必須實際點擊網頁才能完成，Grok 才有機會把整段流程串起來。\n\n不過，原始 X 貼文有一個容易誤解的地方。Browser Use 不是 SpaceXAI 自行開發的新瀏覽器，而是 Browser Use 團隊製作的第三方 Plugin，於 2026 年 8 月 24 日加入 xAI 官方 Plugin Marketplace 。xAI 負責收錄與分發，實際的瀏覽器工具則來自 Browser Use。\n\n我的判斷是中性偏多。對需要測試網站、整理登入後資料或自動操作舊後台的 Grok Build 使用者，這個 Plugin 值得試。但如果只是查公開資料，直接使用 HTTP 請求或 API 通常更快、更穩，也不必把真實瀏覽器權限交給 AI。API 是讓不同程式直接交換資料的介面。\n\n本文寫於 2026 年 8 月 25 日，12 月 26 日公開前重新核對過來源。安裝指令與文件網址已照 12 月的官方版本更新。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nGrok Build Browser Use Plugin 是什麼？\n\nGrok Build 是 SpaceXAI 的 AI Coding Agent。AI Coding Agent 不只回答程式問題，還能讀取專案、修改檔案、執行指令並檢查結果。Browser Use Plugin 則替它補上「操作網站」的能力。\n\nPlugin 可以理解成一個安裝包，裡面可包含 Skill、Agent、Hook 與 MCP server。Skill 是教 AI 何時、如何使用工具的說明；MCP server 則是把外部工具接給 AI 的標準介面。這次的 Browser Use Plugin 同時提供操作指引，以及兩個實際工具：\n\n工具 功能 適合做什麼 browser_exec 在瀏覽器中導覽、點擊、輸入與擷取資料 填表、跨頁整理、測試操作流程 browser_screenshot 擷取目前畫面，讓 Grok 看見頁面狀態 確認版面、找出錯誤、保存操作證據 底層連線主要使用 CDP，也就是 Chrome DevTools Protocol。白話來說，這是 Chrome 提供給開發工具控制分頁、讀取畫面與執行操作的介面。Grok 負責理解任務與決定下一步，Browser Use 負責把動作送進 Chrome。\n\nBrowser Use Plugin 可以做什麼？\n\n本機模式能連上使用者正在使用的 Chrome，因此可以沿用既有 Cookie 與登入狀態。這對沒有 API 的舊後台、會員網站與內部工具特別有用，不必每次重新登入，也不用把密碼直接交給 Agent。\n\n但「沿用登入狀態」同時也是最大風險。只要該 Chrome Profile 已登入 Email、雲端硬碟、CMS 或公司後台，Grok 理論上就能看見並操作它被允許接觸的頁面。Chrome Profile 是用來分隔帳號、Cookie、瀏覽紀錄與設定的使用者環境。第一次使用時，最好另外建立一個只登入測試服務的 Profile。\n\nBrowser Use 可以讀取頁面內容，再把資料整理成表格、JSON 或摘要。這類能力適合比較多個方案價格、整理公開名單、擷取後台指標，或把散落在多個頁面的資料集中到同一份報告。\n\n如果網站本身有穩定 API，直接串 API 通常更可靠。瀏覽器操作的優勢是能適應沒有資料介面或必須互動的頁面，代價則是速度較慢，而且網站改版後可能點錯位置。\n\nGrok 可以根據既有資料填入欄位、切換選項與前往下一頁。對重複建立測試資料、準備 CMS 草稿或整理內部申請表來說，能省下大量複製貼上。"
+}

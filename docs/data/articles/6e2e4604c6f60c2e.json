@@ -1,0 +1,17 @@
+{
+  "id": "6e2e4604c6f60c2e",
+  "title": "DiffusionGemma 是什麼？一次生成 256 tokens 的擴散式語言模型解析",
+  "title_zh": "DiffusionGemma 是什麼？一次生成 256 tokens 的擴散式語言模型解析",
+  "url": "https://www.aiposthub.com/diffusiongemma-text-diffusion-model",
+  "published_at": "2026-12-27T14:54:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "google_ai_pro",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "今天多數 LLM 採 autoregressive generation：先產生第 1 個 token，再根據前文產生第 2 個，依序往下。這種方式穩定、成熟，卻讓 decode 受到序列依賴與 memory bandwidth 限制，GPU 很難同時處理同一段輸出的多個位置。 Google DeepMind 在 2026 年推出 experimental open model DiffusionGemma，改用 diffusion-based text…",
+  "content_zh": "今天多數 LLM 採 autoregressive generation：先產生第 1 個 token，再根據前文產生第 2 個，依序往下。這種方式穩定、成熟，卻讓 decode 受到序列依賴與 memory bandwidth 限制，GPU 很難同時處理同一段輸出的多個位置。\n\nGoogle DeepMind 在 2026 年推出 experimental open model DiffusionGemma，改用 diffusion-based text generation。模型先建立一塊充滿 noisy token 的 256-token canvas，再以多輪 denoising 同時更新所有位置。Google 與 NVIDIA 表示，這能把工作從逐 token 搬移，轉成更適合 GPU Tensor Core 的平行計算。\n\nNVIDIA 公布單張 H100 最高超過 1,000 tokens／sec、DGX Spark 最高 150 tokens／sec、DGX Station 最高 2,000 tokens／sec。這些是特定硬體、precision、sampler 與量測方式的結果，不能直接當成每個應用的端到端速度。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nDiffusionGemma 和一般 LLM 差在哪裡？\n\nDiffusionGemma 將文字 decode 從純序列工作轉成 256-token block 的平行 denoising。圖片來源：NVIDIA。\n\nAutoregressive LLM 對第 t 個位置做 next-token prediction，確定後通常不再回頭改它。DiffusionGemma 則先建立整個 token block，模型每一輪都能查看並更新所有位置。\n\n比較 Autoregressive LLM DiffusionGemma 生成單位 一次一個 token 一次處理 256-token canvas Attention Decode 主要只看已確認前文 Denoise block 內採 bidirectional attention 修正方式 已輸出 token 通常固定 低信心位置可 re-noise 後重選 長輸出 逐 token 延伸 每 256 tokens 完成一個 block，再進下一 block 主要瓶頸 Memory bandwidth 與序列依賴 Parallel compute 與 denoising step 數 它不是「一次 forward pass 就完成 256 個正確 tokens」。Canvas 要經過多輪 refinement；真正效能取決於每輪成本、停止條件、batch、輸出長度與硬體平行能力。\n\nUniform State Diffusion 如何產生文字？\n\nPrompt 使用 causal attention 建立 KV cache；noisy canvas 透過 bidirectional denoiser 反覆更新，直到 block 完成。圖片來源：Google Developers Blog。\n\nEncoder 以 causal attention 讀取 Prompt，將 context 寫入 KV cache。\n\n系統建立 256 個 noisy／placeholder token 的 canvas。\n\nDenoiser 使用 bidirectional attention，讓 canvas 每個位置同時參考其他位置與 Prompt cache。\n\n高信心 token 逐步穩定，並透過 self-conditioning 協助下一輪。\n\n低信心位置可以被 re-noise，再次選擇候選。"
+}

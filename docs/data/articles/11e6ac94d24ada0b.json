@@ -1,0 +1,14 @@
+{
+  "id": "11e6ac94d24ada0b",
+  "title": "Union Alpha 去哪了？真身是 Unbiased Pareto，服務已關閉，匿名模型該怎麼用",
+  "title_zh": "Union Alpha 去哪了？真身是 Unbiased Pareto，服務已關閉，匿名模型該怎麼用",
+  "url": "https://www.aiposthub.com/union-alpha-unbiased-pareto-shutdown-stealth-model-checklist",
+  "published_at": "2026-12-27T11:18:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "功能變更"
+  ],
+  "summary": "如果你的程式裡還寫著 Union Alpha，現在已經不能用了。這個 9 月在 OpenRouter 免費開放、引起不少猜測的神祕模型，後來公布真身是 Unbiased 的 Pareto，而 Pareto 本身也已經停止服務。 從免費測試到關閉，前後大約三個月。這件事對開發者最有用的，不是猜它背後是誰，而是下次遇到匿名模型時該注意什麼。 本文寫於 2026 年 9 月 17 日，12 月 26 日公開前重新核對過來源。原稿有些說法查不到出處，已刪除並依可查證的資料改寫。…",
+  "content_zh": "如果你的程式裡還寫著 Union Alpha，現在已經不能用了。這個 9 月在 OpenRouter 免費開放、引起不少猜測的神祕模型，後來公布真身是 Unbiased 的 Pareto，而 Pareto 本身也已經停止服務。\n\n從免費測試到關閉，前後大約三個月。這件事對開發者最有用的，不是猜它背後是誰，而是下次遇到匿名模型時該注意什麼。\n\n本文寫於 2026 年 9 月 17 日，12 月 26 日公開前重新核對過來源。原稿有些說法查不到出處，已刪除並依可查證的資料改寫。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nUnion Alpha 到底是什麼？\n\nOpenRouter 的頁面 寫得很清楚：Union Alpha 是 Unbiased 開發與營運的「匿名測試模型」，OpenRouter 只負責轉送，不是開發者。它在 2026 年 9 月 16 日上線，支援文字與圖片輸入，上下文約 26 萬 Token。\n\nPareto 被描述為「複合模型」，也就是由多個模型組成的系統。它不是 Cloudflare 的產品，先前流傳的這種說法並不正確。\n\n時間 經過 9 月 16 日 Union Alpha 在 OpenRouter 免費開放 10 月 13 日 以 Pareto 的名稱正式上架 11 月下旬 OpenRouter 上不再有供應商提供服務 12 月 Unbiased 公告 Pareto 與 Unbiased Chat 已關閉 Unbiased 的公告 說，API 金鑰已失效，未用完的點數與訂閱費會退回原付款卡片，保留的客戶資料會在 12 月 9 日前刪除。公告沒有說明關閉原因，我也沒有查到可靠的報導。\n\n搜尋程式碼和設定檔，找出 stealth/union-alpha 與 unbiased/pareto 開頭的模型名稱，換成其他模型。\n\n付過費的人，檢查退款有沒有入帳。\n\n回想測試時貼過哪些內容。如果有金鑰或密碼，直接更換，不要只等對方刪除資料。\n\n換模型後重新跑一次測試，不同模型的輸出格式可能不一樣。\n\n匿名模型通常免費、額度又大，很適合試用。代價是你不知道誰在處理資料，也不知道它能撐多久。Union Alpha 的頁面就註明，供應商可能保留輸入與輸出內容。\n\n先問自己 建議 資料能不能外流？ 只用公開資料或假資料，不放客戶內容與公司程式碼 明天消失會怎樣？ 不要接進正式產品，並準備另一個可用模型 結果好不好，怎麼判斷？ 用自己的 10 到 20 個任務和現有模型比較，不要只看宣傳 真身公布後呢？ 重新看價格、資料條款與公司背景，再決定要不要續用 上線當時的測試與背景，可看站上 9 月的 Union Alpha 報導 。\n\nUnion Alpha 還能用嗎？\n\n不能。免費測試期已結束，接手的 Pareto 也停止服務了。"
+}
