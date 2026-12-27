@@ -1,0 +1,15 @@
+{
+  "id": "7bb5d5213561d919",
+  "title": "GitHub Copilot 可以自動核准 PR 了：怎麼開、審一次多少錢、哪些檔案不該放行",
+  "title_zh": "GitHub Copilot 可以自動核准 PR 了：怎麼開、審一次多少錢、哪些檔案不該放行",
+  "url": "https://www.aiposthub.com/github-copilot-code-review-max-approvals-guide",
+  "published_at": "2026-12-27T00:18:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "功能變更",
+    "開發工具"
+  ],
+  "summary": "改一個錯字，卻要等同事有空按核准，是很多開發團隊每天都會遇到的事。從 2026 年 9 月起，GitHub Copilot 可以代替人按下這個核准。 這個功能預設是關閉的，而且有兩個不同的開關。這篇說明怎麼設定、一次審查大約花多少錢，以及建議先從哪些檔案開始。 本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。 免費訂閱 AI 郵報 收到 AI…",
+  "content_zh": "改一個錯字，卻要等同事有空按核准，是很多開發團隊每天都會遇到的事。從 2026 年 9 月起，GitHub Copilot 可以代替人按下這個核准。\n\n這個功能預設是關閉的，而且有兩個不同的開關。這篇說明怎麼設定、一次審查大約花多少錢，以及建議先從哪些檔案開始。\n\n本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nCopilot 核准 PR 是什麼意思？\n\nPR（Pull Request）是把修改合併進主程式前的申請，通常要有同事核准才能合併。過去 Copilot 只會留言，現在每次審查都會附上「可不可以核准」的評估。管理員開啟後，它還能送出真正的核准（ GitHub 公告 ）。\n\nGitHub 公布時，這項功能是公開預覽，Copilot Pro、Pro+、Max、Business 與 Enterprise 方案可以使用。\n\n狀態 Copilot 會做什麼 算不算合併需要的核准 預設 留言，並附上評估 不算 只開「允許核准」 送出核准 不算 再開「計入合併條件」 送出核准 算，等同一位同事核准 第三種狀態要特別小心。如果規則只要求一人核准，Copilot 按下去之後，就可能沒有任何人看過這段程式。\n\n到儲存庫的 Settings ，左側選 Copilot ，再選 Code review 。\n\n找到 Auto-approval ，開啟 Allow Copilot to approve pull requests 。\n\n先不要開第二個開關，觀察兩週，比較它和同事的判斷差多少。\n\n準備好後，再開啟 Allow Copilot approvals to count toward merge requirements ，並填寫下面的檔案範圍。\n\n組織或企業管理員可以從上層統一關閉。看不到選項時，先問管理員（ 設定文件 ）。\n\n設定頁可以填寫最多 15 條檔案路徑規則。只有當這次修改的「每一個」檔案都符合規則，Copilot 的核准才會計入。空白代表全部檔案都算，所以不要留白。\n\ndocs/** **/*.md locales/** 可以先放行 ：說明文件、翻譯檔、不影響程式的文字。\n\n建議一定要有人看 ：登入與權限、付款、資料庫變更、相依套件、自動部署設定。"
+}

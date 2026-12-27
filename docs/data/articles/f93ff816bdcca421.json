@@ -1,0 +1,15 @@
+{
+  "id": "f93ff816bdcca421",
+  "title": "ElevenLabs SFX v3 教學：一句話做出多段音效，提示詞寫法、點數與 v2 停用日期",
+  "title_zh": "ElevenLabs SFX v3 教學：一句話做出多段音效，提示詞寫法、點數與 v2 停用日期",
+  "url": "https://www.aiposthub.com/elevenlabs-sfx-v3-sound-effects-prompt-guide",
+  "published_at": "2026-12-27T04:24:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "新增功能",
+    "功能變更"
+  ],
+  "summary": "剪影片時，找一個「腳步聲停下來，接著鐵門打開」的音效，常常比剪畫面還花時間。你得下載兩三個檔案，再自己對時間。 ElevenLabs 在 2026 年 10 月 29 日推出的 SFX v3 ，可以把這種有先後順序的描述一次做成一段聲音。這篇整理怎麼用、提示詞怎麼寫，以及舊版什麼時候停用。 本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。 免費訂閱 AI 郵報 收到 AI…",
+  "content_zh": "剪影片時，找一個「腳步聲停下來，接著鐵門打開」的音效，常常比剪畫面還花時間。你得下載兩三個檔案，再自己對時間。\n\nElevenLabs 在 2026 年 10 月 29 日推出的 SFX v3 ，可以把這種有先後順序的描述一次做成一段聲音。這篇整理怎麼用、提示詞怎麼寫，以及舊版什麼時候停用。\n\n本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n聽得懂多個指令 ：一句話裡有幾個聲音時，比較不會漏掉。\n\n人聲和音樂更自然 ：適合群眾歡呼、簡短旋律這類需求。\n\n雜音較少 ：鑼、風鈴、哨子等高音，比較不會出現破音。\n\nElevenLabs 自己也說，這是一次 小幅更新 ，並建議先用你常用的描述比較新舊兩版，再決定要不要換。\n\n登入 ElevenLabs，在 ElevenCreative 裡開啟 Sound Effects 。\n\n選擇 SFX v3，輸入一句描述，英文通常比較容易找到範例參考。\n\n先不要設定長度，聽聽看它自己判斷的結果。\n\n需要對準畫面時，再指定秒數，範圍是 0.1 到 30 秒。\n\n下載後放進剪輯軟體，也可以直接在 Studio 裡使用。\n\n最重要的是依照發生的順序寫，並且描述動作和環境，不要只寫聲音的類別。\n\n想要的效果 不好的寫法 建議寫法 下雨的房間 rain sound Rain against a window in a quiet apartment 有人走近 footsteps Footsteps on gravel approaching slowly 進門 door and footsteps Footsteps on gravel, then a metallic door opens 球場 football crowd Football crowd cheering, hearing a ball drop, crowd booing 用字也會影響結果。官方舉例，「a couple arguing in French」（一對情侶用法語爭執）的效果，比「a couple fighting in French」好很多。如果結果不對，先換一個動詞試試。\n\n官方文件 寫的是，自己指定長度時，每秒 40 點。做一段 5 秒的音效約 200 點，試五次就是 1,000 點。建議先用短的長度測試描述，滿意後再做完整長度。"
+}

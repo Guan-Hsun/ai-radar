@@ -1,0 +1,15 @@
+{
+  "id": "aa8f5dd49443c86d",
+  "title": "iPhone Handoff 是什麼？兩支 iPhone 共用一個號碼怎麼設定，台灣能用嗎？",
+  "title_zh": "iPhone Handoff 是什麼？兩支 iPhone 共用一個號碼怎麼設定，台灣能用嗎？",
+  "url": "https://www.aiposthub.com/apple-os-27-golden-gate-upgrade-guide-iphone-handoff-satellite-extension-2026",
+  "published_at": "2026-12-27T04:08:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "新增功能",
+    "功能變更"
+  ],
+  "summary": "平日帶大支的 iPhone 上班，週末只想帶小支的出門，但門號只有一個，每次都要換 SIM 卡。iOS 27 的 iPhone Handoff 就是在解決這件事：兩支 iPhone 共用一個號碼，解鎖哪一支，電話和訊息就跟到哪一支。 不過這項功能要電信公司配合才能用。截至 2026 年 12 月 26 日，Apple 列出的電信商只有美國、德國和英國的四家，台灣還沒有。 本文寫於 2026 年 9 月 10 日，12 月 26 日公開前重新核對過來源…",
+  "content_zh": "平日帶大支的 iPhone 上班，週末只想帶小支的出門，但門號只有一個，每次都要換 SIM 卡。iOS 27 的 iPhone Handoff 就是在解決這件事：兩支 iPhone 共用一個號碼，解鎖哪一支，電話和訊息就跟到哪一支。\n\n不過這項功能要電信公司配合才能用。截至 2026 年 12 月 26 日，Apple 列出的電信商只有美國、德國和英國的四家，台灣還沒有。\n\n本文寫於 2026 年 9 月 10 日，12 月 26 日公開前重新核對過來源。內文已改寫成功能上線後的實際狀況。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\niPhone Handoff 是什麼？\n\n依照 Apple 支援文件 ，設定完成後，一支 iPhone 是主要裝置，另一支是次要裝置。電話、語音信箱、訊息和「尋找」的位置，都會自動移到你正在使用的那一支。\n\n切換方式是解鎖手機，不必進設定。螢幕上方會顯示已切換到這支 iPhone，另一支則出現箭頭圖示。同一時間只有一支手機能使用這個號碼，所以它不是讓兩支手機一起響。\n\n兩支 iPhone 都更新到 iOS 27 以上，並連上 Wi-Fi。\n\n登入同一個 Apple 帳號，iMessage 與 FaceTime 也用同一個帳號。\n\n開啟 iCloud 訊息，對話才會同步。\n\n使用支援 iPhone Handoff 的電信公司 eSIM。\n\n設定新 iPhone 時就能開啟。兩支都已經在使用的話，在要加入的那支手機上操作：\n\n選擇設定行動服務或加入 eSIM。\n\n選「在這支與另一支 iPhone 使用號碼」（英文介面是 Use Number on This iPhone and Another）。\n\n依照兩支手機上的指示完成，並選出最常用的那支當主要裝置。\n\n要停用時， MacRumors 的教學 提醒，直接刪掉 eSIM 不一定會停止收費，要聯絡電信公司取消。"
+}

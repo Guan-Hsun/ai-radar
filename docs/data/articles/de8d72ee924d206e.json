@@ -1,0 +1,16 @@
+{
+  "id": "de8d72ee924d206e",
+  "title": "GitHub Copilot Fusion 怎麼選？Standard、High、Max 差別、計費方式與 12/31 前的 7 折",
+  "title_zh": "GitHub Copilot Fusion 怎麼選？Standard、High、Max 差別、計費方式與 12/31 前的 7 折",
+  "url": "https://www.aiposthub.com/github-copilot-fusion-multi-model-routing-cost-guide",
+  "published_at": "2026-12-26T23:30:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "新增功能",
+    "功能變更",
+    "開發工具"
+  ],
+  "summary": "打開 Copilot 的模型選單，十幾個名字排在一起，改一個按鈕顏色該用哪個？很多人乾脆一直用最強的那個，結果點數很快用完。 GitHub 在 2026 年 10 月 28 日 正式推出 Copilot Fusion ，讓 Copilot 自己依任務挑選模型。你要決定的，只剩下想花多少力氣。 本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。 免費訂閱 AI 郵報 收到 AI…",
+  "content_zh": "打開 Copilot 的模型選單，十幾個名字排在一起，改一個按鈕顏色該用哪個？很多人乾脆一直用最強的那個，結果點數很快用完。\n\nGitHub 在 2026 年 10 月 28 日 正式推出 Copilot Fusion ，讓 Copilot 自己依任務挑選模型。你要決定的，只剩下想花多少力氣。\n\n本文寫於 2026 年 11 月 9 日，12 月 26 日公開前重新核對過來源。原稿引用的來源無法查證，已全部移除，並依官方公告與可查證的報導重寫。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nCopilot Fusion 是什麼？\n\n它不是一個新的模型，而是一套分派系統。你送出要求後，它會判斷難度，再決定用一個模型直接做，或請第二個模型檢查。回答下方可以看到這次用了哪些模型。\n\n等級 適合的工作 會不會請其他模型檢查 Standard 日常修改、寫測試、解釋程式 不會，只用一個模型 High 複雜錯誤、跨好幾個檔案的修改 有需要時會 Max 架構設計、很難找的問題 有需要時會，並使用最強的模型 不確定時從 Standard 開始。同一個問題試了兩次還沒解決，再換成 High。\n\n直接做 ：一個模型完成，大多數情況都是這種。\n\n先做再審 ：較省的模型先寫，另一個模型判斷能不能用，不行就交給更強的模型修改。\n\n互相檢查 ：一個模型寫，其他公司的模型分別挑錯，原本的模型再修一次。\n\n後兩種比較久，也會用掉更多點數，因為多了幾次檢查。\n\nFusion 本身不另外收費，但用了哪些模型，就依各自的價格計費。 GitHub 文件 寫明，付費方案在 2026 年 12 月 31 日前，使用 Fusion 的模型費用打 7 折。1 月起會恢復原價，要重新估算預算。\n\nGitHub 說，Fusion Max 在一項第三方程式評測中，得分接近 Claude Code 搭配 Opus 5.5 Max，平均每項任務的費用約一半。這是 GitHub 在 10 月引用的結果，之後又有新模型推出，不代表你的專案也會省一半。\n\n更新 VS Code、JetBrains、Copilot CLI 或 GitHub Copilot 應用程式。\n\n打開模型選單，選 Copilot Fusion 。\n\n選擇 Standard、High 或 Max。"
+}

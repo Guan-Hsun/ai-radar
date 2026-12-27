@@ -1,0 +1,16 @@
+{
+  "id": "4673c3cdb551eccc",
+  "title": "Codex Skills 完整教學：把一次性 Prompt 變成可重複工作流",
+  "title_zh": "Codex Skills 完整教學：把一次性 Prompt 變成可重複工作流",
+  "url": "https://www.aiposthub.com/codex-skills-guide-reusable-ai-workflow",
+  "published_at": "2026-12-27T04:16:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "功能變更",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "如果你每週都在貼同一段 Prompt、重新解釋檔案位置，最後再手動檢查相同錯誤，問題通常不是 Prompt 不夠長，而是這件事已經需要一個工作流。 Codex Skill 是一個可重複使用的能力包。它以 SKILL.md 說明何時使用與怎麼執行，也能搭配腳本、參考資料與素材。Skill 的價值不是讓指令變得更華麗，而是把「做法」與「驗證」一起保存。 本文寫於 2026 年 7 月 17 日，12 月 26 日公開前重新核對過來源。Codex 讀取 Skill…",
+  "content_zh": "如果你每週都在貼同一段 Prompt、重新解釋檔案位置，最後再手動檢查相同錯誤，問題通常不是 Prompt 不夠長，而是這件事已經需要一個工作流。\n\nCodex Skill 是一個可重複使用的能力包。它以 SKILL.md 說明何時使用與怎麼執行，也能搭配腳本、參考資料與素材。Skill 的價值不是讓指令變得更華麗，而是把「做法」與「驗證」一起保存。\n\n本文寫於 2026 年 7 月 17 日，12 月 26 日公開前重新核對過來源。Codex 讀取 Skill 的位置與內建工具已照最新版官方文件補上。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n什麼情況值得建立 Skill？\n\n符合以下三項中的兩項，就值得評估：\n\n同一流程已重複執行至少 3 次。\n\n每次都要讀固定格式的檔案或參考規則。\n\n做完後有固定檢查，例如欄位、測試、圖片或發布狀態。\n\n需要讓別人也能用相同方式完成。\n\n如果只是一次性的腦力激盪、需求仍天天改，或成功標準還說不清楚，先保留成 Prompt 就好。太早封裝只會把不穩定流程固定下來。\n\nPrompt、模板與 Skill 的使用時機比較 一個 Skill 裡面有什麼？\n\n最小 Skill 只需要一個資料夾與 SKILL.md ：\n\narticle-publisher/ └── SKILL.md 流程成熟後，再加入需要的資源：\n\narticle-publisher/ ├── SKILL.md ├── scripts/ │ ├── validate-article.mjs │ └── upload-draft.mjs ├── references/ │ ├── style-guide.md │ └── ghost-fields.md └── assets/ └── cover-template.svg SKILL.md 是入口； scripts/ 放需要穩定重現的程式； references/ 放執行時才需要讀的詳細規範； assets/ 放模板或素材。Codex 採漸進式載入：先根據名稱與描述判斷是否相關，真正使用時才讀取完整內容與必要資源，因此不必把所有細節塞進入口文件。\n\n放的位置也有規定。 Codex 官方文件 說明，專案用的 Skill 放在 .agents/skills ，Codex 會從目前目錄一路往上找到 repo 根目錄。不想從零開始寫，可以叫內建的 $skill-creator 幫忙建立，或用 $skill-installer 安裝現成的。"
+}
