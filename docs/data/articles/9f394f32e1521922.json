@@ -1,0 +1,15 @@
+{
+  "id": "9f394f32e1521922",
+  "title": "Gemini Helium 幫四台 Tinybots 編舞，怎麼算出第 32 拍差了多久？",
+  "title_zh": "Gemini Helium 幫四台 Tinybots 編舞，怎麼算出第 32 拍差了多久？",
+  "url": "https://www.aiposthub.com/gemini-helium-four-robots-beat-sync-choreography",
+  "published_at": "2026-12-28T05:20:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "google_ai_pro",
+  "tags": [
+    "模型更新",
+    "開發工具"
+  ],
+  "summary": "假設四台由 Gemini Helium 編排的小機器人同時點頭，到了第 32 拍還會一起動嗎？ 這是看完 Google DeepMind 展示後可以在紙上驗算的問題，影片本身沒有公布同步誤差。 2026 年 12 月 24 日依官方貼文日期標示，Google DeepMind 在社群平台 X 公開一段節慶短片，展示由 Gemini Helium 編排的四台小型機器人隨節拍共舞。 貼文點出這套流程透過 Google Antigravity 的 Human-Robot…",
+  "content_zh": "假設四台由 Gemini Helium 編排的小機器人同時點頭，到了第 32 拍還會一起動嗎？\n\n這是看完 Google DeepMind 展示後可以在紙上驗算的問題，影片本身沒有公布同步誤差。\n\n2026 年 12 月 24 日依官方貼文日期標示，Google DeepMind 在社群平台 X 公開一段節慶短片，展示由 Gemini Helium 編排的四台小型機器人隨節拍共舞。\n\n貼文點出這套流程透過 Google Antigravity 的 Human-Robot Interaction 外掛，把音訊轉成對齊拍點的動作。\n\n往回對照 2026 年 12 月 18 日的 Google Developers Blog 技術公告，官方在釋出 Gemini Helium 當天，就已將多款機器人外掛放上 Antigravity 擴充書架。\n\n這代表節慶短片背後連著一套開源模擬與現場微調流程，並不只是模型直接輸出成品。\n\n如果讀者手邊沒有任何機械手臂或馬達，現在就能做出一項具體決定。\n\n你可以先停留在無硬體紙上練習與模擬器階段，用 120 BPM 與 30 fps 的純算例看懂同步漂移，避免誤以為短片等於免校準的商業方案。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n把社群短片與官方文件拆開看懂 Gemini Helium 的實際邊界\n\n把 12 月 24 日的 X 貼文、12 月 18 日的技術部落格與 GitHub 說明書分開比對，才能釐清官方實際交代了哪些流程步驟，以及哪些同步數字並未公開。\n\n在 12 月 24 日的 X 公告裡，Google DeepMind 只簡短說明 Gemini Helium 替四台小型機器人編排了現場節慶舞蹈，並指向 Human-Robot Interaction 外掛的音訊對拍能力。\n\n這則貼文沒有列出四台機器人的型號清單、馬達規格，也沒有揭露拍攝失敗次數。\n\n真正的流程脈絡寫在 12 月 18 日的官方開發者部落格，作者為 Google 資深產品經理 Alvin Zhou 與傑出軟體工程師 Alex Gruenstein。\n\n兩人在文中用產品與工程視角指出，Gemini Helium 強化了代理式程式開發與多模態推理效率，並同步擴充規劃控制、模擬、硬體設計與人機互動四類應用外掛。\n\n就人機互動外掛而言，技術文件把工作流程拆成兩條明確路線。"
+}
