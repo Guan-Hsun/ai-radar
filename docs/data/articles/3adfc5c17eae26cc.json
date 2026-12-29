@@ -1,0 +1,16 @@
+{
+  "id": "3adfc5c17eae26cc",
+  "title": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
+  "title_zh": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
+  "url": "https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent",
+  "published_at": "2026-12-28T23:38:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。 如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context…",
+  "content_zh": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。\n\n如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context Protocol（MCP）統一工具介面，再串接 Amazon Bedrock、Amazon Rekognition、Amazon OpenSearch 與 Amazon S3。\n\n它的重點不是再做一個「看圖聊天」介面，而是把看見、理解、搜尋與執行拆成可組合的工具，讓 Agent 能依照使用者意圖安排多步驟工作。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nAgentic Vision 是什麼？\n\nAgentic Vision 可以理解為「具備工具使用與工作規劃能力的視覺系統」。一般 multimodal model 接收圖片與文字後直接回答；Agentic Vision 則能判斷任務需要哪些能力，逐步呼叫工具，並把前一步結果交給下一步。\n\n例如使用者說「把照片裡所有人物裁切出來」，系統不是只描述人物，而是先呼叫 label detection 取得 bounding box，再逐一裁切，最後把多張結果顯示在 UI。若要求「把這張貓咪照片加入圖庫，之後找出相似圖片」，流程還會包含描述生成、multimodal embedding、OpenSearch ingestion 與相似度查詢。\n\n這種方法把模型當成 orchestrator，而不是要求單一模型包辦所有視覺處理。\n\nAWS 官方範例以 Streamlit 提供對話與媒體上傳介面。圖片與影片放在 Amazon S3；Strands Agents 判斷該把任務交給哪個 specialist，再透過 MCP 呼叫背後的視覺工具。\n\nAWS 官方架構圖：Client 經由 Strands Agents 使用 OpenSearch、Rekognition 與 Bedrock，圖片及影片則存放在 S3。圖片來源：AWS。\n\n目前官方開源 repository 採三層 Agent 架構：\n\nInteraction Agent 接收使用者問題、選擇 specialist，並協調多步驟工作。\n\nCV Agent 處理上傳至 S3 的圖片與影片，例如描述、標籤偵測、裁切、去背與影片分析。\n\nImage OpenSearch Agent 處理 URL 圖片、embedding、索引與相似圖片搜尋。\n\n這項分工讓不同能力可以各自擴充與測試。未來要加入 OCR、品質檢查或企業內部影像模型時，不必重寫整個對話介面。"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c0718167158fbfdc",
+  "title": "Amazon Bedrock Managed Knowledge Base：企業如何替 AI Agent 建立搜尋層？",
+  "title_zh": "Amazon Bedrock Managed Knowledge Base：企業如何替 AI Agent 建立搜尋層？",
+  "url": "https://www.aiposthub.com/amazon-bedrock-managed-knowledge-base-enterprise-search",
+  "published_at": "2026-12-29T04:16:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "開發工具"
+  ],
+  "summary": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。 要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。 AWS 在 2026 年…",
+  "content_zh": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。\n\n要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。\n\nAWS 在 2026 年 7 月宣布 Amazon Bedrock Managed Knowledge Base 正式 GA。它把資料連接、解析、儲存、索引、retrieval 與文件權限整合成受管理服務，並能透過 AgentCore Gateway 變成 MCP-compatible Agent 可呼叫的工具。\n\n這不代表所有 RAG 都應改用全託管服務。關鍵是團隊要把時間花在搜尋基礎設施，還是產品工作流與回答品質。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nManaged Knowledge Base 是什麼？\n\nAmazon Bedrock Managed Knowledge Base 是 AWS 提供的 fully managed agentic retrieval solution。使用者建立 knowledge base、連接資料來源並開始 ingestion 後，服務會處理解析、chunking、embedding、儲存、索引、混合搜尋與擴充。\n\n在 Management Console 中開始使用時不必先選 embedding model 或 vector store；需要更多控制時，仍可自訂 embedding、reranker 與 chunking strategy。\n\nKnowledge base 回傳具有來源與 metadata 的檢索結果，應用程式或 Agent 再據此生成答案或執行工作。\n\nManaged Knowledge Base 提供六種 native connectors：\n\nMicrosoft SharePoint\n\nAtlassian Confluence\n\nMicrosoft OneDrive\n\n其他文件可用 direct ingestion API；後續同步只處理新增或修改內容。\n\nBedrock Managed Knowledge Base 的企業資料連接器與 ACL 支援。圖片來源：AWS。"
+}

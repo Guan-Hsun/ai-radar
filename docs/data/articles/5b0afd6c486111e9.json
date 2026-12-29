@@ -1,0 +1,14 @@
+{
+  "id": "5b0afd6c486111e9",
+  "title": "房地產金融文件從數天縮短到數分鐘：AWS 文件智慧案例解析",
+  "title_zh": "房地產金融文件從數天縮短到數分鐘：AWS 文件智慧案例解析",
+  "url": "https://www.aiposthub.com/built-technologies-aws-document-intelligence-real-estate-finance",
+  "published_at": "2026-12-29T04:24:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "重大發布"
+  ],
+  "summary": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。 傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。 房地產金融軟體商 Built Technologies 與 AWS Generative AI…",
+  "content_zh": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。\n\n傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。\n\n房地產金融軟體商 Built Technologies 與 AWS Generative AI Innovation Center、AND Digital 合作，利用 Amazon Bedrock 與 AWS Intelligent Document Processing（IDP）Accelerator 建立可重用的文件智慧層。AWS 公開案例指出，原本需要 3～9 天的分類與擷取工作，可縮短到每個文件包數分鐘。\n\n這不是單靠一個 Prompt 完成的成果，而是一套包含 queue、OCR、文件切分、schema-driven extraction、信心評估、人審與監控的 pipeline。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nBuilt Technologies 面對什麼問題？\n\nBuilt 提供房地產金融與建設流程軟體，處理超過 5,000 億美元的房地產專案。原系統已有 26 個 OCR 與傳統 machine learning processor，適合欄位明確、版面固定的文件。\n\n但公司接下來要支援超過 250 種文件、數百頁的 document package，以及能跨段落推理的 Agent；關鍵 production workflow 的分類與擷取信心還要超過 95％。\n\n挑戰不只是量大，而是資訊常隱含在上下文。貸款 covenant 可能散落在多個章節，用 borrower obligation、financial threshold、default trigger 或 remedy 表達，單純搜尋「covenant」不一定找得到真正義務。\n\n從 OCR 到文件理解差在哪裡？\n\nOCR 解決的是「頁面上寫了什麼」，document understanding 則要回答「這段內容在業務上代表什麼」。\n\n以貸款合約為例，agentic workflow 要辨識結構、找出借款人義務、限制與違約條款，再推論哪些內容構成 covenant。輸出還要包含門檻、頻率、責任人、違反後果與來源位置。\n\n遇到模糊或低信心結果，系統應交給 domain expert 檢查。因此 Built 將文件智慧定位成跨產品共用能力，而不是只做一支發票 extractor。\n\n文件上傳至 Amazon S3 後，EventBridge 觸發 Lambda 建立 DynamoDB 紀錄，並將訊息放進 Amazon SQS。另一支 Lambda 透過 atomic counter 管理 concurrency，容量允許時才啟動 AWS Step Functions。\n\nState machine 依序執行 OCR、分類與切分、extraction、assessment、optional rule validation。各階段由獨立 Lambda 負責，結果存回 S3，AppSync 再把即時狀態送到 UI。"
+}

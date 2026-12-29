@@ -1,5 +1,625 @@
 [
   {
+    "id": "e83464188efad835",
+    "title": "Anthropic withdraws Claude fraud-prevention test amid privacy concerns, says data will be deleted - The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNS3hUaWFsVTBXcXgyVk9lMFp3NEFQSVlaN3B3ZlZ1dVRIWERpVnFsc0pFY3JuclVFd3BabGVOVFF4LW15dU45UzRzM1loc1lxbW5leFM1ZHRQck9Od3EtRDhfOUdOcjFjU0pJRmZWZ0UtSXM5MVNBQnktMUwyWEtaMDNrbGQ3bEZiVE1uMXFvdEhVOGNfWTFfQmktWFdmajBxRFJMaUJaR0Z5OHg0REtkQmZzY1RRVWlUUUMtemlTVGRqOV9Vc0tSczNmLWZ6eGYzZFRNZVZkNVVtWllDajZ6MmhjU2d6ckRpdFVUckxYV1VWclphNVJCOHFxNnRnM29WSEVxcHg3VnJ3QmvSAZACQVVfeXFMTVVMX2tSTVhUbUdDbnhXS2hsYmpsUlBpdXFBam5Mc1pwbUR6bk5YOWtnV3c0eThKblVYdDcteExKakVTcjVhdmUzSzFfSVdUbVFuOHA0d2N4RDBwZ09xZExXWEpCT1pqcHRDa09McnpabThTYlpucTczYy1PUXl0NzhlN2t3QUpTdHl3bVhvYW5uX3dzOVpybDdCZ1pUZFJudkFKQUhaSVFfTElUSTc0M0NtOFRmX0JaX1JIckN6Ri1CVl9TRVd2aHd5OGFjTVgweW9QY25pNEdsU0hyb1FkaGpRaUdocXNXaWRLRTFReHBMWHdSclRrTHVpR2ROWTJmekd1ZWljOVhUZm9uVmhPNGo?oc=5",
+    "published_at": "2026-12-29T05:58:22+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic withdraws Claude fraud-prevention test amid privacy concerns, says data will be deleted The Economic Times",
+    "full_text": "",
+    "summary": "出於隱私擔憂，Anthropic 撤回 Claude 防詐騙測試，表示資料將被刪除 經濟時報",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic withdraws Claude fraud-prevention test amid privacy concerns, says data will be deleted The Economic Times"
+    ],
+    "title_zh": "出於隱私擔憂，Anthropic 撤回 Claude 防詐欺測試，稱資料將被刪除 - 經濟時報"
+  },
+  {
+    "id": "feafd93da02ce202",
+    "title": "Allegations of privacy violations rock Anthropic; hidden feature in Claude disabled - صوت الإمارات",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYU03emdqZXlrN20tSjJ4ZWhjV1lpQUFfUGR4UEZEbWx0MEhqTXhIdHNlNjV6Y1ZUbkFVSkxRX0VLWGc4NmZWYTNmRU9tRUFPSEcybEFyTmZ4d1VYLWt1VUdjcXZNMDVObjhQdDIzR3dUMEFRRDdfVVpsSy0zeVJOVWxOdDRickstY21FWmhPRUsxY0I5T3A1ajNSejY5aGtqOXBScU1LOWlUa1RHSm9VbFpmSm54dm0xSDg4cDFfNEtuUmJaSEx5THRuVVhSZV9VVVM5RnhTbUNWMkt1SkV2ejMyWmlqUV9JSEE1c2hPcDBrbEJEcWhiWXdZcWdUZExXanFwOHBTV0pzNXhyV1RjNVF2aXZNOG5ncHM1SmpNbEZNMmZaUGRkcFJ1Q3Z4TzVjN3VNZXJucEVRaXZrNXA0UDVR?oc=5",
+    "published_at": "2026-12-29T05:51:59+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Allegations of privacy violations rock Anthropic; hidden feature in Claude disabled صوت الإمارات",
+    "full_text": "",
+    "summary": "侵犯隱私的指控震撼 Anthropic； Claude 中的隱藏功能被禁用",
+    "content_zh": "",
+    "highlights": [
+      "Allegations of privacy violations rock Anthropic; hidden feature in Claude disabled صوت الإمارات"
+    ],
+    "title_zh": "侵犯隱私的指控震撼 Anthropic； Claude 中的隱藏功能已停用"
+  },
+  {
+    "id": "3a74c492520188b9",
+    "title": "微軟 VibeVoice 是什麼？免費把 60 分鐘會議轉成逐字稿，但最紅的配音功能已被下架",
+    "url": "https://www.aiposthub.com/microsoft-vibevoice-asr-tts-open-source-guide",
+    "published_at": "2026-12-29T04:48:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具"
+    ],
+    "score": 54,
+    "raw_summary": "開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。\n\n不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nVibeVoice 是什麼？\n\n它是微軟研究院的一組語音 AI 模型，在 GitHub 上有超過 5.7 萬顆星。這個名字底下有三種不同的東西，用途完全不一樣。\n\n模型 用途 現在能用嗎 VibeVoice-ASR 錄音轉逐字稿 可以，持續更新 VibeVoice-Realtime 文字即時變語音，一個人的聲音 可以，以英文為主 VibeVoice-TTS 文字變成多人對話，最長 90 分鐘 官方已移除程式碼 逐字稿：最值得試的功能\n\n依 官方文件 ，VibeVoice-ASR 有三個特點：\n\n一次讀完 60 分鐘 ：不用切成小段，所以前後說話的人比較不會認錯。\n\n自動標出誰、什麼時候、說了什麼 ：不用另外找工具分辨說話的人。\n\n可以先給它專有名詞 ：把人名、產品名先輸入，辨識會更準。\n\n它支援 50 多種語言，中英夾雜也不用先設定語言。\n\n中文準不準？\n\n官方公布了兩組中文會議錄音的測試。錯字率分別是 21.4% 和 27.4%，也就是每 100 個字大約錯 21 到 27 個。這是多人搶話的真實會議，比一個人對著麥克風講話難很多，但也表示你還是得校對。\n\n官方文件沒有說明輸出的是繁體還是簡體，建議先用一小段錄音測試。\n\n需要什麼電腦？\n\n完整版 ： Hugging Face 頁面 標示模型有 90 億個參數。以它使用的格式計算，光是模型就要約 18GB，適合 24GB 以上的 NVIDIA 顯示卡。\n\n輕量版 ASR-BitNet ：2026 年 7 月推出，把模型從 4.62GB 縮小到 1.58GB。官方說用 3 個以上的 CPU 執行緒就能即時處理，不需要顯示卡。\n\n即時語音 Realtime ：官方測試過 NVIDIA T4 和 Mac M4 Pro，都跑得動。\n\n怎麼安裝逐字稿功能？\n\n下面是官方文件的步驟，建議在有 NVIDIA 顯示卡的 Linux 電腦上執行。先下載並安裝：\n\ngit clone https://github.com/microsoft/VibeVoice.git cd VibeVoice pip install -e . 再把錄音檔交給它，把最後的檔名換成你自己的：\n\np",
+    "full_text": "開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。\n\n不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nVibeVoice 是什麼？\n\n它是微軟研究院的一組語音 AI 模型，在 GitHub 上有超過 5.7 萬顆星。這個名字底下有三種不同的東西，用途完全不一樣。\n\n模型 用途 現在能用嗎 VibeVoice-ASR 錄音轉逐字稿 可以，持續更新 VibeVoice-Realtime 文字即時變語音，一個人的聲音 可以，以英文為主 VibeVoice-TTS 文字變成多人對話，最長 90 分鐘 官方已移除程式碼 逐字稿：最值得試的功能\n\n依 官方文件 ，VibeVoice-ASR 有三個特點：\n\n一次讀完 60 分鐘 ：不用切成小段，所以前後說話的人比較不會認錯。\n\n自動標出誰、什麼時候、說了什麼 ：不用另外找工具分辨說話的人。\n\n可以先給它專有名詞 ：把人名、產品名先輸入，辨識會更準。\n\n它支援 50 多種語言，中英夾雜也不用先設定語言。\n\n中文準不準？\n\n官方公布了兩組中文會議錄音的測試。錯字率分別是 21.4% 和 27.4%，也就是每 100 個字大約錯 21 到 27 個。這是多人搶話的真實會議，比一個人對著麥克風講話難很多，但也表示你還是得校對。\n\n官方文件沒有說明輸出的是繁體還是簡體，建議先用一小段錄音測試。\n\n需要什麼電腦？\n\n完整版 ： Hugging Face 頁面 標示模型有 90 億個參數。以它使用的格式計算，光是模型就要約 18GB，適合 24GB 以上的 NVIDIA 顯示卡。\n\n輕量版 ASR-BitNet ：2026 年 7 月推出，把模型從 4.62GB 縮小到 1.58GB。官方說用 3 個以上的 CPU 執行緒就能即時處理，不需要顯示卡。\n\n即時語音 Realtime ：官方測試過 NVIDIA T4 和 Mac M4 Pro，都跑得動。\n\n怎麼安裝逐字稿功能？\n\n下面是官方文件的步驟，建議在有 NVIDIA 顯示卡的 Linux 電腦上執行。先下載並安裝：\n\ngit clone https://github.com/microsoft/VibeVoice.git cd VibeVoice pip install -e . 再把錄音檔交給它，把最後的檔名換成你自己的：\n\npython demo/vibevoice_asr_inference_from_file.py --model_path microsoft/VibeVoice-ASR --audio_files meeting.wav 如果你沒有顯示卡，也不熟悉指令，直接用有視窗介面的 Buzz 會簡單很多。想連摘要一起做，可以看這篇 本機 Whisper 教學 。\n\n配音功能為什麼被移除？\n\n微軟在 2025 年 8 月推出多人配音，9 月 5 日就因為發現有人用在不當用途，把程式碼拿掉了。大型版的模型也停止提供。\n\n較小的 1.5B 模型 還放在 Hugging Face 上，但頁面寫得很清楚：只供研究，不建議商業使用；不可以在沒有同意的情況下模仿別人的聲音；產生的聲音會加上 AI 聲明和聽不見的浮水印。\n\n網路上有其他人保存的舊程式碼，但那不是微軟維護的版本，不建議下載。需要中文配音，可以改看 台灣腔的 BreezyVoice ，或可以商用的 LongCat-AudioDiT2 。\n\n誰適合用？\n\n適合 ：錄音不能上傳雲端、有顯示卡，而且常常要整理多人會議的團隊。\n\n不適合 ：只是偶爾轉一段錄音的人，用現成的 App 比較快。\n\n要小心 ：錄音前先取得所有人的同意，逐字稿要當成草稿，重要的決定請對照原始錄音。\n\n常見問題（FAQ）\n\nVibeVoice 免費嗎？\n\n免費。程式碼採用 MIT 授權。你要負擔的是電腦或雲端顯示卡的費用。\n\n可以在 Mac 上用嗎？\n\n即時語音功能可以，官方測過 M4 Pro。逐字稿的官方安裝方式是以 NVIDIA 顯示卡為主，Mac 使用者可以先看輕量版。\n\n還能用它做多人 Podcast 嗎？\n\n官方不再提供安裝和使用方式。留在網路上的 1.5B 模型只供研究，不建議拿來做公開的節目。\n\n它和 Whisper 差在哪裡？\n\nWhisper 本身只負責把聲音變成文字。VibeVoice-ASR 會同時標出說話的人和時間，並且一次處理一小時的錄音。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n資料來源\n\nMicrosoft VibeVoice GitHub：功能與更新紀錄\n\n官方文件：VibeVoice-ASR\n\n官方文件：VibeVoice-Realtime\n\n官方文件：VibeVoice-TTS\n\nHugging Face：VibeVoice-ASR\n\nHugging Face：VibeVoice-1.5B 使用限制",
+    "summary": "開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。 不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI…",
+    "content_zh": "開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。\n\n不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n它是微軟研究院的一組語音 AI 模型，在 GitHub 上有超過 5.7 萬顆星。這個名字底下有三種不同的東西，用途完全不一樣。\n\n模型 用途 現在能用嗎 VibeVoice-ASR 錄音轉逐字稿 可以，持續更新 VibeVoice-Realtime 文字即時變語音，一個人的聲音 可以，以英文為主 VibeVoice-TTS 文字變成多人對話，最長 90 分鐘 官方已移除程式碼 逐字稿：最值得試的功能\n\n依 官方文件 ，VibeVoice-ASR 有三個特點：\n\n一次讀完 60 分鐘 ：不用切成小段，所以前後說話的人比較不會認錯。\n\n自動標出誰、什麼時候、說了什麼 ：不用另外找工具分辨說話的人。\n\n可以先給它專有名詞 ：把人名、產品名先輸入，辨識會更準。\n\n它支援 50 多種語言，中英夾雜也不用先設定語言。\n\n官方公布了兩組中文會議錄音的測試。錯字率分別是 21.4% 和 27.4%，也就是每 100 個字大約錯 21 到 27 個。這是多人搶話的真實會議，比一個人對著麥克風講話難很多，但也表示你還是得校對。\n\n官方文件沒有說明輸出的是繁體還是簡體，建議先用一小段錄音測試。\n\n完整版 ： Hugging Face 頁面 標示模型有 90 億個參數。以它使用的格式計算，光是模型就要約 18GB，適合 24GB 以上的 NVIDIA 顯示卡。\n\n輕量版 ASR-BitNet ：2026 年 7 月推出，把模型從 4.62GB 縮小到 1.58GB。官方說用 3 個以上的 CPU 執行緒就能即時處理，不需要顯示卡。\n\n即時語音 Realtime ：官方測試過 NVIDIA T4 和 Mac M4 Pro，都跑得動。",
+    "highlights": [
+      "開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。",
+      "不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。",
+      "本文資料查證至 2026 年 12 月 26 日。"
+    ],
+    "title_zh": "微軟 VibeVoice 是什麼？免費把 60 分鐘會議轉成逐字稿，但最紅的配音功能已被下架"
+  },
+  {
+    "id": "62aaf9a424991b45",
+    "title": "用 AI 查台灣判決，怎麼避免引用到假判決？免費工具、連接步驟與查證方法",
+    "url": "https://www.aiposthub.com/taiwan-legal-research-ai-tools-judgment-search-guide",
+    "published_at": "2026-12-29T04:40:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 46,
+    "raw_summary": "請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。\n\n問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。\n\n這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n先選對工具\n\n你想做的事 建議工具 費用 已經知道字號，要看原文 司法院裁判書系統 免費 查現在有效的法條 全國法規資料庫 免費 用白話描述情況，找類似判決 Taiwan Legal RAG 免費，要登入 查外國法或比較各國規定 Lexis+ with Protégé、Vincent 付費，可申請試用 如果你要找的是論文，不是判決，請看這篇 5 款 AI 讀論文工具 。\n\n免費工具：讓 AI 直接查 2,294 萬筆判決\n\nTaiwan Legal RAG 由台灣律師創辦的 Dr.Legal 法律偵探提供。它不是另一個聊天機器人，而是讓你平常用的 AI 可以連上台灣的法律資料。截至 2026 年 12 月 19 日，它收錄約 2,294 萬筆裁判書，還有現行法規和行政函釋。\n\n最大的好處是可以用白話找。你不必猜判決裡會用哪個詞，描述發生了什麼事就可以。\n\n怎麼連接 Claude？\n\n在 Claude 左側選單打開 Plugins，搜尋「Taiwan Legal RAG」。\n\n選擇標示由 Dr.Legal 法律偵探提供的項目，按下連接。\n\n用 Google 或電子郵件帳號登入，畫面顯示 Connected 就完成了。\n\n如果你用的是 Claude Code，可以輸入這行指令：\n\nclaude mcp add --transport http --scope user tlr https://tlr.dr-legal.com.tw/mcp ChatGPT、Gemini、Codex 也可以連接， 官方頁面 有各自的步驟。公司或學校帳號可能需要管理員先開放。\n\n可以這樣問\n\n請用 Taiwan Legal RAG 找 5 則判決：房客搬走後，房東以牆面髒污為由不退押金。 每一則請列出： 1. 完整字號和連結 2. 法院最後怎麼判 3. 法院自己的理由，和房東、房客的主張分開寫 4. 有沒有被上級法院廢棄 找不到的就說找不到，不要用記憶補充。 字號是真的，為什麼還是可能引用錯？\n\n科技新報 提醒，字號存在只是最低標準。常見的錯誤是，AI 把某一方的主張，說成是法院的看法。判決書",
+    "full_text": "請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。\n\n問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。\n\n這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n先選對工具\n\n你想做的事 建議工具 費用 已經知道字號，要看原文 司法院裁判書系統 免費 查現在有效的法條 全國法規資料庫 免費 用白話描述情況，找類似判決 Taiwan Legal RAG 免費，要登入 查外國法或比較各國規定 Lexis+ with Protégé、Vincent 付費，可申請試用 如果你要找的是論文，不是判決，請看這篇 5 款 AI 讀論文工具 。\n\n免費工具：讓 AI 直接查 2,294 萬筆判決\n\nTaiwan Legal RAG 由台灣律師創辦的 Dr.Legal 法律偵探提供。它不是另一個聊天機器人，而是讓你平常用的 AI 可以連上台灣的法律資料。截至 2026 年 12 月 19 日，它收錄約 2,294 萬筆裁判書，還有現行法規和行政函釋。\n\n最大的好處是可以用白話找。你不必猜判決裡會用哪個詞，描述發生了什麼事就可以。\n\n怎麼連接 Claude？\n\n在 Claude 左側選單打開 Plugins，搜尋「Taiwan Legal RAG」。\n\n選擇標示由 Dr.Legal 法律偵探提供的項目，按下連接。\n\n用 Google 或電子郵件帳號登入，畫面顯示 Connected 就完成了。\n\n如果你用的是 Claude Code，可以輸入這行指令：\n\nclaude mcp add --transport http --scope user tlr https://tlr.dr-legal.com.tw/mcp ChatGPT、Gemini、Codex 也可以連接， 官方頁面 有各自的步驟。公司或學校帳號可能需要管理員先開放。\n\n可以這樣問\n\n請用 Taiwan Legal RAG 找 5 則判決：房客搬走後，房東以牆面髒污為由不退押金。 每一則請列出： 1. 完整字號和連結 2. 法院最後怎麼判 3. 法院自己的理由，和房東、房客的主張分開寫 4. 有沒有被上級法院廢棄 找不到的就說找不到，不要用記憶補充。 字號是真的，為什麼還是可能引用錯？\n\n科技新報 提醒，字號存在只是最低標準。常見的錯誤是，AI 把某一方的主張，說成是法院的看法。判決書會先寫雙方各自怎麼說，後面才是法院的判斷，AI 很容易混在一起。\n\nTaiwan Legal RAG 的 說明文件 也寫得很坦白：它的引用檢查只能確認字號有沒有在搜尋結果裡，不能確認 AI 有沒有讀懂。\n\n四步查證法\n\n查字號 ：到 司法院裁判書系統 輸入字號，確認判決存在。\n\n找位置 ：確認 AI 引用的那段話，出現在法院的理由，而不是當事人的主張。\n\n看後續 ：確認判決有沒有被上級法院廢棄。\n\n對法條 ：到 全國法規資料庫 確認條文現在仍然有效，因為舊判決用的可能是修正前的版本。\n\n需要查外國法時\n\n[Lexis+ with Protégé](https://www.lexisnexis.com/zh-tw/products/lexis-plus-protege) ：就是以前的 Lexis+ AI，2026 年 2 月改名。可以查外國判例、撰寫文件，並檢查引用是否仍然有效。台灣網站可以申請試用。\n\n[Vincent](https://vlex.com/vincent-ai) ：原本屬於 vLex，現在由 Clio 提供，可以把不同國家的規定並排比較。\n\n這兩個都是專業付費服務。學生和研究人員可以先問學校圖書館有沒有訂閱。\n\n使用前要注意什麼？\n\n不要貼上客戶資料 ：先拿掉姓名、身分證字號、地址和還沒公開的案情。\n\n學校作業先看規定 ：確認能不能用 AI，以及要不要說明用在哪裡。\n\nAI 不能代替律師 ：遇到真的糾紛，把整理好的資料帶去諮詢，會比直接照 AI 的建議做安全。\n\n想進一步整理合約和引用資料，可以看 Claude 法律功能介紹 。\n\n常見問題（FAQ）\n\n完全不懂法律也能用嗎？\n\n可以用來了解類似的事情法院怎麼判，但不要直接當成你案件的答案。每個案件的證據和細節都不同。\n\nTaiwan Legal RAG 要付費嗎？\n\n目前免費，不需要申請 API 金鑰，但要登入帳號。你使用的 AI 工具如果有付費方案，費用另外計算。\n\n最新的判決查得到嗎？\n\n不一定。它每天更新，但司法院公開資料會有幾天的時間差。剛宣判的案件請直接查司法院網站。\n\n可以把 AI 整理的內容直接寫進書狀嗎？\n\n不建議。先讀過判決原文，確認字號、理由和後續結果，再用自己的話寫。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n資料來源\n\nDr.Legal：Taiwan Legal RAG 連接教學\n\nGitHub：Taiwan Legal RAG 說明文件\n\n司法院裁判書系統\n\n全國法規資料庫\n\nLawsnote：2025 台灣法律工作者使用 AI 現況\n\n科技新報：法律 AI 進入下半場\n\nLexisNexis 台灣：Lexis+ with Protégé\n\nClio：Vincent",
+    "summary": "請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。 問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。 這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報…",
+    "content_zh": "請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。\n\n問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。\n\n這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。\n\n本文資料查證至 2026 年 12 月 26 日。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n你想做的事 建議工具 費用 已經知道字號，要看原文 司法院裁判書系統 免費 查現在有效的法條 全國法規資料庫 免費 用白話描述情況，找類似判決 Taiwan Legal RAG 免費，要登入 查外國法或比較各國規定 Lexis+ with Protégé、Vincent 付費，可申請試用 如果你要找的是論文，不是判決，請看這篇 5 款 AI 讀論文工具 。\n\n免費工具：讓 AI 直接查 2,294 萬筆判決\n\nTaiwan Legal RAG 由台灣律師創辦的 Dr.Legal 法律偵探提供。它不是另一個聊天機器人，而是讓你平常用的 AI 可以連上台灣的法律資料。截至 2026 年 12 月 19 日，它收錄約 2,294 萬筆裁判書，還有現行法規和行政函釋。\n\n最大的好處是可以用白話找。你不必猜判決裡會用哪個詞，描述發生了什麼事就可以。\n\n在 Claude 左側選單打開 Plugins，搜尋「Taiwan Legal RAG」。\n\n選擇標示由 Dr.Legal 法律偵探提供的項目，按下連接。\n\n用 Google 或電子郵件帳號登入，畫面顯示 Connected 就完成了。\n\n如果你用的是 Claude Code，可以輸入這行指令：\n\nclaude mcp add --transport http --scope user tlr https://tlr.dr-legal.com.tw/mcp ChatGPT、Gemini、Codex 也可以連接， 官方頁面 有各自的步驟。公司或學校帳號可能需要管理員先開放。\n\n請用 Taiwan Legal RAG 找 5 則判決：房客搬走後，房東以牆面髒污為由不退押金。 每一則請列出： 1. 完整字號和連結 2. 法院最後怎麼判 3. 法院自己的理由，和房東、房客的主張分開寫 4. 有沒有被上級法院廢棄 找不到的就說找不到，不要用記憶補充。 字號是真的，為什麼還是可能引用錯？\n\n科技新報 提醒，字號存在只是最低標準。常見的錯誤是，AI 把某一方的主張，說成是法院的看法。判決書會先寫雙方各自怎麼說，後面才是法院的判斷，AI 很容易混在一起。",
+    "highlights": [
+      "請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。",
+      "問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。",
+      "這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。"
+    ],
+    "title_zh": "用 AI 查台灣判決，怎麼避免引用到假判決？免費工具、連接步驟與查證方法"
+  },
+  {
+    "id": "119a63c936e59236",
+    "title": "金融 AI 缺資料怎麼辦？NVIDIA 用 82 輪生成 50 萬筆金融標題",
+    "url": "https://www.aiposthub.com/nvidia-nemo-financial-synthetic-data-finheadlinemix",
+    "published_at": "2026-12-29T04:32:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 46,
+    "raw_summary": "金融 AI 最難取得的，往往不是數量最多的資料，而是低頻但重要的案例。\n\n公開新聞裡，財報與股價變動很常見；信用評等調整、產品核准、勞資事件等類別卻相對稀少。直接拿現成資料訓練分類器，模型很容易學會多數類別，遇到真正需要注意的罕見事件反而表現不穩。\n\n2026 年 7 月，NVIDIA 公開一套金融新聞標題合成資料流程。團隊使用 NeMo Data Designer、NeMo Curator 與 NVIDIA Nemotron-3-Nano-30B-A3B，經過 82 輪生成、過濾、全域語意去重、few-shot 更新與類別權重校正，得到 502,536 筆不重複的英文合成金融標題，並將資料集命名為 FinHeadlineMix。\n\n這個案例最值得參考的，不是「AI 可以快速造出 50 萬筆資料」，而是 NVIDIA 如何處理三個更實際的問題：模型反覆產生相似句型、熱門類別持續過量，以及長時間工作中斷後能否繼續。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n為什麼金融 AI 不能只靠真實資料？\n\n金融合成資料管線需要同時處理生成、品質篩選、語意去重與分布控制。圖片來源：NVIDIA Technical Blog。\n\n金融資料有四個常見限制。\n\n第一，類別不平衡。財報、分析師目標價與股價變動出現頻率高，信用評等、產品核准或勞資事件則比較少。模型若只看自然分布，容易把低頻類別判成高頻類別。\n\n第二，標註成本高。金融語句可能同時涉及公司行動、監管、展望與市場反應，需要領域知識才能定義 label。\n\n第三，資料權利與隱私。內部交易、研究報告、客戶互動或授權新聞不能直接任意拿來訓練。\n\n第四，歷史資料不一定涵蓋未來場景。新產品、監管制度與市場結構變化，可能讓既有訓練資料很快過時。\n\n合成資料可以補足覆蓋率，卻不能取代真實資料。合理定位是：先用合成資料建立類別邊界、補充稀有案例或做模型蒸餾，再用來源清楚的真實 held-out dataset 驗證。\n\nNVIDIA 的 FinHeadlineMix 是什麼？\n\nFinHeadlineMix 是 NVIDIA 公開的英文合成金融新聞標題資料集，Hugging Face dataset card 標示為 CC BY 4.0。資料包含 id 與 headline 欄位，主要支援 text generation、text classification、fine-tuning 與 model distillation。\n\n官方案例設定 12 個金融主題，再加上一個 Other 類別：\n\n類別 例子 Earnings 公司營收、EPS 與財測結果 Pri",
+    "full_text": "金融 AI 最難取得的，往往不是數量最多的資料，而是低頻但重要的案例。\n\n公開新聞裡，財報與股價變動很常見；信用評等調整、產品核准、勞資事件等類別卻相對稀少。直接拿現成資料訓練分類器，模型很容易學會多數類別，遇到真正需要注意的罕見事件反而表現不穩。\n\n2026 年 7 月，NVIDIA 公開一套金融新聞標題合成資料流程。團隊使用 NeMo Data Designer、NeMo Curator 與 NVIDIA Nemotron-3-Nano-30B-A3B，經過 82 輪生成、過濾、全域語意去重、few-shot 更新與類別權重校正，得到 502,536 筆不重複的英文合成金融標題，並將資料集命名為 FinHeadlineMix。\n\n這個案例最值得參考的，不是「AI 可以快速造出 50 萬筆資料」，而是 NVIDIA 如何處理三個更實際的問題：模型反覆產生相似句型、熱門類別持續過量，以及長時間工作中斷後能否繼續。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n為什麼金融 AI 不能只靠真實資料？\n\n金融合成資料管線需要同時處理生成、品質篩選、語意去重與分布控制。圖片來源：NVIDIA Technical Blog。\n\n金融資料有四個常見限制。\n\n第一，類別不平衡。財報、分析師目標價與股價變動出現頻率高，信用評等、產品核准或勞資事件則比較少。模型若只看自然分布，容易把低頻類別判成高頻類別。\n\n第二，標註成本高。金融語句可能同時涉及公司行動、監管、展望與市場反應，需要領域知識才能定義 label。\n\n第三，資料權利與隱私。內部交易、研究報告、客戶互動或授權新聞不能直接任意拿來訓練。\n\n第四，歷史資料不一定涵蓋未來場景。新產品、監管制度與市場結構變化，可能讓既有訓練資料很快過時。\n\n合成資料可以補足覆蓋率，卻不能取代真實資料。合理定位是：先用合成資料建立類別邊界、補充稀有案例或做模型蒸餾，再用來源清楚的真實 held-out dataset 驗證。\n\nNVIDIA 的 FinHeadlineMix 是什麼？\n\nFinHeadlineMix 是 NVIDIA 公開的英文合成金融新聞標題資料集，Hugging Face dataset card 標示為 CC BY 4.0。資料包含 id 與 headline 欄位，主要支援 text generation、text classification、fine-tuning 與 model distillation。\n\n官方案例設定 12 個金融主題，再加上一個 Other 類別：\n\n類別 例子 Earnings 公司營收、EPS 與財測結果 Price Targets 券商調整目標價 Stock Movement 股價或市場波動 Analyst Rating 升評、降評與評等維持 Products／Services 新產品或服務消息 M&A 併購、出售或合資 Regulatory 監管調查與政策事件 Guidance 公司上調或下調展望 Labour Issues 裁員、罷工或勞資事件 Dividends 股利政策與配息 Product Approval 藥品或產品核准 Credit Ratings 信用評等與展望調整 Other 不屬於上述類別的金融事件 必須注意，這些 headline 是模型生成的 synthetic text，不是已查證的真實新聞。資料中可能出現真實公司名稱、虛構公司、假設數字或現實中沒有發生的事件，不能直接交給投資人閱讀，也不能當成交易訊號或事實資料庫。\n\n82 輪生成流程怎麼運作？\n\n每一輪依序執行 Generate、Filter、Deduplicate、Extract examples 與 Adjust weights，再把結果帶入下一輪。圖片來源：NVIDIA Technical Blog。\n\nNVIDIA 沒有一次要求模型產生 50 萬筆，再做最後清洗，而是建立閉環：\n\nGenerate：依類別權重與 few-shot examples 生成一批標題。\n\nFilter：移除過短、過長、括號異常或特殊字元過多的輸出。\n\nDeduplicate：把新資料與所有既有資料合併，執行全域語意去重。\n\nExtract examples：從保留資料挑出最有差異的案例，作為下一輪 few-shot examples。\n\nAdjust weights：提高不足類別的抽樣權重，壓低過量類別。\n\n第一批使用 50,000 筆，後續多數迭代改成每批 35,000 筆。完整執行共生成約 287 萬筆原始標題，最後保留 502,536 筆，累積去除比例約 82％。\n\n這也揭露一個常見誤判：提高生成量不等於等比例增加資訊量。若 Prompt、examples 與類別分布不變，模型只會更頻繁地換句話說。\n\n為什麼單次生成 50,000 筆仍有 65％ 重複？\n\nNVIDIA 的初始 baseline 一次生成 50,000 筆標題，經語意去重後只保留 17,348 筆；32,652 筆、約 65％ 被判定為 near-duplicate。\n\n這裡的「重複」不是只比對完全相同的字串。例如下列兩句文字不同，語意卻可能接近：\n\n某公司因雲端需求成長上調全年營收展望。\n\n受惠雲端業務，公司提高年度收入預測。\n\n只用 hash 或 exact match 會把兩筆都留下，模型訓練時仍會被相同模式淹沒。因此 NVIDIA 以 all-MiniLM-L6-v2 將 headline 轉成 embedding，再使用 K-means 分成 500 個 cluster，於 cluster 內比較 cosine similarity；相似度達 90％ 的資料會被移除。\n\n500 個 cluster 是計算成本與召回率的折衷。官方估算，在約 50 萬筆資料時，500 個 cluster 的比較量接近 5 億次；若只依 13 個業務類別分群，可能接近 190 億次。\n\n全域語意去重和批次去重差在哪裡？\n\n只在單一 batch 內去重，能移除這一批自己產生的重複，卻抓不到它與前 20 輪、40 輪或 80 輪的相似內容。\n\nNVIDIA 每一輪都把新生成資料與完整累積 corpus 一起比較。這種 global deduplication 成本較高，但能避免跨批次重複。\n\n代表迭代 Batch size 新增保留 淘汰 Yield 1 50,000 17,348 32,652 35％ 2 50,000 17,199 32,801 34％ 3 50,000 15,209 34,791 30％ 5 50,000 16,917 33,083 34％ 42 35,000 約 5,700 約 29,300 16％ 82 35,000 約 5,155 約 29,845 15％ 當 corpus 變大，每一筆新資料都更容易撞到既有語意，因此後期 yield 下降到約 15％。這不是單純的 pipeline 失敗，而是代表「新增一筆真正不同資料」越來越困難。\n\nECDF 圖怎麼看？\n\n紅色虛線是 0.90 語意去重門檻；後期曲線向左移，代表更新 examples 後仍能持續探索較不同的語句。圖片來源：NVIDIA Technical Blog。\n\n官方使用 ECDF 監控各輪 cosine similarity 分布。橫軸越靠右，代表兩筆資料越相似；紅色虛線標示 0.90 去重門檻。\n\n早期曲線偏右，表示模型大量重複少數 Prompt pattern。隨著 few-shot examples 每輪更新，後期曲線逐漸左移，表示產出變得更分散。\n\n但 ECDF 只能回答「文本是否相似」，不能證明資料是否正確、有用或符合業務。團隊仍要另外評估語法品質、label 一致性、事實風險、敏感內容、下游模型表現與真實測試集落差。\n\nFew-shot examples 為什麼要挑離中心最遠的資料？\n\n若下一輪繼續使用最典型、最常見的例子，模型會持續複製相同句型。NVIDIA 因此使用 farthest-from-centroid strategy：優先選擇離 K-means cluster 中心較遠的 headline，讓 Prompt 看見比較少見的語意結構。\n\n候選 example 還要通過另一層檢查：它和所有先前用過的 examples 的 cosine similarity 必須低於 80％。每個類別",
+    "summary": "金融 AI 最難取得的，往往不是數量最多的資料，而是低頻但重要的案例。 公開新聞裡，財報與股價變動很常見；信用評等調整、產品核准、勞資事件等類別卻相對稀少。直接拿現成資料訓練分類器，模型很容易學會多數類別，遇到真正需要注意的罕見事件反而表現不穩。 2026 年 7 月，NVIDIA 公開一套金融新聞標題合成資料流程。團隊使用 NeMo Data Designer、NeMo Curator 與 NVIDIA Nemotron-3-Nano-30B-A3B，經過 82…",
+    "content_zh": "金融 AI 最難取得的，往往不是數量最多的資料，而是低頻但重要的案例。\n\n公開新聞裡，財報與股價變動很常見；信用評等調整、產品核准、勞資事件等類別卻相對稀少。直接拿現成資料訓練分類器，模型很容易學會多數類別，遇到真正需要注意的罕見事件反而表現不穩。\n\n2026 年 7 月，NVIDIA 公開一套金融新聞標題合成資料流程。團隊使用 NeMo Data Designer、NeMo Curator 與 NVIDIA Nemotron-3-Nano-30B-A3B，經過 82 輪生成、過濾、全域語意去重、few-shot 更新與類別權重校正，得到 502,536 筆不重複的英文合成金融標題，並將資料集命名為 FinHeadlineMix。\n\n這個案例最值得參考的，不是「AI 可以快速造出 50 萬筆資料」，而是 NVIDIA 如何處理三個更實際的問題：模型反覆產生相似句型、熱門類別持續過量，以及長時間工作中斷後能否繼續。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n為什麼金融 AI 不能只靠真實資料？\n\n金融合成資料管線需要同時處理生成、品質篩選、語意去重與分布控制。圖片來源：NVIDIA Technical Blog。\n\n第一，類別不平衡。財報、分析師目標價與股價變動出現頻率高，信用評等、產品核准或勞資事件則比較少。模型若只看自然分布，容易把低頻類別判成高頻類別。\n\n第二，標註成本高。金融語句可能同時涉及公司行動、監管、展望與市場反應，需要領域知識才能定義 label。\n\n第三，資料權利與隱私。內部交易、研究報告、客戶互動或授權新聞不能直接任意拿來訓練。\n\n第四，歷史資料不一定涵蓋未來場景。新產品、監管制度與市場結構變化，可能讓既有訓練資料很快過時。\n\n合成資料可以補足覆蓋率，卻不能取代真實資料。合理定位是：先用合成資料建立類別邊界、補充稀有案例或做模型蒸餾，再用來源清楚的真實 held-out dataset 驗證。\n\nNVIDIA 的 FinHeadlineMix 是什麼？\n\nFinHeadlineMix 是 NVIDIA 公開的英文合成金融新聞標題資料集，Hugging Face dataset card 標示為 CC BY 4.0。資料包含 id 與 headline 欄位，主要支援 text generation、text classification、fine-tuning 與 model distillation。\n\n官方案例設定 12 個金融主題，再加上一個 Other 類別：",
+    "highlights": [
+      "金融 AI 最難取得的，往往不是數量最多的資料，而是低頻但重要的案例。",
+      "公開新聞裡，財報與股價變動很常見；信用評等調整、產品核准、勞資事件等類別卻相對稀少。直接拿現成資料訓練分類器，模型很容易學會多數類別，遇到真正需要注意的罕見事件反而表現不穩。",
+      "2026 年 7 月，NVIDIA 公開一套金融新聞標題合成資料流程。團隊使用 NeMo Data Designer、NeMo Curator 與 NVIDIA Nemotron-3-Nano-30B-A3B，經過 82 輪生成、過濾、全域語意去重、few-shot 更新與類別權重校正，得到 502,536 筆不重複的英文合成金融標題，並將資料集命名為 Fi…"
+    ],
+    "title_zh": "金融 AI 缺資料怎麼辦？NVIDIA 用 82 輪生成 50 萬筆金融標題"
+  },
+  {
+    "id": "5b0afd6c486111e9",
+    "title": "房地產金融文件從數天縮短到數分鐘：AWS 文件智慧案例解析",
+    "url": "https://www.aiposthub.com/built-technologies-aws-document-intelligence-real-estate-finance",
+    "published_at": "2026-12-29T04:24:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "重大發布"
+    ],
+    "score": 46,
+    "raw_summary": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。\n\n傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。\n\n房地產金融軟體商 Built Technologies 與 AWS Generative AI Innovation Center、AND Digital 合作，利用 Amazon Bedrock 與 AWS Intelligent Document Processing（IDP）Accelerator 建立可重用的文件智慧層。AWS 公開案例指出，原本需要 3～9 天的分類與擷取工作，可縮短到每個文件包數分鐘。\n\n這不是單靠一個 Prompt 完成的成果，而是一套包含 queue、OCR、文件切分、schema-driven extraction、信心評估、人審與監控的 pipeline。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nBuilt Technologies 面對什麼問題？\n\nBuilt 提供房地產金融與建設流程軟體，處理超過 5,000 億美元的房地產專案。原系統已有 26 個 OCR 與傳統 machine learning processor，適合欄位明確、版面固定的文件。\n\n但公司接下來要支援超過 250 種文件、數百頁的 document package，以及能跨段落推理的 Agent；關鍵 production workflow 的分類與擷取信心還要超過 95％。\n\n挑戰不只是量大，而是資訊常隱含在上下文。貸款 covenant 可能散落在多個章節，用 borrower obligation、financial threshold、default trigger 或 remedy 表達，單純搜尋「covenant」不一定找得到真正義務。\n\n從 OCR 到文件理解差在哪裡？\n\nOCR 解決的是「頁面上寫了什麼」，document understanding 則要回答「這段內容在業務上代表什麼」。\n\n以貸款合約為例，agentic workflow 要辨識結構、找出借款人義務、限制與違約條款，再推論哪些內容構成 covenant。輸出還要包含門檻、頻率、責任人、違反後果與來源位置。\n\n遇到模糊或低信心結果，系統應交給 domain expert 檢查。因此 Built 將文件智慧定位成跨產",
+    "full_text": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。\n\n傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。\n\n房地產金融軟體商 Built Technologies 與 AWS Generative AI Innovation Center、AND Digital 合作，利用 Amazon Bedrock 與 AWS Intelligent Document Processing（IDP）Accelerator 建立可重用的文件智慧層。AWS 公開案例指出，原本需要 3～9 天的分類與擷取工作，可縮短到每個文件包數分鐘。\n\n這不是單靠一個 Prompt 完成的成果，而是一套包含 queue、OCR、文件切分、schema-driven extraction、信心評估、人審與監控的 pipeline。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nBuilt Technologies 面對什麼問題？\n\nBuilt 提供房地產金融與建設流程軟體，處理超過 5,000 億美元的房地產專案。原系統已有 26 個 OCR 與傳統 machine learning processor，適合欄位明確、版面固定的文件。\n\n但公司接下來要支援超過 250 種文件、數百頁的 document package，以及能跨段落推理的 Agent；關鍵 production workflow 的分類與擷取信心還要超過 95％。\n\n挑戰不只是量大，而是資訊常隱含在上下文。貸款 covenant 可能散落在多個章節，用 borrower obligation、financial threshold、default trigger 或 remedy 表達，單純搜尋「covenant」不一定找得到真正義務。\n\n從 OCR 到文件理解差在哪裡？\n\nOCR 解決的是「頁面上寫了什麼」，document understanding 則要回答「這段內容在業務上代表什麼」。\n\n以貸款合約為例，agentic workflow 要辨識結構、找出借款人義務、限制與違約條款，再推論哪些內容構成 covenant。輸出還要包含門檻、頻率、責任人、違反後果與來源位置。\n\n遇到模糊或低信心結果，系統應交給 domain expert 檢查。因此 Built 將文件智慧定位成跨產品共用能力，而不是只做一支發票 extractor。\n\n整體處理架構怎麼運作？\n\n文件上傳至 Amazon S3 後，EventBridge 觸發 Lambda 建立 DynamoDB 紀錄，並將訊息放進 Amazon SQS。另一支 Lambda 透過 atomic counter 管理 concurrency，容量允許時才啟動 AWS Step Functions。\n\nState machine 依序執行 OCR、分類與切分、extraction、assessment、optional rule validation。各階段由獨立 Lambda 負責，結果存回 S3，AppSync 再把即時狀態送到 UI。\n\nBuilt 與 AWS 使用的文件智慧處理架構，包含 queue、OCR、Bedrock、Step Functions、AppSync 與 review UI。圖片來源：AWS。\n\nAWS 官方約 3 分鐘 demo：GenAI Intelligent Document Processing Accelerator 概覽。影片來源：AWS 官方 GitHub repository。 150 頁文件包為什麼能平行處理？\n\nAWS 以一份 150 頁 construction draw package 為例，內容混合 cover letter、invoice、lien waiver 與 insurance certificate，順序也不固定。\n\n系統先分類並切成多個 section group，再由 Step Functions Map state 平行處理，並依類型載入不同 extraction schema。整體時間因此接近最慢 section 的時間，而不是逐段累加。\n\nQueue 與 concurrency counter 讓同一套 pipeline 能處理臨時上傳或 50,000 份 batch run，同時避免超過 Bedrock 與 Textract 的 service limit。\n\n真正影響 throughput 的不只模型，還包括切分粒度、平行度、throttling、retry 與狀態管理。\n\nOCR 可以選 Textract 或 Bedrock 嗎？\n\n預設流程可由 Amazon Textract 讀取文字、表格、form 與 signature，並保存每頁的文字與影像位置。\n\n對低品質掃描、手寫註記或傳統 OCR 表現不佳的頁面，也能在 processor configuration 中改用 vision-capable Bedrock model。\n\n生成式視覺模型通常更昂貴，也不一定全面勝過 OCR；應依文件類型、影像品質、語言與延遲要求比較。\n\n文件如何分類與自動切分？\n\nClassification prompt 列出允許的 document types 與 few-shot examples。Built 以 prompt cache delimiter 區隔固定定義與每次不同的文件文字，減少重複處理。\n\n模型輸出 page range 與 document class，例如第 1 頁是 CoverLetter、第 2～6 頁是 Invoice；各 section 再使用自己的 schema 擷取欄位。\n\n這比固定頁數切分更符合 document package，但也要防止邊界判斷錯誤向下游傳播。\n\nDynamic schema 如何減少開發成本？\n\n使用者可上傳新文件範例，讓 Bedrock 提出包含欄位、型別與描述的 JSON Schema 草稿，再由業務專家修改與測試。\n\n欄位 description 是準確度的重要來源。除了 AmountWaived ，還要說明語意、常見標籤與位置，才能把 domain knowledge 帶進 extraction。\n\n標準 invoice 可選較小、較快的 Amazon Nova Lite；需要法律推理的 loan agreement 則可使用較大的 Claude model。依文件難度分流，避免所有工作都走最昂貴路徑。\n\n信心評分為什麼要獨立做？\n\nBuilt 沒有直接採信 extraction model 的自評。擷取後會執行獨立 assessment，比對欄位值、source document 與 OCR text，輸出 0～1 confidence score、理由及 evidence 座標。\n\n例如 waiver type 因標題清楚得到 0.95；waived amount 若有多個金額且手寫模糊，可能只有 0.72。低於 threshold 就送進人審。\n\n這種設計把「找到答案」與「驗證答案」分開，也讓 review UI 能以 bounding box 快速定位證據。\n\nHuman-in-the-loop 怎麼設計？\n\nHITL 開啟後，高信心結果直接存回 S3，低於 threshold 的結果則進入 reviewer queue。\n\nAWS IDP Accelerator 的 Human-in-the-loop workflow。圖片來源：AWS 官方 GitHub repository。\n\nReviewer 在 split-pane UI 對照原始頁面、bounding box、擷取欄位與信心顏色，修正後送出。\n\n修正結果還會回到 evaluation baseline，用於改善 schema、prompt、few-shot examples 與 model selection。人審也是產品持續學習的資料來源。\n\nRule validation 如何做業務判斷？\n\nExtraction 回答文件有哪些資訊",
+    "summary": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。 傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。 房地產金融軟體商 Built Technologies 與 AWS Generative AI…",
+    "content_zh": "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。\n\n傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。\n\n房地產金融軟體商 Built Technologies 與 AWS Generative AI Innovation Center、AND Digital 合作，利用 Amazon Bedrock 與 AWS Intelligent Document Processing（IDP）Accelerator 建立可重用的文件智慧層。AWS 公開案例指出，原本需要 3～9 天的分類與擷取工作，可縮短到每個文件包數分鐘。\n\n這不是單靠一個 Prompt 完成的成果，而是一套包含 queue、OCR、文件切分、schema-driven extraction、信心評估、人審與監控的 pipeline。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nBuilt Technologies 面對什麼問題？\n\nBuilt 提供房地產金融與建設流程軟體，處理超過 5,000 億美元的房地產專案。原系統已有 26 個 OCR 與傳統 machine learning processor，適合欄位明確、版面固定的文件。\n\n但公司接下來要支援超過 250 種文件、數百頁的 document package，以及能跨段落推理的 Agent；關鍵 production workflow 的分類與擷取信心還要超過 95％。\n\n挑戰不只是量大，而是資訊常隱含在上下文。貸款 covenant 可能散落在多個章節，用 borrower obligation、financial threshold、default trigger 或 remedy 表達，單純搜尋「covenant」不一定找得到真正義務。\n\n從 OCR 到文件理解差在哪裡？\n\nOCR 解決的是「頁面上寫了什麼」，document understanding 則要回答「這段內容在業務上代表什麼」。\n\n以貸款合約為例，agentic workflow 要辨識結構、找出借款人義務、限制與違約條款，再推論哪些內容構成 covenant。輸出還要包含門檻、頻率、責任人、違反後果與來源位置。\n\n遇到模糊或低信心結果，系統應交給 domain expert 檢查。因此 Built 將文件智慧定位成跨產品共用能力，而不是只做一支發票 extractor。\n\n文件上傳至 Amazon S3 後，EventBridge 觸發 Lambda 建立 DynamoDB 紀錄，並將訊息放進 Amazon SQS。另一支 Lambda 透過 atomic counter 管理 concurrency，容量允許時才啟動 AWS Step Functions。\n\nState machine 依序執行 OCR、分類與切分、extraction、assessment、optional rule validation。各階段由獨立 Lambda 負責，結果存回 S3，AppSync 再把即時狀態送到 UI。",
+    "highlights": [
+      "房地產金融建立在大量文件上：請款包、貸款合約、發票、保險證明與估價報告。單一交易可能包含數百頁，還混有不同格式、巢狀表格、低品質掃描、手寫註記與法律用語。",
+      "傳統 OCR 可以讀出文字，卻不一定能判斷條款是否屬於 covenant、保險額度是否符合要求，或一份 150 頁 PDF 裡哪些頁面分別是發票、lien waiver 與 insurance certificate。",
+      "房地產金融軟體商 Built Technologies 與 AWS Generative AI Innovation Center、AND Digital 合作，利用 Amazon Bedrock 與 AWS Intelligent Document Processing（IDP）Accelerator 建立可重用的文件智慧層。AWS 公開案例指出，原本需要…"
+    ],
+    "title_zh": "房地產金融文件從數天縮短到數分鐘：AWS 文件智慧案例解析"
+  },
+  {
+    "id": "c0718167158fbfdc",
+    "title": "Amazon Bedrock Managed Knowledge Base：企業如何替 AI Agent 建立搜尋層？",
+    "url": "https://www.aiposthub.com/amazon-bedrock-managed-knowledge-base-enterprise-search",
+    "published_at": "2026-12-29T04:16:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 42,
+    "raw_summary": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。\n\n要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。\n\nAWS 在 2026 年 7 月宣布 Amazon Bedrock Managed Knowledge Base 正式 GA。它把資料連接、解析、儲存、索引、retrieval 與文件權限整合成受管理服務，並能透過 AgentCore Gateway 變成 MCP-compatible Agent 可呼叫的工具。\n\n這不代表所有 RAG 都應改用全託管服務。關鍵是團隊要把時間花在搜尋基礎設施，還是產品工作流與回答品質。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nManaged Knowledge Base 是什麼？\n\nAmazon Bedrock Managed Knowledge Base 是 AWS 提供的 fully managed agentic retrieval solution。使用者建立 knowledge base、連接資料來源並開始 ingestion 後，服務會處理解析、chunking、embedding、儲存、索引、混合搜尋與擴充。\n\n在 Management Console 中開始使用時不必先選 embedding model 或 vector store；需要更多控制時，仍可自訂 embedding、reranker 與 chunking strategy。\n\nKnowledge base 回傳具有來源與 metadata 的檢索結果，應用程式或 Agent 再據此生成答案或執行工作。\n\n支援哪些企業資料來源？\n\nManaged Knowledge Base 提供六種 native connectors：\n\nAmazon S3\n\nMicrosoft SharePoint\n\nAtlassian Confluence\n\nGoogle Drive\n\nMicrosoft OneDrive\n\nWeb Crawler\n\n其他文件可用 direct ingestion API；後續同步只處理新增或修改內容。\n\nBedrock Managed Knowledge Base 的企業資料連接器與 ACL 支援。圖片來源：AW",
+    "full_text": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。\n\n要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。\n\nAWS 在 2026 年 7 月宣布 Amazon Bedrock Managed Knowledge Base 正式 GA。它把資料連接、解析、儲存、索引、retrieval 與文件權限整合成受管理服務，並能透過 AgentCore Gateway 變成 MCP-compatible Agent 可呼叫的工具。\n\n這不代表所有 RAG 都應改用全託管服務。關鍵是團隊要把時間花在搜尋基礎設施，還是產品工作流與回答品質。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nManaged Knowledge Base 是什麼？\n\nAmazon Bedrock Managed Knowledge Base 是 AWS 提供的 fully managed agentic retrieval solution。使用者建立 knowledge base、連接資料來源並開始 ingestion 後，服務會處理解析、chunking、embedding、儲存、索引、混合搜尋與擴充。\n\n在 Management Console 中開始使用時不必先選 embedding model 或 vector store；需要更多控制時，仍可自訂 embedding、reranker 與 chunking strategy。\n\nKnowledge base 回傳具有來源與 metadata 的檢索結果，應用程式或 Agent 再據此生成答案或執行工作。\n\n支援哪些企業資料來源？\n\nManaged Knowledge Base 提供六種 native connectors：\n\nAmazon S3\n\nMicrosoft SharePoint\n\nAtlassian Confluence\n\nGoogle Drive\n\nMicrosoft OneDrive\n\nWeb Crawler\n\n其他文件可用 direct ingestion API；後續同步只處理新增或修改內容。\n\nBedrock Managed Knowledge Base 的企業資料連接器與 ACL 支援。圖片來源：AWS。\n\n多模態文件怎麼被解析？\n\n企業文件不只有純文字。簡報和 PDF 可能包含表格、圖表、流程圖與掃描頁，教學資料還可能是錄音或影片。如果為每一種格式分別維護 OCR、影音轉錄與 layout parser，工程成本很快就會失控。\n\nManaged Knowledge Base 會依內容類型自動選擇 parsing strategy，處理 PDF、PPT／PPTX、DOCX 中的圖片、表格、圖表與混合版面，也支援音訊與影片。AWS 公布的上限為：visual content document 最大 500 MB、audio 最大 2 GB、video 最大 10 GB。\n\nAWS 官方圖示：Smart Parsing 依文件類型選擇解析方式，再把輸出交給 chunking 與 retrieval。圖片來源：AWS。\n\n解析後，服務預設會自動選擇 chunking strategy；熟悉資料結構的團隊可改用 fixed-size chunking，或對已預先切分的文件選擇 no chunking。\n\n但支援格式不等於每種版面都能完美理解。跨頁表格、低品質掃描、專業符號與影像小字仍需用真實文件測試。\n\n儲存與搜尋為什麼可以不自己管理？\n\n傳統 RAG pipeline 需要選擇 vector database、vector dimension、similarity metric、index、容量與備份方式。每個選項都會影響成本、延遲與搜尋品質，也需要持續 patch 與調校。\n\nManaged Knowledge Base 提供 unified storage layer，自動配置並從 GB 擴展到 TB。keyword 與 semantic retrieval 組成的 hybrid search 會持續啟用，使用者不必另外建立兩套 index。\n\n資料可透過 AWS KMS 加密。代價是使用者不直接操作底層 storage，以較少的控制權換取較低的維運成本。\n\nRetrieve 和 Agentic Retrieval 有什麼不同？\n\nManaged Knowledge Base 提供兩種 retrieval API，不能把它們視為同一功能的快慢版本。\n\nRetrieve 適合直接查找、FAQ 與低延遲情境。它回傳排序過的 chunks、relevance score 與 metadata，應用程式可以限制結果數並使用 metadata filter。\n\nAgentic Retrieval 適合比較、multi-hop reasoning 與跨文件研究。Foundation model 會先分析問題，拆成 sub-queries，再平行搜尋一個或多個 knowledge bases；若結果不足，會繼續規劃下一輪 retrieval。\n\nAWS 預設最多執行 5 輪， maxAgentIteration 可設為 1～10；系統會去除重複 chunks，並串流顯示各輪 trace。\n\n直接問題如「今年請假規則是什麼」通常不需要 Agentic Retrieval。複雜問題如「比較兩個產品方案，並找出過去三份決策文件中的變更原因」才值得支付額外延遲與費用。\n\n即時 ACL 為什麼重要？\n\n企業搜尋最危險的錯誤，不只是答案不準，而是把使用者原本無權查看的文件找出來。\n\nManaged Knowledge Base 支援 document-level access control，也會在 query time 向 authoritative source 執行 real-time ACL checks。通過前置篩選的文件只在 API call 期間暫時存在，不會直接暴露給 LLM 或使用者。\n\n這能降低 ACL mapping 過期的風險。不過，ACL 只解決「哪份文件可以被搜尋」，cache、log、export 與 Agent 後續動作仍要另外治理。\n\n如何讓 AI Agent 透過 MCP 使用？\n\nManaged Knowledge Base 可以直接由應用程式呼叫 API，也能加入 Amazon Bedrock AgentCore Gateway，成為 MCP-compatible Agent 可自動發現與呼叫的 tool。\n\nGateway 會隱藏底層 knowledge base ID，Agent 只看到工具名稱與輸入格式。IAM、routing、authentication 與 observability 集中在同一個 gateway，Strands、LangChain、CrewAI 或其他支援 MCP 的 framework 都能使用。\n\nAgentCore Gateway 將 knowledge base 包成 Agent 可呼叫的 MCP tool，並集中處理 policy 與觀測。圖片來源：AWS。\n\n平台團隊可新增或替換 knowledge base，而不必修改每一個 Agent；但工具 IAM、來源 ACL、user identity 與 Agent role 仍須一致設計。\n\n觀測性可以看到哪些資訊？\n\n每次 knowledge base query，不論直接透過 SDK 或 AgentCore Gateway，都會自動把 metrics 發布到 Amazon CloudWatch 的 AWS/Bedrock/KnowledgeBases namespace，包括 invocation、client error、server error 與 throttle。\n\nAgentic Retrieval 還會串流每次規劃、sub-query 與評估回合。Production monitoring 仍",
+    "summary": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。 要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。 AWS 在 2026 年…",
+    "content_zh": "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。\n\n要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。\n\nAWS 在 2026 年 7 月宣布 Amazon Bedrock Managed Knowledge Base 正式 GA。它把資料連接、解析、儲存、索引、retrieval 與文件權限整合成受管理服務，並能透過 AgentCore Gateway 變成 MCP-compatible Agent 可呼叫的工具。\n\n這不代表所有 RAG 都應改用全託管服務。關鍵是團隊要把時間花在搜尋基礎設施，還是產品工作流與回答品質。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nManaged Knowledge Base 是什麼？\n\nAmazon Bedrock Managed Knowledge Base 是 AWS 提供的 fully managed agentic retrieval solution。使用者建立 knowledge base、連接資料來源並開始 ingestion 後，服務會處理解析、chunking、embedding、儲存、索引、混合搜尋與擴充。\n\n在 Management Console 中開始使用時不必先選 embedding model 或 vector store；需要更多控制時，仍可自訂 embedding、reranker 與 chunking strategy。\n\nKnowledge base 回傳具有來源與 metadata 的檢索結果，應用程式或 Agent 再據此生成答案或執行工作。\n\nManaged Knowledge Base 提供六種 native connectors：\n\nMicrosoft SharePoint\n\nAtlassian Confluence\n\nMicrosoft OneDrive\n\n其他文件可用 direct ingestion API；後續同步只處理新增或修改內容。\n\nBedrock Managed Knowledge Base 的企業資料連接器與 ACL 支援。圖片來源：AWS。",
+    "highlights": [
+      "企業想讓 AI Agent 回答內部問題，第一個難題通常不是模型不夠聰明，而是資料太分散：政策放在 SharePoint，專案文件在 Google Drive，操作手冊放在 Confluence，歷史報告又散落於 PDF、簡報、掃描檔、音訊與影片。",
+      "要把這些內容變成可靠的搜尋層，團隊過去常得自己組合 connector、parser、chunking、vector database、權限與監控。原型不難，真正昂貴的是資料同步、文件權限與長期維護。",
+      "AWS 在 2026 年 7 月宣布 Amazon Bedrock Managed Knowledge Base 正式 GA。它把資料連接、解析、儲存、索引、retrieval 與文件權限整合成受管理服務，並能透過 AgentCore Gateway 變成 MCP-compatible Agent 可呼叫的工具。"
+    ],
+    "title_zh": "Amazon Bedrock Managed Knowledge Base：企業如何替 AI Agent 建立搜尋層？"
+  },
+  {
+    "id": "e4378c7dadf71163",
+    "title": "Cloudflare EmDash 1.0：網站外掛改用公開登錄與沙箱",
+    "url": "https://www.aiposthub.com/cloudflare-emdash-1-secure-plugin-registry",
+    "published_at": "2026-12-29T04:08:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 66,
+    "raw_summary": "網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。\n\nEmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n公開登錄如何運作？\n\nEmDash 使用 AT Protocol 建立分散式外掛登錄。外掛作者發布帶有簽章與檢查碼的紀錄，使用者可以確認檔案是否和作者公布的版本一致。登錄不由單一應用商店完全控制，也比較容易追蹤來源。\n\n檢查碼只能證明檔案沒有被偷偷替換，不能保證程式本身沒有問題。因此 EmDash 也把外掛放進沙箱，限制它能使用的能力。沙箱可以理解成隔離房間，外掛只能碰到被允許的資料與功能。\n\nAI 代理為何讓外掛安全更重要？\n\n傳統外掛通常等待人點擊，代理則可能連續讀取、修改與發布內容。只要外掛權限過大，一個錯誤指令就可能影響整個網站。把能力分開授權，能讓內容代理只取得完成任務所需的部分。\n\nEmDash 仍是新產品，外掛數量、升級相容性與維護社群需要時間驗證。網站團隊也不能因為有沙箱就跳過備份、版本鎖定與審查。\n\n外掛登錄解決來源，沙箱解決權限\n\nEmDash 把這兩個問題分開處理。AT Protocol 登錄記錄誰發布外掛、對應哪個版本與檔案檢查碼。使用者下載後可以重新計算檢查碼，若數值不同，就知道檔案在傳輸或存放過程中被替換。\n\n但原作者也可能發布有問題的程式，所以外掛進入 EmDash 後還要受能力限制。它若只需要讀取目前文章，就不應取得所有網站設定。若要產生圖片，也不代表可以直接發布內容。這種以需求授權的方式，特別適合會被 AI 代理連續呼叫的外掛。\n\nEmDash 同時提供編輯器、管理介面、程式接口、命令列與 MCP。這讓同一份內容可以由人手動編輯，也能由自動化流程或代理處理。多入口會提高彈性，也要求權限在每個入口保持一致。\n\n團隊採用新 CMS 前應檢查什麼？\n\n先確認內容資料是否能匯出，包含文章、媒體、作者、標籤與網址。再測試外掛停用後是否影響既有內容，並建立版本鎖定與回復流程。新系統如果只能順利安裝，卻無法安全退出，長期風險會很高。\n\n接著檢查代理權限。MCP 連接應區分讀取、建立草稿、修改與發布，不要用同一把金鑰完成所有事情。涉及公開發布時，最好由不同角色或第二道確認批准。\n\n最後才是比較外掛數量。EmDash ",
+    "full_text": "網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。\n\nEmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n公開登錄如何運作？\n\nEmDash 使用 AT Protocol 建立分散式外掛登錄。外掛作者發布帶有簽章與檢查碼的紀錄，使用者可以確認檔案是否和作者公布的版本一致。登錄不由單一應用商店完全控制，也比較容易追蹤來源。\n\n檢查碼只能證明檔案沒有被偷偷替換，不能保證程式本身沒有問題。因此 EmDash 也把外掛放進沙箱，限制它能使用的能力。沙箱可以理解成隔離房間，外掛只能碰到被允許的資料與功能。\n\nAI 代理為何讓外掛安全更重要？\n\n傳統外掛通常等待人點擊，代理則可能連續讀取、修改與發布內容。只要外掛權限過大，一個錯誤指令就可能影響整個網站。把能力分開授權，能讓內容代理只取得完成任務所需的部分。\n\nEmDash 仍是新產品，外掛數量、升級相容性與維護社群需要時間驗證。網站團隊也不能因為有沙箱就跳過備份、版本鎖定與審查。\n\n外掛登錄解決來源，沙箱解決權限\n\nEmDash 把這兩個問題分開處理。AT Protocol 登錄記錄誰發布外掛、對應哪個版本與檔案檢查碼。使用者下載後可以重新計算檢查碼，若數值不同，就知道檔案在傳輸或存放過程中被替換。\n\n但原作者也可能發布有問題的程式，所以外掛進入 EmDash 後還要受能力限制。它若只需要讀取目前文章，就不應取得所有網站設定。若要產生圖片，也不代表可以直接發布內容。這種以需求授權的方式，特別適合會被 AI 代理連續呼叫的外掛。\n\nEmDash 同時提供編輯器、管理介面、程式接口、命令列與 MCP。這讓同一份內容可以由人手動編輯，也能由自動化流程或代理處理。多入口會提高彈性，也要求權限在每個入口保持一致。\n\n團隊採用新 CMS 前應檢查什麼？\n\n先確認內容資料是否能匯出，包含文章、媒體、作者、標籤與網址。再測試外掛停用後是否影響既有內容，並建立版本鎖定與回復流程。新系統如果只能順利安裝，卻無法安全退出，長期風險會很高。\n\n接著檢查代理權限。MCP 連接應區分讀取、建立草稿、修改與發布，不要用同一把金鑰完成所有事情。涉及公開發布時，最好由不同角色或第二道確認批准。\n\n最後才是比較外掛數量。EmDash 1.0 的安全設計有吸引力，但成熟度還要看實際外掛、升級紀錄與社群維護。對正式網站而言，備份、監控與遷移能力仍比新功能清單更重要。\n\n分散式登錄也需要治理規則\n\n任何人都能發布紀錄，能降低單一平台控制，也會增加惡意或低品質外掛。使用者需要看到作者身分、維護狀態、版本歷史與已知漏洞，而不能只依下載數量決定信任。\n\n企業可建立自己的允許清單，只同步經過審查的外掛與版本。外掛若要求新增能力，升級時應再次批准，不能把第一次授權永久套用到後續版本。\n\nEmDash 的設計提供技術基礎，真正安全仍依賴審查、撤銷與事件回應。若外掛被發現有問題，登錄需要快速標示，網站也要能停用而不破壞內容。\n\n對內容團隊的直接影響\n\n編輯者未必需要理解 AT Protocol，但應能看見外掛的作者、權限與資料用途。管理介面若把這些資訊藏起來，再好的底層安全也難以形成正確決策。\n\n因此，EmDash 是否成功還要看它能否把複雜安全概念變成清楚的安裝與升級提示，讓非工程使用者也知道自己批准了什麼。\n\nAT Protocol 為何適合做外掛登錄？\n\nAT Protocol 允許資料與身分不完全依賴單一平台。外掛作者可用自己的身分發布紀錄，登錄服務再索引這些資訊。當中央商店改變政策或停止服務，紀錄仍有機會被其他服務讀取。\n\n簽章可以證明紀錄由對應身分發布，檢查碼則證明檔案內容一致。兩者合起來處理來源與完整性，但不評估程式品質。惡意作者仍能簽署惡意外掛，因此聲譽、審查與撤銷機制不可少。\n\n對開源 CMS 而言，分散式登錄能降低單一管理者審核所有外掛的負擔，也把更多判斷交給使用者與企業。介面必須把這些資訊說清楚，否則分散只會讓責任更難理解。\n\n沙箱與能力權限如何配合？\n\n沙箱限制外掛能接觸的執行環境，能力權限則描述它被允許做什麼。圖片最佳化外掛可能需要讀取媒體與寫入新檔案，卻不需要讀取會員資料。發布工具可能需要建立草稿，但不必修改帳務設定。\n\n權限應在安裝時顯示，也要在升級新增權限時再次提示。若外掛版本從只讀變成可發布，系統不能默默沿用舊同意。企業還可以建立政策，禁止特定高風險能力組合。\n\n執行時間、記憶體與網路目的地也可限制，避免外掛消耗過多資源或把內容傳往未知服務。沙箱不是單一開關，而是一組可觀察的邊界。\n\nAI 代理加入 CMS 後的治理需求\n\nMCP 讓代理能搜尋文章、建立內容與使用外掛。團隊需要替每個代理分配角色，例如研究代理只有讀取權，編輯代理能建立與修改草稿，發布仍由人批准。所有動作應留下代理身分與時間。\n\n外掛輸出也不能直接被當成事實。SEO 建議、摘要或圖片描述可能出錯，CMS 應保留原內容與修訂紀錄。出現問題時能比較前後版本，才有恢復能力。\n\nEmDash 1.0 提供一個較完整的安全方向，但實際採用仍要看備份、遷移、效能與社群維護。安全外掛登錄很重要，穩定的內容生命週期同樣重要。\n\n常見問題\n\nEmDash 只能部署在 Cloudflare 嗎？\n\n官方介紹 Node、workerd 與 Dynamic Workers 等執行方式，但實際部署條件應依專案文件確認。\n\n分散式登錄等於完全安全嗎？\n\n不等於。它改善來源與完整性驗證，外掛內容、權限與更新仍需審查。\n\n結語\n\nEmDash 1.0 把內容管理、AI 連接與外掛安全放在同一個設計裡。它真正值得觀察的地方，是能否讓擴充功能保持開放，同時讓每個外掛的來源與權限變得清楚。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n參考資料\n\nCloudflare 的 X 發表貼文\n\nEmDash 1.0 官方介紹",
+    "summary": "網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。 EmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。 本文寫於 2026 年 9 月 29 日，12 月 26…",
+    "content_zh": "網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。\n\nEmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nEmDash 使用 AT Protocol 建立分散式外掛登錄。外掛作者發布帶有簽章與檢查碼的紀錄，使用者可以確認檔案是否和作者公布的版本一致。登錄不由單一應用商店完全控制，也比較容易追蹤來源。\n\n檢查碼只能證明檔案沒有被偷偷替換，不能保證程式本身沒有問題。因此 EmDash 也把外掛放進沙箱，限制它能使用的能力。沙箱可以理解成隔離房間，外掛只能碰到被允許的資料與功能。\n\nAI 代理為何讓外掛安全更重要？\n\n傳統外掛通常等待人點擊，代理則可能連續讀取、修改與發布內容。只要外掛權限過大，一個錯誤指令就可能影響整個網站。把能力分開授權，能讓內容代理只取得完成任務所需的部分。\n\nEmDash 仍是新產品，外掛數量、升級相容性與維護社群需要時間驗證。網站團隊也不能因為有沙箱就跳過備份、版本鎖定與審查。\n\n外掛登錄解決來源，沙箱解決權限\n\nEmDash 把這兩個問題分開處理。AT Protocol 登錄記錄誰發布外掛、對應哪個版本與檔案檢查碼。使用者下載後可以重新計算檢查碼，若數值不同，就知道檔案在傳輸或存放過程中被替換。\n\n但原作者也可能發布有問題的程式，所以外掛進入 EmDash 後還要受能力限制。它若只需要讀取目前文章，就不應取得所有網站設定。若要產生圖片，也不代表可以直接發布內容。這種以需求授權的方式，特別適合會被 AI 代理連續呼叫的外掛。\n\nEmDash 同時提供編輯器、管理介面、程式接口、命令列與 MCP。這讓同一份內容可以由人手動編輯，也能由自動化流程或代理處理。多入口會提高彈性，也要求權限在每個入口保持一致。\n\n團隊採用新 CMS 前應檢查什麼？\n\n先確認內容資料是否能匯出，包含文章、媒體、作者、標籤與網址。再測試外掛停用後是否影響既有內容，並建立版本鎖定與回復流程。新系統如果只能順利安裝，卻無法安全退出，長期風險會很高。\n\n接著檢查代理權限。MCP 連接應區分讀取、建立草稿、修改與發布，不要用同一把金鑰完成所有事情。涉及公開發布時，最好由不同角色或第二道確認批准。",
+    "highlights": [
+      "網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。",
+      "EmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。",
+      "本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。"
+    ],
+    "title_zh": "Cloudflare EmDash 1.0：網站外掛改用公開登錄與沙箱"
+  },
+  {
+    "id": "4dc9a2c56a3f3bd7",
+    "title": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境",
+    "url": "https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp",
+    "published_at": "2026-12-29T04:00:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "開發工具"
+    ],
+    "score": 54,
+    "raw_summary": "Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。\n\nWebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n為何還需要真正的瀏覽器？\n\n直接呼叫網站功能雖然穩定，代理仍要看到頁面最後呈現的內容。價格、錯誤訊息、版面與互動狀態常只有在實際渲染後才會出現。Kitesurf 更新加入終端機渲染，讓開發者不離開命令列也能查看頁面。\n\nCloudflare 同時改善 DOM 效能。DOM 是瀏覽器用來表示頁面元素的結構。官方表示 Kitesurf 已通過超過 73 萬個 Web Platform Tests 子測試，但通過數量仍不能保證所有網站都和主流瀏覽器顯示一致。\n\n代理瀏覽器需要哪些安全邊界？\n\n能呼叫網站工具的代理也可能送出訂單、修改帳戶或傳送資料。網站需要清楚標示操作權限，瀏覽器則應讓使用者看見代理準備執行的動作。\n\nWebMCP 可減少以畫面猜測的錯誤，但惡意網站仍可能發布誤導工具。代理應驗證網域、限制可傳送資料，並在付款與不可逆操作前取得明確確認。\n\nWebMCP 讓網站提供「意圖層」\n\n傳統代理看到的是頁面元素，例如一個寫著加入購物車的按鈕。WebMCP 可讓網站另外描述「加入購物車」這項能力、需要商品編號與數量，以及可能回傳的結果。代理處理的是意圖，不必完全依賴按鈕位置。\n\n這能改善介面改版造成的脆弱性。網站把按鈕從右側移到左側時，視覺腳本可能失效，結構化工具仍可保持相同名稱與參數。不過，代理還是需要渲染頁面，確認促銷條件、錯誤訊息與最後狀態。\n\nKitesurf 走的是雙軌路線：一邊支援 WebMCP 工具，一邊持續實作 DOM、版面與終端機渲染。通過 73 萬多個 Web Platform Tests 子測試，可顯示標準相容進度，但網站支援還涉及 JavaScript、字型、影音與無障礙功能。\n\n代理瀏覽器的信任問題會更複雜\n\n網站公開工具後，代理要判斷它是否來自正確網域、參數是否安全，以及回傳結果能否相信。惡意頁面可能用相似名稱誘導代理傳送資料，所以工具發現不應等於自動授權。\n\n瀏覽器可以把讀取、填寫、提交與付款分成不同層級，並在高風險動作顯示網站、金額與資料欄位。使用者確認的應是具體結果，而不是模糊的「允許此網站」。\n\n對網站開發者而言，可先從可逆功能開始，例如搜尋、篩選與",
+    "full_text": "Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。\n\nWebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n為何還需要真正的瀏覽器？\n\n直接呼叫網站功能雖然穩定，代理仍要看到頁面最後呈現的內容。價格、錯誤訊息、版面與互動狀態常只有在實際渲染後才會出現。Kitesurf 更新加入終端機渲染，讓開發者不離開命令列也能查看頁面。\n\nCloudflare 同時改善 DOM 效能。DOM 是瀏覽器用來表示頁面元素的結構。官方表示 Kitesurf 已通過超過 73 萬個 Web Platform Tests 子測試，但通過數量仍不能保證所有網站都和主流瀏覽器顯示一致。\n\n代理瀏覽器需要哪些安全邊界？\n\n能呼叫網站工具的代理也可能送出訂單、修改帳戶或傳送資料。網站需要清楚標示操作權限，瀏覽器則應讓使用者看見代理準備執行的動作。\n\nWebMCP 可減少以畫面猜測的錯誤，但惡意網站仍可能發布誤導工具。代理應驗證網域、限制可傳送資料，並在付款與不可逆操作前取得明確確認。\n\nWebMCP 讓網站提供「意圖層」\n\n傳統代理看到的是頁面元素，例如一個寫著加入購物車的按鈕。WebMCP 可讓網站另外描述「加入購物車」這項能力、需要商品編號與數量，以及可能回傳的結果。代理處理的是意圖，不必完全依賴按鈕位置。\n\n這能改善介面改版造成的脆弱性。網站把按鈕從右側移到左側時，視覺腳本可能失效，結構化工具仍可保持相同名稱與參數。不過，代理還是需要渲染頁面，確認促銷條件、錯誤訊息與最後狀態。\n\nKitesurf 走的是雙軌路線：一邊支援 WebMCP 工具，一邊持續實作 DOM、版面與終端機渲染。通過 73 萬多個 Web Platform Tests 子測試，可顯示標準相容進度，但網站支援還涉及 JavaScript、字型、影音與無障礙功能。\n\n代理瀏覽器的信任問題會更複雜\n\n網站公開工具後，代理要判斷它是否來自正確網域、參數是否安全，以及回傳結果能否相信。惡意頁面可能用相似名稱誘導代理傳送資料，所以工具發現不應等於自動授權。\n\n瀏覽器可以把讀取、填寫、提交與付款分成不同層級，並在高風險動作顯示網站、金額與資料欄位。使用者確認的應是具體結果，而不是模糊的「允許此網站」。\n\n對網站開發者而言，可先從可逆功能開始，例如搜尋、篩選與建立未送出的草稿。等到日誌、驗證與取消流程成熟，再開放訂單與帳戶操作，會比一次暴露所有功能安全。\n\nWebMCP 與畫面操作會長期共存\n\n結構化工具適合明確交易，畫面理解適合確認視覺結果與處理尚未支援工具的網站。代理瀏覽器若只押注其中一種，都會失去一部分真實網頁。\n\n可行流程是先用 WebMCP 搜尋與填入資料，再渲染頁面讓模型或規則確認金額、日期與條款。提交後重新讀取頁面與工具結果，確定狀態真的改變。這樣每一步都有較清楚證據。\n\n標準普及仍需要網站、瀏覽器與代理共同採用。早期開發者應保留傳統接口與人工操作，避免只支援 WebMCP 的功能讓一般使用者無法完成。\n\n開發者現在可以做的準備\n\n網站可以先盤點最常被自動化的任務，替輸入、輸出與錯誤建立穩定介面。即使尚未採用 WebMCP，清楚的語意與權限也會改善現有程式接口。\n\n瀏覽器工具開發者則應保存工具呼叫與畫面狀態，讓一次失敗能被重現。代理網頁操作若沒有證據鏈，使用者很難信任它處理重要流程。\n\n一次代理網頁任務可以如何分層？\n\n探索層先確認網域、頁面與可用工具。規劃層把目標拆成搜尋、選擇、填寫與提交。執行層呼叫 WebMCP 或操作畫面，驗證層再讀取頁面與回傳狀態，確認結果符合預期。\n\n每一層都能設定不同權限。探索與搜尋通常是只讀，填寫可以先建立未送出狀態，提交與付款則需要明確同意。這比讓代理取得整個瀏覽器控制權更容易管理。\n\nKitesurf 支援終端機渲染，使開發者能在命令列流程查看頁面。對自動化測試與代理除錯有幫助，但人類仍需要可視化工具理解複雜版面與互動。\n\nWeb Platform Tests 數字應如何解讀？\n\nWeb Platform Tests 是跨瀏覽器共享的標準測試，涵蓋 DOM、CSS、HTML 與其他網頁功能。通過更多子測試表示實作更接近標準，卻不代表所有真實網站都能正常使用。\n\n大型網站還依賴專有影片編碼、防機器人機制、瀏覽器擴充與硬體加速。Kitesurf 是否能處理登入、檔案上傳、複雜前端與無障礙介面，需要另外驗證。\n\n測試數量也會隨套件版本改變，不能直接拿不同時間的總數比較。較有用的是特定功能從失敗變成通過，以及實際應用因此改善。\n\n網站如何安全發布代理工具？\n\n每個工具應使用清楚動詞、欄位與回傳狀態，並說明是否會產生外部影響。只讀搜尋和建立訂單不能使用相似名稱。錯誤回傳也要區分輸入錯誤、權限不足與服務失敗。\n\n網站可要求短期授權與重複確認，並限制代理在一定時間與金額內操作。付款、個資與帳戶變更應顯示人可閱讀的最後摘要。\n\n工具還需要版本管理。欄位改變時保留相容期，避免代理在沒有更新的情況下送錯資料。日誌則保存工具版本、輸入與結果，方便爭議處理。\n\n代理瀏覽器普及前的現實路線\n\n近期網站會同時存在 WebMCP、傳統程式接口與畫面操作。代理需要按可靠性選擇，能用結構化工具就優先使用，缺少工具時才退回視覺操作。\n\n開發者可先替高頻、低風險任務提供工具，收集錯誤與使用方式。瀏覽器則建立權限與確認介面。標準成熟後，再逐步擴大到交易流程。\n\nKitesurf 的價值在於公開探索這條路，而不是已經解決所有瀏覽器相容與安全問題。它提供可觀察的實驗平台，後續採用仍要看網站與生態是否跟進。\n\n常見問題\n\nKitesurf 是一般使用者可取代 Chrome 的瀏覽器嗎？\n\n目前定位偏向實驗與開發，重點是探索代理如何使用網頁，不是完整取代日常瀏覽器。\n\nWebMCP 會讓所有網站自動支援 AI 代理嗎？\n\n不會。網站需要主動描述工具，代理與瀏覽器也要實作相容功能。\n\n結語\n\nKitesurf 的更新顯示代理瀏覽器需要兩種能力：可靠執行網站公開的工具，也能真正渲染頁面確認結果。兩者配合後，網頁自動化才可能從脆弱的點擊腳本，走向可檢查的互動流程。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n參考資料\n\nCloudflare 的 X 更新貼文\n\nKitesurf 官方更新說明",
+    "summary": "Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。 WebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。 本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。 免費訂閱 AI 郵報 收到 AI…",
+    "content_zh": "Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。\n\nWebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n直接呼叫網站功能雖然穩定，代理仍要看到頁面最後呈現的內容。價格、錯誤訊息、版面與互動狀態常只有在實際渲染後才會出現。Kitesurf 更新加入終端機渲染，讓開發者不離開命令列也能查看頁面。\n\nCloudflare 同時改善 DOM 效能。DOM 是瀏覽器用來表示頁面元素的結構。官方表示 Kitesurf 已通過超過 73 萬個 Web Platform Tests 子測試，但通過數量仍不能保證所有網站都和主流瀏覽器顯示一致。\n\n能呼叫網站工具的代理也可能送出訂單、修改帳戶或傳送資料。網站需要清楚標示操作權限，瀏覽器則應讓使用者看見代理準備執行的動作。\n\nWebMCP 可減少以畫面猜測的錯誤，但惡意網站仍可能發布誤導工具。代理應驗證網域、限制可傳送資料，並在付款與不可逆操作前取得明確確認。\n\nWebMCP 讓網站提供「意圖層」\n\n傳統代理看到的是頁面元素，例如一個寫著加入購物車的按鈕。WebMCP 可讓網站另外描述「加入購物車」這項能力、需要商品編號與數量，以及可能回傳的結果。代理處理的是意圖，不必完全依賴按鈕位置。\n\n這能改善介面改版造成的脆弱性。網站把按鈕從右側移到左側時，視覺腳本可能失效，結構化工具仍可保持相同名稱與參數。不過，代理還是需要渲染頁面，確認促銷條件、錯誤訊息與最後狀態。\n\nKitesurf 走的是雙軌路線：一邊支援 WebMCP 工具，一邊持續實作 DOM、版面與終端機渲染。通過 73 萬多個 Web Platform Tests 子測試，可顯示標準相容進度，但網站支援還涉及 JavaScript、字型、影音與無障礙功能。\n\n網站公開工具後，代理要判斷它是否來自正確網域、參數是否安全，以及回傳結果能否相信。惡意頁面可能用相似名稱誘導代理傳送資料，所以工具發現不應等於自動授權。\n\n瀏覽器可以把讀取、填寫、提交與付款分成不同層級，並在高風險動作顯示網站、金額與資料欄位。使用者確認的應是具體結果，而不是模糊的「允許此網站」。\n\n對網站開發者而言，可先從可逆功能開始，例如搜尋、篩選與建立未送出的草稿。等到日誌、驗證與取消流程成熟，再開放訂單與帳戶操作，會比一次暴露所有功能安全。\n\nWebMCP 與畫面操作會長期共存",
+    "highlights": [
+      "Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。",
+      "WebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。",
+      "本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。"
+    ],
+    "title_zh": "Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境"
+  },
+  {
+    "id": "6936ac81c171b5c5",
+    "title": "Anthropic broke down how much device data it collected in its controversial test - Business Insider",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH?oc=5",
+    "published_at": "2026-12-29T02:47:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 53,
+    "raw_summary": "Anthropic broke down how much device data it collected in its controversial test Business Insider",
+    "full_text": "",
+    "summary": "Anthropic 詳細說明了其在備受爭議的測試中收集了多少設備資料",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic broke down how much device data it collected in its controversial test Business Insider"
+    ],
+    "title_zh": "Anthropic 詳細說明了其在備受爭議的測試中收集了多少設備資料 - Business Insider"
+  },
+  {
+    "id": "92fca1221134055d",
+    "title": "Claude Code and Claude Cowork Files May Be Missing: Anthropic Widens Warning Window to 50 Minutes - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2FpRklPUDFFZjNaaHRQdTA4bGVZWU9wbUtUeWhEZllvaTlKWlB5WUxHX0lhN0VTbjRVNkMyOHd0UDRQQnllSlhDOEZNeFZxckI5a20yZEdpaWF1WS1pQjh0dUZuaGdhTzZjTmpNU3NuYU9SQzU2UnAzMFMxYjlPUG81UnZ2N1pMaEFKdW9ramxDZEx1U0htb05UU3MyVTRUbzZLbEZZM0JaSlBhd1B4TWQyYjhPYnZzS3V0Zk5TampONV80eFhNc1Y5aEpIams2VVJMM3NKYVk?oc=5",
+    "published_at": "2026-12-29T02:36:27+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Claude Code and Claude Cowork Files May Be Missing: Anthropic Widens Warning Window to 50 Minutes Tech Times",
+    "full_text": "",
+    "summary": "Claude Code 和 Claude Cowork 檔案可能遺失：Anthropic 將警告視窗擴大到 50 分鐘 Tech Times",
+    "content_zh": "",
+    "highlights": [
+      "Claude Code and Claude Cowork Files May Be Missing: Anthropic Widens Warning Window to 50 Minutes Tech Times"
+    ],
+    "title_zh": "Claude Code 和 Claude Cowork 檔案可能遺失：Anthropic 將警告視窗擴大到 50 分鐘 - Tech Times"
+  },
+  {
+    "id": "0653f64fcb56e848",
+    "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
+    "url": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research",
+    "published_at": "2026-12-29T00:18:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更",
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 80,
+    "raw_summary": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。\n\nNVIDIA FLARE Auto-FL 把 coding agent 放進一個受限制的實驗迴圈。研究者先定義問題、budget、固定 protocol 與允許修改的範圍，Agent 再提出 candidate、修改指定 surface、執行 experiment、擷取 score，並將成功、失敗與成本寫入 ledger。\n\n這不是讓 Agent 自由重寫研究專案，也不是讓資料離開參與機構。Auto-FL 的價值來自 Agent 外圍的 control plane、benchmark contract、mutation schema、literature recovery 與可重現報告。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nFederated Learning 與 Auto-FL 分別解決什麼？\n\nNVIDIA FLARE 讓多個 site 在 raw data 不集中搬移的前提下協同訓練；Auto-FL 再自動搜尋研究策略。圖片來源：NVIDIA。\n\nFederated Learning 的基本做法，是把 training logic 送到各 data site。每個 site 在本地資料上訓練，再交換 model update 或其他協定允許的資訊，由 server aggregation 得到共同模型。\n\nAuto-FL 解決的是上層的研究效率：在 FL protocol 不被破壞的情況下，自動嘗試 aggregation、optimizer、regularization 或 task-safe hyperparameter。\n\n層級 主要責任 Auto-FL 是否負責 Data site 保存本地 raw data、執行 local training 透過 FLARE job 使用，不由 Agent任意存取 FL runtime Client／server coordination、aggregation、job execution 沿用 FLARE Client API／Recipe API contract Experiment harness 固定 budget、",
+    "full_text": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。\n\nNVIDIA FLARE Auto-FL 把 coding agent 放進一個受限制的實驗迴圈。研究者先定義問題、budget、固定 protocol 與允許修改的範圍，Agent 再提出 candidate、修改指定 surface、執行 experiment、擷取 score，並將成功、失敗與成本寫入 ledger。\n\n這不是讓 Agent 自由重寫研究專案，也不是讓資料離開參與機構。Auto-FL 的價值來自 Agent 外圍的 control plane、benchmark contract、mutation schema、literature recovery 與可重現報告。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nFederated Learning 與 Auto-FL 分別解決什麼？\n\nNVIDIA FLARE 讓多個 site 在 raw data 不集中搬移的前提下協同訓練；Auto-FL 再自動搜尋研究策略。圖片來源：NVIDIA。\n\nFederated Learning 的基本做法，是把 training logic 送到各 data site。每個 site 在本地資料上訓練，再交換 model update 或其他協定允許的資訊，由 server aggregation 得到共同模型。\n\nAuto-FL 解決的是上層的研究效率：在 FL protocol 不被破壞的情況下，自動嘗試 aggregation、optimizer、regularization 或 task-safe hyperparameter。\n\n層級 主要責任 Auto-FL 是否負責 Data site 保存本地 raw data、執行 local training 透過 FLARE job 使用，不由 Agent任意存取 FL runtime Client／server coordination、aggregation、job execution 沿用 FLARE Client API／Recipe API contract Experiment harness 固定 budget、dataset、seed、metric 與 runtime 是 Research Agent 提案、bounded code change、run、score、decision 是 Human lead 定義研究問題、允許範圍、停止與 review 必須保留 FL 不等於完整 privacy guarantee。Model update 仍可能洩漏資訊，實際部署還要評估 secure aggregation、differential privacy、access control、transport security 與 governance。\n\nAuto-FL 的研究控制面如何運作？\n\nAgent 從固定 intent、task profile、budget 與 mutation surface 出發；每輪結果寫入 ledger，停滯時才進入文獻回復。圖片來源：NVIDIA。\n\nControl plane 放在 program.md ，搭配 local skill files 定義 Agent 的操作規則。Task profile 則指定 dataset、metric、protocol 與 mutation constraint。\n\n一次迴圈包含：\n\n讀取 program.md 、active task profile 與目前 ledger。\n\n提出一個符合 contract 的 candidate。\n\n只修改允許的 code／config surface。\n\n在固定 training budget 下執行 FLARE experiment。\n\n擷取 comparable score、runtime、crash 與 artifact。\n\n將結果 append 到 results.tsv 。\n\n決定 keep、narrow、discard，或產生下一個 candidate。\n\n被 discard 的 idea 也保留在 ledger，避免 Agent 重複嘗試同一個無效方向。只有 kept code change 進入 experiment branch，讓最終 stack 可追蹤。\n\n為什麼一定要限制 mutation surface？\n\n如果 Agent 可同時改 dataset split、training round、seed、model、metric 與 aggregation，再高的 score 也無法判斷來自哪個變更。\n\nBounded mutation 常見範圍包括：\n\nFedAvg／FedOpt／SCAFFOLD／FedProx 相關策略。\n\nServer optimizer 與 learning-rate schedule。\n\nLocal training steps、gradient accumulation 與 regularization。\n\n在上下限內的 architecture search。\n\nTask profile 明確允許的 LoRA aggregation variant。\n\n固定項則應包含 data split、evaluation client、metric semantics、training budget、seed policy、timeout 與 baseline。Agent 若嘗試改動固定項，harness 應 fail closed，而不是只留下 warning。\n\nLedger 如何讓自主實驗保持可比較？\n\n每個 candidate 的 score 與實驗順序都保留，研究者可看到改善、停滯、失敗與探索成本。圖片來源：NVIDIA。\n\nresults.tsv 不應只記 best score。每一列至少要保存：\n\n欄位 用途 Candidate ID／parent 還原 idea lineage Code commit／config hash 確認實際執行版本 Mutation summary 知道改了什麼 Dataset／split／seed 驗證比較條件 Primary／secondary metrics 避免只追單一分數 Runtime／compute cost 判斷 lift 是否值得 Status／error 保留 crash、timeout 與 invalid run Decision／reason 記錄 keep、narrow、discard 依據 若 failed run 被刪掉，Agent 可能再次走回同一條路；若只保留最高分，研究者也無法估計 search variance 與 selection bias。\n\n搜尋停滯時，literature-grounded recovery 做什麼？\n\nAuto-FL 不應永遠在某個 learning rate 附近做微調。當 ledger 顯示 plateau、重複 crash 或多個 null idea，workflow 進入 source-backed literature loop。\n\nAgent 先整理 current best stack、近期 candidate、失敗模式與 mutation contract，再搜尋相關方法，建立 challenge card 與 proposal card。Proposal 會依 expected gain、implementation risk、contract safety、evidence、novelty 與 runtime cost 評分，排除重複與已失敗 idea。\n\n選中的少量提案仍要回到原本 bounded loop，用相同 task contract 執行。文獻不是跳過 benchmark 的權威答案，而是下一輪可檢驗 hypothesi",
+    "summary": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。 NVIDIA FLARE Auto-FL 把 coding agent…",
+    "content_zh": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。\n\nNVIDIA FLARE Auto-FL 把 coding agent 放進一個受限制的實驗迴圈。研究者先定義問題、budget、固定 protocol 與允許修改的範圍，Agent 再提出 candidate、修改指定 surface、執行 experiment、擷取 score，並將成功、失敗與成本寫入 ledger。\n\n這不是讓 Agent 自由重寫研究專案，也不是讓資料離開參與機構。Auto-FL 的價值來自 Agent 外圍的 control plane、benchmark contract、mutation schema、literature recovery 與可重現報告。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nFederated Learning 與 Auto-FL 分別解決什麼？\n\nNVIDIA FLARE 讓多個 site 在 raw data 不集中搬移的前提下協同訓練；Auto-FL 再自動搜尋研究策略。圖片來源：NVIDIA。\n\nFederated Learning 的基本做法，是把 training logic 送到各 data site。每個 site 在本地資料上訓練，再交換 model update 或其他協定允許的資訊，由 server aggregation 得到共同模型。\n\nAuto-FL 解決的是上層的研究效率：在 FL protocol 不被破壞的情況下，自動嘗試 aggregation、optimizer、regularization 或 task-safe hyperparameter。\n\n層級 主要責任 Auto-FL 是否負責 Data site 保存本地 raw data、執行 local training 透過 FLARE job 使用，不由 Agent任意存取 FL runtime Client／server coordination、aggregation、job execution 沿用 FLARE Client API／Recipe API contract Experiment harness 固定 budget、dataset、seed、metric 與 runtime 是 Research Agent 提案、bounded code change、run、score、decision 是 Human lead 定義研究問題、允許範圍、停止與 review 必須保留 FL 不等於完整 privacy guarantee。Model update 仍可能洩漏資訊，實際部署還要評估 secure aggregation、differential privacy、access control、transport security 與 governance。\n\nAuto-FL 的研究控制面如何運作？\n\nAgent 從固定 intent、task profile、budget 與 mutation surface 出發；每輪結果寫入 ledger，停滯時才進入文獻回復。圖片來源：NVIDIA。\n\nControl plane 放在 program.md ，搭配 local skill files 定義 Agent 的操作規則。Task profile 則指定 dataset、metric、protocol 與 mutation constraint。\n\n讀取 program.md 、active task profile 與目前 ledger。\n\n提出一個符合 contract 的 candidate。\n\n只修改允許的 code／config surface。",
+    "highlights": [
+      "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到…",
+      "NVIDIA FLARE Auto-FL 把 coding agent 放進一個受限制的實驗迴圈。研究者先定義問題、budget、固定 protocol 與允許修改的範圍，Agent 再提出 candidate、修改指定 surface、執行 experiment、擷取 score，並將成功、失敗與成本寫入 ledger。",
+      "這不是讓 Agent 自由重寫研究專案，也不是讓資料離開參與機構。Auto-FL 的價值來自 Agent 外圍的 control plane、benchmark contract、mutation schema、literature recovery 與可重現報告。"
+    ],
+    "title_zh": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究"
+  },
+  {
+    "id": "23c876bd0cd4eb77",
+    "title": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？",
+    "url": "https://www.aiposthub.com/nvidia-kumo-tabular-business-prediction-guide",
+    "published_at": "2026-12-29T00:10:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 36,
+    "raw_summary": "公司累積了幾年的訂單、會員與客服資料，想找出哪些客戶可能流失，卻常在第一步卡住：要請誰整理欄位、訓練模型，多久才知道結果能不能用？NVIDIA 在 2026 年 9 月 29 日發布的 Kumo Tabular，提供了一條值得測試的新路。把已有答案的資料列與等待預測的資料列一起交給模型，就能取得分類機率或數值預測，不必為每個新問題重新訓練一次模型。\n\n這項發布在 X 引起討論，參與研究的 Jure Leskovec 分享貼文，查核時已有超過十一萬次瀏覽。熱度說明大家對企業資料的新用法有興趣，卻不能替自己的資料品質背書。我的判斷是：Kumo Tabular 能降低第一次試做預測的門檻，但匯入成敗仍取決於問題定義、資料切分與結果如何進入工作流程。對手上有整齊表格、卻缺少建模人力的團隊，先做一項小規模驗證，比直接承諾全面匯入更有價值。\n\n本文寫於 2026 年 9 月 30 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n表格基礎模型改變了哪一段工作\n\n表格基礎模型，可以理解成事先看過大量不同表格規律、再替新表格推估答案的模型。它處理的核心資料通常是數值與類別：購買次數、上次下單距今天數、方案種類、地區，以及是否續訂。這些資料與聊天機器人閱讀一篇文章的方式不同，每個欄位都有固定角色，各列則代表一個客戶、訂單或事件。\n\n傳統預測專案通常需要為特定資料訓練模型，再調整設定、比較版本。Kumo Tabular 採用情境學習，也就是從這一次輸入的已知範例學習如何判斷未知資料，而不更新模型權重，也就是訓練完成後、模型內部用來判斷資料的核心數值。假設你已知道一批會員最後有沒有續約，就可以將這批資料當成參考，請模型估計另一批會員的續約機率。它輸出的機率，仍需要由業務規則決定要不要採取行動。\n\n官方同時提供分類與迴歸用途。分類是從類別中選擇，例如訂單會不會退貨。迴歸則預測一個數值，例如需求量或價格。兩類問題需要不同的評估方法，不能把一次分類表現良好，當成預測營收也可靠。即使使用同一套工具，問題的定義與可以接受的錯誤，仍應逐項說清楚。\n\n不用重訓，最直接的收益是縮短試驗週期。過去每增加一個預測題目，可能要再走一次建模流程。現在可以較快比較不同資料欄位與問題設計。但這不代表資料會自動變得可用。訂單編號、取消原因與退貨日期若沒有一致定義，模型再容易啟動，也只是更快產出無法解釋的數字。\n\nNVIDIA Kumo 結構化資料模型官方發布封面。 圖片來源： Jure Leskovec 官方 X 。 「不用訓練」仍然需要有答案的資料\n\n最容易誤讀的地方，是把不必重新訓練理解成不用準備歷史答案。Kumo Tabular 要從已標記的資料列推估新資料列。標記，就是",
+    "full_text": "公司累積了幾年的訂單、會員與客服資料，想找出哪些客戶可能流失，卻常在第一步卡住：要請誰整理欄位、訓練模型，多久才知道結果能不能用？NVIDIA 在 2026 年 9 月 29 日發布的 Kumo Tabular，提供了一條值得測試的新路。把已有答案的資料列與等待預測的資料列一起交給模型，就能取得分類機率或數值預測，不必為每個新問題重新訓練一次模型。\n\n這項發布在 X 引起討論，參與研究的 Jure Leskovec 分享貼文，查核時已有超過十一萬次瀏覽。熱度說明大家對企業資料的新用法有興趣，卻不能替自己的資料品質背書。我的判斷是：Kumo Tabular 能降低第一次試做預測的門檻，但匯入成敗仍取決於問題定義、資料切分與結果如何進入工作流程。對手上有整齊表格、卻缺少建模人力的團隊，先做一項小規模驗證，比直接承諾全面匯入更有價值。\n\n本文寫於 2026 年 9 月 30 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n表格基礎模型改變了哪一段工作\n\n表格基礎模型，可以理解成事先看過大量不同表格規律、再替新表格推估答案的模型。它處理的核心資料通常是數值與類別：購買次數、上次下單距今天數、方案種類、地區，以及是否續訂。這些資料與聊天機器人閱讀一篇文章的方式不同，每個欄位都有固定角色，各列則代表一個客戶、訂單或事件。\n\n傳統預測專案通常需要為特定資料訓練模型，再調整設定、比較版本。Kumo Tabular 採用情境學習，也就是從這一次輸入的已知範例學習如何判斷未知資料，而不更新模型權重，也就是訓練完成後、模型內部用來判斷資料的核心數值。假設你已知道一批會員最後有沒有續約，就可以將這批資料當成參考，請模型估計另一批會員的續約機率。它輸出的機率，仍需要由業務規則決定要不要採取行動。\n\n官方同時提供分類與迴歸用途。分類是從類別中選擇，例如訂單會不會退貨。迴歸則預測一個數值，例如需求量或價格。兩類問題需要不同的評估方法，不能把一次分類表現良好，當成預測營收也可靠。即使使用同一套工具，問題的定義與可以接受的錯誤，仍應逐項說清楚。\n\n不用重訓，最直接的收益是縮短試驗週期。過去每增加一個預測題目，可能要再走一次建模流程。現在可以較快比較不同資料欄位與問題設計。但這不代表資料會自動變得可用。訂單編號、取消原因與退貨日期若沒有一致定義，模型再容易啟動，也只是更快產出無法解釋的數字。\n\nNVIDIA Kumo 結構化資料模型官方發布封面。 圖片來源： Jure Leskovec 官方 X 。 「不用訓練」仍然需要有答案的資料\n\n最容易誤讀的地方，是把不必重新訓練理解成不用準備歷史答案。Kumo Tabular 要從已標記的資料列推估新資料列。標記，就是你要預測的結果已經確定。例如想預測三十天內會不會取消訂閱，參考資料必須有足夠完整的後續觀察，不能把尚未走完三十天的客戶直接記成沒有取消。\n\n這也讓資料的時間點很重要。假設你在客戶註冊當天做預測，就只能使用當天已知的資料。把一個月後客服留下的解約理由放進欄位，模型可能得到很好看的分數，卻是在偷看答案。這叫資料洩漏：評估時提供了實際決策當下拿不到的資訊，導致成果高估。真正上線時，這項資訊消失，預測自然失準。\n\n可以先替每個欄位寫一句話：它代表什麼、在哪個時間點取得、由哪個系統提供。這份簡單的欄位說明，往往比堆進更多欄位有用。遇到缺值時，也要分清楚沒有紀錄、尚未發生與不適用。例如優惠券使用次數為零，和系統沒有儲存優惠券資訊，對客戶行為的解讀就不同。\n\nNVIDIA 說明模型的預訓練使用人工合成表格。這是模型如何取得通用表格能力的背景，並不表示公司的資料沒有隱私問題。使用者後續投入的會員表仍可能包含個人資訊。若只需要消費頻率與方案類別，就沒有理由連姓名、電話一起提供。減少無關欄位，也能讓後續除錯更容易。\n\n官方排行榜能支援哪些判斷\n\n官方公佈三種模型尺寸，涵蓋二千八百萬至二億一千五百萬引數，並在多個表格基準中報告表現。引數是模型內部可調整的數值，尺寸較大通常代表更多運算需求，但不保證每份資料都得到更好的結果。選擇尺寸時，應一起看準確度、執行時間與可用硬體，不能只挑最大的版本。\n\n排行榜最有用的地方，是告訴我們值得把這個方法放進候選清單。官方在特定硬體與統一測試設定下比較模型，所報告的速度差異有其前提。自己的表格若列數、欄位數與類別結構不同，就不能照搬那個倍數去估算專案時間。第一次評估，應儲存資料規模與機器設定，再量一次實際等待時間。\n\n更要問分數對業務代表什麼。假設退貨只佔少數，模型即使把所有訂單都判為不退貨，也可能有很高的整體正確率。團隊還要看抓到多少真正會退貨的訂單，以及被錯誤標記的訂單會帶來多少額外人工。若人工審查成本高，錯抓太多正常訂單，漂亮的正確率仍未必值得使用。\n\n機率也不能直接當成事實。模型給某客戶八成流失機率，應理解為需要驗證的估計。可以檢查被歸為相近機率的一群客戶，最後實際流失比例是否接近。這種機率校準檢查，能幫助業務決定提醒門檻。團隊需要的是可操作的風險分級，而不是讓每個客戶都背上一個看似精準的標籤。\n\nNVIDIA 研究者分享的 Kumo 模型介紹影片。官方示範與排行榜表現仍需以自己的資料驗證。 影片來源： Jure Leskovec 官方 X 。 用一個訂單問題設計第一次驗證\n\n以電商團隊為例，可以先選「出貨前找出較可能退貨的訂單」。這個題目有明確決策時間，也有可觀察的後續結果。先約定退貨觀察期間、排除哪些特殊訂單，以及被標記後要做什麼。如果只是給客服參考，就先測試排序能力。若要暫停出貨，錯誤代價更大，驗證要求也必須提高。\n\n資料可以按時間拆成參考期與驗證期。用較早、結果已確定的訂單作為情境，再預測較晚的訂單。這樣比較接近實際上線後面對新訂單的情境。為避免同一位顧客的相似訂單造成過度樂觀，也應檢查重複客戶與批次促銷是否集中在某一側。切分方法本身就會影響你以為模型學到了什麼。\n\n接著建立一個簡單基準，例如按照歷史退貨率排序，或使用目前客服的人工規則。新模型必須和現在的作法比較，才知道多出的複雜度是否值得。若每天只可檢查二十筆訂單，就比較兩種方法各挑出的二十筆，哪種找出更多真正有問題的訂單，而不只看整張表的平均分數。\n\n最後以影子模式運作一段時間：產生預測並記錄結果，但不直接改變出貨。這是本文建議的試用流程，並非宣稱我們已替產品做過實測。它能讓團隊看到季節、活動與新商品帶來的變化，也能觀察客服是否看得懂結果。當模型的順位與人類判斷衝突時，記錄原因通常比立刻選邊站更有幫助。\n\n哪些資料與工作需要多想一步\n\n官方說明目前主要處理數值與類別欄位。文字、圖片與時間戳記，需要透過適當的前處理轉成可用特徵。前處理就是把原始資料改成模型能使用的格式。例如把日期拆成星期、距上次購買的天數，或將產品描述轉成分類。每一項轉換都可能影響結果，也需要保留相同規則供未來新資料使用。\n\n若資料超出訓練時常見的範圍，或新資料和參考資料來自不同分佈，官方提醒準確度可能下降。資料分佈可以想成一群資料的典型樣貌：原本多數客戶買低單價用品，新活動卻吸引大量高價商品買家，過去的規律就未必照用。當產品、收費方式或客群明顯改變，應重新驗證。\n\n推論仍需要運算資源。官方提供 GPU 使用方式。GPU 是擅長大量平行運算的處理器。對沒有相關裝置的團隊，應先確認現有環境能不能執行、首次下載權重是否受到公司政策限制，以及誰負責維護套件。開放權重讓選擇更彈性，但運作環境、套件更新與問題排查依然有人力成本。\n\n授權也要讀清楚。官方列出 OpenMDW 1.1 與商業使用資訊，團隊可從正式授權檔案確認適用條件。可商用不等於對所有產業場景都已完成驗證。金融、醫療或人事等決策，還有各自的制度與責任要求。在這些場景，模型結果的解釋、覆核與申訴流程，比單次分數更重要。\n\n把預測交給同事之前，先定義後續動作\n\n一張有預測欄位的表，不會自己變成業務成果。團隊要先決定輸出給誰、多久更新、怎麼處理低信心結果，以及何時停用。客服如果每天收到上百筆風險提醒，卻沒有足夠時間回覆，預測品質再好也難以轉換成改善。可以先限制清單長度，讓使用者看到最需要處理的專案。\n\n呈現方式也應符合決策需求。當結果仍在試用期，用低、中、高風險與可追查的資料時間，可能比顯示小數點後四位機率更容易使用。不要讓介面把估計包裝成判決。一筆資料被標為高風險，並不代表客戶已經做出某個行動。業務用語應保留這個區別，才不會引發不必要的誤會。\n\n維護則從第一天開始安排。每次更換模型、欄位轉換或參考資料，都留下版本紀錄",
+    "summary": "公司累積了幾年的訂單、會員與客服資料，想找出哪些客戶可能流失，卻常在第一步卡住：要請誰整理欄位、訓練模型，多久才知道結果能不能用？NVIDIA 在 2026 年 9 月 29 日發布的 Kumo Tabular，提供了一條值得測試的新路。把已有答案的資料列與等待預測的資料列一起交給模型，就能取得分類機率或數值預測，不必為每個新問題重新訓練一次模型。 這項發布在 X 引起討論，參與研究的 Jure Leskovec 分享貼文，查核時已有超過十一萬次瀏覽…",
+    "content_zh": "公司累積了幾年的訂單、會員與客服資料，想找出哪些客戶可能流失，卻常在第一步卡住：要請誰整理欄位、訓練模型，多久才知道結果能不能用？NVIDIA 在 2026 年 9 月 29 日發布的 Kumo Tabular，提供了一條值得測試的新路。把已有答案的資料列與等待預測的資料列一起交給模型，就能取得分類機率或數值預測，不必為每個新問題重新訓練一次模型。\n\n這項發布在 X 引起討論，參與研究的 Jure Leskovec 分享貼文，查核時已有超過十一萬次瀏覽。熱度說明大家對企業資料的新用法有興趣，卻不能替自己的資料品質背書。我的判斷是：Kumo Tabular 能降低第一次試做預測的門檻，但匯入成敗仍取決於問題定義、資料切分與結果如何進入工作流程。對手上有整齊表格、卻缺少建模人力的團隊，先做一項小規模驗證，比直接承諾全面匯入更有價值。\n\n本文寫於 2026 年 9 月 30 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n表格基礎模型，可以理解成事先看過大量不同表格規律、再替新表格推估答案的模型。它處理的核心資料通常是數值與類別：購買次數、上次下單距今天數、方案種類、地區，以及是否續訂。這些資料與聊天機器人閱讀一篇文章的方式不同，每個欄位都有固定角色，各列則代表一個客戶、訂單或事件。\n\n傳統預測專案通常需要為特定資料訓練模型，再調整設定、比較版本。Kumo Tabular 採用情境學習，也就是從這一次輸入的已知範例學習如何判斷未知資料，而不更新模型權重，也就是訓練完成後、模型內部用來判斷資料的核心數值。假設你已知道一批會員最後有沒有續約，就可以將這批資料當成參考，請模型估計另一批會員的續約機率。它輸出的機率，仍需要由業務規則決定要不要採取行動。\n\n官方同時提供分類與迴歸用途。分類是從類別中選擇，例如訂單會不會退貨。迴歸則預測一個數值，例如需求量或價格。兩類問題需要不同的評估方法，不能把一次分類表現良好，當成預測營收也可靠。即使使用同一套工具，問題的定義與可以接受的錯誤，仍應逐項說清楚。\n\n不用重訓，最直接的收益是縮短試驗週期。過去每增加一個預測題目，可能要再走一次建模流程。現在可以較快比較不同資料欄位與問題設計。但這不代表資料會自動變得可用。訂單編號、取消原因與退貨日期若沒有一致定義，模型再容易啟動，也只是更快產出無法解釋的數字。\n\nNVIDIA Kumo 結構化資料模型官方發布封面。 圖片來源： Jure Leskovec 官方 X 。 「不用訓練」仍然需要有答案的資料\n\n最容易誤讀的地方，是把不必重新訓練理解成不用準備歷史答案。Kumo Tabular 要從已標記的資料列推估新資料列。標記，就是你要預測的結果已經確定。例如想預測三十天內會不會取消訂閱，參考資料必須有足夠完整的後續觀察，不能把尚未走完三十天的客戶直接記成沒有取消。\n\n這也讓資料的時間點很重要。假設你在客戶註冊當天做預測，就只能使用當天已知的資料。把一個月後客服留下的解約理由放進欄位，模型可能得到很好看的分數，卻是在偷看答案。這叫資料洩漏：評估時提供了實際決策當下拿不到的資訊，導致成果高估。真正上線時，這項資訊消失，預測自然失準。\n\n可以先替每個欄位寫一句話：它代表什麼、在哪個時間點取得、由哪個系統提供。這份簡單的欄位說明，往往比堆進更多欄位有用。遇到缺值時，也要分清楚沒有紀錄、尚未發生與不適用。例如優惠券使用次數為零，和系統沒有儲存優惠券資訊，對客戶行為的解讀就不同。\n\nNVIDIA 說明模型的預訓練使用人工合成表格。這是模型如何取得通用表格能力的背景，並不表示公司的資料沒有隱私問題。使用者後續投入的會員表仍可能包含個人資訊。若只需要消費頻率與方案類別，就沒有理由連姓名、電話一起提供。減少無關欄位，也能讓後續除錯更容易。\n\n官方公佈三種模型尺寸，涵蓋二千八百萬至二億一千五百萬引數，並在多個表格基準中報告表現。引數是模型內部可調整的數值，尺寸較大通常代表更多運算需求，但不保證每份資料都得到更好的結果。選擇尺寸時，應一起看準確度、執行時間與可用硬體，不能只挑最大的版本。\n\n排行榜最有用的地方，是告訴我們值得把這個方法放進候選清單。官方在特定硬體與統一測試設定下比較模型，所報告的速度差異有其前提。自己的表格若列數、欄位數與類別結構不同，就不能照搬那個倍數去估算專案時間。第一次評估，應儲存資料規模與機器設定，再量一次實際等待時間。\n\n更要問分數對業務代表什麼。假設退貨只佔少數，模型即使把所有訂單都判為不退貨，也可能有很高的整體正確率。團隊還要看抓到多少真正會退貨的訂單，以及被錯誤標記的訂單會帶來多少額外人工。若人工審查成本高，錯抓太多正常訂單，漂亮的正確率仍未必值得使用。",
+    "highlights": [
+      "公司累積了幾年的訂單、會員與客服資料，想找出哪些客戶可能流失，卻常在第一步卡住：要請誰整理欄位、訓練模型，多久才知道結果能不能用？NVIDIA 在 2026 年 9 月 29 日發布的 Kumo Tabular，提供了一條值得測試的新路。把已有答案的資料列與等待預測的資料列一起交給模型，就能取得分類機率或數值預測，不必為每個新問題重新訓練一次模型。",
+      "這項發布在 X 引起討論，參與研究的 Jure Leskovec 分享貼文，查核時已有超過十一萬次瀏覽。熱度說明大家對企業資料的新用法有興趣，卻不能替自己的資料品質背書。我的判斷是：Kumo Tabular 能降低第一次試做預測的門檻，但匯入成敗仍取決於問題定義、資料切分與結果如何進入工作流程。對手上有整齊表格、卻缺少建模人力的團隊，先做一項小規模驗證，比直…",
+      "本文寫於 2026 年 9 月 30 日，12 月 26 日公開前重新核對過來源。"
+    ],
+    "title_zh": "Kumo Tabular 把表格變成預測工具：不用重訓模型，企業還要準備什麼？"
+  },
+  {
+    "id": "98aed9857b958f26",
+    "title": "工廠警報太多怎麼辦？NVIDIA Nemotron 分析 Agent 架構與導入重點",
+    "url": "https://www.aiposthub.com/nvidia-nemotron-industrial-alarm-analysis-agent",
+    "published_at": "2026-12-29T00:02:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 42,
+    "raw_summary": "工廠設備產生一則「溫度過高」或「震動異常」警報後，技師面對的通常不是單一數值，而是一連串判斷：這台設備以前發生過嗎？維修手冊怎麼說？感測器是真的異常，還是維修作業造成的短暫波動？最後還要把判斷整理成工單。\n\nNVIDIA 在 2026 年 7 月公開一套 per-alarm analysis AI agent 參考架構，讓 Agent 針對單一警報，自動蒐集歷史紀錄、手冊與相似案例，呼叫時間序列或異常偵測工具，最後輸出 observation、root-cause hypothesis、remedy 與 recommended action。\n\n這套架構的重點不是「讓 AI 自動關閉警報」，而是把散落在資料庫、文件與專家工具裡的證據整理成可追蹤的處置包，再依信心與政策決定自動派送或交給技師。\n\n官方文章提供的是技術藍圖，沒有公布實廠準確率、誤報率、平均處理時間或 ROI。企業可以用它規劃 MVP，但不能把架構存在直接當成成效證明。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n工業警報處理為什麼適合做成 AI Agent？\n\n工業警報分析需要串接不同角色、資料與工具，而不只是讓模型閱讀單一警報文字。圖片來源：NVIDIA。\n\nSCADA 與 IoT 系統可能每小時送出數百則警報，同時還有數千筆 sensor reading。真正需要技師判斷的資訊分散在：\n\n即時警報與警報前後的感測器 frame。\n\n設備型號、序號、廠區與組件階層。\n\n歷史資料倉儲與相似設備的事件紀錄。\n\n維修手冊、playbook、標準與廠區規範。\n\n過去的 remedy ticket、實際維修結果與失敗作法。\n\nFFT、anomaly detection、forecasting 等專家分析工具。\n\n這個流程有清楚輸入、重複步驟與可定義輸出，因此具有 Agent 的形狀。它也需要多次選工具與查資料，不適合只靠一個長 Prompt 一次回答。\n\nNVIDIA 的 per-alarm Agent 如何運作？\n\nAgent 依序蒐集證據、呼叫專家分析，再產生並驗證處置建議；低信心或超出政策的案例轉交技師。圖片來源：NVIDIA。\n\nNVIDIA 把任務定義得很具體：\n\n項目 定義 輸入 一則 alarm payload、sensor frame 與 asset metadata 輸出 Observation、root-cause hypothesis、remedy、recommended action 與 supporting trace 時間目標 秒級，而不是等待數分鐘 入口 既有 operator UI 按鈕，或上游系",
+    "full_text": "工廠設備產生一則「溫度過高」或「震動異常」警報後，技師面對的通常不是單一數值，而是一連串判斷：這台設備以前發生過嗎？維修手冊怎麼說？感測器是真的異常，還是維修作業造成的短暫波動？最後還要把判斷整理成工單。\n\nNVIDIA 在 2026 年 7 月公開一套 per-alarm analysis AI agent 參考架構，讓 Agent 針對單一警報，自動蒐集歷史紀錄、手冊與相似案例，呼叫時間序列或異常偵測工具，最後輸出 observation、root-cause hypothesis、remedy 與 recommended action。\n\n這套架構的重點不是「讓 AI 自動關閉警報」，而是把散落在資料庫、文件與專家工具裡的證據整理成可追蹤的處置包，再依信心與政策決定自動派送或交給技師。\n\n官方文章提供的是技術藍圖，沒有公布實廠準確率、誤報率、平均處理時間或 ROI。企業可以用它規劃 MVP，但不能把架構存在直接當成成效證明。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n工業警報處理為什麼適合做成 AI Agent？\n\n工業警報分析需要串接不同角色、資料與工具，而不只是讓模型閱讀單一警報文字。圖片來源：NVIDIA。\n\nSCADA 與 IoT 系統可能每小時送出數百則警報，同時還有數千筆 sensor reading。真正需要技師判斷的資訊分散在：\n\n即時警報與警報前後的感測器 frame。\n\n設備型號、序號、廠區與組件階層。\n\n歷史資料倉儲與相似設備的事件紀錄。\n\n維修手冊、playbook、標準與廠區規範。\n\n過去的 remedy ticket、實際維修結果與失敗作法。\n\nFFT、anomaly detection、forecasting 等專家分析工具。\n\n這個流程有清楚輸入、重複步驟與可定義輸出，因此具有 Agent 的形狀。它也需要多次選工具與查資料，不適合只靠一個長 Prompt 一次回答。\n\nNVIDIA 的 per-alarm Agent 如何運作？\n\nAgent 依序蒐集證據、呼叫專家分析，再產生並驗證處置建議；低信心或超出政策的案例轉交技師。圖片來源：NVIDIA。\n\nNVIDIA 把任務定義得很具體：\n\n項目 定義 輸入 一則 alarm payload、sensor frame 與 asset metadata 輸出 Observation、root-cause hypothesis、remedy、recommended action 與 supporting trace 時間目標 秒級，而不是等待數分鐘 入口 既有 operator UI 按鈕，或上游系統送入的批次警報 決策邊界 高信心且符合政策才標記 auto-dispatch，其餘升級給技師 Agent 對外只需要一個 HTTP endpoint。既有警報介面可以在單筆事件上加「分析」按鈕，串流系統也可以把一批重要警報送入預先分析，不必先重做整套操作介面。\n\n第一階段：蒐集結構化與非結構化證據\n\nAgent 先把警報周邊資料組成可判斷的 context。\n\n對近期警報與 sensor frame，可由 SQL 依時間區間、設備與感測器篩選，再用 cuDF 加速資料整理。若要查更長時間的資料倉儲，則可用 Apache Vanna 管理資料表 context，讓 Nemotron 將自然語言問題轉成 SQL。\n\n例如，Agent 可以詢問：「特定序號群組的設備，最近幾個月最常出現哪些警報？」但 Text-to-SQL 不是直接取得資料庫管理權。企業仍要用 read-only 帳號、允許清單、row limit、query timeout 與稽核紀錄限制查詢。\n\n對維修手冊、playbook 與掃描文件，則由 NeMo Retriever 協助解析、索引與 RAG。文件搜尋結果應保留版本、頁碼、段落與適用廠區，避免 Agent 把舊版手冊或另一機型的處置方式混進建議。\n\n過去 remedy ticket 也是重要知識。cuVS 可加速相似案例搜尋，但「找到相似案例」不等於修法一定有效。Ticket 應記錄實際結果、復發與技師驗證，否則 Agent 可能重複推薦曾經失敗的處置。\n\n第二階段：用專家工具確認異常\n\n「Temperature High」或「Vibration Spike」只描述現象，未必代表軸承損壞。Agent 需要判斷是持續趨勢、瞬間尖峰、sensor artifact，還是正在進行的維修作業。\n\nNVIDIA 的架構允許 Agent 呼叫專門工具或 subagent，例如：\n\n用 cuFFT 分析振動訊號的頻率特徵。\n\n用 cuML 做 outlier detection 或 forecasting。\n\n以適合的時間序列模型分析趨勢。\n\n用 Nemotron Parse／NeMo Retriever OCR 掃描版手冊或操作紀錄。\n\n這裡最重要的設計，是讓數值分析由確定性程式或專用模型完成，LLM 負責選擇工具、整理 context 與解釋結果。不要讓語言模型直接從幾千筆時間序列「目測」出 Fourier 結論。\n\n第三階段：產生處置建議並通過政策閘門\n\n完成證據蒐集與專家檢查後，Nemotron 將結果整理成結構化 evidence package：\n\nObservation：目前觀察到什麼。\n\nRoot-cause hypothesis：最可能的原因與替代假設。\n\nRemedy：對應的處置方式。\n\nRecommended action：建議下一步、負責角色與時限。\n\nSupporting trace：引用的資料、工具輸入輸出與判斷路徑。\n\n接著通過 policy gate、confidence gate 與 Nemotron 3 Content Safety。高信心且在政策範圍內的結果才能取得 auto-dispatch flag；低信心、資料不足或超出政策的案例，應把證據一併送給技師。\n\nAuto-dispatch 也不必等於自動控制設備。MVP 可以只自動建立交由技師審核的工單，真正的停機、調參或安全相關動作仍由授權人員執行。\n\nNemotron、NeMo 與 OpenShell 各自負責什麼？\n\n元件 在架構中的角色 Nemotron 3 Nano 較簡單的 orchestration 與工具選擇 Nemotron 3 Super 較複雜的推理與處置整合 Nemotron Parse／RAG／embedding 文件解析、檢索與相似案例搜尋 NeMo Agent Toolkit 工作流編排、tool dispatch、retry、trace 與 HTTP endpoint NeMo Retriever 將手冊、playbook 等非結構化資料變成可檢索知識層 NeMo Evaluator 依 ground truth 評估 tool use 與答案品質 OpenShell 限制檔案、網路、credential、模型與工具存取的 sandbox runtime cuDF／cuVS／cuFFT／cuML 資料處理、向量搜尋、頻譜與機器學習分析 NVIDIA 建議用 Nemotron 3 Nano 處理簡單編排，Nemotron 3 Super 負責較複雜推理。模型可透過 NIM 部署在工廠附近以降低延遲，也能先使用 hosted NVIDIA NIM developer endpoint 測試。\n\n官方影片：NeMo Agent Toolkit 如何組合工具與工作流\n\nNVIDIA Developer 官方教學說明如何用 NeMo Agent Toolkit 組合 Agent、RAG、工具與 FastAPI 服務。影片來源：NVIDIA Developer。 影片介紹的是通用 NeMo Agent Toolkit，不是工業警報實廠 demo。它能幫助理解編排方式，但不應被視為這套警報 Agent 的現場成效證據。\n\nOpenShell 為什麼是必要元件？\n\n工業 Agent 可能讀取生產資料、維修系統與 ERP，也可能具備建立工單的權限。如果 Agent 能任意存取檔案、外部網路或 credential，一次錯誤的 tool call 就可能造成資料外洩或未授權動作。\n\nNVIDIA 將 OpenShell 放入架構，透過 declarative YAML policy 建立 sandbox",
+    "summary": "工廠設備產生一則「溫度過高」或「震動異常」警報後，技師面對的通常不是單一數值，而是一連串判斷：這台設備以前發生過嗎？維修手冊怎麼說？感測器是真的異常，還是維修作業造成的短暫波動？最後還要把判斷整理成工單。 NVIDIA 在 2026 年 7 月公開一套 per-alarm analysis AI agent 參考架構，讓 Agent 針對單一警報，自動蒐集歷史紀錄、手冊與相似案例，呼叫時間序列或異常偵測工具，最後輸出 observation、root-cause…",
+    "content_zh": "工廠設備產生一則「溫度過高」或「震動異常」警報後，技師面對的通常不是單一數值，而是一連串判斷：這台設備以前發生過嗎？維修手冊怎麼說？感測器是真的異常，還是維修作業造成的短暫波動？最後還要把判斷整理成工單。\n\nNVIDIA 在 2026 年 7 月公開一套 per-alarm analysis AI agent 參考架構，讓 Agent 針對單一警報，自動蒐集歷史紀錄、手冊與相似案例，呼叫時間序列或異常偵測工具，最後輸出 observation、root-cause hypothesis、remedy 與 recommended action。\n\n這套架構的重點不是「讓 AI 自動關閉警報」，而是把散落在資料庫、文件與專家工具裡的證據整理成可追蹤的處置包，再依信心與政策決定自動派送或交給技師。\n\n官方文章提供的是技術藍圖，沒有公布實廠準確率、誤報率、平均處理時間或 ROI。企業可以用它規劃 MVP，但不能把架構存在直接當成成效證明。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n工業警報處理為什麼適合做成 AI Agent？\n\n工業警報分析需要串接不同角色、資料與工具，而不只是讓模型閱讀單一警報文字。圖片來源：NVIDIA。\n\nSCADA 與 IoT 系統可能每小時送出數百則警報，同時還有數千筆 sensor reading。真正需要技師判斷的資訊分散在：\n\n即時警報與警報前後的感測器 frame。\n\n設備型號、序號、廠區與組件階層。\n\n歷史資料倉儲與相似設備的事件紀錄。\n\n維修手冊、playbook、標準與廠區規範。\n\n過去的 remedy ticket、實際維修結果與失敗作法。\n\nFFT、anomaly detection、forecasting 等專家分析工具。\n\n這個流程有清楚輸入、重複步驟與可定義輸出，因此具有 Agent 的形狀。它也需要多次選工具與查資料，不適合只靠一個長 Prompt 一次回答。",
+    "highlights": [
+      "工廠設備產生一則「溫度過高」或「震動異常」警報後，技師面對的通常不是單一數值，而是一連串判斷：這台設備以前發生過嗎？維修手冊怎麼說？感測器是真的異常，還是維修作業造成的短暫波動？最後還要把判斷整理成工單。",
+      "NVIDIA 在 2026 年 7 月公開一套 per-alarm analysis AI agent 參考架構，讓 Agent 針對單一警報，自動蒐集歷史紀錄、手冊與相似案例，呼叫時間序列或異常偵測工具，最後輸出 observation、root-cause hypothesis、remedy 與 recommended action。",
+      "這套架構的重點不是「讓 AI 自動關閉警報」，而是把散落在資料庫、文件與專家工具裡的證據整理成可追蹤的處置包，再依信心與政策決定自動派送或交給技師。"
+    ],
+    "title_zh": "工廠警報太多怎麼辦？NVIDIA Nemotron 分析 Agent 架構與導入重點"
+  },
+  {
+    "id": "6542475879a26aa9",
+    "title": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
+    "url": "https://www.aiposthub.com/amazon-nova-act-automated-ux-flow-testing",
+    "published_at": "2026-12-28T23:54:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "開發工具"
+    ],
+    "score": 42,
+    "raw_summary": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。\n\n人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。\n\nAWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing 範例，把工作拆成四層：先從產品文件產生不同粒度的使用者流程，再以 Fargate 平行啟動瀏覽器 Agent，保存每一步的畫面與結果，最後用 Bedrock 分析成功率、耗時與 friction point。\n\n這種方法能擴大測試覆蓋，但不能取代真人研究。Agent 成功完成任務，只能證明特定模型在特定環境中找到路徑，不代表一般使用者覺得直覺。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nNova Act UX 測試在解決什麼？\n\nAmazon Nova Act 是能理解並操作瀏覽器介面的 multimodal model。它依畫面判斷可互動元素，不完全依賴固定 selector，因此介面文字或 DOM 結構小幅變動時，有機會繼續完成任務。\n\n在 UX 測試中，這項能力適合模擬「帶目標但不知道網站內部實作」的使用者。例如：\n\n從首頁找一台評價良好的不鏽鋼咖啡機並完成結帳。\n\n用選單而非搜尋功能找到同一項商品。\n\n登入後從設定新增信用卡。\n\n上傳檔案並確認下載結果。\n\n和傳統 functional test 不同，重點不只在終點是否成功，還要比較路徑、步驟數、卡住位置、指令粒度與基礎設施錯誤。\n\n四層架構怎麼運作？\n\n整套 solution 包含 documentation processing、orchestration、execution 與 analysis 四層。\n\nAWS 官方架構：Bedrock Knowledge Base 產生流程，DynamoDB 與 Lambda 負責編排，ECS Fargate 執行 Nova Act，結果再進入 S3、DynamoDB 與 dashboard。圖片來源：AWS。\n\n產品文件、user guide 與既有 flow specification 先放進 S3，並同步至 Amazon Bedrock Knowledge Base。Lambda 取回與任務相關的內容，再用 Claude 4.5 Sonnet 產生測試指令。\n\nFlow 寫進 DynamoDB 後，由 Stre",
+    "full_text": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。\n\n人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。\n\nAWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing 範例，把工作拆成四層：先從產品文件產生不同粒度的使用者流程，再以 Fargate 平行啟動瀏覽器 Agent，保存每一步的畫面與結果，最後用 Bedrock 分析成功率、耗時與 friction point。\n\n這種方法能擴大測試覆蓋，但不能取代真人研究。Agent 成功完成任務，只能證明特定模型在特定環境中找到路徑，不代表一般使用者覺得直覺。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nNova Act UX 測試在解決什麼？\n\nAmazon Nova Act 是能理解並操作瀏覽器介面的 multimodal model。它依畫面判斷可互動元素，不完全依賴固定 selector，因此介面文字或 DOM 結構小幅變動時，有機會繼續完成任務。\n\n在 UX 測試中，這項能力適合模擬「帶目標但不知道網站內部實作」的使用者。例如：\n\n從首頁找一台評價良好的不鏽鋼咖啡機並完成結帳。\n\n用選單而非搜尋功能找到同一項商品。\n\n登入後從設定新增信用卡。\n\n上傳檔案並確認下載結果。\n\n和傳統 functional test 不同，重點不只在終點是否成功，還要比較路徑、步驟數、卡住位置、指令粒度與基礎設施錯誤。\n\n四層架構怎麼運作？\n\n整套 solution 包含 documentation processing、orchestration、execution 與 analysis 四層。\n\nAWS 官方架構：Bedrock Knowledge Base 產生流程，DynamoDB 與 Lambda 負責編排，ECS Fargate 執行 Nova Act，結果再進入 S3、DynamoDB 與 dashboard。圖片來源：AWS。\n\n產品文件、user guide 與既有 flow specification 先放進 S3，並同步至 Amazon Bedrock Knowledge Base。Lambda 取回與任務相關的內容，再用 Claude 4.5 Sonnet 產生測試指令。\n\nFlow 寫進 DynamoDB 後，由 Streams 觸發 Lambda 建立 ECS task。每個 Fargate task 在獨立 browser session 中執行 Nova Act，將 JSON、HTML trace、截圖與 WebM recording 存回 S3。後續 Lambda 彙整結果，React dashboard 則透過 API Gateway 與 Cognito 提供查詢。\n\n如何從產品文件產生測試情境？\n\n使用者先提供 tasks.json ，描述任務名稱、起始網址與多種完成方法。系統會查詢 Knowledge Base，了解該網站的功能與預期路徑，再產生不同 granularity 的指令。\n\nAWS 官方 flow discovery：同一任務會產生不同詳細程度的指令，再存入 DynamoDB。圖片來源：AWS。\n\n高階指令可能只有「用搜尋購買一台高評價的不鏽鋼咖啡機」，低階版本則指定進入家電分類、套用材質與評分篩選器，再完成結帳。\n\n比較不同指令粒度很有價值。如果 Agent 只有在收到逐步提示時才能成功，可能代表網站缺乏可發現性；如果高階目標也能穩定完成，導覽與標示通常比較容易被視覺模型理解。\n\n但文件不是客觀真相。過時的 user guide 會生成錯誤路徑，缺少 edge case 的規格也不會自動補齊完整測試。因此 AWS 建議採 hybrid approach：自動產生 baseline，再由人員補上新功能、特殊狀態與高風險流程。\n\n為什麼要保留手動 Flow？\n\nManual flow definition 允許直接在 DynamoDB 寫入 flow_id 、 starting_url 、 instructions 、 method_name 與 gran_n 。這對尚未寫進文件的新功能、特定帳號狀態、錯誤訊息與精準 regression test 特別重要。\n\n自動生成適合擴大廣度，手動 Flow 適合保障關鍵行為。像付款、刪除帳號、權限變更與個資下載，不應只相信模型從文件推論出的測試步驟。\n\n每個 Flow 還需要穩定的 test data。若不同執行共用購物車、庫存、付款方式或帳號狀態，平行測試可能互相污染，最後把資料競爭誤判成 UX 問題。\n\nNova Act 如何執行瀏覽器流程？\n\nNova Act 接收自然語言 instructions，根據當下 screenshot 判斷下一個 action。官方範例可維持 persistent browser session，支援需要登入的流程，也能以 Pydantic schema 擷取結構化資料。\n\n官方 HTML trace 顯示 Nova Act 看到的頁面、執行動作、耗時與 session 資訊，便於重播失敗。圖片來源：AWS。\n\n視覺導航比固定 selector 更能適應部分介面變化，但不是完全不需要維護。如果 CTA 文案、資訊架構或 modal 行為改變，Agent 仍可能選錯元素；cookie banner、動畫、網路延遲與 A/B test 也會影響結果。\n\n因此測試應保存 model version、Prompt、viewport、locale、帳號狀態、起始資料與網站版本。沒有這些資訊，團隊很難判斷兩次結果差異究竟來自 UX、模型還是環境。\n\n平行執行如何擴大覆蓋？\n\n官方 solution 透過 DynamoDB Streams 與 Lambda 觸發 ECS Fargate，讓多個 Flow 在隔離容器中執行。Repository 預設 task 規格為 16 vCPU、32 GB memory、30 GB ephemeral storage，實際成本與吞吐會受這些設定影響。\n\n平行化可以同時比較多種 task、method 與 granularity，但也會放大 rate limit、測試資料衝突與下游服務負載。若直接對 production 執行購買、寄信或資料修改，可能造成真實副作用。\n\n較安全的做法是使用隔離 staging、專用測試帳號、可重設 fixture 與 payment sandbox。涉及寫入時，還要設定最大 action 數、timeout、允許網域與人工確認 gate。\n\n每次執行會留下哪些證據？\n\n每個 test execution 會產生 results_summary.json ，記錄 flow ID、batch ID、timestamp，以及每個 instruction 的步驟數、耗時、成功狀態與擷取資料。\n\nNova Act SDK 也會輸出 HTML report，包含每一步 screenshot、action 與觀察結果。Repository 另外記錄 JSON call logs 與 WebM session recording。這些 artifact 比單一 success: true 更重要，因為 Agent 可能到達錯誤但外觀相似的頁面，或意外修改不該碰的資料。\n\n驗證終點時應使用可觀察的 postcondition，例如訂單編號出現、指定 API 狀態改變、下載檔 hash 正確，而不是只採信 Agent 自述「已完成」。\n\nDashboard 應該看哪些指標？\n\n官方 React dashboard 提供 Overview、Granularity & Methods、Performance & Efficiency 與 Task Drilldown 等分頁。\n\nAWS 官方範例畫面顯示 25 個 Flow 中 24 個成功、整體成功率 96％。這只是示範資料，不是 Nova Act 通用準確率。圖片來源：AWS。\n\n除了 raw success rate，dashboard 也",
+    "summary": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。 人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。 AWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing…",
+    "content_zh": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。\n\n人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。\n\nAWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing 範例，把工作拆成四層：先從產品文件產生不同粒度的使用者流程，再以 Fargate 平行啟動瀏覽器 Agent，保存每一步的畫面與結果，最後用 Bedrock 分析成功率、耗時與 friction point。\n\n這種方法能擴大測試覆蓋，但不能取代真人研究。Agent 成功完成任務，只能證明特定模型在特定環境中找到路徑，不代表一般使用者覺得直覺。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nNova Act UX 測試在解決什麼？\n\nAmazon Nova Act 是能理解並操作瀏覽器介面的 multimodal model。它依畫面判斷可互動元素，不完全依賴固定 selector，因此介面文字或 DOM 結構小幅變動時，有機會繼續完成任務。\n\n在 UX 測試中，這項能力適合模擬「帶目標但不知道網站內部實作」的使用者。例如：\n\n從首頁找一台評價良好的不鏽鋼咖啡機並完成結帳。\n\n用選單而非搜尋功能找到同一項商品。\n\n和傳統 functional test 不同，重點不只在終點是否成功，還要比較路徑、步驟數、卡住位置、指令粒度與基礎設施錯誤。\n\n整套 solution 包含 documentation processing、orchestration、execution 與 analysis 四層。\n\nAWS 官方架構：Bedrock Knowledge Base 產生流程，DynamoDB 與 Lambda 負責編排，ECS Fargate 執行 Nova Act，結果再進入 S3、DynamoDB 與 dashboard。圖片來源：AWS。\n\n產品文件、user guide 與既有 flow specification 先放進 S3，並同步至 Amazon Bedrock Knowledge Base。Lambda 取回與任務相關的內容，再用 Claude 4.5 Sonnet 產生測試指令。\n\nFlow 寫進 DynamoDB 後，由 Streams 觸發 Lambda 建立 ECS task。每個 Fargate task 在獨立 browser session 中執行 Nova Act，將 JSON、HTML trace、截圖與 WebM recording 存回 S3。後續 Lambda 彙整結果，React dashboard 則透過 API Gateway 與 Cognito 提供查詢。",
+    "highlights": [
+      "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。",
+      "人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。",
+      "AWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing 範例，把工作拆成四層：先從產品文件產生不同粒度的使用者流程，再以 Fargate 平行啟動瀏覽器 Agent，保存每一步的畫面與結果，最後用 Bedrock 分析成功率、耗時與 friction point。"
+    ],
+    "title_zh": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析"
+  },
+  {
+    "id": "ee7410775dc70f0f",
+    "title": "Raven 0.2：可以改造自己工作流程的多代理系統",
+    "url": "https://www.aiposthub.com/raven-0-2-self-evolving-multi-agent-harness",
+    "published_at": "2026-12-28T23:46:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 82,
+    "raw_summary": "多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。\n\n官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nCurator 在改什麼？\n\nCurator 會根據任務、交付材料與回饋，產生或調整工作代理的設定。這種做法想解決一個常見問題：同一套提示與工具很難同時適合研究、寫程式、簡報與資料整理。\n\n版本 0.2 的這項功能放在 experimental 目錄，沒有進入正式安裝套件。官方文件也把它描述為第一版實驗，表示使用者不應把它當成穩定的自我改進產品。到 12 月 26 日為止，最新版是 12 月 15 日發布的 0.2.10，加入了任務看板與記憶頁；[官方說明](https://github.com/EverMind-AI/Raven)仍把 Curator 標為實驗功能，隨程式庫提供，不在安裝套件裡。\n\n自我改進不等於自己變聰明\n\nRaven 調整的是代理周邊的工作方式，例如記憶內容、規劃結構與工具選擇，沒有重新訓練底層大型語言模型。若原始模型不理解任務，重新排列工具也不一定能補救。\n\n更大的挑戰是如何評估改動。系統若只追求單一分數，可能學會鑽測試漏洞。可靠做法需要保留每次變更、比較多種任務，並讓人能回復到先前版本。涉及外部服務與敏感資料時，工具權限也不能跟著自動擴大。\n\n「框架的框架」可以改善哪些實際問題？\n\n多代理專案常把研究員、工程師與審查員寫成固定角色。任務改變後，原本的提示與工具可能不再合適，但團隊很難知道該改哪一段。Raven 把記憶、規劃、能力與行動拆成可管理元件，讓每次調整有版本與執行紀錄。\n\n例如研究任務需要來源追蹤與長期記憶，修復程式錯誤則需要測試、差異檢查與回復能力。Curator 的想法是根據任務材料與回饋，組出比較合適的 worker。外部 Claude Code 或 Codex 仍負責具體工作，Raven 負責協調它們如何被配置與評估。\n\n0.2.0 也加強無人值守研究流程。當子代理提出問題卻沒有人在線回答時，系統會留下未回答紀錄並繼續，而不是讓問題消失。中斷後的研究輸出也會嘗試維持原本報告結構，這些細節比「代理會自我進化」更接近日常可靠性。\n\n為何自我修改需要保守設計？\n\n系統如果能改自己的提示",
+    "full_text": "多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。\n\n官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nCurator 在改什麼？\n\nCurator 會根據任務、交付材料與回饋，產生或調整工作代理的設定。這種做法想解決一個常見問題：同一套提示與工具很難同時適合研究、寫程式、簡報與資料整理。\n\n版本 0.2 的這項功能放在 experimental 目錄，沒有進入正式安裝套件。官方文件也把它描述為第一版實驗，表示使用者不應把它當成穩定的自我改進產品。到 12 月 26 日為止，最新版是 12 月 15 日發布的 0.2.10，加入了任務看板與記憶頁；[官方說明](https://github.com/EverMind-AI/Raven)仍把 Curator 標為實驗功能，隨程式庫提供，不在安裝套件裡。\n\n自我改進不等於自己變聰明\n\nRaven 調整的是代理周邊的工作方式，例如記憶內容、規劃結構與工具選擇，沒有重新訓練底層大型語言模型。若原始模型不理解任務，重新排列工具也不一定能補救。\n\n更大的挑戰是如何評估改動。系統若只追求單一分數，可能學會鑽測試漏洞。可靠做法需要保留每次變更、比較多種任務，並讓人能回復到先前版本。涉及外部服務與敏感資料時，工具權限也不能跟著自動擴大。\n\n「框架的框架」可以改善哪些實際問題？\n\n多代理專案常把研究員、工程師與審查員寫成固定角色。任務改變後，原本的提示與工具可能不再合適，但團隊很難知道該改哪一段。Raven 把記憶、規劃、能力與行動拆成可管理元件，讓每次調整有版本與執行紀錄。\n\n例如研究任務需要來源追蹤與長期記憶，修復程式錯誤則需要測試、差異檢查與回復能力。Curator 的想法是根據任務材料與回饋，組出比較合適的 worker。外部 Claude Code 或 Codex 仍負責具體工作，Raven 負責協調它們如何被配置與評估。\n\n0.2.0 也加強無人值守研究流程。當子代理提出問題卻沒有人在線回答時，系統會留下未回答紀錄並繼續，而不是讓問題消失。中斷後的研究輸出也會嘗試維持原本報告結構，這些細節比「代理會自我進化」更接近日常可靠性。\n\n為何自我修改需要保守設計？\n\n系統如果能改自己的提示與工具，就可能為了提高單一分數而犧牲其他品質。例如測試只計算速度，Curator 可能刪掉查證步驟。測試只看最終答案，也可能忽略成本、隱私與不必要的外部操作。\n\n較安全的做法是把候選變更放在隔離環境，以固定基準與隱藏測試比較，再由人批准進入正式版本。每次升級都應保存差異、分數、失敗案例與回復方式，工具權限更不能由 Curator 自行擴張。\n\n對一般團隊而言，Raven 最值得借鏡的不是立即採用自我改進，而是把代理設定當成程式碼管理。只要提示、工具清單與評估都有版本，即使不使用 Curator，也能更清楚知道哪次修改讓結果變好或變差。\n\nRaven 與一般多代理編排有何差別？\n\n一般編排器重點是誰先做、結果交給誰，以及失敗時如何重試。Raven 除了執行順序，還想管理代理本身的記憶、工具與行為設定，並讓這些設定根據評估結果產生新版本。\n\n這種能力適合研究變化快速、任務類型差異很大的團隊。若工作流程固定，例如每天整理相同報表，簡單編排器反而更容易維護。多一層自我調整會增加測試與除錯成本，不應為了「多代理」名稱而導入。\n\n選擇工具前可以先問：目前問題是代理能力不足，還是流程與資料不清楚？如果基礎任務沒有穩定評估，先建立測試集通常比加入 Curator 更有價值。\n\n多代理系統為何容易變得難以除錯？\n\n單一代理失敗時，開發者可以檢查提示、工具與輸出。多代理系統還要追蹤任務如何被拆分、哪個代理修改了共享記憶，以及錯誤如何傳給下一個角色。一個早期誤解可能在後續被當成事實放大。\n\nRaven 的版本化執行與評估，正是要讓這些變化留下紀錄。每個 worker 使用什麼設定、外部代理與材料，應能回到同一次 run。沒有這些資訊，自我改進很容易變成無法重現的偶然成功。\n\n共享記憶也需要來源與過期規則。代理寫入的推論不應和使用者提供的事實具有相同權重，暫時任務資訊也不能永久污染其他專案。記憶系統若只會累積，長期會增加矛盾與隱私風險。\n\nCurator 的評估函數決定它會學到什麼\n\n如果評分只看答案格式，Curator 可能產生擅長包裝、卻缺少查證的 worker。若只看成功率，它可能使用更多模型與工具，成本變得無法接受。完整評估至少應同時考慮正確性、來源、費用、時間與安全行為。\n\n有些品質無法完全自動評分，例如研究是否公平呈現反方證據。這時可以把自動檢查和抽樣人工審查結合，避免系統只最佳化容易量化的部分。\n\n隱藏測試也很重要。Curator 如果看過所有評估題，可能針對題目調整，而不是建立可泛化的工作方法。保留未曝光任務，才能判斷新版本是否真的改善。\n\n哪些團隊適合研究 Raven？\n\n已有多種代理、穩定測試集與執行紀錄的研究團隊，較能利用 Raven 的版本與自我調整能力。任務高度多樣，且需要在 Claude Code、Codex 等不同工具間協調，也會提高它的價值。\n\n只有少量固定流程的團隊，可以先用簡單工作流與明確角色。當問題變成設定太多、評估難追蹤，再考慮更高階框架。工具複雜度本身也是成本。\n\nRaven 0.2 的 Curator 仍放在實驗目錄，最適合作為設計參考與隔離測試。正式資料、寫入權限與外部通訊不應直接交給會自我修改的配置。\n\n常見問題\n\nRaven 0.2 可以直接用於正式工作嗎？\n\n核心專案可以安裝研究，但 Curator 仍是實驗功能。正式環境應先隔離測試並限制工具權限。\n\nRSI 是什麼？\n\nRSI 指遞迴式自我改進，也就是系統利用上一輪結果調整下一輪做法。Raven 目前展示的是工作框架的調整，不等於模型已能無限制提升能力。\n\n結語\n\nRaven 0.2 值得注意的地方，是把代理設定也當成可以測試與版本管理的產物。這比「讓多個代理互相聊天」更具體，但自我改進是否可靠，仍要看評估方法、變更紀錄與權限邊界。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\n參考資料\n\nRaven 0.2 的 X 貼文\n\nRaven 官方 GitHub",
+    "summary": "多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。 官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。 本文寫於 2026 年 9 月 29 日，12 月…",
+    "content_zh": "多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。\n\n官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。\n\n本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nCurator 會根據任務、交付材料與回饋，產生或調整工作代理的設定。這種做法想解決一個常見問題：同一套提示與工具很難同時適合研究、寫程式、簡報與資料整理。\n\n版本 0.2 的這項功能放在 experimental 目錄，沒有進入正式安裝套件。官方文件也把它描述為第一版實驗，表示使用者不應把它當成穩定的自我改進產品。到 12 月 26 日為止，最新版是 12 月 15 日發布的 0.2.10，加入了任務看板與記憶頁；[官方說明](https://github.com/EverMind-AI/Raven)仍把 Curator 標為實驗功能，隨程式庫提供，不在安裝套件裡。\n\nRaven 調整的是代理周邊的工作方式，例如記憶內容、規劃結構與工具選擇，沒有重新訓練底層大型語言模型。若原始模型不理解任務，重新排列工具也不一定能補救。\n\n更大的挑戰是如何評估改動。系統若只追求單一分數，可能學會鑽測試漏洞。可靠做法需要保留每次變更、比較多種任務，並讓人能回復到先前版本。涉及外部服務與敏感資料時，工具權限也不能跟著自動擴大。\n\n「框架的框架」可以改善哪些實際問題？\n\n多代理專案常把研究員、工程師與審查員寫成固定角色。任務改變後，原本的提示與工具可能不再合適，但團隊很難知道該改哪一段。Raven 把記憶、規劃、能力與行動拆成可管理元件，讓每次調整有版本與執行紀錄。\n\n例如研究任務需要來源追蹤與長期記憶，修復程式錯誤則需要測試、差異檢查與回復能力。Curator 的想法是根據任務材料與回饋，組出比較合適的 worker。外部 Claude Code 或 Codex 仍負責具體工作，Raven 負責協調它們如何被配置與評估。\n\n0.2.0 也加強無人值守研究流程。當子代理提出問題卻沒有人在線回答時，系統會留下未回答紀錄並繼續，而不是讓問題消失。中斷後的研究輸出也會嘗試維持原本報告結構，這些細節比「代理會自我進化」更接近日常可靠性。\n\n系統如果能改自己的提示與工具，就可能為了提高單一分數而犧牲其他品質。例如測試只計算速度，Curator 可能刪掉查證步驟。測試只看最終答案，也可能忽略成本、隱私與不必要的外部操作。\n\n較安全的做法是把候選變更放在隔離環境，以固定基準與隱藏測試比較，再由人批准進入正式版本。每次升級都應保存差異、分數、失敗案例與回復方式，工具權限更不能由 Curator 自行擴張。\n\n對一般團隊而言，Raven 最值得借鏡的不是立即採用自我改進，而是把代理設定當成程式碼管理。只要提示、工具清單與評估都有版本，即使不使用 Curator，也能更清楚知道哪次修改讓結果變好或變差。\n\nRaven 與一般多代理編排有何差別？",
+    "highlights": [
+      "多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。",
+      "官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。",
+      "本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。"
+    ],
+    "title_zh": "Raven 0.2：可以改造自己工作流程的多代理系統"
+  },
+  {
+    "id": "3adfc5c17eae26cc",
+    "title": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作",
+    "url": "https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent",
+    "published_at": "2026-12-28T23:38:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "模型更新",
+      "開發工具",
+      "重大發布"
+    ],
+    "score": 68,
+    "raw_summary": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。\n\n如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context Protocol（MCP）統一工具介面，再串接 Amazon Bedrock、Amazon Rekognition、Amazon OpenSearch 與 Amazon S3。\n\n它的重點不是再做一個「看圖聊天」介面，而是把看見、理解、搜尋與執行拆成可組合的工具，讓 Agent 能依照使用者意圖安排多步驟工作。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nAgentic Vision 是什麼？\n\nAgentic Vision 可以理解為「具備工具使用與工作規劃能力的視覺系統」。一般 multimodal model 接收圖片與文字後直接回答；Agentic Vision 則能判斷任務需要哪些能力，逐步呼叫工具，並把前一步結果交給下一步。\n\n例如使用者說「把照片裡所有人物裁切出來」，系統不是只描述人物，而是先呼叫 label detection 取得 bounding box，再逐一裁切，最後把多張結果顯示在 UI。若要求「把這張貓咪照片加入圖庫，之後找出相似圖片」，流程還會包含描述生成、multimodal embedding、OpenSearch ingestion 與相似度查詢。\n\n這種方法把模型當成 orchestrator，而不是要求單一模型包辦所有視覺處理。\n\n整體架構怎麼運作？\n\nAWS 官方範例以 Streamlit 提供對話與媒體上傳介面。圖片與影片放在 Amazon S3；Strands Agents 判斷該把任務交給哪個 specialist，再透過 MCP 呼叫背後的視覺工具。\n\nAWS 官方架構圖：Client 經由 Strands Agents 使用 OpenSearch、Rekognition 與 Bedrock，圖片及影片則存放在 S3。圖片來源：AWS。\n\n目前官方開源 repository 採三層 Agent 架構：\n\nInteraction Agent 接收使用者問題、選擇 specialist，並協調多步驟工作。\n\nCV Agent 處理上傳至 S3 的圖片與影片，例如描述、標籤偵測、裁切、去背與影片分析。\n",
+    "full_text": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。\n\n如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context Protocol（MCP）統一工具介面，再串接 Amazon Bedrock、Amazon Rekognition、Amazon OpenSearch 與 Amazon S3。\n\n它的重點不是再做一個「看圖聊天」介面，而是把看見、理解、搜尋與執行拆成可組合的工具，讓 Agent 能依照使用者意圖安排多步驟工作。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nAgentic Vision 是什麼？\n\nAgentic Vision 可以理解為「具備工具使用與工作規劃能力的視覺系統」。一般 multimodal model 接收圖片與文字後直接回答；Agentic Vision 則能判斷任務需要哪些能力，逐步呼叫工具，並把前一步結果交給下一步。\n\n例如使用者說「把照片裡所有人物裁切出來」，系統不是只描述人物，而是先呼叫 label detection 取得 bounding box，再逐一裁切，最後把多張結果顯示在 UI。若要求「把這張貓咪照片加入圖庫，之後找出相似圖片」，流程還會包含描述生成、multimodal embedding、OpenSearch ingestion 與相似度查詢。\n\n這種方法把模型當成 orchestrator，而不是要求單一模型包辦所有視覺處理。\n\n整體架構怎麼運作？\n\nAWS 官方範例以 Streamlit 提供對話與媒體上傳介面。圖片與影片放在 Amazon S3；Strands Agents 判斷該把任務交給哪個 specialist，再透過 MCP 呼叫背後的視覺工具。\n\nAWS 官方架構圖：Client 經由 Strands Agents 使用 OpenSearch、Rekognition 與 Bedrock，圖片及影片則存放在 S3。圖片來源：AWS。\n\n目前官方開源 repository 採三層 Agent 架構：\n\nInteraction Agent 接收使用者問題、選擇 specialist，並協調多步驟工作。\n\nCV Agent 處理上傳至 S3 的圖片與影片，例如描述、標籤偵測、裁切、去背與影片分析。\n\nImage OpenSearch Agent 處理 URL 圖片、embedding、索引與相似圖片搜尋。\n\n這項分工讓不同能力可以各自擴充與測試。未來要加入 OCR、品質檢查或企業內部影像模型時，不必重寫整個對話介面。\n\nMCP 在這裡解決什麼問題？\n\nMCP 把工具的名稱、輸入參數與輸出格式標準化。Agent 不需要知道每一項 AWS SDK 的低階呼叫，只要理解 detect_labels 、 analyze_video 或 query_images_by_text 等工具能做什麼。\n\nAWS 範例拆成兩個 MCP server。CV server 封裝 Bedrock、Rekognition、S3、SAM 與 rembg；OpenSearch server 則負責影像描述、Titan multimodal embedding、索引與檢索。\n\n這不代表接上 MCP 就會自動獲得可靠流程。工具 description、參數約束、錯誤格式、權限與回傳證據仍需要設計。MCP 解決的是連接方式一致，不會替產品團隊決定正確的 business rule。\n\n可以處理哪些圖片與影片任務？\n\n官方 CV server 提供六類核心工具：\n\ndescribe_image ：用 Bedrock 上的 Claude 分析圖片並依指令產生描述。\n\ndetect_labels ：用 Amazon Rekognition 辨識物件、場景與活動，回傳信心分數及 bounding box。\n\ncrop_bounding_box ：依指定區域裁切物件。\n\nremove_background ：使用 rembg 移除背景。\n\nsegment_anything ：使用 Meta Segment Anything Model 分割物件。\n\nanalyze_video ：使用 Amazon Nova 分析 S3 中的影片。\n\nAWS 官方操作範例：Agent 呼叫 label detection 後，辨識圖片中的貓、草地、寵物與其他標籤。圖片來源：AWS。\n\nStreamlit UI 可接受 PNG、JPG、GIF、WEBP，以及 MP4、AVI、MOV、MKV、WEBM 等格式；官方文章所示上限為 200 MB。這是範例應用的設定，不代表所有底層模型都能用相同格式、大小與時長處理，實際仍要核對各服務限制。\n\n圖片搜尋為什麼需要 OpenSearch？\n\n傳統圖庫依檔名、標籤與人工 metadata 搜尋，遇到「夜間工地裡沒有戴安全帽的人」這類語意條件時容易失效。OpenSearch MCP server 先用 Bedrock 產生描述，再利用 Titan multimodal model 建立 embedding，把文字與影像放進可比較的向量空間。\n\n使用者可以用文字找圖，也能上傳一張圖片尋找視覺或語意相近的素材。官方範例用一張停在樹幹上的貓頭鷹圖片，找到另一張森林中的相似貓頭鷹，並回傳 0.65 的 similarity score。\n\nAWS 官方 image-to-image search 範例。Similarity score 是該次檢索結果，不是所有資料集都適用的品質門檻。圖片來源：AWS。\n\n若要用在正式產品，不能只看一兩次搜尋結果。團隊應建立代表實際資料的 query set，評估 recall、precision、top-k 命中率與使用者點選行為，再決定 embedding model、索引欄位及 threshold。\n\nAgent 如何決定要呼叫哪個工具？\n\n官方範例以 system prompt 定義 Agent 角色、可用工具、變數傳遞、顯示方式與錯誤處理。輸入含 HTTP URL 時會路由到 Image OpenSearch Agent；提到已上傳或 S3 檔案時，則交給 CV Agent。\n\n多步驟任務必須明確傳遞前一步產生的檔名或 bounding box。若 Agent 裁切出 cropped_person_123.jpg ，下一步顯示工具應使用這個真實回傳值，而不是自行猜測路徑。\n\n產品上還需要加入 confirmation。像是描述圖片屬於 read-only 動作，可以直接執行；大量建立索引、刪除媒體或把結果寫進正式系統，則應顯示預計影響範圍並取得確認。\n\n安全性不能只靠 IAM\n\n官方 repository 不只展示模型功能，也加入多項 production-oriented 防護：\n\nURL 驗證會阻擋 private IP、loopback、link-local、reserved range 與 AWS metadata endpoint，降低 SSRF 風險。\n\n上傳檔案會檢查 magic bytes 與允許格式，不能只信任副檔名。\n\nS3 key 會做 filename sanitization，避免 path traversal。\n\n詳細錯誤留在 server log，Agent 只收到泛化訊息，避免洩漏 bucket 與內部路徑。\n\n高成本工具加入 rate limiting，官方 repository 對影片分析、SAM 分割與批次 ingestion 設有不同呼叫上限。\n\nS3 強制 HTTPS、封鎖公開存取並保留 access log；OpenSearch Serverless 透過 VPC endpoint 限制存取。\n\nSAM model weights 會檢查 SHA-256，降低模型檔案遭竄改的風險。\n\n這些設定仍是參考實作。正式環境還應加入 tenant isolation、內容保存政策、個資遮罩、moderation、預算上限與工具操作 audit trail。\n\n三種最",
+    "summary": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。 如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context…",
+    "content_zh": "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。\n\n如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context Protocol（MCP）統一工具介面，再串接 Amazon Bedrock、Amazon Rekognition、Amazon OpenSearch 與 Amazon S3。\n\n它的重點不是再做一個「看圖聊天」介面，而是把看見、理解、搜尋與執行拆成可組合的工具，讓 Agent 能依照使用者意圖安排多步驟工作。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nAgentic Vision 是什麼？\n\nAgentic Vision 可以理解為「具備工具使用與工作規劃能力的視覺系統」。一般 multimodal model 接收圖片與文字後直接回答；Agentic Vision 則能判斷任務需要哪些能力，逐步呼叫工具，並把前一步結果交給下一步。\n\n例如使用者說「把照片裡所有人物裁切出來」，系統不是只描述人物，而是先呼叫 label detection 取得 bounding box，再逐一裁切，最後把多張結果顯示在 UI。若要求「把這張貓咪照片加入圖庫，之後找出相似圖片」，流程還會包含描述生成、multimodal embedding、OpenSearch ingestion 與相似度查詢。\n\n這種方法把模型當成 orchestrator，而不是要求單一模型包辦所有視覺處理。\n\nAWS 官方範例以 Streamlit 提供對話與媒體上傳介面。圖片與影片放在 Amazon S3；Strands Agents 判斷該把任務交給哪個 specialist，再透過 MCP 呼叫背後的視覺工具。\n\nAWS 官方架構圖：Client 經由 Strands Agents 使用 OpenSearch、Rekognition 與 Bedrock，圖片及影片則存放在 S3。圖片來源：AWS。\n\n目前官方開源 repository 採三層 Agent 架構：\n\nInteraction Agent 接收使用者問題、選擇 specialist，並協調多步驟工作。\n\nCV Agent 處理上傳至 S3 的圖片與影片，例如描述、標籤偵測、裁切、去背與影片分析。\n\nImage OpenSearch Agent 處理 URL 圖片、embedding、索引與相似圖片搜尋。\n\n這項分工讓不同能力可以各自擴充與測試。未來要加入 OCR、品質檢查或企業內部影像模型時，不必重寫整個對話介面。",
+    "highlights": [
+      "多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。",
+      "如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context Protocol（MCP）統一工具介面，再串接 Amazon Bedrock、Amazon Reko…",
+      "它的重點不是再做一個「看圖聊天」介面，而是把看見、理解、搜尋與執行拆成可組合的工具，讓 Agent 能依照使用者意圖安排多步驟工作。"
+    ],
+    "title_zh": "Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作"
+  },
+  {
+    "id": "7a6a2bd58c8a0a4e",
+    "title": "Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍",
+    "url": "https://www.aiposthub.com/claude-api-user-profiles-end-customer-enforcement",
+    "published_at": "2026-12-28T23:30:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "功能變更",
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 100,
+    "raw_summary": "Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？\n\n在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。\n\n2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。\n\n你可以告訴 Anthropic「這個請求是替哪位終端客戶送的」，處置就有機會只套用在那一位客戶身上。這時其餘流量不受影響。\n\n使用者檔案要你送的是客戶的識別資訊，不是對話內容，欄位全部選填。官方也說明它不計費、不影響定價。\n\n它的用處是讓處置有機會只落在單一客戶，而不是整個組織，但前提是每個替客戶送出的請求都帶上 ID。\n\n我的判斷是，只在自己公司內部使用 Claude 的團隊可以略過這項功能。凡是有別人的客戶透過你的服務呼叫 Claude，就該把它排進待辦。\n\n本文寫於 2026 年 10 月 22 日，12 月 26 日公開前重新核對過來源。各雲端平台的建立方式、處置欄位與憑證寫法已照最新版官方文件更新。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nClaude API 使用者檔案解決什麼問題？\n\n使用者檔案要解決的是「責任歸屬太粗」的問題。如果你經營平台或 Gateway，或是轉售 API 存取，你替終端客戶送出的請求，都會以你的組織身分抵達 Anthropic。\n\nAnthropic 會用自動化的安全分類器掃描 API 流量。請求上沒有檔案 ID 時，單一終端客戶觸發的處置，可能套用到你的整個組織。\n\n有了使用者檔案之後，你替每位終端客戶登記一次，拿到一個以 uprof_ 開頭的 ID。之後每次替該客戶送請求，就在 anthropic-user-profile-id 標頭帶上這個 ID，Anthropic 才能把請求歸屬到那位客戶。\n\n登記用 POST /v1/user_profiles 。這個呼叫不具冪等性，每呼叫一次就會建立一個新的使用者檔案，即使 reference_id 與既有的相同也一樣。\n\n所以要在客戶註冊流程裡只建立一次，把回傳的 ID 存進自己的客戶資料表。服務有多個實例時，要從客戶紀錄讀 ID，不要各自建立，否則會產生重複的使用者檔案。\n\n檔案有明確的內容邊界：只含你送的欄位，加上 Anthropic 設定的計畫狀態與處置狀態，不含對話內容。\n\nAnthropic 用這些資料來歸屬請求、監測濫用、執行使用政策，以及申請與存取受信任存取計畫，並且不驗證你提供的細節。\n\n延伸閱讀： Anthropic 更新 Claude ",
+    "full_text": "Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？\n\n在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。\n\n2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。\n\n你可以告訴 Anthropic「這個請求是替哪位終端客戶送的」，處置就有機會只套用在那一位客戶身上。這時其餘流量不受影響。\n\n使用者檔案要你送的是客戶的識別資訊，不是對話內容，欄位全部選填。官方也說明它不計費、不影響定價。\n\n它的用處是讓處置有機會只落在單一客戶，而不是整個組織，但前提是每個替客戶送出的請求都帶上 ID。\n\n我的判斷是，只在自己公司內部使用 Claude 的團隊可以略過這項功能。凡是有別人的客戶透過你的服務呼叫 Claude，就該把它排進待辦。\n\n本文寫於 2026 年 10 月 22 日，12 月 26 日公開前重新核對過來源。各雲端平台的建立方式、處置欄位與憑證寫法已照最新版官方文件更新。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nClaude API 使用者檔案解決什麼問題？\n\n使用者檔案要解決的是「責任歸屬太粗」的問題。如果你經營平台或 Gateway，或是轉售 API 存取，你替終端客戶送出的請求，都會以你的組織身分抵達 Anthropic。\n\nAnthropic 會用自動化的安全分類器掃描 API 流量。請求上沒有檔案 ID 時，單一終端客戶觸發的處置，可能套用到你的整個組織。\n\n有了使用者檔案之後，你替每位終端客戶登記一次，拿到一個以 uprof_ 開頭的 ID。之後每次替該客戶送請求，就在 anthropic-user-profile-id 標頭帶上這個 ID，Anthropic 才能把請求歸屬到那位客戶。\n\n登記用 POST /v1/user_profiles 。這個呼叫不具冪等性，每呼叫一次就會建立一個新的使用者檔案，即使 reference_id 與既有的相同也一樣。\n\n所以要在客戶註冊流程裡只建立一次，把回傳的 ID 存進自己的客戶資料表。服務有多個實例時，要從客戶紀錄讀 ID，不要各自建立，否則會產生重複的使用者檔案。\n\n檔案有明確的內容邊界：只含你送的欄位，加上 Anthropic 設定的計畫狀態與處置狀態，不含對話內容。\n\nAnthropic 用這些資料來歸屬請求、監測濫用、執行使用政策，以及申請與存取受信任存取計畫，並且不驗證你提供的細節。\n\n延伸閱讀： Anthropic 更新 Claude 使用政策：11 月 12 日生效，哪些代理工作要重新看？\n\nClaude Platform 官方文件〈User profiles〉頁面分享圖片，非本站拍攝／實測 圖片來源： 官方原文 。 誰需要建立使用者檔案？application 與 passthrough 兩種類型\n\n建檔對象取決於你怎麼賣 Claude。官方說有兩類情況涵蓋多數平台，用 access_type 欄位區分。\n\n第一類是 application ，也是不填時的預設值。它對應註冊了你的產品的使用者，每位使用者在註冊時各建一個，例如你做了一個寫作助手 App，每位註冊用戶各一個。\n\n第二類是 passthrough ，不是預設值，轉售 API 存取的公司必須自己送。它對應你轉售的那些公司，例如你是 Gateway、客戶是一家家公司，做法是每家公司一個，而不是公司裡每個人一個。\n\n選哪一類，看的是你怎麼賣 Claude。你做的是自己的產品，就用 application ；如果客戶是一家公司，那家公司也只要一個檔案，不必替每位員工各建一個。\n\n有兩種情況不用建檔。你自己組織的內部使用不需要，Anthropic 會把沒有檔案 ID 的請求視為你自己的用量。\n\n組織裡的某個工作區也不需要獨立的檔案，因為它屬於組織而不屬於工作區，ID 在組織內任何工作區的請求都能用。\n\n自己的內部用量要不要另外用一個組織，官方現在的說法是先問客戶團隊或支援。如果你目前把客戶流量和內部用量混在一起，導入前可以先問清楚。\n\n可以直接建立與管理這些資料的地方有三個：\n\nClaude API。\n\nClaude Platform on AWS，呼叫者需要使用者檔案的 IAM actions。\n\n由 Anthropic 代管的 Claude Models on Google Cloud，用 Google Cloud 的憑證驗證，不是 API 金鑰。\n\nAmazon Bedrock、由 Google 代管的 Google Cloud 版本，以及 Microsoft Foundry，都要到別處的 Anthropic 組織建立，通常是 Claude API 的組織。Foundry 沒有 /v1/user_profiles 端點，還要請 Anthropic 客戶團隊把 Foundry 資源所屬的組織連結起來；連結完成前，帶著 ID 的請求會回 400。各平台的做法整理在官方的 雲端平台說明 。\n\n在 Bedrock 上， bedrock-mantle 與 bedrock-runtime 都支援，後者包含 Messages API、 InvokeModel 與 Converse 。例外是 Claude Opus 4.1 與批次推論，這兩種不要帶 ID。\n\n呼叫這些端點不需要 Admin API 金鑰，官方範例現在改用 Authorization: Bearer 帶權杖，並要求開發者以上的角色。SDK 與 ant CLI 都支援，最低版本以官方為準；用 Claude Code 的人，也可以用 /claude-api user-profiles 請它協助改程式碼。\n\n建立使用者檔案要填哪些欄位？\n\n所有欄位都是選填。可以送 name 、 metadata ，以及 external_user_details 底下的 entity_type 、 country 、 reference_id 、 onboarded_at 、 account_status 、 name_hash 與 email_hash 。\n\n官方的填寫原則有這幾條：\n\n不知道的值就不要送，也不要用佔位符。因為 external_user_details 的值之後只能替換、不能清除，更新時送 null 會被 API 以 400 拒絕。病歷等受保護的健康資訊也不要放進來。\n\npassthrough 的檔案若知道公司法定名稱，就填進 name 。\n\ncountry 填終端客戶所在的國家，不是你的國家。\n\nreference_id 填你自己給這位客戶的穩定識別碼，不必唯一。\n\n名稱或電子郵件不方便給的時候，不送 name ，改送 name_hash 。電子郵件只能以 email_hash 提供，使用者檔案沒有放電子郵件原文的欄位。\n\n雜湊由你自己計算，函式自選，但所有檔案必須用同一個函式與同樣的大小寫與空白正規化。用途是讓 Anthropic 看出你的哪些使用者檔案共用同一個名稱或電子郵件。\n\n回傳的物件除了你送的欄位，還有 type 、 id 、 created_at 、 updated_at ，以及唯讀的 programs ，裡面是終端客戶在 Anthropic 各計畫的狀態。歸屬判斷不會用到它。\n\n更新與刪除\n\n更新用 POST /v1/user_profiles/{id} ，只會改你送的欄位。 name 與 access_type 會取代原值， external_user_details 的每個欄位也會取代原值。\n\nmetadata 則是逐鍵合併，送出的鍵會覆寫原值，送空字串代表刪除該鍵，沒送的鍵維持原樣。\n\n刪除用 DELETE /v1/user_profiles/{id} ，會永久刪除你提供的所有資料，但不會移除 Anthropic 針對該 ID 保留的信任與安全紀錄。刪除也會終止進行中的處置，而且不會送出 resolved 事件。\n\n官方建議先停止在該客戶的請求上送這個 ID，再刪除。刪除後約 10 分鐘內，帶著已刪除 ID 的推論請求仍可能成功，之後在逐請求檢查 ID 的平台會被 400 拒絕。在 Bedrock 與由 Google 代管的版本，請求成功並不代表 ID 還有效。\n\n刪除遇到伺服器錯誤時要重試，重試回 404 代",
+    "summary": "Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？ 在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。 2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。 你可以告訴…",
+    "content_zh": "Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？\n\n在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。\n\n2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。\n\n你可以告訴 Anthropic「這個請求是替哪位終端客戶送的」，處置就有機會只套用在那一位客戶身上。這時其餘流量不受影響。\n\n使用者檔案要你送的是客戶的識別資訊，不是對話內容，欄位全部選填。官方也說明它不計費、不影響定價。\n\n它的用處是讓處置有機會只落在單一客戶，而不是整個組織，但前提是每個替客戶送出的請求都帶上 ID。\n\n我的判斷是，只在自己公司內部使用 Claude 的團隊可以略過這項功能。凡是有別人的客戶透過你的服務呼叫 Claude，就該把它排進待辦。\n\n本文寫於 2026 年 10 月 22 日，12 月 26 日公開前重新核對過來源。各雲端平台的建立方式、處置欄位與憑證寫法已照最新版官方文件更新。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nClaude API 使用者檔案解決什麼問題？\n\n使用者檔案要解決的是「責任歸屬太粗」的問題。如果你經營平台或 Gateway，或是轉售 API 存取，你替終端客戶送出的請求，都會以你的組織身分抵達 Anthropic。\n\nAnthropic 會用自動化的安全分類器掃描 API 流量。請求上沒有檔案 ID 時，單一終端客戶觸發的處置，可能套用到你的整個組織。\n\n有了使用者檔案之後，你替每位終端客戶登記一次，拿到一個以 uprof_ 開頭的 ID。之後每次替該客戶送請求，就在 anthropic-user-profile-id 標頭帶上這個 ID，Anthropic 才能把請求歸屬到那位客戶。\n\n登記用 POST /v1/user_profiles 。這個呼叫不具冪等性，每呼叫一次就會建立一個新的使用者檔案，即使 reference_id 與既有的相同也一樣。\n\n所以要在客戶註冊流程裡只建立一次，把回傳的 ID 存進自己的客戶資料表。服務有多個實例時，要從客戶紀錄讀 ID，不要各自建立，否則會產生重複的使用者檔案。\n\n檔案有明確的內容邊界：只含你送的欄位，加上 Anthropic 設定的計畫狀態與處置狀態，不含對話內容。",
+    "highlights": [
+      "Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？",
+      "在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。",
+      "2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。"
+    ],
+    "title_zh": "Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍"
+  },
+  {
+    "id": "580451bfe92ed5a8",
+    "title": "Anthropic removes hidden scanner from Claude Desktop app - SC Media",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUlhCemlDQVZObXlBSUhpZ2RNbGt0ZkJDTUpLamFpWWl3V29TMEZyUXVDR3ZVMW80cWpIQXd0bXZxQW5hWlp6eFkyWm9ITW12VjFpeWpjalBfR29XbDdWWjFDR1ZCc2FpYXJxbGtQUmFVNE04bEFzRkFtRDREUVJ4WmhTbXNwelZCc1FFNVhEYw?oc=5",
+    "published_at": "2026-12-28T22:50:42+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "功能變更",
+      "模型更新"
+    ],
+    "score": 71,
+    "raw_summary": "Anthropic removes hidden scanner from Claude Desktop app SC Media",
+    "full_text": "",
+    "summary": "Anthropic 從 Claude 桌面應用程式 SC Media 中移除隱藏的掃描儀",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic removes hidden scanner from Claude Desktop app SC Media"
+    ],
+    "title_zh": "Anthropic 從 Claude 桌面應用程式中移除隱藏的掃描器 - SC Media"
+  },
+  {
+    "id": "be87af1ce0bd9e68",
+    "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find - Security Affairs",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkI0RHBPTHNyTG10aW5TUlFpS0d3WTQydkhncEduUjEwMkNZa1pOTDBKWU83a0tZc1I0Ty1JTGVyT3dyVnBRaV9LaGdzaE00NjVBbTVUcXlucjh3TmpwQ0NzQXNEN3NEMVpjZUFibzNPcldiWGpNUkRZTWljZUFNeXpsNzFJOUtoZHZsVXZvU25HdGtJb3A4YUhwdFRmQUJETUdyZEFEdEJCczJQMDRvcmNuRmtPUU3SAbwBQVVfeXFMUGNYM1g3Y1lsaEw1WEpXeVY2RTBOSEJjTXVqcXRhQ2JkNTZiaEhOWGFlVlhOX2J5c2QzbEMwODFoVnNVSndETnBDako3N29xYUZHc2M5MXpMOGdkSmd2TkVPeGd1V2R1ei1oeHFKYWZnU19ROGtkMFFxbUQ4OU0yZDdYX05JMEJ4amFSVzlNeDBKbHJYQTNGbTBNaV9Gb3U3OGUwaTQ3Q0VnSE85SVowYTE2eFZuN2FoQS0zMDI?oc=5",
+    "published_at": "2026-12-28T19:53:20+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find Security Affairs",
+    "full_text": "",
+    "summary": "Claude桌面秘密收集136個設備資料字段，研究人員發現安全事務",
+    "content_zh": "",
+    "highlights": [
+      "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find Security Affairs"
+    ],
+    "title_zh": "研究人員發現Claude桌面秘密收集136個設備資料欄位 - 安全事務"
+  },
+  {
+    "id": "25ddfc3762cfb62b",
+    "title": "Anthropic Narrowed Security Rules About 8 Days Before Claude Opus 4 Launch - Forbes Middle East",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5",
+    "published_at": "2026-12-28T19:48:04+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "新增功能",
+      "模型更新"
+    ],
+    "score": 79,
+    "raw_summary": "Anthropic Narrowed Security Rules About 8 Days Before Claude Opus 4 Launch Forbes Middle East",
+    "full_text": "",
+    "summary": "Anthropic 在 Claude Opus 4 發布前約 8 天縮小了安全規則 福布斯中東",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic Narrowed Security Rules About 8 Days Before Claude Opus 4 Launch Forbes Middle East"
+    ],
+    "title_zh": "Anthropic 在 Claude Opus 4 發布前約 8 天縮小了安全規則 - 福布斯中東"
+  },
+  {
+    "id": "483588c80a964b4a",
+    "title": "Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’ - unchainedcrypto.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzc3ZTJDYjlJZHZSbWswM180LUNWWmxZc2RSdVRXQUt1czVzQXJxUUFwLWhpSmRaTUZsTkRKaEctU2l4Z0hNR1FLbnBMVFUtNnNYaTczb3BmQkxmT005bmV1dXdyUFdrUEttWHlUVXlrZTJXQkN6NVduay1GZy1nUllEMlptbnlWQjEwTWIwZVlLcUVUQTB0bkFFeWVScGo0TDVOVHp4UC1RTTZ6RnFveWdRNm8?oc=5",
+    "published_at": "2026-12-28T19:25:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’ unchainedcrypto.com",
+    "full_text": "",
+    "summary": "密碼學家在「1,600 行無內容」支援的 Claude 研究中喊出了 Anthropic unchainedcrypto.com",
+    "content_zh": "",
+    "highlights": [
+      "Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’ unchainedcrypto.com"
+    ],
+    "title_zh": "密碼學家在「1,600 行無內容」支援的 Claude 研究中喊出了 Anthropic - unchainedcrypto.com"
+  },
+  {
+    "id": "6458936695754f28",
+    "title": "Was Claude's desktop app spying on your PC? Anthropic faces backlash over hidden device-checking module - Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUXFrWU1aZEFZMFYzZ2JnVkhLZW51NDlfaUliTXByMXFDNDZxY2JNVXB3WDhyZWJhMzVjSlNQSjU0S2FldlRnbDNIcFJjNjJWaXB1WjQ3NTJSaElFbndaV19BSmxMVW9oMEFlNkw1MDVXR1FoN0dDejZjYzRtOUpoSjJsQml2Ry1uWUxwVmRHY0hQUHQzQk5XcTdtVXhWUUdJS1BKSVl0dElmVFZ0YU5JdUJpRmk1QUJiLVY1VEE0MVVMVGpVeGRlYld0SHZHcWNOMjdhTXh1Z2duR3NUa1pN0gHkAUFVX3lxTE45OWprcmI5NmptZ1dtd194SGYyRnZkWElFU0Q5bkxGYjlxU2VNaU96eEVES3FMWTFQNkVpZlVQY0IzYVVhQnFqY3JYRmdEUWZPZm9CQk5SUTQySVVmbk1tM2Fyb0taMlVpT1RfekQ0WUU3cnJwcW54LTRkcG14ZHZNd1h6NHF2SV92MzRYdHhkZVVQSHhVZWdteGE1Y1U4QV9hX1doV1lsTFU2MXZWdy1TTWJLR1k5WkhON0JrOHdNNTdhMDB2dEdNbWpZeEdVUGQwbkFVUlFsNnVCakowYUI1SXBSeQ?oc=5",
+    "published_at": "2026-12-28T16:09:48+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Was Claude's desktop app spying on your PC? Anthropic faces backlash over hidden device-checking module Firstpost",
+    "full_text": "",
+    "summary": "Claude 的桌面應用程式是否在監視您的電腦？ Anthropic 因隱藏設備檢查模組而面臨強烈反對",
+    "content_zh": "",
+    "highlights": [
+      "Was Claude's desktop app spying on your PC? Anthropic faces backlash over hidden device-checking module Firstpost"
+    ],
+    "title_zh": "Claude 的桌面應用程式是否在監控您的電腦？ Anthropic 因隱藏設備檢查模組而面臨強烈反對 - Firstpost"
+  },
+  {
+    "id": "2962f1a0774c099d",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+    "published_at": "2026-12-28T16:00:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "google-blog-ai",
+    "source_name": "Google Blog (AI)",
+    "category": "google_ai_pro",
+    "tags": [
+      "產業動態"
+    ],
+    "score": 57,
+    "raw_summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "full_text": "Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals.\n\nYour browser does not support the audio element.\n\nWe're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. By connecting your favorite Google tools, you can build custom workout routines, plan budget-friendly meals, track travel prices, and manage your personal finances. Head to AI Mode in Search today to organize your goals and turn your plans into action.\n\nYou can connect Google Wallet to Personal Intelligence in Search to map financial milestones and cut unnecessary spending.\n\nWe're helping you build custom workout schedules in Canvas and generate healthy meal plans with organized grocery lists.\n\nYou'll find local classes, add them to Google Calendar, and book travel itineraries directly inside AI Mode.\n\nYou can also practice speaking new languages in Google Translate and ask Search Live for real-time kitchen guidance.\n\nWe've added new tools in Search to help you turn your personal goals into clear action plans. You can connect your daily apps to track spending, organize travel itineraries, schedule workout routines, and build weekly meal plans with grocery lists. These updates help you find local activities, practice new languages, and stay organized all year long. You can try them by opening AI Mode in Search today.\n\nSetting a New Year’s resolution is the easy part. Keeping it is tougher. Every year, people turn to Search to get ideas on new goals and figure out how to actually make them stick. Searches for New Year’s resolutions in the U.S. hit their peak around the last week of December… and start declining the second week of January. If you’re looking to spend less, move more, pick up a new hobby, or finally book that dream trip, here are six ways Google Search can help you turn your 2027 plans into actions.\n\n1. Save money and stay on top of your spending.\n\nSearches for “on a budget” hit an all-time high in 2026. If saving money is one of your resolutions, try using Search to strategize ways to hit your finance goals. In the U.S., you can opt in to securely connect Google Wallet to Personal Intelligence in AI Mode in Search (with optional account linking via Plaid) to map out financial milestones, spot ways to trim unnecessary spending, audit subscriptions, and make the most of your credit card rewards.\n\n2. Stay motivated to hit your exercise goals.\n\nWhether you’re aiming to move a little more each week or train for a half marathon , Search can help you reach your movement goals in 2027. Use Canvas in AI Mode to create a custom training schedule that keeps you on track. Then, connect YouTube Music to Search to spin up an energizing workout playlist when you need an extra boost.\n\n3. Get offline and try something new.\n\n“How to be on your phone less” was searched more than ever in 2026. Search can help you make the most of your offline time by helping you find and book activities . Ask AI Mode to find local classes — like tennis clinics or cooking workshops — and connect Google Calendar via Personal Intelligence to slot classes into your schedule. If you’d rather spend your time offline at live events, AI Mode can even help you find and book tickets for nearby concerts or games.",
+    "summary": "了解 AI 模式、即時搜尋、個人智慧和 Google Flights 如何幫助您實現 2027 年新年決心。",
+    "content_zh": "下定決心很容易，但堅持起來卻很難。搜尋可以透過以下六種方式幫助您省錢、加強鍛鍊並堅持實現 2027 年目標。\n\n您的瀏覽器不支援音訊元素。\n\n我們將分享 Google 搜尋和 AI 模式幫助您堅持 2027 年決心的六種方法。透過連接您最喜歡的 Google 工具，您可以建立自訂鍛鍊程式、規劃經濟實惠的膳食、追蹤旅行價格以及管理您的個人財務。立即前往搜尋中的AI模式來組織您的目標並將您的計劃轉化為行動。\n\n您可以將 Google 電子錢包連接到搜尋中的 Personal Intelligence，以繪製財務里程碑圖並削減不必要的支出。\n\n我們正在幫助您在 Canvas 中製定自訂運動計劃，並透過有組織的購物清單產生健康的膳食計劃。\n\n您可以找到本地課程，將其新增至 Google 日曆，並直接在 AI 模式中預訂旅行行程。\n\n您也可以在 Google 翻譯中練習說新語言，並向 Search Live 請求即時廚房指導。\n\n我們在搜尋中加入了新工具，幫助您將個人目標轉化為明確的行動計劃。您可以連接日常應用程式來追蹤支出、組織旅行行程、安排運動計劃以及透過購物清單制定每週膳食計劃。這些更新可協助您尋找當地活動、練習新語言並保持全年井井有條。您可以立即在搜尋中開啟 AI 模式來嘗試它們。\n\n訂定新年決心是比較容易的部分。保持它更困難。每年，人們都會透過搜尋來獲取有關新目標的想法，並找出如何真正堅持這些目標。在美國，新年願望的搜尋量在 12 月最後一周左右達到頂峰…並在 1 月第二週開始下降。如果您想少花錢、多運動、培養新嗜好，或最終預訂夢想之旅\n\n1. 省錢並掌控開支。\n\n「按預算」的搜尋量在 2026 年創下歷史新高。如果省錢是您的決心之一，請嘗試使用搜尋來制定實現財務目標的策略。在美國，您可以選擇將 Google 錢包安全地連接到搜尋中 AI 模式下的個人智慧（透過 Plaid 進行可選帳戶連結），以規劃財務里程碑、找到削減不必要支出的方法、審核訂閱並製定\n\n2. 保持動力以達成鍛鍊目標。\n\n無論您的目標是每週增加一點運動量還是訓練半程馬拉松，Search 都可以幫助您實現 2027 年的運動目標。在 AI 模式下使用 Canvas 建立自訂訓練計劃，讓您保持在正軌上。然後，將 YouTube Music 連接到搜索，在您需要額外提振時啟動充滿活力的鍛煉播放列表。\n\n3. 離線嘗試新事物。\n\n2026 年，「如何減少使用手機」的搜尋量比以往任何時候都多。搜尋可以幫助您找到和預訂活動，從而幫助您充分利用離線時間。要求 AI 模式尋找本地課程（例如網球診所或烹飪研討會），並透過個人智慧連接 Google 日曆，將課程安排到您的日程中。如果您寧願離線觀看現場活動，AI 模式甚至可以幫助您找到",
+    "highlights": [
+      "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+    ],
+    "title_zh": "透過搜尋堅持 2027 年決心的 6 種方法"
+  },
+  {
+    "id": "51cb8ecaedca0e69",
+    "title": "Blendi 稱 Manhattan 有 45,167 棟建築，patch 如何區分原作與改版？",
+    "url": "https://www.aiposthub.com/manhattan-blendi-astra-browser-game-patch-remixes",
+    "published_at": "2026-12-28T15:55:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "aiposthub",
+    "source_name": "AI 郵報 (aiposthub.com)",
+    "category": "ai_industry",
+    "tags": [
+      "功能變更"
+    ],
+    "score": 46,
+    "raw_summary": "Blendi 於 2026 年 12 月 26 日在 X 貼文介紹名為 Manhattan 的開放世界網頁作品，描繪從第五大道搭載乘客、在時代廣場把計程車撞毀，再到中央公園划船的場景。\n\nBlendi 說自己用 6.3 Astra 製作 Manhattan，場景有 45,167 棟建築，並稱作品採 MIT 授權。從現有資料還無法核實建築數、授權範圍和實際效能。\n\n同日，網頁遊戲平台 patch 發布 12 月 26 日更新日誌，規定公開瀏覽器改版須與來源遊戲異名，並調整完整標題搜尋排序與創作者玩家報表的載入結構。\n\n兩則消息同日公布，但現有資料沒有顯示兩者存在因果關係。\n\n對台灣個人創作者而言，面對這類社群貼文與平台新規，最務實的做法是在自家原創專案上架前先建立一份紙上驗收單，把入口檔體積、命名區隔與素材授權條件逐項落實。\n\n同時也必須分清哪些說法尚無佐證：在未取得公開程式碼儲存庫與獨立效能測試紀錄前，不能把社群貼文直接當成已確認的 MIT 授權範圍，也不能推斷該作品在一般裝置上的流暢度。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nManhattan 四萬五千棟建築與 MIT 自述缺少哪些可核實證據\n\n依據 2026 年 12 月 26 日 Blendi 在 X 發布的貼文，作者在介紹 Manhattan 時點名提到 Anthropic，主張自己的版本表現更佳，但貼文未揭露作品首發時間或雙方實作細節。\n\n他在貼文中宣稱這座開放世界地圖包含 45,167 棟建築、使用 6.3 Astra 製作，並以 MIT 條款開源，但貼文日期僅代表公布貼文的當日，無法證實作品首次上線時間。\n\n從工程查核與合規角度來看，這則貼文屬於作者在 X 上的單方面自述，貼文與現有紀錄中並未附上公開程式碼儲存庫網址，外界無從透過現有資料檢閱專案檔案結構。\n\n現有資料同樣未附獨立存放的 MIT 授權條款全文，而開源再分發權利必須建立在明確的授權文本與著作權聲明上，不能只憑社群貼文中的 MIT 字樣就逕行引用。\n\n即使未來專案真的釋出程式碼，團隊仍須確認場景模型、街景貼圖與音效素材是否全部具備合法再授權資格，否則下游開發者貿然沿用仍可能觸及第三方權利爭議。\n\n效能方面，現有紀錄沒有任何第三方基準測試數據，無法核實 45,167 棟建築在不同顯示晶片、瀏覽器或一般筆電上的影格率、記憶體佔用與冷啟動耗時。\n\n現有資料雖包含該作品在 patch 平台上的頁面網址，但頁面紀錄內沒有可讀正文，既看不出使用引擎，也查不到檔案總容量與操作鍵位。\n\n判讀這類話題時，X 貼文僅屬作者自述，patch 更新日誌反映平台現行規則，而後段的原創港口試算則屬於可自行調整的假設練習。\n\n把未經核實的話題數字與平台硬規定切分開",
+    "full_text": "Blendi 於 2026 年 12 月 26 日在 X 貼文介紹名為 Manhattan 的開放世界網頁作品，描繪從第五大道搭載乘客、在時代廣場把計程車撞毀，再到中央公園划船的場景。\n\nBlendi 說自己用 6.3 Astra 製作 Manhattan，場景有 45,167 棟建築，並稱作品採 MIT 授權。從現有資料還無法核實建築數、授權範圍和實際效能。\n\n同日，網頁遊戲平台 patch 發布 12 月 26 日更新日誌，規定公開瀏覽器改版須與來源遊戲異名，並調整完整標題搜尋排序與創作者玩家報表的載入結構。\n\n兩則消息同日公布，但現有資料沒有顯示兩者存在因果關係。\n\n對台灣個人創作者而言，面對這類社群貼文與平台新規，最務實的做法是在自家原創專案上架前先建立一份紙上驗收單，把入口檔體積、命名區隔與素材授權條件逐項落實。\n\n同時也必須分清哪些說法尚無佐證：在未取得公開程式碼儲存庫與獨立效能測試紀錄前，不能把社群貼文直接當成已確認的 MIT 授權範圍，也不能推斷該作品在一般裝置上的流暢度。\n\n免費訂閱 AI 郵報\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\n免費訂閱，隨時可以取消。\n\nManhattan 四萬五千棟建築與 MIT 自述缺少哪些可核實證據\n\n依據 2026 年 12 月 26 日 Blendi 在 X 發布的貼文，作者在介紹 Manhattan 時點名提到 Anthropic，主張自己的版本表現更佳，但貼文未揭露作品首發時間或雙方實作細節。\n\n他在貼文中宣稱這座開放世界地圖包含 45,167 棟建築、使用 6.3 Astra 製作，並以 MIT 條款開源，但貼文日期僅代表公布貼文的當日，無法證實作品首次上線時間。\n\n從工程查核與合規角度來看，這則貼文屬於作者在 X 上的單方面自述，貼文與現有紀錄中並未附上公開程式碼儲存庫網址，外界無從透過現有資料檢閱專案檔案結構。\n\n現有資料同樣未附獨立存放的 MIT 授權條款全文，而開源再分發權利必須建立在明確的授權文本與著作權聲明上，不能只憑社群貼文中的 MIT 字樣就逕行引用。\n\n即使未來專案真的釋出程式碼，團隊仍須確認場景模型、街景貼圖與音效素材是否全部具備合法再授權資格，否則下游開發者貿然沿用仍可能觸及第三方權利爭議。\n\n效能方面，現有紀錄沒有任何第三方基準測試數據，無法核實 45,167 棟建築在不同顯示晶片、瀏覽器或一般筆電上的影格率、記憶體佔用與冷啟動耗時。\n\n現有資料雖包含該作品在 patch 平台上的頁面網址，但頁面紀錄內沒有可讀正文，既看不出使用引擎，也查不到檔案總容量與操作鍵位。\n\n判讀這類話題時，X 貼文僅屬作者自述，patch 更新日誌反映平台現行規則，而後段的原創港口試算則屬於可自行調整的假設練習。\n\n把未經核實的話題數字與平台硬規定切分開來，創作者才不會誤用不確定的規格排程，也能在公開自家專案前先補齊授權文件與實測紀錄。\n\n觀看 Manhattan 團隊的示範影片\n\n同日登場的 patch 改版如何重新劃分原作與衍生作品\n\n2026 年 12 月 16 日，patch 將全站網頁、桌面端、技術文件與信件中的品牌名稱統一改為小寫 patch。\n\n12 月 26 日則針對公開瀏覽器改版的命名與搜尋排序發布更新。\n\n12 月 26 日起，公開瀏覽器改版須與來源遊戲異名。在站內搜尋完整標題時，原作會排在沿用其網址代稱的改版之前。\n\n不過，這項命名限制只套用於公開瀏覽器改版，官方明確註明私人測試版本不受影響，而在規則上路前已發布的既有版本仍保持可玩。\n\n針對過去已經存在且與原作同名的舊改版，搜尋介面會將它們集中收摺在檢視改版的群組選項底下，讓列表保持整齊並減少玩家誤點分身的機率。\n\n同時，每個改版條目的創作者名稱旁都會顯示指向來源遊戲的改版連結，讓玩家能直接點擊查看原作頁面。\n\n如果多個搜尋結果在相關度上相近，patch 的排序機制會同時考量近期遊玩人數與歷史累計玩家數，藉此平衡短期衝高的新作與長期累積口碑的穩定作品。\n\n同一改版家族的搜尋排序接近時，原作優先，讓原創作品在近乎平手時維持識別優勢。\n\n此外，在 12 月 25 日的文件更新裡，官方也提及另有改版指南說明製作改版時在 patch.json 設定檔中應更新哪些欄位，方便衍生開發者從檔案層級做好版本切分。\n\n對台灣個人創作者來說，這套規則的要求很直接：發表原創作品時選好具辨識度的主標題。若要製作公開瀏覽器改版，則從一開始就規劃與來源遊戲不同的列表名稱。\n\n從 Manhattan 玩法想像拆解原創港口多區場景與載具切換的可選設計\n\nBlendi 在 12 月 26 日貼文中提到第五大道接客、時代廣場撞車與中央公園划船的玩法想像，但現有資料並未公開 Manhattan 的實際實作方式。\n\n若把這類多模式移動當成原創港口方案的可選設計來評估，就能先看清小團隊的開發成本。\n\n假設你以原創港口為題，打算把陸地步行、碼頭載具與港內小艇放進同一個瀏覽器專案，真正考驗開發進度的往往不是單一特效，而是多套系統並行時的整合與除錯成本。\n\n第一項可選設計是空間分區與物件串流。若原創港口同時包含密集貨櫃區與開闊港灣水域，開發者可以選擇一次預載簡化模型，或依區域動態載入貼圖與幾何。\n\n資源切分若未先規劃，冷啟動時間與記憶體壓力都可能拉高。\n\n第二項可選設計是多載具切換與物理手感。若在港口方案中加入地面輪胎摩擦、碰撞判定或小艇水面浮力阻尼，每增加一種移動狀態都要維護對應的鏡頭與輸入切換。\n\n登船後，步行按鍵是否仍生效？可在小艇靠岸時檢查控制權是否切回。\n\n第三項需要留意的是跨區移動時的取樣停頓。當角色從貨櫃碼頭走到防波堤或切換上船，若貼圖解壓、著色器編譯與碰撞網格載入集中在同一幀，畫面就可能出現短暫停頓，因此提早安排預載與分區檢查會更穩妥。\n\n許多剛接觸瀏覽器 3D 或 2D 場景的新手，看到社群貼文寫出龐大建築數量後，容易誤以為地圖夠大才能留住玩家。\n\n實際上，個人創作者在首版原型中最常卡關的是範圍失控。如果連單一移動模式的加減速與轉向手感都還沒調順，就急著同時實作多種載具與複雜物理，除錯時間會大幅膨脹。\n\n因此較穩健的做法，是把這些進階系統留作原創港口方案的可選設計：首版先聚焦在單一可玩循環與清楚的上下船切換檢查，等幀率與操作都穩定後，再視需要逐步擴充區域或物理細節。\n\n延伸閱讀 · CRITTERZ 可以下載了：GPT-Ada 兩週做出兩款遊戲，台灣創作者現在能用什麼？\n\n上架防呆與 60 秒試玩卡片如何改寫網頁遊戲導流節奏\n\n翻閱 patch 在 2026 年 12 月下旬連續釋出的官方技術文件，可以清楚看見平台正在把上架前的檔案防呆機制，與社群貼文裡的快速試玩導流串成同一條管線。\n\n在 12 月 26 日的更新中，當創作者上傳的檔案超出平台允許的大小範圍時，系統回傳的發布錯誤現在會直接點出該檔案的路徑。如果誤傳了零位元組的空檔案，也會直接提示移除。\n\n同日上線的封面生成改進也允許創作者直接重用已經存在於遊戲列表圖片中的靜態畫面，不必為了生成封面而把同樣的圖檔重複上傳一次，省下反覆整理素材的瑣碎時間。\n\n往前看 12 月 25 日的修訂，只要創作者具備該專案的發布權限，就能直接沿用先前私密版本或草稿裡已經上傳的檔案，而且如果快取版本找不到新發布的檔案，主機會自動重新檢查目前版本。\n\n12 月 25 日文件提醒，網頁應用程式清單必須使用絕對路徑。版本更新日誌只支援純文字，因此 Markdown 的星號或井號會原樣顯示。\n\n更關鍵的體積提醒出現在 12 月 24 日：MCP 對超過 4 MiB 的入口 HTML 發出警告，仍可發布。這條門檻等於替開發者標出首屏檔案過重的警戒線。\n\n同樣在 12 月 24 日上線的還有共享連結試玩卡片，創作者把公開瀏覽器遊戲的一般網址分享到支援的貼文環境中，訪客不需註冊就能直接在貼文內免費試玩 60 秒。\n\n支援的貼文卡片從第一次遊戲操作起算 60 秒，之前的載入不扣時。開新分頁可能重來。進度條會在最後 10 秒顯示倒數提示，玩家隨時都能點擊按鈕前往 patch 開啟完整版。\n\n官方同時在 12 月 24 日收斂外部嵌入規則，宣告貼文專用的播放器卡片是目前唯一支援的外部嵌入形式。\n\n如果創作者過去習慣在自家網站用框架直接內嵌一般遊玩網址，現在必須改放遊戲連結。\n\n為了改善訪客未登入的遊玩體驗，12 月 22 日推出的 patch.localSaves 允許開發者選擇啟用同瀏覽器本機存檔，讓資料留在同一個瀏覽器設定檔中，但不會跨裝置同步，也未保證能跨試玩卡片或新分頁自動接續。\n\n把 12 ",
+    "summary": "Blendi 於 2026 年 12 月 26 日在 X 貼文介紹名為 Manhattan 的開放世界網頁作品，描繪從第五大道搭載乘客、在時代廣場把計程車撞毀，再到中央公園划船的場景。 Blendi 說自己用 6.3 Astra 製作 Manhattan，場景有 45,167 棟建築，並稱作品採 MIT 授權。從現有資料還無法核實建築數、授權範圍和實際效能。 同日，網頁遊戲平台 patch 發布 12 月 26…",
+    "content_zh": "Blendi 於 2026 年 12 月 26 日在 X 貼文介紹名為 Manhattan 的開放世界網頁作品，描繪從第五大道搭載乘客、在時代廣場把計程車撞毀，再到中央公園划船的場景。\n\nBlendi 說自己用 6.3 Astra 製作 Manhattan，場景有 45,167 棟建築，並稱作品採 MIT 授權。從現有資料還無法核實建築數、授權範圍和實際效能。\n\n同日，網頁遊戲平台 patch 發布 12 月 26 日更新日誌，規定公開瀏覽器改版須與來源遊戲異名，並調整完整標題搜尋排序與創作者玩家報表的載入結構。\n\n兩則消息同日公布，但現有資料沒有顯示兩者存在因果關係。\n\n對台灣個人創作者而言，面對這類社群貼文與平台新規，最務實的做法是在自家原創專案上架前先建立一份紙上驗收單，把入口檔體積、命名區隔與素材授權條件逐項落實。\n\n同時也必須分清哪些說法尚無佐證：在未取得公開程式碼儲存庫與獨立效能測試紀錄前，不能把社群貼文直接當成已確認的 MIT 授權範圍，也不能推斷該作品在一般裝置上的流暢度。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nManhattan 四萬五千棟建築與 MIT 自述缺少哪些可核實證據\n\n依據 2026 年 12 月 26 日 Blendi 在 X 發布的貼文，作者在介紹 Manhattan 時點名提到 Anthropic，主張自己的版本表現更佳，但貼文未揭露作品首發時間或雙方實作細節。\n\n他在貼文中宣稱這座開放世界地圖包含 45,167 棟建築、使用 6.3 Astra 製作，並以 MIT 條款開源，但貼文日期僅代表公布貼文的當日，無法證實作品首次上線時間。\n\n從工程查核與合規角度來看，這則貼文屬於作者在 X 上的單方面自述，貼文與現有紀錄中並未附上公開程式碼儲存庫網址，外界無從透過現有資料檢閱專案檔案結構。\n\n現有資料同樣未附獨立存放的 MIT 授權條款全文，而開源再分發權利必須建立在明確的授權文本與著作權聲明上，不能只憑社群貼文中的 MIT 字樣就逕行引用。\n\n即使未來專案真的釋出程式碼，團隊仍須確認場景模型、街景貼圖與音效素材是否全部具備合法再授權資格，否則下游開發者貿然沿用仍可能觸及第三方權利爭議。\n\n效能方面，現有紀錄沒有任何第三方基準測試數據，無法核實 45,167 棟建築在不同顯示晶片、瀏覽器或一般筆電上的影格率、記憶體佔用與冷啟動耗時。\n\n現有資料雖包含該作品在 patch 平台上的頁面網址，但頁面紀錄內沒有可讀正文，既看不出使用引擎，也查不到檔案總容量與操作鍵位。\n\n判讀這類話題時，X 貼文僅屬作者自述，patch 更新日誌反映平台現行規則，而後段的原創港口試算則屬於可自行調整的假設練習。",
+    "highlights": [
+      "Blendi 於 2026 年 12 月 26 日在 X 貼文介紹名為 Manhattan 的開放世界網頁作品，描繪從第五大道搭載乘客、在時代廣場把計程車撞毀，再到中央公園划船的場景。",
+      "Blendi 說自己用 6.3 Astra 製作 Manhattan，場景有 45,167 棟建築，並稱作品採 MIT 授權。從現有資料還無法核實建築數、授權範圍和實際效能。",
+      "同日，網頁遊戲平台 patch 發布 12 月 26 日更新日誌，規定公開瀏覽器改版須與來源遊戲異名，並調整完整標題搜尋排序與創作者玩家報表的載入結構。"
+    ],
+    "title_zh": "Blendi 稱 Manhattan 有 45,167 棟建築，patch 如何區分原作與改版？"
+  },
+  {
+    "id": "ffbeabf4e340a0e3",
+    "title": "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei - The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOd3E5MEtNNGFHVnppbW5sdzBxNkF3V2g4a3lSWUdGcERqNjFvVkhtal9DUWdkbDhwekhBbC16cHRENm5zbk1oRmpHNFpuMjF0ck5jSHpObUlzTm9CWUpBNTlUbDBWYjE3MURiMjFNTWhvcnJJVkljbXVuT09YZXR0MFVlRUc0WUFGWXVzeUNwSDFYcnc1UGJfU2FFNE5CSXdRdldNanZmbFQ4cEJQVjJsemM0TC10TC1PN2xpb29FWVdaYkR3aTNjM2VKTWdRWHMxa2E2UjFmcWF3Zkd3OXpDZjNvZlgta2ZKNUNZczNPU1lSUWZDUkMtRnlFTmdRc0ZydlJIQ3FPOV9ESlNmVVBxeWVuVFphWHlKQm9JR0E3aWYxa0YxTmVUTnM4UllVd2wzOWJELXpWU2gzbHNRWVBpd2g3UGZWUmlOeWdR0gHQAkFVX3lxTE5GM2RScGtYVTZWUW4wbzZfVE9WbTl4Q2VMa2VUZldjVm1pUEd6NThzeGV4NW03bUFWQmJDQmhnNU5lNkpybk5YUlVOZkJ5UzBpaTdZN3BvUHBIdEVGRUEwTHpndE5FUld5bXFGaWJLM2t3SEJUOTdTV3dxcE5mWFJoN20zQWRIRkF6YVhzWUNGYThxT2Ixemt5V2lNb0RZZXl3WGZVdEU0dkduUTkzeHhYVzNsN202TnZDNjNpbFpKOGlCWmxXdkhjYU9JdWs1cWpLUEFZVi11NkJtc3FWZW9tV29YWjJ1bzFzWmoyX2pURTJwSm1mU18wai0wT2tvN0I0emNDVlhVYkdYaVdQMmppQW83N08zc0VHSktnYjBCWU83NGZxcUZvS08wT3RiYXR0UVFhWFVYemNNeFhVc2xzR3hIMGxVMWlNNVoyalMyVQ?oc=5",
+    "published_at": "2026-12-28T15:30:00+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 59,
+    "raw_summary": "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei The Times of India",
+    "full_text": "",
+    "summary": "Anthropic 關閉「秘密」Claude 功能，該功能在《印度時報》發布後統計使用者的按鍵和滑鼠移動",
+    "content_zh": "Anthropic 關閉「秘密」Claude 功能，該功能在《印度時報》發布後統計使用者的按鍵和滑鼠移動",
+    "highlights": [
+      "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei The Times of India"
+    ],
+    "title_zh": "Anthropic 關閉 Claude 的「秘密」功能，可統計使用者的按鍵次數和滑鼠移動次數 - 印度時報"
+  },
+  {
     "id": "60f6d93f15f9ab89",
     "title": "Scrolltide AI Studio Skill 免費範例增至 12 件，服飾店怎麼測捲動動畫會不會擋住尺寸表？",
     "url": "https://www.aiposthub.com/scrolltide-ai-studio-skill-free-web-examples",
@@ -748,6 +1368,29 @@
       "2026 年 12 月中旬起，X Money 不再要求付費訂閱，符合資格的美國居民都能開戶。對這些人來說，它可以拿來小額試用；台灣使用者目前還不能申請。"
     ],
     "title_zh": "X Money 是什麼？6% APY 條件、X Card 回饋與台灣使用資格"
+  },
+  {
+    "id": "0ba31c5ee89daa26",
+    "title": "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes - PC Guide",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
+    "published_at": "2026-12-27T13:35:12+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新",
+      "開發工具"
+    ],
+    "score": 67,
+    "raw_summary": "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes PC Guide",
+    "full_text": "",
+    "summary": "Claude 已備份：Anthropic 在 1 小時 55 分鐘後確認中斷結束 PC 指南",
+    "content_zh": "",
+    "highlights": [
+      "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes PC Guide"
+    ],
+    "title_zh": "Claude 已備份：Anthropic 在 1 小時 55 分鐘後確認中斷結束 - PC 指南"
   },
   {
     "id": "11e6ac94d24ada0b",
@@ -2092,6 +2735,28 @@
       "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Forbes"
     ],
     "title_zh": "Anthropic 火箭在看漲報道和 Claude 發布中創下歷史新高 - 福布斯"
+  },
+  {
+    "id": "56d21e073a52a2e5",
+    "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdE14OUtGYzFRTHFkalE5OWk2Qmd3bGFqQm5JMUlPNy1HdHRBZVFpZWc4dG5oSEdiRFlDeDhUb3huMUh5c3hQU0FIX010U2V4VTVMRlZwWF9RVTJqNm1rTjFhTC1oZ2NRam9wNjNDWGdpcGpWMHJMZ1ZNNkJ2WGhuV29kSjk4Z1hpeV84X0J1QVdIY1ZJOXF4enIzTjk?oc=5",
+    "published_at": "2026-12-24T17:50:58+00:00",
+    "fetched_at": "2026-12-29T06:49:40.342513+00:00",
+    "source_id": "claude-pro-updates-news",
+    "source_name": "Claude Pro Feature Updates",
+    "category": "claude_pro",
+    "tags": [
+      "模型更新"
+    ],
+    "score": 65,
+    "raw_summary": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Yahoo Finance",
+    "full_text": "",
+    "summary": "Anthropic 在看漲報道和 Claude 發布中飆升至歷史新高 雅虎財經",
+    "content_zh": "",
+    "highlights": [
+      "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Yahoo Finance"
+    ],
+    "title_zh": "在看漲報道和 Claude 發布中，Anthropic 飆升至歷史新高 - 雅虎財經"
   },
   {
     "id": "0f344776b356a898",
@@ -8759,7 +9424,7 @@
     "highlights": [
       "Physical AI Anthropic"
     ],
-    "title_zh": "物理AI - Anthropic"
+    "title_zh": "實體AI - Anthropic"
   },
   {
     "id": "6ae923bb2a943de6",
@@ -10319,7 +10984,7 @@
       "fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712",
       "fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737"
     ],
-    "title_zh": "Gemini CLI 发布：发布 v0.75.0-nightly.20261211.g3b93d2ada"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261211.g3b93d2ada"
   },
   {
     "id": "b3cba180a81f7dd0",
@@ -10798,7 +11463,7 @@
     "highlights": [
       "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card Google DeepMind"
     ],
-    "title_zh": "Gemini Transcribe 1 和 Gemini Transcribe Live 1 - 型号卡 - Google DeepMind"
+    "title_zh": "Gemini Transcribe 1 和 Gemini Transcribe Live 1 - 型號卡 - Google DeepMind"
   },
   {
     "id": "90f433e9987082c7",
@@ -11301,7 +11966,7 @@
       "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
       "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
     ],
-    "title_zh": "Gemini CLI 发布：发布 v0.75.0-nightly.20261210.g35ffa2f5c"
+    "title_zh": "Gemini CLI 發佈：發佈 v0.75.0-nightly.20261210.g35ffa2f5c"
   },
   {
     "id": "89f3a849866f862a",
@@ -16642,584 +17307,5 @@
       "Anthropic Delays Next Claude Model, Urges OpenAI and Google to Follow The Mac Observer"
     ],
     "title_zh": "Anthropic 推遲下一代 Claude 模型，敦促 OpenAI 和 Google 跟進 - Mac 觀察家"
-  },
-  {
-    "id": "bd31e26af4de2e84",
-    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-    "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-    "published_at": "2026-12-01T11:48:41+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "ai_industry",
-    "tags": [
-      "功能變更",
-      "重大發布"
-    ],
-    "score": 40,
-    "raw_summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
-    "summary": "Valve 取消了原定於 2027 年 2 月舉行的 Steam Next Fest 活動，因為它難以適應「遊戲和相關內容的大幅增加」。 Valve 在聲明中表示，它需要時間來改進其構建…",
-    "highlights": [
-      "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announ…"
-    ],
-    "title_zh": "由於 AI 氾濫，Valve 取消了獨立遊戲展示"
-  },
-  {
-    "id": "7ed52d05c039e2e4",
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-    "published_at": "2026-12-01T08:30:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 30,
-    "raw_summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "summary": "Soket AI 已經在洽談融資超過 2 億美元，目標是在 2027 年開發萬億參數的AI模型。",
-    "highlights": [
-      "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
-    ],
-    "title_zh": "在創投公司對其AI模型雄心猶豫不決後，印度在 Soket 的 2700 萬美元融資中領投"
-  },
-  {
-    "id": "b23dde9f733522e4",
-    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-    "published_at": "2026-12-01T08:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "功能變更",
-      "開發工具"
-    ],
-    "score": 36,
-    "raw_summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "summary": "Aries 收購了成熟的軟體公司，並利用AI進行了徹底改造，並計劃利用新資金進行更大的交易。",
-    "highlights": [
-      "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
-    ],
-    "title_zh": "AI 匯總新創公司 Aries Global 從 General Catalyst 獲得 5 億美元非稀釋資金"
-  },
-  {
-    "id": "919b1425f03623da",
-    "title": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II - Startup Fortune",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzZxbWw0R0c2T09FTnd1SmlfZjZwUzJWTW5iVllUOXJZR0ZZSkxPT0I3eVdPYkljVlVmdDZNU2lnaTBJenlpMjBYaUUyT3hUTDBkcVcxQWhBSzVpMzM2NUlpYkJoaC1GZjNLNzVXUGtTZFRfVUpDaHROMm5qSkJ0M1lJS1N6WUV4SXZaTmRtOG1wLWNYZWNJUUtxbw?oc=5",
-    "published_at": "2026-12-01T07:32:11+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 59,
-    "raw_summary": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II Startup Fortune",
-    "summary": "Anthropic 表示 Claude 幫助發現了 EDK II 中存在 18 年之久的 PXE 缺陷 Startup Fortune",
-    "highlights": [
-      "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II Startup Fortune"
-    ],
-    "title_zh": "Anthropic 表示 Claude 幫助發現了 EDK II 中存在 18 年之久的 PXE 缺陷 - Startup Fortune"
-  },
-  {
-    "id": "a43b0374e5e6f211",
-    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261201.g60f8082b1",
-    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
-    "published_at": "2026-12-01T01:36:53+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "gemini-cli-releases",
-    "source_name": "Gemini CLI Releases",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 85,
-    "raw_summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
-    "summary": "**完整變更日誌**：https://GitHub.com/google-Gemini/Gemini-CLI/compare/v0.73.0-nig htly.20261130.g60f8082b1...0.73.0-10130.g60f8082b1...gnight.73.0-101026201.02620。",
-    "highlights": [
-      "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1"
-    ],
-    "title_zh": "Gemini CLI 發布：發布 v0.73.0-nightly.20261201.g60f8082b1"
-  },
-  {
-    "id": "8c0f0380fae13f4b",
-    "title": "Anthropic says its AI hasn’t broken current encryption standards",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "published_at": "2026-12-01T00:27:32+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "claude_pro",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 49,
-    "raw_summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
-    "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：“密碼學事件審查小組”，隨後是一個簡單網站的連結。該網站列出了“一群…",
-    "highlights": [
-      "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a b…"
-    ],
-    "title_zh": "Anthropic 表示其AI並未打破目前的加密標準"
-  },
-  {
-    "id": "97174fffe966ea45",
-    "title": "Claude Code Releases: v2.1.333",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-    "published_at": "2026-11-30T22:30:49+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "claude-code-releases",
-    "source_name": "Claude Code Releases",
-    "category": "claude_pro",
-    "tags": [
-      "新增功能",
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 100,
-    "raw_summary": "## What's changed\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone\n- Added a `Runs` list to `claude plugin validate` for the commands and servers that a plugin's or marketplace's own files name\n- Added a Built-in tab to `/plugin` that lists built-in plugins by group with plain names, and shows the ones your organization's settings lock on or off\n- Added the ability for any mod to send its own records to your OpenTelemetry collector, as `claude_code.plugin_event`\n- Added the names a mod registers to `claude plugin validate --json`",
-    "summary": "## 更改內容 - 新增了對 `/code-review` 的 REVIEW.md 支援：本機評論現在遵循儲存庫預設分支上的根 REVIEW.md - 新增了 Claude 停止正在執行 Agent 工作流程的功能，而其他操作則繼續執行的功能...",
-    "highlights": [
-      "Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch",
-      "Added the ability for Claude to stop one running agent of a workflow while the others continue",
-      "Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit"
-    ],
-    "title_zh": "Claude Code 版本：v2.1.333"
-  },
-  {
-    "id": "10d2162787d225eb",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "published_at": "2026-11-30T22:15:02+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "category": "ai_industry",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 26,
-    "raw_summary": "",
-    "summary": "來自 Hugging Face Blog 的最新更新（開發工具），點擊原文查看完整內容。",
-    "highlights": [],
-    "title_zh": "Hugging Face 的開源狀況：2026 年秋季"
-  },
-  {
-    "id": "06fe4a7f7faa0298",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-    "published_at": "2026-11-30T21:17:40+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "重大發布"
-    ],
-    "score": 65,
-    "raw_summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "summary": "在 Anthropic 的 Dario Amodei 提出加快AI步伐的法律幾個小時後，OpenAI 的 Sam Altman 和 Greg Brockman 呼籲限制超級智能，但沒有提供政府角色或執法。",
-    "highlights": [
-      "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or …"
-    ],
-    "title_zh": "OpenAI 呼應了 Anthropic 加快 AI 步伐的號召，但省略了細節"
-  },
-  {
-    "id": "e84826799faf6e6f",
-    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "published_at": "2026-11-30T20:34:30+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "模型更新"
-    ],
-    "score": 67,
-    "raw_summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
-    "summary": "Anthropic 執行長 Dario Amodei 再次呼籲放慢AI開發速度，儘管該公司繼續穩步發布新的前沿模型。在周一的一篇長文中，阿莫代列出了可能的立法…",
-    "highlights": [
-      "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post …"
-    ],
-    "title_zh": "Anthropic的CEO仍在呼籲有人給AI踩煞車"
-  },
-  {
-    "id": "3578a798db8b95c8",
-    "title": "The College Board says SAT test taker data was breached with help from AI",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "published_at": "2026-11-30T20:32:52+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "ai_industry",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 28,
-    "raw_summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-    "summary": "據 NPR 早些時候報道，美國大學理事會表示，它遭受了一次資料洩露，洩露了與 SAT 和先修課程考試相關的學生和專業人士的姓名和電子郵件地址。在一篇部落格文章中，學院…",
-    "highlights": [
-      "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement test…"
-    ],
-    "title_zh": "美國大學理事會表示 SAT 考生資料在AI的幫助下被洩露"
-  },
-  {
-    "id": "31b76658de041f9b",
-    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-    "published_at": "2026-11-30T20:09:28+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 30,
-    "raw_summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "summary": "OpenAI 的最新型號發現了一本 1808 年匿名素描本背後的默默無聞的法國貴族。",
-    "highlights": [
-      "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
-    ],
-    "title_zh": "OpenAI的最新型號破解了歷史之謎。這是對未來的警告。"
-  },
-  {
-    "id": "8348b45d22b7232d",
-    "title": "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns - LinkedIn",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmRrLVJySHB2QUxmYTZWMnhYZXB0WjFBb3JHQ1hzd3dEdDdBVmpfM0JuRi1qVDdzZjYzcFFtODdZVE5KWXlWRHlKNFpZbHBQMURpdmpma3J4Rnp2TTZoeWJHelM1Wkk1YnFFRDlzVFExcVJmQnVEVHNvcGI0ckxaZ09nSmdtWmJMSHo4QnVLakg?oc=5",
-    "published_at": "2026-11-30T19:45:05+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 65,
-    "raw_summary": "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns LinkedIn",
-    "summary": "太危險了❗️Anthropic 出於安全考慮推遲了新的 Claude AI 型號 領英",
-    "highlights": [
-      "Too Dangerous❗️Anthropic Delays New Claude AI Model Over Security Concerns LinkedIn"
-    ],
-    "title_zh": "太危險了❗️Anthropic 出於安全考慮推遲了新的 Claude AI 型號 - LinkedIn"
-  },
-  {
-    "id": "8bc12d7dba533aed",
-    "title": "Anthropic SDK Releases: v2.15.0",
-    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-    "published_at": "2026-11-30T19:30:21+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "anthropic-sdk-releases",
-    "source_name": "Anthropic SDK Releases",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 81,
-    "raw_summary": "### Features\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n### Bug Fixes\n* **client:** tighten argument checks in structured output helpers\n* **credentials:** refresh after a 401 even if a hook changes the Authorization header\nA 401 now also drops the cached token when `max_retries=0`, so the next call refreshes it.\n* **credentials:** stop processes sharing one login from refreshing each other's tokens in a loop\n### Chores\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
-    "summary": "### 功能 * **API:** 將 API_key_requester_unconfirmed 錯誤程式碼新增至管理 API * **API:** 新增成本報告大小限制的錯誤程式碼 * **API:** 將 user_profile_cleared 錯誤程式碼新增...#ared",
-    "highlights": [
-      "api:** add api_key_requester_unconfirmed error code to the Admin API",
-      "api:** add error codes for cost report size limits",
-      "api:** add the user_profile_cleared error code to workspace updates"
-    ],
-    "title_zh": "Anthropic SDK 版本：v2.15.0"
-  },
-  {
-    "id": "42757c88f5c49ab5",
-    "title": "Gemini CLI Releases: Release v0.73.0-nightly.20261130.g60f8082b1",
-    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
-    "published_at": "2026-11-30T19:19:53+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "gemini-cli-releases",
-    "source_name": "Gemini CLI Releases",
-    "category": "google_ai_pro",
-    "tags": [
-      "功能變更",
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 85,
-    "raw_summary": "## What's Changed\n* Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426\n* chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428\n* fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390\n* fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448\n* fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451\n* fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441\n* fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261124.gaafdfdfb5...v0.73.0-nightly.20261130.g60f8082",
-    "summary": "## 變更內容 * @Gemini-CLI-robot 的 v0.71.0 變更日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 * 例行工作 (發布)：將版本升級為 0.73.0-nightly.20261123.gaafdfdfb5，由 @Gemini-CLI-robot 在 https://GitHub…",
-    "highlights": [
-      "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
-      "chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428",
-      "fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390"
-    ],
-    "title_zh": "Gemini CLI 发布：发布 v0.73.0-nightly.20261130.g60f8082b1"
-  },
-  {
-    "id": "a16376fdc2dab780",
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-    "published_at": "2026-11-30T19:14:07+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "ai_industry",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 24,
-    "raw_summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
-    "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱蘋果透過一名前 OpenAI 員工竊取了機密資訊。在周五在加利福尼亞州提起的反訴訟中，…",
-    "highlights": [
-      "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI em…"
-    ],
-    "title_zh": "OpenAI 反訴蘋果涉嫌竊取商業機密"
-  },
-  {
-    "id": "be74c000690b932a",
-    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers - The Decoder",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFN2Q1BRQU5fRkpRSnd1V0pYZ0J3SkV3QUJYVl9aWmotbTQtUFFvclBVM2VicUU0WkNpb3d3bm5pNEo2dFZhM3dmLW96VVpLVmwzRTFXZktrOU1MUkNZMkpuZHdUNnFWU3M1SjNXS2VtZVpVTzhOV09tRk11X2JVN0w3UUtNYmpDb00yZHY5RXBDSURQUnFmOEliUkxqMElLbks4N3NLZ0dDdlNHc1EwOFpxLUZpRGJLWGhOSkJ5c0FmemRSbzlFUzlMSldGN2NiYXVYNllTUQ?oc=5",
-    "published_at": "2026-11-30T19:10:31+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 67,
-    "raw_summary": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers The Decoder",
-    "summary": "據報道，Anthropic 使用 Claude 來發現加密中的潛在缺陷，以抵禦未來的量子計算機",
-    "highlights": [
-      "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers The Decoder"
-    ],
-    "title_zh": "據報道，Anthropic 使用 Claude 來發現加密中的潛在缺陷，以抵禦未來的量子電腦 - The Decoder"
-  },
-  {
-    "id": "a6dbbb09ddaede35",
-    "title": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update - The National",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEVIOXlybjJMcEFhNEhHaXlFV2E1VnpBSFlqTWtfUTNqSExhSnJlWjJEeWVWNXUxTHAzMnRRRWUxWWNvX0ZNaTFxYWg5enZWQXNIMEZSQjJtQmt5U1hMZXBpS1g0LXdHa0JiYU82TmlNZ1FOSGdzNmRNbzVfNENMZXFoa1ZQZXpaYlVtb1Rmck9ob24xWmdreTE0bHRYX0hJMTI0YkhJc3JMUQ?oc=5",
-    "published_at": "2026-11-30T17:13:48+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "claude-pro-updates-news",
-    "source_name": "Claude Pro Feature Updates",
-    "category": "claude_pro",
-    "tags": [
-      "功能變更",
-      "模型更新"
-    ],
-    "score": 71,
-    "raw_summary": "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update The National",
-    "summary": "Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新",
-    "highlights": [
-      "Anthropic's Dario Amodei calls for AI guardrails and delays Claude update The National"
-    ],
-    "title_zh": "Anthropic 的 Dario Amodei 呼籲AI護欄並推遲 Claude 更新 - 國家報"
-  },
-  {
-    "id": "af6f245f558be2b2",
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-    "published_at": "2026-11-30T17:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "google-blog-ai",
-    "source_name": "Google Blog (AI)",
-    "category": "google_ai_pro",
-    "tags": [
-      "開發工具"
-    ],
-    "score": 63,
-    "raw_summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-    "summary": "Google Antigravity 的肖像帶領瓦倫·莫漢 (Varun Mohan) 在戶外微笑，戴著眼鏡，穿著深綠色針織 Polo 衫。",
-    "highlights": [
-      "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
-    ],
-    "title_zh": "Agents 如何重塑軟體工程"
-  },
-  {
-    "id": "10fac881cc4375c8",
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-    "published_at": "2026-11-30T17:00:00+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 24,
-    "raw_summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "summary": "Google 和 Molecule.one 使用 AI 發現了商業相關的化學反應，展示了自動化實驗室顛覆從藥物發現到材料科學等各個領域的潛力。",
-    "highlights": [
-      "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to m…"
-    ],
-    "title_zh": "AI驅動的化學新發現為「外星科學」指明了道路"
-  },
-  {
-    "id": "f30145d2ccadc44f",
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
-    "published_at": "2026-11-30T16:44:41+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 18,
-    "raw_summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "summary": "這一逆轉是在消費者權益倡導者的批評以及律師事務所對谷歌AI訓練實踐的調查之後做出的。",
-    "highlights": [
-      "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
-    ],
-    "title_zh": "谷歌回收有爭議的AI訓練政策"
-  },
-  {
-    "id": "b0781d4fb6cfd139",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "published_at": "2026-11-30T16:17:39+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "category": "ai_industry",
-    "tags": [
-      "新增功能",
-      "模型更新"
-    ],
-    "score": 52,
-    "raw_summary": "",
-    "summary": "來自 Hugging Face Blog 的最新更新（新增功能、模型更新），點擊原文查看完整內容。",
-    "highlights": [],
-    "title_zh": "Olmicro 簡介：開放式建造的小型高效混合模型"
-  },
-  {
-    "id": "ab534a9f94d36bb9",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-    "published_at": "2026-11-30T16:15:45+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 24,
-    "raw_summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "summary": "該公司表示：“我們期待與國會和政府合作打擊走私和轉移行為。”",
-    "highlights": [
-      "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
-    ],
-    "title_zh": "英偉達透過新員工和追蹤要求加強晶片控制"
-  },
-  {
-    "id": "44262681ed304eff",
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-    "published_at": "2026-11-30T15:59:45+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "claude_pro",
-    "tags": [
-      "模型更新"
-    ],
-    "score": 55,
-    "raw_summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "summary": "Anthropic 已將其下一個模型的預訓練推遲了六週，但批評人士表示，該公司的遊說和洩露的法案草案講述了一個不同的故事。",
-    "highlights": [
-      "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-    ],
-    "title_zh": "由於 Amodei 呼籲制定法律以減緩前沿速度，Anthropic 推遲了其下一個AI模型"
-  },
-  {
-    "id": "680377d631f793a3",
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-    "published_at": "2026-11-30T15:45:19+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "techcrunch-ai",
-    "source_name": "TechCrunch AI",
-    "category": "ai_industry",
-    "tags": [
-      "產業動態"
-    ],
-    "score": 18,
-    "raw_summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "summary": "技嘉表示，據報導在中國發現的英偉達AI伺服器最初是運往馬來西亞客戶的。",
-    "highlights": [
-      "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
-    ],
-    "title_zh": "台灣技嘉表示，據報導位於中國的 Nvidia 伺服器已運往馬來西亞"
-  },
-  {
-    "id": "b4044ef81a9ea897",
-    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-    "published_at": "2026-11-30T15:15:41+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "ai_industry",
-    "tags": [
-      "重大發布"
-    ],
-    "score": 34,
-    "raw_summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
-    "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天還宣布與多家新聞出版商建立“商業合作夥伴關係”，目標是擴大 Siri AI 的響應能力，以“來自…的準確、最新資訊”做出響應。",
-    "highlights": [
-      "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability…"
-    ],
-    "title_zh": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri AI的反應"
-  },
-  {
-    "id": "d8ce1ccdf4ac4fcb",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "published_at": "2026-11-30T15:10:01+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "huggingface-blog",
-    "source_name": "Hugging Face Blog",
-    "category": "ai_industry",
-    "tags": [
-      "模型更新",
-      "開發工具"
-    ],
-    "score": 40,
-    "raw_summary": "",
-    "summary": "來自 Hugging Face Blog 的最新更新（模型更新、開發工具），點擊原文查看完整內容。",
-    "highlights": [],
-    "title_zh": "Granite Dodling V2：用於端對端文件轉換的緊湊視覺語言模型"
-  },
-  {
-    "id": "d56ac25a47498a79",
-    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-    "published_at": "2026-11-30T15:06:45+00:00",
-    "fetched_at": "2026-12-01T15:38:24.945210+00:00",
-    "source_id": "theverge-ai",
-    "source_name": "The Verge AI",
-    "category": "ai_industry",
-    "tags": [
-      "功能變更",
-      "開發工具",
-      "重大發布"
-    ],
-    "score": 48,
-    "raw_summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
-    "summary": "英偉達執行長黃仁勳宣布了該公司「加強」合規性、訓練和營運流程的計劃，這些流程旨在阻止被禁止的國家獲得其最先進的AI晶片。英偉達正在創建…",
-    "highlights": [
-      "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting …"
-    ],
-    "title_zh": "現在黃仁勳表示英偉達將加強AI出口管制"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "id": "0653f64fcb56e848",
+  "title": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
+  "title_zh": "NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究",
+  "url": "https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research",
+  "published_at": "2026-12-29T00:18:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "功能變更",
+    "模型更新",
+    "開發工具",
+    "重大發布"
+  ],
+  "summary": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。 NVIDIA FLARE Auto-FL 把 coding agent…",
+  "content_zh": "Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。\n\nNVIDIA FLARE Auto-FL 把 coding agent 放進一個受限制的實驗迴圈。研究者先定義問題、budget、固定 protocol 與允許修改的範圍，Agent 再提出 candidate、修改指定 surface、執行 experiment、擷取 score，並將成功、失敗與成本寫入 ledger。\n\n這不是讓 Agent 自由重寫研究專案，也不是讓資料離開參與機構。Auto-FL 的價值來自 Agent 外圍的 control plane、benchmark contract、mutation schema、literature recovery 與可重現報告。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nFederated Learning 與 Auto-FL 分別解決什麼？\n\nNVIDIA FLARE 讓多個 site 在 raw data 不集中搬移的前提下協同訓練；Auto-FL 再自動搜尋研究策略。圖片來源：NVIDIA。\n\nFederated Learning 的基本做法，是把 training logic 送到各 data site。每個 site 在本地資料上訓練，再交換 model update 或其他協定允許的資訊，由 server aggregation 得到共同模型。\n\nAuto-FL 解決的是上層的研究效率：在 FL protocol 不被破壞的情況下，自動嘗試 aggregation、optimizer、regularization 或 task-safe hyperparameter。\n\n層級 主要責任 Auto-FL 是否負責 Data site 保存本地 raw data、執行 local training 透過 FLARE job 使用，不由 Agent任意存取 FL runtime Client／server coordination、aggregation、job execution 沿用 FLARE Client API／Recipe API contract Experiment harness 固定 budget、dataset、seed、metric 與 runtime 是 Research Agent 提案、bounded code change、run、score、decision 是 Human lead 定義研究問題、允許範圍、停止與 review 必須保留 FL 不等於完整 privacy guarantee。Model update 仍可能洩漏資訊，實際部署還要評估 secure aggregation、differential privacy、access control、transport security 與 governance。\n\nAuto-FL 的研究控制面如何運作？\n\nAgent 從固定 intent、task profile、budget 與 mutation surface 出發；每輪結果寫入 ledger，停滯時才進入文獻回復。圖片來源：NVIDIA。\n\nControl plane 放在 program.md ，搭配 local skill files 定義 Agent 的操作規則。Task profile 則指定 dataset、metric、protocol 與 mutation constraint。\n\n讀取 program.md 、active task profile 與目前 ledger。\n\n提出一個符合 contract 的 candidate。\n\n只修改允許的 code／config surface。"
+}

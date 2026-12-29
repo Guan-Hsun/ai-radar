@@ -1,0 +1,14 @@
+{
+  "id": "6542475879a26aa9",
+  "title": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
+  "title_zh": "Amazon Nova Act 自動化 UX 測試：從文件產生情境、批次執行到分析",
+  "url": "https://www.aiposthub.com/amazon-nova-act-automated-ux-flow-testing",
+  "published_at": "2026-12-28T23:54:00+00:00",
+  "source_name": "AI 郵報 (aiposthub.com)",
+  "category": "ai_industry",
+  "tags": [
+    "開發工具"
+  ],
+  "summary": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。 人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。 AWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing…",
+  "content_zh": "傳統 end-to-end 測試很擅長確認按鈕能不能按、API 是否回傳正確結果，卻不一定能回答「第一次使用的人找不找得到入口」或「同一個任務用搜尋和選單，哪條路比較順」。\n\n人工 UX testing 能觀察這些問題，但成本高、樣本有限；Selenium、Playwright 等自動化工具則需要穩定的 selector 與預先寫好的步驟，介面改版後常要維護腳本。\n\nAWS 在 2026 年 7 月公開 Amazon Nova Act UX Flow Testing 範例，把工作拆成四層：先從產品文件產生不同粒度的使用者流程，再以 Fargate 平行啟動瀏覽器 Agent，保存每一步的畫面與結果，最後用 Bedrock 分析成功率、耗時與 friction point。\n\n這種方法能擴大測試覆蓋，但不能取代真人研究。Agent 成功完成任務，只能證明特定模型在特定環境中找到路徑，不代表一般使用者覺得直覺。\n\n本文寫於 2026 年 8 月 8 日，12 月 26 日公開前重新核對過來源。\n\n收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。\n\nNova Act UX 測試在解決什麼？\n\nAmazon Nova Act 是能理解並操作瀏覽器介面的 multimodal model。它依畫面判斷可互動元素，不完全依賴固定 selector，因此介面文字或 DOM 結構小幅變動時，有機會繼續完成任務。\n\n在 UX 測試中，這項能力適合模擬「帶目標但不知道網站內部實作」的使用者。例如：\n\n從首頁找一台評價良好的不鏽鋼咖啡機並完成結帳。\n\n用選單而非搜尋功能找到同一項商品。\n\n和傳統 functional test 不同，重點不只在終點是否成功，還要比較路徑、步驟數、卡住位置、指令粒度與基礎設施錯誤。\n\n整套 solution 包含 documentation processing、orchestration、execution 與 analysis 四層。\n\nAWS 官方架構：Bedrock Knowledge Base 產生流程，DynamoDB 與 Lambda 負責編排，ECS Fargate 執行 Nova Act，結果再進入 S3、DynamoDB 與 dashboard。圖片來源：AWS。\n\n產品文件、user guide 與既有 flow specification 先放進 S3，並同步至 Amazon Bedrock Knowledge Base。Lambda 取回與任務相關的內容，再用 Claude 4.5 Sonnet 產生測試指令。\n\nFlow 寫進 DynamoDB 後，由 Streams 觸發 Lambda 建立 ECS task。每個 Fargate task 在獨立 browser session 中執行 Nova Act，將 JSON、HTML trace、截圖與 WebM recording 存回 S3。後續 Lambda 彙整結果，React dashboard 則透過 API Gateway 與 Cognito 提供查詢。"
+}
