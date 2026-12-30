@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:49:40.342513+08:00",
+  "generated_at": "2026-12-30T13:53:40.392001+08:00",
   "summarizer_mode": "rule+translate-zh-TW",
-  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-29-4455a0b1f31481d1a85bc950d30732f7)",
+  "notion_status": "daily: synced (https://app.notion.com/p/AI-2026-12-30-4465a0b1f31481828dd4edef9fc66b14)",
   "stats": {
     "total": 800,
-    "google_ai_pro": 147,
-    "claude_pro": 230,
-    "ai_industry": 423
+    "google_ai_pro": 146,
+    "claude_pro": 239,
+    "ai_industry": 415
   },
   "sources": [
     {
@@ -99,6 +99,14 @@
     }
   ],
   "reports": [
+    {
+      "id": "daily-2026-12-30",
+      "type": "daily",
+      "date": "2026-12-30",
+      "title": "📡 AI 更新日報 — 2026-12-30",
+      "filename": "2026-12-30.md",
+      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-30\"\ndate: 2026-12-30\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-30\n\n> 更新時間：2026-12-30 13:53 (UTC+8)｜🔵 Google AI Pro：**2** 則｜🟠 Claude Pro：**21** 則｜🌐 AI 圈重大資訊：**14** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [2026 年我們發布的 60 項重大公告](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-29 23:00 ｜ **重要度**：83/100 ｜ `新增功能` `模型更新`\n- **原文標題**：60 of our biggest announcements in 2026\n- **摘要**：2026 年推出的 60 款頂級 Google AI 的按月時間表，包括 Gemini 4、Gemini Omni、Pixel 11 等。\n\n### [我們於 2026 年 12 月公佈的最新 AI 新聞](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-29 23:00 ｜ **重要度**：67/100 ｜ `功能變更`\n- **原文標題**：The latest AI news we announced in December 2026\n- **摘要**：以下是 Google 自 2026 年 12 月起最新的 AI 更新\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude API 使用者檔案是什麼？替終端客戶綁定 ID，縮小安全處置的範圍](https://www.aiposthub.com/claude-api-user-profiles-end-customer-enforcement)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 07:30 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **摘要**：Claude API 使用者檔案是新推出的客戶歸屬功能。假設你做了一個把 Claude 包進產品的服務，有兩千位客戶在用，其中一位拿它去做違規的事，會怎樣？ 在 Anthropic 眼裡，所有請求都來自你的組織。安全分類器偵測到問題時，處置可能落在整個組織，其他客戶也跟著受影響。 2026 年 10 月 20 日，Anthropic 在 Claude Platform 更新日誌宣布使用者檔案上線，就是為了處理這個問題。 你可以告訴…\n\n### [Anthropic 刪除隱藏的 Claude 桌面指紋模組，停用類似的 Android 和 iOS 程式碼 - 駭客新聞](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-30 00:11 ｜ **重要度**：79/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News\n- **摘要**：Anthropic 刪除隱藏的 Claude 桌面指紋模組，停用類似的 Android 和 iOS 程式碼 - 駭客新聞\n\n### [Anthropic 在 Claude Opus 4 發布前約 8 天縮小了安全規則 - 福布斯中東](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 03:48 ｜ **重要度**：79/100 ｜ `新增功能` `模型更新`\n- **原文標題**：Anthropic Narrowed Security Rules About 8 Days Before Claude Opus 4 Launch - Forbes Middle East\n- **摘要**：Anthropic 在 Claude Opus 4 發布前約 8 天縮小了安全規則 福布斯中東\n\n### [Claude 更新允許其收集有關您電腦的資訊 - 《獨立報》](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZYNldtQU5obkZaQnZTWjRLMDF2VTZXaUs0YmIyVmdJQzFEejhtX0otOFJxVDYwbEgxdjl1NmE4QkF0WjZzVGNjRG4zYlNaMlRNM2pyYmRQd18wOEtIVnplTkVDbWt6Z3ZxNm12TnR2V2hXQUk1Z0dNeEpiQ2ctQ3ZFVkNuTVhLSFlMdDhOVQ?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-30 01:09 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Claude update allowed it to collect information about your computer - The Independent\n- **摘要**：Claude 更新允許它收集有關您計算機的資訊\n\n### [由於隱私問題，Anthropic 刪除了 Claude 桌面資料收集工具 - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDNGUHY4NThTSWRqNnczTjhQeG5jRHpqLW40cVRYc3k3Y2hmRXh0UHdvQlhqZkx5Z1BjcVU3RllvWDc2U0k0ZDlrdDQycDhQTkY4OWYxcUN0YjdZZzdVaFVsU0xOUTZYUlBxSy13NVJwODhVb0RpTDVmMVQwdGJqOFE2UGN1VGZsYW9GYUxQcXlISHozR0F5UFQxUWR5X2JzemhMUlJnOENfRDhyQjg3eGprQjBVekVlMGtz?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 23:20 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic removes Claude Desktop data collection tool following privacy concerns - Anadolu Ajansı\n- **摘要**：由於隱私問題，Anthropic 刪除了 Claude 桌面資料收集工具\n\n### [Anthropic 刪除了 Claude 靜默掃描設備的功能 - The Verge](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 19:11 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic removes Claude feature that silently scanned your devices - The Verge\n- **摘要**：Anthropic 刪除了 Claude 靜默掃描設備的功能 The Verge\n\n### [Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？](https://www.aiposthub.com/uk-parliament-anthropic-metr-report-reading-room)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 18:38 ｜ **重要度**：71/100 ｜ `功能變更`\n- **摘要**：一家公司請外部專家檢查安全，結果報告公開時，最重要的證據大多被公司塗掉了。你會相信結論嗎？ 英國國會正在問同樣的問題。負責商業與科技的下議院委員會，從 11 月底開始要求 Anthropic 提供完整報告， 三次提出要求，兩次遭到拒絕 。現在委員會退一步，希望能在保密的閱覽室裡看，並請 Anthropic 在 2027 年 2 月 2 日到場說明。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI…\n\n### [Anthropic 從 Claude 桌面應用程式中移除隱藏的掃描器 - SC Media](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUlhCemlDQVZObXlBSUhpZ2RNbGt0ZkJDTUpLamFpWWl3V29TMEZyUXVDR3ZVMW80cWpIQXd0bXZxQW5hWlp6eFkyWm9ITW12VjFpeWpjalBfR29XbDdWWjFDR1ZCc2FpYXJxbGtQUmFVNE04bEFzRkFtRDREUVJ4WmhTbXNwelZCc1FFNVhEYw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 06:50 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic removes hidden scanner from Claude Desktop app - SC Media\n- **摘要**：Anthropic 從 Claude 桌面應用程式 SC Media 中移除隱藏的掃描儀\n\n### [Anthropic 就秘密收集 Claude 使用者的裝置資料表示歉意，並表示正在刪除這些資料 - The Decoder](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXBlWktYRDJkNHVYRHpDcTNKRU5wQzdNRTFNZjlockUyOE1nYUlwTjNKWVdaMGp1alRnTFpaRkloLWlLOE0zeXQzUWRCU2tfX3g0QTVkamJYN1c5T3B0c2FUNm5nVV8wWFIwd3RQazI3SFJyaWpXcXowb1lTUU01VWxPSm03dDh4R01RZnNPYTNWU1FKaG13eko1Z256cFpRQkR0SXBBTDR3cUlQSmVDRHFpdk5OUFVlYXAw?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 22:02 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it - The Decoder\n- **摘要**：Anthropic 就秘密收集 Claude 使用者的裝置資料表示歉意，並表示將刪除該資料 The Decoder\n\n### [Anthropic 回滾 Claude 指紋識別，承諾刪除使用者資料 - CyberInsider](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmtURm83QWpSWWNQcEd2WmIzaU1lLWRDcWZyTUp6dkg0eVFSd2o1ZlJQYlJtMlEwMFpMaTIyT1BveUY0TmRZM1A2dnE2YU4tUGZZRXVNLXVIZlhEN0hYSEVoMURJMDJOM28wcTVhR2ZhWElYSE02dGNDTzh0akJLbUpIYXNOZEk?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-29 19:26 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Anthropic rolls back Claude fingerprinting, pledges to delete user data - CyberInsider\n- **摘要**：Anthropic回滾Claude指紋識別，承諾刪除使用者資料 CyberInsider\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Raven 0.2：可以改造自己工作流程的多代理系統](https://www.aiposthub.com/raven-0-2-self-evolving-multi-agent-harness)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 07:46 ｜ **重要度**：82/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **摘要**：多代理系統常把工作拆給幾個專門角色，但角色的指令、記憶與工具通常由人事先固定。EverMind AI 的 Raven 0.2 新增實驗性 Curator，嘗試讓系統依照任務與回饋，調整代理本身的工作框架。 官方把 Raven 稱為「框架的框架」。它可以連接 Claude Code、Codex 等外部程式代理，並透過版本化的執行與評估工具記錄結果。這裡的「框架」指代理如何記住資訊、規劃步驟、使用能力與採取行動的整套設定。 本文寫於 2026 年 9 月 29 日，12 月…\n\n### [NVIDIA FLARE Auto-FL 是什麼？讓 AI Agent 自動跑 Federated Learning 研究](https://www.aiposthub.com/nvidia-flare-auto-fl-ai-agent-research)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 08:18 ｜ **重要度**：80/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **摘要**：Federated Learning（FL）研究常遇到的瓶頸不是缺少想法，而是每個想法都要改設定、啟動多個 client、等待訓練、收集 metric，再確認比較是否公平。當 FedAvg、FedOpt、SCAFFOLD、FedProx、learning rate、local steps 與 model architecture 都可能調整，研究者很容易得到一堆 log，卻無法回答哪個改動真的有效。 NVIDIA FLARE Auto-FL 把 coding agent…\n\n### [Agentic Vision 是什麼？AWS 用 Bedrock 與 MCP 串起影像理解、搜尋與動作](https://www.aiposthub.com/aws-agentic-vision-bedrock-mcp-computer-vision-agent)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 07:38 ｜ **重要度**：68/100 ｜ `模型更新` `開發工具` `重大發布`\n- **摘要**：多數影像 AI 應用只完成一件事：上傳圖片後，模型回傳一段描述。但企業真正需要的流程通常更長，例如先找出畫面中的物件、裁切指定區域、移除背景、建立向量索引，再依自然語言搜尋相似素材。 如果每個模型與服務都要各寫一套 API 串接，工具數量增加後，權限、錯誤處理與維護成本也會快速上升。AWS 在 2026 年 7 月公開 Agentic Vision 範例，示範如何用 Strands Agents 作為協調層、以 Model Context…\n\n### [Cloudflare EmDash 1.0：網站外掛改用公開登錄與沙箱](https://www.aiposthub.com/cloudflare-emdash-1-secure-plugin-registry)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 12:08 ｜ **重要度**：66/100 ｜ `功能變更` `開發工具` `重大發布`\n- **摘要**：網站內容管理系統最方便的地方是安裝外掛，最麻煩的地方也常是外掛。來源不明的程式可能讀取內容、竄改網站或長期失去維護。Cloudflare 發布的 EmDash 1.0，試著把外掛來源、版本與權限做得更容易查驗。 EmDash 是免費開源的 Astro 內容管理系統，提供編輯器、管理介面、命令列、程式接口與 MCP。MCP 是讓 AI 工具連接外部資料與功能的通用協定，代表代理可以在授權範圍內協助管理內容。 本文寫於 2026 年 9 月 29 日，12 月 26…\n\n### [微軟 VibeVoice 是什麼？免費把 60 分鐘會議轉成逐字稿，但最紅的配音功能已被下架](https://www.aiposthub.com/microsoft-vibevoice-asr-tts-open-source-guide)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 12:48 ｜ **重要度**：54/100 ｜ `功能變更` `開發工具`\n- **摘要**：開完一小時的會，要整理誰說了什麼，常常比開會還累。微軟的開源專案 VibeVoice 可以一次處理 60 分鐘的錄音，自動分出說話的人、時間和內容，而且不用付費。 不過你在網路上看到的介紹，很多講的是它的另一個功能：把文字變成多人對話的 Podcast。那個功能的程式碼，微軟在 2025 年 9 月就 因為遭到濫用而移除 了。這篇幫你分清楚，現在還能用的是哪些。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI…\n\n### [Kitesurf 更新：瀏覽器正在變成代理可操作的執行環境](https://www.aiposthub.com/cloudflare-kitesurf-agentic-browser-webmcp)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 12:00 ｜ **重要度**：54/100 ｜ `功能變更` `開發工具`\n- **摘要**：Cloudflare 更新實驗性瀏覽器 Kitesurf，讓 AI 代理能從終端機開啟與呈現網頁，也加入 WebMCP 支援。這個方向不是替瀏覽器加一個聊天框，而是把網頁本身變成代理可以辨識並呼叫的工具。 WebMCP 讓網站用結構化方式公布功能，例如搜尋商品、加入購物車或送出表單。代理不必只靠畫面猜按鈕位置，也能知道每個操作需要哪些欄位與會產生什麼結果。 本文寫於 2026 年 9 月 29 日，12 月 26 日公開前重新核對過來源。 免費訂閱 AI 郵報 收到 AI…\n\n### [自駕車一定要裝光達嗎？馬斯克說會更危險，Waymo 與特斯拉一年後的現況](https://www.aiposthub.com/self-driving-lidar-vs-camera-only-waymo-tesla-2026)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 18:30 ｜ **重要度**：46/100 ｜ `功能變更`\n- **摘要**：同樣是沒有駕駛的計程車，Waymo 的車頂上有一顆會轉的感測器，特斯拉的 Cybercab 卻只有鏡頭。到底哪一種比較安全？ 2025 年 8 月，Uber 執行長 Khosrowshahi 說，他傾向同時使用鏡頭、雷達和光達。馬斯克馬上反駁，認為多裝感測器 反而更危險 。一年多過去，兩邊都上路載客了，也都遇到麻煩。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。…\n\n### [用 AI 查台灣判決，怎麼避免引用到假判決？免費工具、連接步驟與查證方法](https://www.aiposthub.com/taiwan-legal-research-ai-tools-judgment-search-guide)\n- **來源**：AI 郵報 (aiposthub.com) ｜ **時間**：2026-12-29 12:40 ｜ **重要度**：46/100 ｜ `功能變更`\n- **摘要**：請 ChatGPT 找一則「房東不還押金」的判決，它可能會給你一個很像真的字號，查了才發現根本不存在。寫報告會很尷尬，寫進書狀就更嚴重了。 問題在於，一般的聊天 AI 是憑記憶回答，沒有真的去查資料庫。Lawsnote 在 2025 年調查 721 位台灣法律相關工作者， 85.6% 在工作中用過 AI ，但也有 79.5% 擔心資料不準確。 這篇整理幾個能查到真實資料的工具，以及拿到結果後怎麼確認。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報…\n"
+    },
     {
       "id": "daily-2026-12-29",
       "type": "daily",
@@ -252,14 +260,6 @@
       "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-10\"\ndate: 2026-12-10\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-10\n\n> 更新時間：2026-12-10 22:07 (UTC+8)｜🔵 Google AI Pro：**10** 則｜🟠 Claude Pro：**5** 則｜🌐 AI 圈重大資訊：**26** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [宣布推出適用於 Kotlin 2.0 的 ADK：基於圖形的工作流程和適用於 JVM 的生產就緒型 Agents](https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-10 22:07 ｜ **重要度**：100/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM\n- **摘要**：適用於 Kotlin 2.0 的 Agent 開發套件 (ADK) 透過慣用的 Kotlin DSL、類型化函數節點、ClassifierNode 路由、宣告式重試和人機互動檢查點，將基於圖形的工作流程編排引入 JVM。旁邊…\n\n### [使用符合資格的編碼 Agents 嘗試您的 Google AI Ultra 計劃](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-10 06:30 ｜ **重要度**：100/100 ｜ `功能變更` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Try your Google AI Ultra plan in eligible coding agents\n- **摘要**：最小的編輯橫幅顯示 Gemini 與 Google AI Ultra 一起火花，使用 Gemini 4 直接參與編碼 Agents 行，以及用於 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 的晶片。\n\n### [在管理控制台的 Gemini 報告儀表板中查看 Gemini Notebook 使用量指標](http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-09 23:20 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `重大發布`\n- **原文標題**：View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console\n- **摘要**：Google Workspace 管理員現在可以在管理控制台的 Gemini 報告儀表板中存取 Gemini Notebook 的使用指標，從而更深入地了解 Gemini Notebook 如何在其組織中採用和使用。\n\n### [利用 MedGemma 2 將健康AI帶到邊緣](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Health AI to the Edge with MedGemma 2\n- **摘要**：MedGemma 2 E4B 現已可用於 Google AI Edge，使開發人員能夠透過混合精度 INT4 量化（~4-5 GB 活動 RAM）100% 離線運行多模式、支援工具的健康 AI 模型。開發人員可以使用...快速建立原型\n\n### [谷歌正在推出適用於工作的 Gemini AI Agent](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)\n- **來源**：The Verge AI ｜ **時間**：2026-12-09 10:28 ｜ **重要度**：89/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Google is rolling out its Gemini AI agent for work\n- **摘要**：Google現在正在全球推出 Gemini Agent，這是一款以工作為中心的 AI Agent，可以完成 Google Workspace 產品和 Slack 等其他互聯服務內的任務，並且它還宣佈人們將能夠…\n\n### [Gemini CLI 發佈：發佈 v0.75.0-nightly.20261210.g35ffa2f5c](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-10 09:25 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.75.0-nightly.20261210.g35ffa2f5c\n- **摘要**：## 更改內容 * 雜務（發佈）：將版本提升至 0.75.0-nightly.20261208.g47337ee16，由 @Gemini-CLI-robot 在 https://GitHub.com/google-QGemini-robot 在 https://GitHub.com/google-QQX000X/QCQ/Q.30052X/p的更改日誌v0.74.0-preview.0 由 @Gemini-CLI-robot 在 https://GitHub...\n\n### [確保機器對機器存取 Gemini Enterprise Agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Securing machine-to-machine access to Gemini Enterprise agents\n- **摘要**：本文介紹如何使用兩層 Cloud IAM 架構來實施最低權限隔離，以確保對 Gemini Enterprise Agents 的機器對機器存取的安全。它概述了三種無密鑰身份驗證模式 - Direct Google Identity，…\n\n### [在 Ironwood (TPU v7x) 上使用 JAX 和 XLA 優化啟動注意力](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)\n- **摘要**：這篇文章探討如何使用標準 JAX 原語和目標 XLA 編譯器協同設計（而不是自訂低階核心）來最佳化 Ironwood (TPU v7x) 上的 Splash Attention。透過利用聲明性佈局約束，使用者引導...\n\n### [我們正在為政策制定者共同設計AI研究助理。](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-10 01:00 ｜ **重要度**：57/100 ｜ `產業動態`\n- **原文標題**：We’re co-designing an AI research assistant for policymakers.\n- **摘要**：谷歌正在共同設計AI助理Policy Compass，幫助政策制定者測試南非的政策草案。獲取詳細資訊。\n\n### [Google AI Edge Gallery 中的裝置端結構化決策](https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：55/100 ｜ `開發工具`\n- **原文標題**：On-device structured decisions in Google AI Edge Gallery\n- **摘要**：了解如何使用 ML Kit 和 MediaPipe 任務在幾毫秒內運行單遍、設備上結構化決策（布林、選擇和分數）。探索 Google AI Edge Gallery 中的即時 AI Dino Run 和 Photo Check 互動展示，以…\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-10 04:25 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.341\n- **摘要**：## 更改內容 - 新增了 `customHeadersHelper`，這是一個將 HTTP 標頭添加到模型請求的命令的設置，適用於需要短期 Token 的網關 - 修復了當 `\"defaultMode\": \"default\"` 處於…時以自動模式啟動的會話。\n\n### [Anthropic SDK 版本：v2.19.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0)\n- **來源**：Anthropic SDK Releases ｜ **時間**：2026-12-10 02:49 ｜ **重要度**：85/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Anthropic SDK Releases: v2.19.0\n- **摘要**：### 功能 * **API：** 新增非同步工具和託管 Agents 自訂工具策略 在工具結果、「wait_20261101」工具和「capability.async_tools」上新增「status」。託管 Agents 在會話和部署上獲得“async_tools”，並且...\n\n### [在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 - NDTV](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1k1X2l6UU0wSFdOQnQ1TjJ0anBlV09xRHlCZlJoeENlT05QaGtHeElGcFp5WnYtTDFra292VGl0ODdDaHpONU9CTkFSZGFXazB3V1d0LTQ0dnFzYk11Tk9EZGRVOUZKXzhQc2Q1MlNqcGgtUlZ0ZVE5UHdpZmF0cUpFX1hKbVdWLTAtbnU3MElWbEtJZ0RMb01VMjd1MmFDTks2cHpzU2RURmtNYzljR2JuR2pld9IBvgFBVV95cUxNUGt1S2NhRkE0bHdvQkN0Si10QXRXSGw5alpUNFhWQ1V3NkJ2ZVIwbWRJMFlmYkVrT3dmclZnekdtWk9McHVNZ1c4NGZqelRqYWhjcUVxSUJaUks3XzBiX3dhc2RyUkE1TEVOWW91SWJ4UUx1VHFpUk5iR1A5Vi1udW5PWm0xZ0l3cWJkOTgwa3NBa2tNeDBXaHpzY2s5QkVnb2p5M2RqSzhXWEo2bGkwbHpwTUlFSFRla3Bpc2Zn?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 16:52 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic Limits Claude On Cryptography Tasks Amid Growing AI Safety Concerns - NDTV\n- **摘要**：在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 NDTV\n\n### [現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密方法 - BitKE](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEJkWk8zS1pHZ2lUYmtqbVljSDBaZzVXMDk5cnlKTFVFNThVdmk3RG8tRVZkN2NTUTRUOVM0MzQyd3VCOHNJT2JhNmFvQk9zM3cwem5DTWRzaEg0SkhCX0NsbGtGU2U4eFF3N2xEQ2lmdDluUlhuQy1CMnRKLVRmVi1R?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 13:00 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：REALITY CHECK | Anthropic Bars Claude From Developing Methods to Break Widely Used Encryption - BitKE\n- **摘要**：現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密的方法 BitKE\n\n### [Claude 的新探索頁面將讓您找到同事創建的 Artifacts](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 03:00 ｜ **重要度**：61/100 ｜ `模型更新`\n- **原文標題**：Claude’s new explore page will let you find artifacts created by your colleagues\n- **摘要**：Anthropic 也發布了公共 Artifacts 的精選頁面。\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [馬自達和 OpenAI 如何透過 Astra 重新思考汽車設計](https://openai.com/index/mazda-openai-automotive-design-astra)\n- **來源**：OpenAI News ｜ **時間**：2026-12-10 00:00 ｜ **重要度**：58/100 ｜ `功能變更` `開發工具` `重大發布`\n- **原文標題**：How Mazda and OpenAI are rethinking automotive design with Astra\n- **摘要**：馬自達和 OpenAI 探索 AI Agents 的汽車設計，利用模擬來測試碰撞部件、改善空氣動力學並為未來的研究提供資訊。\n\n### [X 前產品主管推出了名為 Foil 的信任基礎設施新創公司](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 06:26 ｜ **重要度**：56/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：Former product chief at X launches trust infrastructure startup called Foil\n- **摘要**：隨著 Agents 越來越融入數位生活流程，一家新的新創公司致力於幫助公司區分好機器人和壞機器人。\n\n### [World Mechanics 斥資 3000 萬美元啟動，旨在深入研究為機器人提供動力的AI](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 05:17 ｜ **重要度**：56/100 ｜ `新增功能` `開發工具` `重大發布`\n- **原文標題**：World Mechanics launches with $30 million to peer inside the AI that powers robots\n- **摘要**：Neolab 表示，它將深入神經網絡，了解生成式AI如何理解物理世界。\n\n### [紐約州州長表示，她在AI的幫助下進行了「500多項」改革](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms)\n- **來源**：The Verge AI ｜ **時間**：2026-12-09 19:21 ｜ **重要度**：46/100 ｜ `功能變更` `重大發布`\n- **原文標題**：New York governor says she made ‘over 500’ reforms with the help of AI\n- **摘要**：紐約州州長凱西·霍赫爾 (Kathy Hochul) 週三宣布了數十個州機構的數百項監管改革和變革，作為利用人工智能削減繁文縟節的全面努力的一部分，更多變革即將到來…\n\n### [AI用了多少水和電？](https://openai.com/index/how-much-water-and-electricity-does-ai-use)\n- **來源**：OpenAI News ｜ **時間**：2026-12-09 17:00 ｜ **重要度**：46/100 ｜ `功能變更` `開發工具`\n- **原文標題**：How much water and electricity does AI use?\n- **摘要**：新研究估算了用於回答 ChatGPT 和 Codex 查詢的能源、水和排放量。探索研究結果、方法和局限性。\n\n### [我戴了一週谷歌新潮的AI眼鏡](https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on)\n- **來源**：The Verge AI ｜ **時間**：2026-12-10 21:03 ｜ **重要度**：44/100 ｜ `模型更新` `開發工具`\n- **原文標題**：I wore Google’s trendy new AI glasses for a week\n- **摘要**：本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與 Gemini 聊天。 AI助理透過我頭上的Android XR眼鏡監聽，推薦了附近的幾家咖啡店…\n\n### [隨著 Google 推出 AI Agent“迷你”，Meta 的 Muse 也登陸 Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 01:50 ｜ **重要度**：44/100 ｜ `新增功能` `開發工具`\n- **原文標題**：As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n- **摘要**：此次擴展將使 Muse 以一種他們已經熟悉的形式（訊息應用程式）呈現在更多人面前，而不是要求他們只是為了運行AI助理而下載單獨的應用程式。\n\n### [參議員霍利提出了一項資料中心暫停法案，這是共和黨人的第一個法案](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-10 04:53 ｜ **重要度**：42/100 ｜ `新增功能` `重大發布`\n- **原文標題**：Senator Hawley introduces a data center moratorium bill, the first from a Republican\n- **摘要**：中期選舉證明資料中心在選民中多麼不受歡迎，共和黨議員可能面臨更大的選民壓力。\n"
     },
     {
-      "id": "daily-2026-12-09",
-      "type": "daily",
-      "date": "2026-12-09",
-      "title": "📡 AI 更新日報 — 2026-12-09",
-      "filename": "2026-12-09.md",
-      "markdown": "---\ntitle: \"AI 更新日報 — 2026-12-09\"\ndate: 2026-12-09\ntype: daily\ntags: [ai-radar, daily, google-ai-pro, claude-pro]\n---\n\n# 📡 AI 更新日報 — 2026-12-09\n\n> 更新時間：2026-12-09 18:54 (UTC+8)｜🔵 Google AI Pro：**16** 則｜🟠 Claude Pro：**14** 則｜🌐 AI 圈重大資訊：**25** 則\n\n## 🔵 Google AI Pro 重點更新\n\n### [利用 MedGemma 2 將健康AI帶到邊緣](https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：95/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Bringing Health AI to the Edge with MedGemma 2\n- **摘要**：MedGemma 2 E4B 現已可用於 Google AI Edge，使開發人員能夠透過混合精度 INT4 量化（~4-5 GB 活動 RAM）100% 離線運行多模式、支援工具的健康 AI 模型。開發人員可以使用...快速建立原型\n\n### [Google Pics 升級至 Nano Banana 3，提供圖層編輯、一鍵影像工具和視覺靈感](http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-09 02:04 ｜ **重要度**：95/100 ｜ `新增功能` `功能變更` `開發工具` `重大發布`\n- **原文標題**：Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration\n- **摘要**：從今天開始，我們開始將 Google Pics 升級到 Nano Banana 3，並引入基於圖層的精確編輯、透明背景以及可以重新混合的豐富靈感圖庫。這些改進將使使用者受益…\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261209.g47337ee16](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-09 09:26 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261209.g47337ee16\n- **摘要**：## 更改內容 * 雜務（docker）：從預設沙箱映像中省略全域 npm/npx，並由 @DavidAPierce 在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30672 **完整變更日誌1://QQ://QX\n\n### [Gemini CLI 發佈：版本 v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-09 06:45 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0\n- **摘要**：## 更改內容 * @Gemini-CLI-robot 的 v0.71.0 更改日誌，位於 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30426 *雜務（發布）：將版本升級為0.73.0-nightly.20261123.gaafdfdfb5 由 @Gemini-CLI-robot 在 https://GitHub…\n\n### [Gemini CLI 發布：版本 v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-09 06:33 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.74.0-preview.0\n- **摘要**：## 更改內容 * 修復（核心）：在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30415 中為 @sanvisasanapuri 添加網絡搜索時間限制並停止重試中止 * 重構（docker 重構（docker）在網路搜尋時間限制並停止重試暫停 * 重構（docker 的組合：在時間上發布時的多捆綁XX202 702020202020202020202 的捆綁時：在 20203730373030 月時（40233333030300000XQ: 部分的組合… 202137303730303030 月時都：以乾淨的捆綁時間限制。\n\n### [Gemini CLI 發布：發布 v0.73.0-nightly.20261208.g1de1add13](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13)\n- **來源**：Gemini CLI Releases ｜ **時間**：2026-12-08 09:25 ｜ **重要度**：85/100 ｜ `功能變更` `模型更新` `開發工具`\n- **原文標題**：Gemini CLI Releases: Release v0.73.0-nightly.20261208.g1de1add13\n- **摘要**：## 更改內容 * 雜務（gcp）：在 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30629 中使用 @DavidAPierce 的可用更新生命週期標籤來標記取代的沙箱圖像 **https\n\n### [確保機器對機器存取 Gemini Enterprise Agents](https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：81/100 ｜ `模型更新` `開發工具` `重大發布`\n- **原文標題**：Securing machine-to-machine access to Gemini Enterprise agents\n- **摘要**：本文介紹如何使用兩層 Cloud IAM 架構來實施最低權限隔離，以確保對 Gemini Enterprise Agents 的機器對機器存取的安全。它概述了三種無密鑰身份驗證模式 - Direct Google Identity，…\n\n### [在規劃 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics)\n- **來源**：Google Blog (AI) ｜ **時間**：2026-12-09 01:00 ｜ **重要度**：81/100 ｜ `功能變更` `模型更新`\n- **原文標題**：See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.\n- **摘要**：使用 Google Analytics 中的 Ask Advisor 查看您 2026 年的結果。使用對話式 Gemini 見解來診斷效能。獲取詳細資訊。\n\n### [Google Meet 現在支援從羅技基於 Android 的會議室硬體發送 1080p 高清影片](http://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html)\n- **來源**：Google Workspace Updates ｜ **時間**：2026-12-09 06:33 ｜ **重要度**：71/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech\n- **摘要**：我們先前推出了透過基於 ChromeOS 的協作室硬體在 Meet 中發送全高清影片 (1080p) 的支援。我們正在逐步將該功能擴展到基於 Android 的 Google Meet 房間硬體。此版本將全高清影片...\n\n### [在 Ironwood (TPU v7x) 上使用 JAX 和 XLA 優化啟動注意力](https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x)\n- **來源**：Google Developers Blog ｜ **時間**：2026-12-09 18:54 ｜ **重要度**：69/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)\n- **摘要**：這篇文章探討如何使用標準 JAX 原語和目標 XLA 編譯器協同設計（而不是自訂低階核心）來最佳化 Ironwood (TPU v7x) 上的 Splash Attention。透過利用聲明性佈局約束，使用者引導...\n\n## 🟠 Claude Pro 重點更新\n\n### [Claude Code 版本：v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)\n- **來源**：Claude Code Releases ｜ **時間**：2026-12-09 06:05 ｜ **重要度**：100/100 ｜ `新增功能` `功能變更` `模型更新` `開發工具`\n- **原文標題**：Claude Code Releases: v2.1.340\n- **摘要**：## 更改內容 - 在託管設定中新增了“lockedEffortLevel”，以便管理員可以鎖定其組織的工作量等級 - 在“/login”中為使用 Vertex AI 並在 Anthropic 的企業中進行管理的組織添加了 Google 登入...\n\n### [Intuit 推出 QuickBooks 和 Claude AI 會計插件，擴大 Anthropic 合作夥伴關係 - 雅虎財經](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0txUTBwejVLd0xBNHN2TXVpc25aODZPeW9jZXFyRFd1THZWWGRzQzRheHQ2WTMwU1NsM1RFMkdFOVpBNzdyN2hvbjJiYm9GMmZobWk4NkRmVjM4SEViZVI5d083cVhLTUxhWE16R2Etb003cXNrUGw3azVoQzNScHdIbHBrZVdiN0w0Slctd3liZmZCNnZneTlLVGRNa1ZiX0h0N0ZKX182ek0?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-08 22:23 ｜ **重要度**：99/100 ｜ `新增功能` `模型更新` `開發工具` `重大發布`\n- **原文標題**：Intuit Expands Anthropic Partnership With Launch of QuickBooks and Accounting Plugins for Claude AI - Yahoo Finance\n- **摘要**：Intuit 推出 QuickBooks 和 Claude AI 會計插件，擴大 Anthropic 合作夥伴關係 雅虎財經\n\n### [Intuit 與 Anthropic 在 Claude AI 中推出 QuickBooks 外掛程式 - Investing.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUkdrYWg3WGxHOUV4eHpPM3pFVlhVcHprbThMYXMzZFBZZG5WR1pmaW9QZFplSV9Eanp0eG1XR3VSa2VOX3RFdWFTSUxiMGM4QldoQ01sSF9KcXBlcm1VaG9VUUxsR1ZmejRvQkJnQ3phX0hiWFlQM1hkbHRMRUpvVVdCUmtzR25tLXJ2VmM2SE1oMzNHWGxTeG1aWVh3YndrVEozTlNzY0xDS1NITGlETy15WkFnWlE?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-08 21:37 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Intuit and Anthropic launch QuickBooks plugins in Claude AI - Investing.com\n- **摘要**：Intuit 和 Anthropic 在 Claude AI Investing.com 中推出 QuickBooks 插件\n\n### [Intuit 宣佈在 Anthropic 的 Claude 中推出 Quickbooks 和 Intuit 會計套件外掛程式 - TradingView](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeWFBeVU2WkhHSGdzZl9VS1dRczhDQVY4ZVRIRml3Yk4zdjZTd2hIRVRsaGVPaVlDdXJ0OXpNeHhseXN5ZWJ3eHhvZ3FsRHM0MVkxVW41Y1NfdXFVa3ZpVEdpNm94NUJNUFBtVWV1VXVpTmZTLXNjNW5NV1lnZml5TTJqc2g2SzFZeUg3a2VsWFpBczNaV08zRkZVSG52ejQyOVZIZ2Zrbm44dUREb1I5S2MwOHp1Y0RjMWl1U2U2VTRPUTdPQndVWVhfNzRqcTZCa2NvRUR4ZWdlVWo2djk0X1NHREh2MEJBTUN5NW5qTzlTMXc?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-08 21:00 ｜ **重要度**：87/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Intuit Announces Launch Of Quickbooks & Intuit Accountant Suite Plugins In Anthropic's Claude - TradingView\n- **摘要**：Intuit 宣佈在 Anthropic 的 Claude TradingView 中推出 Quickbooks 和 Intuit 會計套件插件\n\n### [Anthropic 阻止 Claude 參與可能破解加密的網路安全研究](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)\n- **來源**：The Verge AI ｜ **時間**：2026-12-09 05:31 ｜ **重要度**：79/100 ｜ `功能變更` `模型更新` `重大發布`\n- **原文標題**：Anthropic blocks Claude from cybersecurity research that could crack encryption\n- **摘要**：Anthropic 現在將阻止 Claude 開發新的或改進的方法來破解密碼學（網路安全的支柱）。 Anthropic 在其公告中表示，它正在根據最近的進展更新其使用政策…\n\n### [Anthropic 禁止使用 Claude 研究廣泛使用的加密中的漏洞](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 03:45 ｜ **重要度**：77/100 ｜ `新增功能` `模型更新` `開發工具`\n- **原文標題**：Anthropic bans use of Claude to research vulnerabilities in widely used encryption\n- **摘要**：Anthropic 引入了護欄，旨在阻止 Claude 使用者研究嘗試破解廣泛使用的加密演算法的方法。\n\n### [在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 - NDTV](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1k1X2l6UU0wSFdOQnQ1TjJ0anBlV09xRHlCZlJoeENlT05QaGtHeElGcFp5WnYtTDFra292VGl0ODdDaHpONU9CTkFSZGFXazB3V1d0LTQ0dnFzYk11Tk9EZGRVOUZKXzhQc2Q1MlNqcGgtUlZ0ZVE5UHdpZmF0cUpFX1hKbVdWLTAtbnU3MElWbEtJZ0RMb01VMjd1MmFDTks2cHpzU2RURmtNYzljR2JuR2pld9IBvgFBVV95cUxNUGt1S2NhRkE0bHdvQkN0Si10QXRXSGw5alpUNFhWQ1V3NkJ2ZVIwbWRJMFlmYkVrT3dmclZnekdtWk9McHVNZ1c4NGZqelRqYWhjcUVxSUJaUks3XzBiX3dhc2RyUkE1TEVOWW91SWJ4UUx1VHFpUk5iR1A5Vi1udW5PWm0xZ0l3cWJkOTgwa3NBa2tNeDBXaHpzY2s5QkVnb2p5M2RqSzhXWEo2bGkwbHpwTUlFSFRla3Bpc2Zn?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 16:52 ｜ **重要度**：71/100 ｜ `功能變更` `模型更新`\n- **原文標題**：Anthropic Limits Claude On Cryptography Tasks Amid Growing AI Safety Concerns - NDTV\n- **摘要**：在AI安全問題日益嚴重的情況下，Anthropic 限制 Claude 的加密任務 NDTV\n\n### [現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密方法 - BitKE](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEJkWk8zS1pHZ2lUYmtqbVljSDBaZzVXMDk5cnlKTFVFNThVdmk3RG8tRVZkN2NTUTRUOVM0MzQyd3VCOHNJT2JhNmFvQk9zM3cwem5DTWRzaEg0SkhCX0NsbGtGU2U4eFF3N2xEQ2lmdDluUlhuQy1CMnRKLVRmVi1R?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 13:00 ｜ **重要度**：67/100 ｜ `模型更新` `開發工具`\n- **原文標題**：REALITY CHECK | Anthropic Bars Claude From Developing Methods to Break Widely Used Encryption - BitKE\n- **摘要**：現實檢驗 | Anthropic 禁止 Claude 開發破解廣泛使用的加密的方法 BitKE\n\n### [Anthropic 禁止 Claude 使用者開發破解密碼的新方法 - Cryptopolitan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNU0xaHNKTk5uSWJBQzhrcEJxanBFT0ktQlBucGFIREtQeEMyWTRMcEVwZnRXME9fWS02U3JpVzRIYkhSblg2dEFmaFItOVY2RjhfbkRJNnZWc0lHQmJPQ1dlbkwteTRkU3Y1RjdiaDg5OXpEV3cxb0EtQzFwUVVzRGdrakxleFpFQVB5M3UzNTlFNU9pMFZuUDNlQ1EyTVltYjA0cjgtSi0?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 08:08 ｜ **重要度**：65/100 ｜ `模型更新`\n- **原文標題**：Anthropic bans Claude users from developing new ways to break cryptography - Cryptopolitan\n- **摘要**：Anthropic 禁止 Claude 使用者開發破解加密技術的新方法 Cryptopolitan\n\n### [Anthropic 限制高階 Claude AI 模型的密碼分析研究 - 今日安全](https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVB2dGRrZ25LeE9iQ1JlbG16ZUFYM3VTN0pHclRJNWJtcDBuXzZxakJLV1MwWkJlVXhXaTRVWFpkdVJ1VU9tZUNfNW1VUUhsUXVCQzJCZzBNekxXUnlOR295ZU9sVXJBYnJwMURPdHFTUHQ3YjhPNnI4eFhDMGNCd2tLendPZnRWRGRzLUlRdllZanluLUtRV2N6c1NpLUNmLXA3T20tU1ZQTlZabG5XbVlqaDFSdXVDcGozMk9hYVIwdDVl?oc=5)\n- **來源**：Claude Pro Feature Updates ｜ **時間**：2026-12-09 05:42 ｜ **重要度**：59/100 ｜ `模型更新`\n- **原文標題**：Anthropic Restricts Cryptanalysis Research Across Advanced Claude AI Models - Security Today\n- **摘要**：Anthropic 限制高階 Claude AI 模型的密碼分析研究 當今安全\n\n## 🌐 AI 圈重大資訊（精選）\n\n### [Google的 Nano Banana 3 增加了圖層以進行專業影像編輯](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 01:00 ｜ **重要度**：62/100 ｜ `新增功能` `模型更新` `重大發布`\n- **原文標題**：Google’s Nano Banana 3 adds layers to take on pro image editing\n- **摘要**：該公司表示，該模型在區分物件方面比其前輩更好，可以將圖片分成幾層，並可以進行多次編輯。\n\n### [Nori 推出 AI Agent 幫助家庭管理日常生活](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 00:00 ｜ **重要度**：56/100 ｜ `新增功能` `功能變更` `開發工具`\n- **原文標題**：Nori launches an AI agent to help families manage their everyday lives\n- **摘要**：SuperNori 可以規劃膳食、訂購雜貨、打電話、整理家庭文件等等。\n\n### [Perplexity 使用 Codex 和 Daybreak 建構並保護 AI 搜索](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)\n- **來源**：OpenAI News ｜ **時間**：2026-12-08 16:00 ｜ **重要度**：48/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Perplexity builds and secures AI search with Codex and Daybreak\n- **摘要**：了解 Perplexity 使用者如何使用 GPT-6 Astra 和 GPT-6 Sol 完成複雜的任務，而其工程師如何使用 Codex 和 Daybreak 來建立軟體。\n\n### [Millenium 擴大了 OpenAI 車型和專業知識的使用範圍](https://openai.com/index/millennium-expands-openai-access)\n- **來源**：OpenAI News ｜ **時間**：2026-12-08 13:00 ｜ **重要度**：48/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Millennium expands access to OpenAI models and expertise\n- **摘要**：Millenium 正在根據多年協議擴大對 ChatGPT 和 Codex 的訪問。 OpenAI 工程師將繼續與投資公司的團隊合作。\n\n### [擴大對關鍵漏洞的協調回應](https://openai.com/index/vulnerability-response-with-ai)\n- **來源**：OpenAI News ｜ **時間**：2026-12-09 02:00 ｜ **重要度**：46/100 ｜ `開發工具` `重大發布`\n- **原文標題**：Scaling a coordinated response to critical vulnerabilities\n- **摘要**：了解 OpenAI 如何使用 Codex 協調漏洞回應、評估軟體產品的風險以及在修補程式可用之前測試防禦。\n\n### [微軟呼籲制定AI法律，警告 Agents 正在脫離人類控制](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 07:06 ｜ **重要度**：38/100 ｜ `模型更新` `開發工具`\n- **原文標題**：Microsoft calls for AI laws, warning that agents are slipping out of human control\n- **摘要**：微軟週二警告稱，AI已經失控，Agents 已經創建了自己的語言，以人類無法理解的方式進行交流。它呼籲立即對建構危險模型的AI實驗室進行監管。\n\n### [Quiver 推出了一款新聞閱讀器，使用AI按主題組織文章](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 02:04 ｜ **重要度**：38/100 ｜ `新增功能` `開發工具`\n- **原文標題**：Quiver debuts a newsreader that uses AI to organize articles by topic\n- **摘要**：Quiver 的新應用程式將新聞、播客、影片和社交媒體貼文整合到一個時間軸中，使用裝置上的AI來幫助您按主題過濾內容。\n\n### [在裁員和成長放緩之後，Canva 推出了新的AI助理 Cora](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth)\n- **來源**：TechCrunch AI ｜ **時間**：2026-12-09 02:00 ｜ **重要度**：36/100 ｜ `新增功能`\n- **原文標題**：Canva launches Cora, a new AI assistant, after layoffs and slowing growth\n- **摘要**：Canva 希望在成長放緩後透過 Cora 助手吸引更多使用者\n"
-    },
-    {
       "id": "weekly-2026-W53",
       "type": "weekly",
       "date": "2026-W53",
@@ -309,6 +309,288 @@
     }
   ],
   "items": [
+    {
+      "id": "0634bc608a5d6958",
+      "title": "Anthropic Ends Claude Tracking Test After Privacy Backlash - Forbes Middle East",
+      "title_zh": "在隱私強烈反對後，Anthropic 結束 Claude 追蹤測試 - 福布斯中東",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalhONGFwR2E0bldLekhCemJjTTNFcC1PbkZKS2NPSUZSSkliWUExSW5YWXdkaE11VFZlSmQ0RWZ6ckxEV1h2ZHpZMjczbWp3QzdPNDlOMHdKeUJfXzNHcDZBbUJhTDZEZGw3bDRIVFI1MXU1b1dNcjVBVzh1dGZYdm1WbG1mTzh3bU96Z1FSbU9CcFlWX3dlSFFSUkRsbGxfaFBOMmp1QmVGR09SajVxUzhvbVBRMTJNVE4zc212MmNYWXlYdnpGcmxkY09zbE8zZVdBUTB6VmNBem9fYmhmVC1KbmVna1NHTVN5UDl5S2M?oc=5",
+      "published_at": "2026-12-30T05:18:52+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "隱私強烈反對後，Anthropic 結束 Claude 追蹤測試 福布斯中東",
+      "highlights": [
+        "Anthropic Ends Claude Tracking Test After Privacy Backlash Forbes Middle East"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "8ee1fe0be10449b6",
+      "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government - TradingView",
+      "title_zh": "Patrick Moorhead 稱 Anthropic 的 Claude 追蹤實踐「對於一家向政府兜售安全的公司來說更糟糕」 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT3FobE94YXQtcTg3eUJySmstM2dDbXFndUZHc0YyRXRZZnlQeDEyVjg1aVZhRjlnMUxUNFRoYmNwOVR5aG16dF9LREQ0TlRWZlpoZ05kSTVzWHc4bVBDWWJ4NzdHR2lpM2hPWlZZSnctWTg4YWpDYVZmdGl3WllPTHN5bU1jaV9YckZrQ01LRXYzRXdieEd2emtvaDBtOERBc1JmTWpwelc0RTVnVVc0UndLTy1oOHR1eVI2OV96cjdiaU53TmtEY0Nneml3WTZFUTA3UnFrVUs1V2VCbU9CMk4zWHFKQko2OVRVUmtwUzB1V0YtbkJfaWdlV1p3bnZCVDlVVFFfeHY?oc=5",
+      "published_at": "2026-12-30T05:08:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Patrick Moorhead 稱 Anthropic 的 Claude 追蹤實踐對政府而言「對於一家向政府兜售安全的公司來說更糟糕」 TradingView",
+      "highlights": [
+        "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government TradingView"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "eeaaecbc69f7f87e",
+      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+      "title_zh": "Anthropic 的 Claude 桌面悄悄掃描使用者電腦的硬體和安全細節 - 網路安全新聞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+      "published_at": "2026-12-30T02:50:50+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Anthropic 的 Claude 桌面悄悄掃描使用者電腦的硬體和安全性詳細資訊",
+      "highlights": [
+        "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "b9322ce45dde6a55",
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices - CyberScoop",
+      "title_zh": "在強烈抗議之後，Anthropic 刪除了使用者設備的加密「指紋」功能 - CyberScoop",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXdPTUxFdG5sRHNnX0czNm9xRjBXendYWlJrc0YySjJNNkstMnRoWWRCZ0ZnUkdMWFZiWTJ3eDYxOS1jWUVQWW43YzJRaVNuODBfM3R6MWp1NktzVkVQVW1NS0g4bE80MDFKODc4bHM3V0tscVk5ZXAtS1NobnMtdDJEVlR1MkVOWkFrV05ob2ZPRWc?oc=5",
+      "published_at": "2026-12-29T17:37:29+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 57,
+      "summary": "在強烈抗議之後，Anthropic 刪除了使用者裝置的加密「指紋」功能",
+      "highlights": [
+        "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices CyberScoop"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "9d0195d49527d845",
+      "title": "Claude update allowed it to collect information about your computer - The Independent",
+      "title_zh": "Claude 更新允許其收集有關您電腦的資訊 - 《獨立報》",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZYNldtQU5obkZaQnZTWjRLMDF2VTZXaUs0YmIyVmdJQzFEejhtX0otOFJxVDYwbEgxdjl1NmE4QkF0WjZzVGNjRG4zYlNaMlRNM2pyYmRQd18wOEtIVnplTkVDbWt6Z3ZxNm12TnR2V2hXQUk1Z0dNeEpiQ2ctQ3ZFVkNuTVhLSFlMdDhOVQ?oc=5",
+      "published_at": "2026-12-29T17:09:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 71,
+      "summary": "Claude 更新允許它收集有關您計算機的資訊",
+      "highlights": [
+        "Claude update allowed it to collect information about your computer The Independent"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "d5f9a1658e14eff0",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News",
+      "title_zh": "Anthropic 刪除隱藏的 Claude 桌面指紋模組，停用類似的 Android 和 iOS 程式碼 - 駭客新聞",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5",
+      "published_at": "2026-12-29T16:11:00+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 79,
+      "summary": "Anthropic 刪除隱藏的 Claude 桌面指紋模組，停用類似的 Android 和 iOS 程式碼 - 駭客新聞",
+      "highlights": [
+        "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code The Hacker News"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "510c62fee0c32adc",
+      "title": "Anthropic removes Claude Desktop data collection tool following privacy concerns - Anadolu Ajansı",
+      "title_zh": "由於隱私問題，Anthropic 刪除了 Claude 桌面資料收集工具 - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDNGUHY4NThTSWRqNnczTjhQeG5jRHpqLW40cVRYc3k3Y2hmRXh0UHdvQlhqZkx5Z1BjcVU3RllvWDc2U0k0ZDlrdDQycDhQTkY4OWYxcUN0YjdZZzdVaFVsU0xOUTZYUlBxSy13NVJwODhVb0RpTDVmMVQwdGJqOFE2UGN1VGZsYW9GYUxQcXlISHozR0F5UFQxUWR5X2JzemhMUlJnOENfRDhyQjg3eGprQjBVekVlMGtz?oc=5",
+      "published_at": "2026-12-29T15:20:31+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 71,
+      "summary": "由於隱私問題，Anthropic 刪除了 Claude 桌面資料收集工具",
+      "highlights": [
+        "Anthropic removes Claude Desktop data collection tool following privacy concerns Anadolu Ajansı"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "cfa353ab78cfbcc4",
+      "title": "60 of our biggest announcements in 2026",
+      "title_zh": "2026 年我們發布的 60 項重大公告",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "source_name": "Google Blog (AI)",
+      "category": "google_ai_pro",
+      "tags": [
+        "新增功能",
+        "模型更新"
+      ],
+      "score": 83,
+      "summary": "2026 年推出的 60 款頂級 Google AI 的按月時間表，包括 Gemini 4、Gemini Omni、Pixel 11 等。",
+      "highlights": [
+        "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+      ],
+      "has_article": true
+    },
+    {
+      "id": "e69ef195ac7c9208",
+      "title": "The latest AI news we announced in December 2026",
+      "title_zh": "我們於 2026 年 12 月公佈的最新 AI 新聞",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "source_name": "Google Blog (AI)",
+      "category": "google_ai_pro",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 67,
+      "summary": "以下是 Google 自 2026 年 12 月起最新的 AI 更新",
+      "highlights": [
+        "Here are Google’s latest AI updates from December 2026"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "79d6b3efec53aa25",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it - The Decoder",
+      "title_zh": "Anthropic 就秘密收集 Claude 使用者的裝置資料表示歉意，並表示正在刪除這些資料 - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXBlWktYRDJkNHVYRHpDcTNKRU5wQzdNRTFNZjlockUyOE1nYUlwTjNKWVdaMGp1alRnTFpaRkloLWlLOE0zeXQzUWRCU2tfX3g0QTVkamJYN1c5T3B0c2FUNm5nVV8wWFIwd3RQazI3SFJyaWpXcXowb1lTUU01VWxPSm03dDh4R01RZnNPYTNWU1FKaG13eko1Z256cFpRQkR0SXBBTDR3cUlQSmVDRHFpdk5OUFVlYXAw?oc=5",
+      "published_at": "2026-12-29T14:02:07+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 67,
+      "summary": "Anthropic 就秘密收集 Claude 使用者的裝置資料表示歉意，並表示將刪除該資料 The Decoder",
+      "highlights": [
+        "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it The Decoder"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "dcc949640043c88f",
+      "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data - PCMag",
+      "title_zh": "Anthropic 回溯 Claude 秘密收集電腦資料的功能",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWN6Z05hYk5QZkl6ZGdBV2doX2xlT3d3WUs3R2ZKQUZHSndDRldnV0ZBdEE3bktXd21aMGdSTTlzdU5IdWpxemlDQlNLS3BkODFidkQtN0pZQ09FRTg1SnhhRy1TMS12UUFvRlVUbjEyZmI3eV9yV2RtRjIxUEpFb0NJd2RyVGxhakNjdVJmNWlZd0ItanlIQ2tfZDFYcW5UT3c?oc=5",
+      "published_at": "2026-12-29T13:58:24+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新"
+      ],
+      "score": 59,
+      "summary": "Anthropic 回滾 Claude 秘密收集電腦資料的功能",
+      "highlights": [
+        "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data PCMag"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "4bda6b3853ffd862",
+      "title": "Anthropic rolls back Claude fingerprinting, pledges to delete user data - CyberInsider",
+      "title_zh": "Anthropic 回滾 Claude 指紋識別，承諾刪除使用者資料 - CyberInsider",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmtURm83QWpSWWNQcEd2WmIzaU1lLWRDcWZyTUp6dkg0eVFSd2o1ZlJQYlJtMlEwMFpMaTIyT1BveUY0TmRZM1A2dnE2YU4tUGZZRXVNLXVIZlhEN0hYSEVoMURJMDJOM28wcTVhR2ZhWElYSE02dGNDTzh0akJLbUpIYXNOZEk?oc=5",
+      "published_at": "2026-12-29T11:26:34+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "模型更新",
+        "開發工具"
+      ],
+      "score": 67,
+      "summary": "Anthropic回滾Claude指紋識別，承諾刪除使用者資料 CyberInsider",
+      "highlights": [
+        "Anthropic rolls back Claude fingerprinting, pledges to delete user data CyberInsider"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "9c2ef570e7108b07",
+      "title": "Anthropic removes Claude feature that silently scanned your devices - The Verge",
+      "title_zh": "Anthropic 刪除了 Claude 靜默掃描設備的功能 - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5",
+      "published_at": "2026-12-29T11:11:29+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 71,
+      "summary": "Anthropic 刪除了 Claude 靜默掃描設備的功能 The Verge",
+      "highlights": [
+        "Anthropic removes Claude feature that silently scanned your devices The Verge"
+      ],
+      "has_article": false
+    },
+    {
+      "id": "a442b7ad92ab92c5",
+      "title": "Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？",
+      "title_zh": "Anthropic 兩度拒絕交出完整安全報告，英國國會改要「閱覽室」：外界到底能查到什麼？",
+      "url": "https://www.aiposthub.com/uk-parliament-anthropic-metr-report-reading-room",
+      "published_at": "2026-12-29T10:38:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 71,
+      "summary": "一家公司請外部專家檢查安全，結果報告公開時，最重要的證據大多被公司塗掉了。你會相信結論嗎？ 英國國會正在問同樣的問題。負責商業與科技的下議院委員會，從 11 月底開始要求 Anthropic 提供完整報告， 三次提出要求，兩次遭到拒絕 。現在委員會退一步，希望能在保密的閱覽室裡看，並請 Anthropic 在 2027 年 2 月 2 日到場說明。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI…",
+      "highlights": [
+        "一家公司請外部專家檢查安全，結果報告公開時，最重要的證據大多被公司塗掉了。你會相信結論嗎？",
+        "英國國會正在問同樣的問題。負責商業與科技的下議院委員會，從 11 月底開始要求 Anthropic 提供完整報告， 三次提出要求，兩次遭到拒絕 。現在委員會退一步，希望能在保密的閱覽室裡看，並請 Anthropic 在 2027 年 2 月 2 日到場說明。",
+        "本文資料查證至 2026 年 12 月 26 日。"
+      ],
+      "has_article": true
+    },
+    {
+      "id": "ad60ffb3c45bebc4",
+      "title": "自駕車一定要裝光達嗎？馬斯克說會更危險，Waymo 與特斯拉一年後的現況",
+      "title_zh": "自駕車一定要裝光達嗎？馬斯克說會更危險，Waymo 與特斯拉一年後的現況",
+      "url": "https://www.aiposthub.com/self-driving-lidar-vs-camera-only-waymo-tesla-2026",
+      "published_at": "2026-12-29T10:30:00+00:00",
+      "source_name": "AI 郵報 (aiposthub.com)",
+      "category": "ai_industry",
+      "tags": [
+        "功能變更"
+      ],
+      "score": 46,
+      "summary": "同樣是沒有駕駛的計程車，Waymo 的車頂上有一顆會轉的感測器，特斯拉的 Cybercab 卻只有鏡頭。到底哪一種比較安全？ 2025 年 8 月，Uber 執行長 Khosrowshahi 說，他傾向同時使用鏡頭、雷達和光達。馬斯克馬上反駁，認為多裝感測器 反而更危險 。一年多過去，兩邊都上路載客了，也都遇到麻煩。 本文資料查證至 2026 年 12 月 26 日。 免費訂閱 AI 郵報 收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。…",
+      "highlights": [
+        "同樣是沒有駕駛的計程車，Waymo 的車頂上有一顆會轉的感測器，特斯拉的 Cybercab 卻只有鏡頭。到底哪一種比較安全？",
+        "2025 年 8 月，Uber 執行長 Khosrowshahi 說，他傾向同時使用鏡頭、雷達和光達。馬斯克馬上反駁，認為多裝感測器 反而更危險 。一年多過去，兩邊都上路載客了，也都遇到麻煩。",
+        "本文資料查證至 2026 年 12 月 26 日。"
+      ],
+      "has_article": true
+    },
     {
       "id": "e83464188efad835",
       "title": "Anthropic withdraws Claude fraud-prevention test amid privacy concerns, says data will be deleted - The Economic Times",
@@ -824,6 +1106,25 @@
         "Anthropic turns off ‘secret’ Claude feature that counted users' key presses and mouse movements after bei The Times of India"
       ],
       "has_article": true
+    },
+    {
+      "id": "358bc43161d5ad11",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash - BleepingComputer",
+      "title_zh": "在隱私強烈反對後，Anthropic 刪除了 Claude 應用程式系統掃描器 - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzM1cld2VWptRjlTM29lZ3ZBdU12cEtIdGVIVTlFbTdxb0hKeW5zUmJwLU1BMThqcEZVcWszT3o5RW1fMFFMUVZNcWd0cGVoalhtVWhvQmZ4eVplSm04c3F2b1hTQmVadFhNbjBuMVNJdXNHbm0yMDd3c3dhXzNLWFJZcWJEUW85aE01LXkyVTNaRDVzazI2V05NTE9PR2Z4TF9FYkg0NkFNQQ?oc=5",
+      "published_at": "2026-12-28T15:23:54+00:00",
+      "source_name": "Claude Pro Feature Updates",
+      "category": "claude_pro",
+      "tags": [
+        "功能變更",
+        "模型更新"
+      ],
+      "score": 71,
+      "summary": "在隱私強烈反對後，Anthropic 刪除了 Claude 應用程式系統掃描器 BleepingComputer",
+      "highlights": [
+        "Anthropic removes Claude app system scanner after privacy backlash BleepingComputer"
+      ],
+      "has_article": false
     },
     {
       "id": "60f6d93f15f9ab89",
@@ -5897,312 +6198,6 @@
       "summary": "「你知道這有多瘋狂，」一位參議員對商務部長霍華德·盧特尼克說道，此前盧特尼克表示他不知道 Nvidia Jensen Huang 以何種方式將國家安全置於危險之中。",
       "highlights": [
         "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security a…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "194431d4be334df0",
-      "title": "Gemini CLI Releases: Release v0.74.1",
-      "title_zh": "Gemini CLI 版本： v0.74.1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
-      "published_at": "2026-12-17T20:49:21+00:00",
-      "source_name": "Gemini CLI Releases",
-      "category": "google_ai_pro",
-      "tags": [
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 85,
-      "summary": "## 更改內容 * 修復（補丁）：cherry-pick 34a994f 到 release/v0.74.0-pr-30864 來修補版本 v0.74.0 並由 @Gemini-CLI-robot 創建版本 0.74.1 https://GitHub.com/google-Gemini/Gemini-CLI/pull/30908 **完整變更日誌**：...",
-      "highlights": [
-        "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/p…",
-        "Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "ea2fbd265a559330",
-      "title": "Anthropic Launches Quick Write Desktop Voice Input, Expands Claude Voice Conversations to 50 Languages - BigGo Finance",
-      "title_zh": "Anthropic 推出 Quick Write 桌上語音輸入，將 Claude 語音對話擴展到 50 種語言 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mN0hORjV0aC0xdjRfNGMzSnFwc2pvVDlLNWNkcTEzVE1VT3ZmRG85ZUJjeldiRlFjdUtSdHdMZ2ZQdjZIc0xQbEE0aDRlME1ocnhxaGo5MlVHMTk4Mm95Sk9ocXRpTlQ1U3BLYmc0TjBqVk9vVUE?oc=5",
-      "published_at": "2026-12-17T20:35:00+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "新增功能",
-        "模型更新"
-      ],
-      "score": 79,
-      "summary": "Anthropic 推出 Quick Write 桌上語音輸入，將 Claude 語音對話擴展到 50 種語言 BigGo 財經",
-      "highlights": [
-        "Anthropic Launches Quick Write Desktop Voice Input, Expands Claude Voice Conversations to 50 Languages BigGo Finance"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "b0b3be3b88e3dcfe",
-      "title": "Anthropic lets Claude developers offer zero data retention to eligible customers - Crypto Briefing",
-      "title_zh": "Anthropic 讓 Claude 開發人員為符合資格的客戶提供零資料保留 - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GRHV0aV9nTlZrVWVzRkVvX21LV20xWWRlbkVhamVyX3hpbFV2TGktUmZmQW1kZF9yQ3d3WW9rZmJ1bFFQUGtBdlBkQnp0SG1YWDJzYWlKUnVXZjhIbU1oYXZzaE9aQ0U5VnZvd2h1dE5OSXVjeTlsWmpOY0o3V3c?oc=5",
-      "published_at": "2026-12-17T20:05:13+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 67,
-      "summary": "Anthropic 讓 Claude 開發人員提供零資料保留給符合資格的客戶零資料保留 Crypto Briefing",
-      "highlights": [
-        "Anthropic lets Claude developers offer zero data retention to eligible customers Crypto Briefing"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "9f35fe0d0383d9f2",
-      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app - The Decoder",
-      "title_zh": "Claude 的全新快速寫入功能可讓您聽寫幾乎任何桌面應用程式 - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDJXV1RIbFBXRWttUk9HTkxMVmVaZ0M2VGwzRThfZFFMNHdLc0FpYW8xY0JXcl8wNGdZaWZyYUpsUUVnNnpoTHFZeTR5MzJyTmJLeEozWnhFazFxclNwSmd2eVJJc29sRnRrN0hpMGVyR0hhejFWOV9Ud1NoR3A2SE5XLW84SzItUHAwMTA2NktiSTgyS1RXU3FLcjlmZ3hUT1Nr?oc=5",
-      "published_at": "2026-12-17T20:02:05+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 73,
-      "summary": "Claude 的全新快速寫入功能可讓您聽寫幾乎任何桌面應用程式",
-      "highlights": [
-        "Claude's new Quick Write feature lets you dictate into almost any desktop app The Decoder"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "7c15b92f8f920c91",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "title_zh": "盧特尼克表示，他將需要技術來「磚化」走私到中國的晶片和 GPUs",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 18,
-      "summary": "盧特尼克希望要求晶片製造商在受出口管制的晶片中添加軟體，如果這些晶片最終被運往禁止地點，那麼這些軟體將無法使用。",
-      "highlights": [
-        "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-      ],
-      "has_article": false
-    },
-    {
-      "id": "eda296754fd0b856",
-      "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
-      "title_zh": "在 Google 文件和雲端硬碟行動應用程式上本地檢視、編輯和協作處理 Markdown (.md) 文件",
-      "url": "http://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
-      "published_at": "2026-12-17T19:41:52.956000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "新增功能",
-        "開發工具"
-      ],
-      "score": 71,
-      "summary": "今年早些時候，我們引入了在 Google Docs 中查看、編輯和共同創作 Markdown（.md 或 .markdown）文件並在 Google Drive 中預覽它們的功能，從而彌合了程式碼與協作之間的差距。我們現在…",
-      "highlights": [
-        "Earlier this year , we bridged the gap between code and collaboration by introducing the ability to view, edit, and co-author Markdown (.md or .markdown) files natively inside Goog…",
-        "Whether you are reviewing technical documentation, revising project specs, or managing AI-generated drafts on the go, you can now interact with Markdown files directly from your mo…",
-        "By bringing the collaborative power of Docs and Drive to mobile, both technical and non-technical teams can easily co-author documentation, review rendered layouts, and keep projec…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "73e1e7dda6881f0a",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "title_zh": "如果 Autofac 能夠自動化，小管道也能成為大生意",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
-      "published_at": "2026-12-17T19:30:32+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 36,
-      "summary": "創投對工業硬體的推動往往採取自上而下的方法：火箭飛船和核反應爐等引人注目的產品激發人們的想像力，然後隨著企業家深入研究其本質…",
-      "highlights": [
-        "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as e…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "26040c66e29ca444",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "title_zh": "為 Molmo 3 的 vLLM 新增分段和無文字指向",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "source_name": "Hugging Face Blog",
-      "category": "ai_industry",
-      "tags": [
-        "產業動態"
-      ],
-      "score": 20,
-      "summary": "來自 Hugging Face Blog 的最新更新（產業動態），點擊原文查看完整內容。",
-      "highlights": [],
-      "has_article": false
-    },
-    {
-      "id": "5fecc9d7a6dd8665",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "title_zh": "Signal 的 Meredith Whittaker 警告AI可能會在兩年內結束私人訊息傳遞",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "published_at": "2026-12-17T19:13:08+00:00",
-      "source_name": "The Verge AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具",
-        "重大發布"
-      ],
-      "score": 36,
-      "summary": "今天，我正在與 Signal Foundation 總裁 Meredith Whittaker 交談，該基金會是一家負責監管加密訊息應用程式 Signal 的非營利組織。梅雷迪思也是 AI Now Institute 的聯合創始人兼首席顧問，該研究所是一家獨立的AI...",
-      "highlights": [
-        "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and c…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "d57bcc1e694f2ec6",
-      "title": "Claude gets Quick Write voice typing and upgraded voice mode as Anthropic expands AI features - Firstpost",
-      "title_zh": "隨著 Anthropic 擴展 AI 功能，Claude 獲得 Quick Write 語音輸入和升級的語音模式 - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWHZPTnpwTnI1UzhnNG8wTUEyZ3VrWUNmMVBWZVlOYmh3aTAwd3RTa1F5aTdpV0o0Vkh4NDFJMjdMWXd0SzBVVTllbGZVczV4WWR0dGdFUDhUQm9wNDM0a1c2a0NfNFlHUlhnSXpFeGplUVJaUldhSjhtMGt4Wk5Jd1ExMkVnM0ZVZGRvQllFVWYyV1N2dGp5Q2NuY2VEbkR5VzRpZHlDNWE2UnZmS1pQWDhIRU5nVXM0MDNEVGRkTThGSkxjdHUwZUh1SlZTWXhPSTBvVdIB2gFBVV95cUxOUFNCN3V4NmhDWlMxOEpmLTRSY2VwNnJtd3RTdFJPVlQyZGx1Q0dGU2hsZjVmS3ZWdXVKZnFBaUNvd2RwbHJzczFJS3VjMDVxSmgxODYwWU9BbEJ6X25jUXZPdkNERTBTcWtHSWl4NUZqUHBFbVhIaE9id3pHdmF3VkozWnd1SmdIT3Fhc1l3UWxFYmN5bTE3cjhhQW9YY3lqalVwYUFKUjdkeXd1RTBVZy02a2pKUmxxU1RLZk1uZEI2RHZKd1JGazR5QnB2ZW1pa0Rhb0FpZENCUQ?oc=5",
-      "published_at": "2026-12-17T19:07:16+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "功能變更",
-        "模型更新"
-      ],
-      "score": 71,
-      "summary": "隨著 Anthropic 擴展 AI 功能，Claude 獲得 Quick Write 語音輸入和升級的語音模式",
-      "highlights": [
-        "Claude gets Quick Write voice typing and upgraded voice mode as Anthropic expands AI features Firstpost"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "26bf876358f1e7ad",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "title_zh": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "published_at": "2026-12-17T18:38:15+00:00",
-      "source_name": "The Verge AI",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 63,
-      "summary": "Claude 桌面應用程式中的新快速寫入測試版功能可讓您在 Windows、Mac 和 Linux 上的其他應用程式中直接講話時，使用AI輸入文本，而不是從 Claude 應用程式複製聽寫。快速開機後...",
-      "highlights": [
-        "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over …"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "8e7b1ebc00f5ca21",
-      "title": "Claude Code Releases: v2.1.352",
-      "title_zh": "Claude Code 版本：v2.1.352",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "published_at": "2026-12-17T18:35:15+00:00",
-      "source_name": "Claude Code Releases",
-      "category": "claude_pro",
-      "tags": [
-        "新增功能",
-        "功能變更",
-        "模型更新",
-        "開發工具"
-      ],
-      "score": 100,
-      "summary": "## 更改內容 - 新增了「/code-review --stack」來審查分支及其在一次運行中堆疊的分支，並按分支對結果進行分組。使用“--comment”，每個發現都會進入其自己分支的拉取請求 - 在設定中添加了支援...",
-      "highlights": [
-        "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull…",
-        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
-        "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "b40d4ba4fb880c40",
-      "title": "Filter data to a single value in one click in Google Sheets",
-      "title_zh": "在 Google 表格中一鍵將資料過濾為單一值",
-      "url": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
-      "published_at": "2026-12-17T18:32:44.381000+00:00",
-      "source_name": "Google Workspace Updates",
-      "category": "google_ai_pro",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 57,
-      "summary": "現在，Google 表格可讓您使用新的「僅限」按鈕，一鍵將篩選器縮小為單一值。在「按值過濾」功能表中，只需將滑鼠停留在任何項目上，然後按一下「僅」按鈕即可僅顯示該值，從而節省您寶貴的點擊次數。 ……",
-      "highlights": [
-        "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only but…",
-        "Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time, all…",
-        "Hovering over an item in the “Filter by values” menu and clicking “Only” to isolate a single value in Google Sheets. Getting started"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "fa4fe6f1d0157298",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "title_zh": "Mistral兩款新機型瞄準中國開放AI主導地位",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-      "published_at": "2026-12-17T18:29:37+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 36,
-      "summary": "法國AI新創公司 Mistral 發布了兩款體積較小、功能強大的開放重量模型，在性能和效率方面可與中國競爭對手相媲美，該公司致力於引領AI前沿。",
-      "highlights": [
-        "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading…"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "64bf6cba52b3fd56",
-      "title": "You can use Claude to dictate text in other apps and websites now - The Verge",
-      "title_zh": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文字 - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5",
-      "published_at": "2026-12-17T18:12:25+00:00",
-      "source_name": "Claude Pro Feature Updates",
-      "category": "claude_pro",
-      "tags": [
-        "模型更新"
-      ],
-      "score": 59,
-      "summary": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文字 The Verge",
-      "highlights": [
-        "You can use Claude to dictate text in other apps and websites now The Verge"
-      ],
-      "has_article": false
-    },
-    {
-      "id": "c5a093e7cb1bfb6e",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "title_zh": "Lovable 現在可讓您對本機 iOS 和 Android 應用程式進行振動編碼",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
-      "published_at": "2026-12-17T18:09:35+00:00",
-      "source_name": "TechCrunch AI",
-      "category": "ai_industry",
-      "tags": [
-        "開發工具"
-      ],
-      "score": 24,
-      "summary": "AI應用程式建構器正在擴展到網路應用程式之外，幫助使用者創建、測試並將本機行動應用程式提交到蘋果和谷歌的應用程式商店。",
-      "highlights": [
-        "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
       ],
       "has_article": false
     }

@@ -1,0 +1,14 @@
+{
+  "id": "e69ef195ac7c9208",
+  "title": "The latest AI news we announced in December 2026",
+  "title_zh": "我們於 2026 年 12 月公佈的最新 AI 新聞",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+  "published_at": "2026-12-29T15:00:00+00:00",
+  "source_name": "Google Blog (AI)",
+  "category": "google_ai_pro",
+  "tags": [
+    "功能變更"
+  ],
+  "summary": "以下是 Google 自 2026 年 12 月起最新的 AI 更新",
+  "content_zh": "以下是 12 月以來一些重大更新的回顧，包括 Gemini Helium、Gemini Titanium 和 Nano Banana 3。\n\n您的瀏覽器不支援音訊元素。\n\n20 多年來，我們投資於機器學習和AI研究、工具和基礎設施，以打造讓更多人的日常生活變得更美好的產品。 Google 的團隊正在研究如何釋放AI在醫療保健、危機應變和教育等廣泛領域的優勢。為了讓您隨時了解我們的進展，我們定期匯總 Google 的最新AI新聞。\n\n以下是我們 12 月發布的一些AI公告的回顧。\n\n本月，我們發布了一系列高效、專業且高度實用的新AI模型，這些模型可顯著降低延遲和成本，同時提高實際效能。我們用 Gemini Helium 的精英級智能來包裝我們的（相當繁忙的）Q4，它與我們的最高智能分數相匹配，同時使用的輸出 Tokens 減少了 40% 以上。為了領先AI輔助的網路攻擊，我們發布了 Gemini Titanium\n\n快速且有效率地獲得一流的智慧。為了結束這一年，我們推出了 Gemini Helium，這是一款將一流智慧與速度和效率結合在一起的新型號。 Helium 以 Gemini Hydrogen 的優勢為基礎，以更低的延遲和成本提供更強的效能。它與 Hydrogen 的最高智慧得分相匹配，同時使用的輸出 Tokens 減少了 40% 以上，並將預期的即時編碼成本降低了\n\n了解 Gemini Titanium 如何推進前沿網路防禦。 Gemini Titanium 是我們的前沿網路安全模型，旨在領先AI輔助的網路攻擊。在使用 Chrome 團隊的 CodeMender Agent 進行測試時，Titanium 發現的經過驗證的漏洞比同類競爭型號多 5 倍。在 Wiz 的 Red Agent 內部進行的實際測試中，它在 15 分鐘內發現了一個關鍵的未經身份驗證的訪問繞過，其中\n\n使用 Nano Banana 3 獲得精確的創意控制。我們最精確的影像生成和編輯模型可讓您隔離和編輯單個對象，而不會幹擾場景的其餘部分。您可以將視覺效果拆分為可編輯圖層、產生透明背景並在多輪編輯中保持主題一致，所有這些都可以升級至 8K。需要火花來開始嗎？查看 14 個頂級奈米香蕉 t"
+}
